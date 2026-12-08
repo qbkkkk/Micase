@@ -1,0 +1,3395 @@
+@UTF8
+@PID:	11312/a-00065698-1
+@Begin
+@Languages:	eng, fra
+@Participants:	S1 Other, S4 Other, S5 Other, SUF Unidentified, R2 Investigator, S6 Other, S2 Other, S3 Other, S7 Other, S8 Other, S9 Other, SUM Unidentified, S10 Other, S11 Other, R1 Investigator, S12 Other, S13 Other, S14 Other, S15 Other, S16 Other, S17 Other, S18 Other, S19 Other, S20 Other, S30 Other, S21 Other, S22 Other, S23 Other, S24 Other, S26 Other, S25 Other, S27 Other, S28 Other, S29 Other, S31 Other, S32 Other, S33 Other, S34 Other, S35 Student, S36 Student, S37 Other, S38 Other, R3 Investigator, S39 Other, S40 Other, S41 Teacher, S42 Other, S43 Other, S44 Other, S45 Other, S46 Other, S47 Other, S48 Other, S49 Other, S50 Other, S52 Other, S53 Other, S54 Other, S55 Other, S56 Other, S57 Other, S58 Other, S59 Other, S61 Other, S62 Other, S63 Other, S64 Other, S65 Other, S66 Other, S60 Other, S67 Other, S68 Other, S69 Other, S70 Other, S71 Other, S72 Other, S73 Other, S74 Other, S75 Other, S76 Other, S77 Other, S78 Other, S79 Other
+@Options:	CA
+@ID:	eng|MICASE|S1|36;|female|NNS||Other|ST||
+@ID:	eng|MICASE|S4||female|NS||Other|UN||
+@ID:	eng|MICASE|S5|36;|male|NNS||Other|UN||
+@ID:	eng|MICASE|SUF||female|NS||Unidentified|UN||
+@ID:	eng|MICASE|R2|20;|female|NS||Investigator|ST||
+@ID:	eng|MICASE|S6|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S2|20;|male|NS||Other|JU||
+@ID:	eng|MICASE|S3|20;|female|NRN||Other|SU||
+@ID:	eng|MICASE|S7|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S8|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S9|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|SUM||male|NS||Unidentified|UN||
+@ID:	eng|MICASE|S10|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S11|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|R1|20;|female|NS||Investigator|SU||
+@ID:	eng|MICASE|S12|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S13|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S14|36;|female|NS||Other|ST||
+@ID:	eng|MICASE|S15|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S16|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S17|20;|male|NNS||Other|UN||
+@ID:	eng|MICASE|S18|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S19|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S20|20;|female|NNS||Other|UN||
+@ID:	eng|MICASE|S30|36;|female|NS||Other|ST||
+@ID:	eng|MICASE|S21|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S22|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S23|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S24|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S26|27;|male|NS||Other|UN||
+@ID:	eng|MICASE|S25|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S27|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S28|27;|female|NS||Other|UN||
+@ID:	eng|MICASE|S29|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S31|36;|male|NS||Other|UN||
+@ID:	eng|MICASE|S32|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S33|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S34|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S35|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S36|20;|male|NS||Student|UN||
+@ID:	eng|MICASE|S37|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S38|36;|male|NNS||Other|UN||
+@ID:	eng|MICASE|R3|36;|female|NS||Investigator|ST||
+@ID:	eng|MICASE|S39|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S40|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S41||male|NS||Teacher|JF||
+@ID:	eng|MICASE|S42|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S43|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S44|36;|male|NS||Other|UN||
+@ID:	eng|MICASE|S45|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S46|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S47|20;|male|NNS||Other|UN||
+@ID:	eng|MICASE|S48|20;|female|NS||Other|JU||
+@ID:	eng|MICASE|S49|20;|female|NNS||Other|UN||
+@ID:	eng|MICASE|S50|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S52|20;|male|NS||Other|SU||
+@ID:	eng|MICASE|S53|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S54|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S55|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S56|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S57|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S58|36;|female|NS||Other|UN||
+@ID:	eng|MICASE|S59|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S61|27;|male|NS||Other|UN||
+@ID:	eng|MICASE|S62|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S63|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S64|27;|female|NNS||Other|UN||
+@ID:	eng|MICASE|S65|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S66|20;|male|NNS||Other|UN||
+@ID:	eng|MICASE|S60||female|NS||Other|UN||
+@ID:	eng|MICASE|S67|27;|male|NS||Other|UN||
+@ID:	eng|MICASE|S68|27;|male|NS||Other|UN||
+@ID:	eng|MICASE|S69|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S70|27;|male|NS||Other|UN||
+@ID:	eng|MICASE|S71|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S72|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S73|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S74|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S75|20;|female|NNS||Other|UN||
+@ID:	eng|MICASE|S76||male|NNS||Other|UN||
+@ID:	eng|MICASE|S77|20;|male|NS||Other|UN||
+@ID:	eng|MICASE|S78|20;|female|NS||Other|UN||
+@ID:	eng|MICASE|S79|20;|female|NNS||Other|UN||
+@Media:	svc999mx104, audio
+@Date:	25-OCT-2000
+@Situation:	Circulation Desk, Media Union
+*S1:	bring it back in two hours . 23155_24315
+*S1:	(o)kay ?
+*S1:	thank you . 27077_27838
+*S1:	hello . 28178_28678
+*S4:	can you tell me where the color copier is located ? 28479_30340
+*S1:	&-um color copier is over there (.) go straight and . 31101_34623
+*S4:	straight back over here ? 34263_35504
+*S1:	&~y yeah (0.29) . 36204_36704
+*S4:	hello . 67175_67675
+*S5:	xxx this book ?
+*S1:	is it reserve ? 69139_69880
+*S5:	yeah (.) reserve . 69921_71082
+*S1:	&~ok okay . 71164_71664
+*S1:	(0.7) (o)kay (0.43) .
+*S5:	xxx .
+*S1:	&=laughs why [?] ? 125575_126075
+*S5:	I really cannot <open the door> [?] .
+*S1:	really ? 129568_130068
+*S5:	yeah &=laughs (0.9) .
+*S1:	&=scans_book I got it here . 143046_144019
+*SUF:	oh +/.
+*S1:	+, &=laughs okay (0.10) &=scans_book (0.4) xxx (0.7) due back in two hours (.) okay ? 149187_150099
+*S5:	okay (.) thank you . 171085_174814
+*S1:	&-uh you're welcome .
+*S1:	okay (1.40) . 174534_175034
+*R2:	it's just a little notice (.) so that people know that they might be recorded .
+*S1:	okay &=laughs (0.43) . 277385_277885
+*S1:	I didn't do it because +/. 321525_322906
+*S6:	you &~didn +/.
+*S1:	+, it's a reference book we can't it's . 322806_325229
+*S6:	is it really ? 324909_328133
+*S1:	yeah . 328454_328954
+*S6:	wow it was downstairs . 328655_330036
+*S1:	really ? 329957_330457
+*S6:	yeah &=laughs +/. 330457_330957
+*S1:	+, yeah &=laughs when I went to do check out (.) somebody call me ? 330678_335484
+*S1:	no ? 335104_335604
+*S6:	+, <I don't know> [?] +/.
+*S1:	+, and it's a reference book . 336645_338426
+*S6:	okay . 338147_338647
+*S1:	I don't know +... 339849_340710
+*S1:	is it okay for you (.) or +/. 343915_345757
+*S6:	hm ?
+*S1:	+, &=laughs maybe (.) we can talk to reference maybe they can +... 346700_350364
+*S6:	+, oh +...
+*S1:	+, see building use only ? 355625_356926
+*S6:	yeah I saw that and I thought well that's +//. 356526_358409
+*S6:	but then sometimes then you know they shelve (th)em down there +/. 358430_360714
+*S1:	yeah +/. 360434_360934
+*S6:	+, after they're old (.) and they say you can do it (.) but (.) yeah you know what I'll go ask (th)em . 361135_365703
+*S1:	okay &=laughs (0.5) &=laughs . 365504_366004
+*S2:	what's up ?
+*S1:	put your cup (.) back there +/. 378755_381998
+*S2:	are you having fun ?
+*S1:	+, and come here . 381879_382819
+*S1:	I &=laughs .
+*S2:	no [/] no you're okay . 382540_384382
+*S1:	no (.) &=laughs they did not send you here to &=laughs . 384623_388107
+*S2:	xxx .
+*S1:	yeah &=laughs . 387647_388147
+*S2:	you shouldn't be lying . 387747_392693
+*S2:	&=laughs:S1 I don't think so . 400406_402590
+*S2:	+, who's next ? 402150_402830
+*S2:	Alina's next (.) right ? 402470_405275
+*S1:	Alina is +//. 406238_408721
+*S1:	yeah . 408462_408962
+*S1:	(0.5) .
+*S3:	okay (.) yeah I'm still next . 408862_410244
+*S3:	&=laughs &=laughs:S1 (0.28) .
+*S1:	may I help you ? 440435_441355
+*S7:	how you doing ? 440955_442417
+*S7:	can I check out the Engineering Economy book ? 442297_445561
+*S7:	for &-uh Howard [?] .
+*S1:	&-uh what . 445882_447905
+*S7:	it's on reserve . 447685_448726
+*S1:	do you know call number ? 449428_450428
+*S7:	no &-uh . 450429_450989
+*S1:	you know &~c your course number ? 450549_453493
+*S7:	oh (.) IOE two oh [: zero] one . 453353_454654
+*S1:	&-uh let's see here . 455265_456305
+*S1:	IOE (0.8) and what [/] what's your course number ? 456345_461309
+*S7:	two oh [: zero] one .
+*S1:	two oh [: zero] one this one ? 472185_473469
+*S7:	mhm +/.
+*S1:	+, PC sixty two ? 474818_476223
+*S1:	(0.7) PC sixty two +...
+*S1:	right ?
+*S1:	this one ? 491335_492096
+*S1:	m@l card please +... 492962_493903
+*S1:	&=scans_book uhoh .
+*S1:	(0.6) .
+*SUF:	bye .
+*S1:	bye (0.42) &=scans_book (0.14) . 507507_508007
+*S7:	where do we (.) do you return it at ? 564515_572747
+*S7:	do we just give it to you ?
+*S1:	mhm .
+*S1:	&=scans_book (0.5) okay (.) . 572287_572787
+*S7:	in a hour ?
+*S1:	&-uh two hours . 572908_575251
+*S1:	in two hours should be back . 575432_577414
+*S1:	and time (.) let's say four twenty three . 577695_581013
+*S1:	(o)kay ?
+*S7:	can you (.) staple this ? 604965_605465
+*S1:	mhm .
+*S1:	(0.17) .
+*S7:	thanks .
+*S1:	you're welcome . 605225_605725
+*S1:	(1.40) .
+*S8:	hi +/.
+*S1:	hi +/. 720907_721407
+*S8:	+, can I borrow a stapler please ? 721168_722489
+*S1:	we don't have here a stapler . 722129_723030
+*S1:	downstairs . 723011_723511
+*S8:	no okay downstairs ? 723772_725233
+*S1:	<first floor> [?] .
+*S8:	thanks . 725034_725534
+*S8:	(0.5) .
+*S1:	hello . 731324_731824
+*S1:	(1.24) .
+*S1:	hello +... 815635_816135
+*S9:	hi .
+*S1:	hi +/. 815975_816475
+*S9:	+, how are you today ? 816315_821400
+*S1:	I'm okay (.) how are you ? 821640_823181
+*S9:	I have a camera to give back to you . 822861_825724
+*S1:	okay (.) good +... 825284_826264
+*S9:	at least I hope I have a camera .
+*S1:	the number ? 832045_832686
+*S9:	seven . 833802_834302
+*S1:	seven ?
+*S1:	&=leaves_service_desk (0.10) .
+*S1:	xxx .
+*S2:	you're working upstairs today ? 848825_850327
+*S1:	yeah . 850328_850828
+*S1:	&=laughs you too ? 853214_853914
+*S2:	yeah . 854637_855137
+*S1:	this is not my key I don't know what it's (0.8) <must go in this one> [?] . 855940_858664
+*S2:	sorry +/.
+*S1:	+, whoops (.) excuse_me .
+*S1:	okay (.) seven (.) okay (0.14) &=returns okay .
+*S1:	&-uh oh &=laughs <Dee Dee> [?] hm +... 893225_893725
+*S1:	mkay ?
+*S1:	good ? 909915_910415
+*S1:	mkay +...
+*S1:	&-uh date and time ten twenty five (.) <two thirty> [/] two thirty two xxx checked (.) in . 919825_936324
+*S1:	&=scans_equipment okay . 942196_942696
+*S9:	all set ? 943619_944901
+*S1:	yup .
+*S1:	you're all set . 944482_945202
+*S9:	have a good day .
+*S1:	thank you [/] you too . 945243_946104
+*S9:	don't work too hard .
+*S9:	&=laughs:S1 (0.57) .
+*S1:	mkay .
+*S2:	how come they transferred you up here ? 1007285_1009127
+*S1:	&=laughs I .
+*S2:	you get bored downstairs ? 1008787_1011771
+*S1:	no . 1013996_1014496
+*S2:	what is that ? 1014296_1016780
+*S1:	they (.) reported &=laughs . 1018363_1019384
+*S2:	I don't get one . 1025266_1026186
+*S1:	can I give him this ? 1025826_1027027
+*S1:	&=laughs (0.5) .
+*S2:	I'm not special enough . 1026847_1037814
+*S1:	&=laughs &-uh I'm not special either . 1039215_1040896
+*S1:	&=laughs oh [/] oh [/] oh (0.6) check in ? 1045424_1053314
+*S1:	xxx check in hm ? 1055555_1056455
+*S1:	look inside . 1059958_1060658
+*S1:	(0.6) three pieces ? 1067744_1068524
+*S1:	one (.) two (.) okay . 1069685_1070886
+*S1:	(0.4) and Microsoft Windows (.) Two Thousand +... 1075458_1078043
+*SUM:	<I won't> [?] get anything done .
+*S10:	something about this place man gives me a headache this building . 1086275_1089177
+*S10:	I need to start bringing Tylenol with me .
+*S1:	whoa (.) why (.) wait [/] wait &-uh just a minute . 1089417_1094060
+*S1:	it's in (.) what number ? 1094901_1096002
+*S10:	Two Thousand (.) it's &-uh two . 1095822_1097763
+*S1:	no (.) copy number two (.) &~co . 1097323_1099244
+*S10:	&-uh I counted two . 1103287_1107693
+*S1:	copy number two (.) unhunh . 1107273_1108434
+*S10:	two . 1108054_1108554
+*S1:	I know but (.) there should be some . 1108134_1110977
+*S10:	oh they didn't circle which . 1111719_1113501
+*S1:	circle yeah which . 1113201_1114442
+*S10:	that's &~p . 1114423_1114923
+*S1:	how about this one ? 1117245_1118065
+*S1:	you don't have (.) any two +..? 1117986_1119928
+*S1:	yeah . 1119628_1120128
+*S1:	<&~fo four> [?] yeah (.) two . 1119708_1124474
+*S10:	none of them [?] other ones <have it> [?] . 1124154_1126157
+*S1:	just (.) can you put (.) date returned ? 1128781_1131344
+*S10:	today's the (.) twenty sixth ? 1133837_1135301
+*S1:	twenty fifth .
+*S10:	twenty fifth ? 1134982_1135783
+*S1:	mhm .
+*S1:	(0.16) oh +...
+*S1:	they're [?] in the wrong place .
+*S1:	NWP (.) (o)kay .
+*S1:	(0.16) .
+*S1:	hello (.) may I help you ? 1176775_1178176
+*S11:	hi .
+*S1:	hi . 1178237_1178737
+*S11:	+, I'm looking for this book . 1178398_1179679
+*S11:	they said to ask (.) reserves . 1179299_1180541
+*S11:	&=leaves_service_desk:S1 (0.57) .
+*S1:	Laith [?] ?
+*S1:	&-uh (0.9) Laith [?] ?
+*S1:	I don't know what's this ? 1255285_1256986
+*S1:	UMR +/.
+*SUM:	oh +/.
+*S1:	+, Media Union Book . 1258449_1259710
+*SUM:	there (.) they &~w there were these &-um like (.) projects written by people here +/. 1259491_1265318
+*S1:	mhm +/.
+*SUM:	+, but we don't have them here (.) they're all wrong . 1265679_1268182
+*SUM:	they're only digital . 1268884_1269844
+*SUM:	and the (.) reference librarians +/. 1270405_1272352
+*S1:	+, okay +/.
+*SUM:	+, know how to get them . 1272394_1273437
+*SUM:	so just tell them +/. 1273137_1274100
+*SUM:	+, to take this to the reference library . 1273821_1275044
+*S1:	okay (0.13) &=returns show this (.) to Lena reference desk and she'll show you how to +//. 1275135_1279533
+*S1:	it's [/] it's a not a book . 1296015_1297478
+*S1:	we don't have book here . 1297258_1298560
+*S1:	it .
+*S11:	okay (.) thanks . 1298261_1298861
+*S1:	you're welcome . 1298943_1299563
+*S1:	(0.40) .
+*S2:	camera set up too ? 1343435_1344836
+*S1:	I think so (.) &=laughs but I am not sure . 1346500_1349204
+*S1:	(0.5) xxx (0.37) .
+*S1:	you finished ? 1395325_1395965
+*S3:	hi there . 1395965_1396585
+*S3:	&=laughs:S1 oh_my_god .
+*S1:	&=laughs this your key +... 1399127_1402069
+*S1:	am I free ? 1404151_1404951
+*S1:	&=exchanging_microphone &=laughs thank you . 1404891_1409114
+*S3:	<you gotta> [?] put it all on me ? 1408714_1410194
+*S3:	&=laughs why not on +//. 1412475_1413398
+*S3:	okay (.) just clip it somewhere ? 1413662_1415833
+*R1:	yeah &=adjusting_microphone and then that just clips anywhere you (.) &~where wherever it's comfortable . 1426748_1430956
+*S3:	what +//.
+*S3:	how does that work ? 1430977_1432018
+*S3:	does it just &~o oh . 1431699_1432700
+*S1:	like a +/. 1432300_1432980
+*S3:	cell phone ? 1432520_1433722
+*S1:	+, cell phone &=laughs . 1433482_1434263
+*R1:	yeah +... 1434304_1434804
+*R1:	thank you very much . 1441456_1448845
+*S1:	you're welcome . 1448546_1449226
+*S1:	I'm leaving . 1449026_1449606
+*S3:	okay . 1449667_1450167
+*S1:	I didn't take my lunch .
+*S3:	oh (.) me neither . 1449907_1450528
+*R1:	xxx make sure it's okay .
+*S3:	do you wanna speak ? 1452190_1452991
+*R1:	yeah . 1453072_1453572
+*S3:	+, it's okay . 1453733_1454353
+*R1:	is that good ? 1454093_1454713
+*R1:	is it comfortable ? 1454313_1455334
+*S3:	yeah (.) I don't care . 1455566_1457294
+*S3:	(0.15) .
+*S2:	how does he [/] &-uh he wants to find these journals but he just knows like (.) the title . 1471658_1474963
+*S3:	title of journal ? 1475524_1476726
+*S3:	or title of article ? 1477307_1478469
+*S12:	the title of the journal .
+*S12:	where like (.) the journals xxx <are only> [?] those months . 1478870_1481093
+*S2:	just go into MIRLYN .
+*S3:	yeah <do you> [/] do you know how to search for those ? 1483885_1486026
+*S3:	or do you want me to show you ? 1485846_1487107
+*S12:	I don't know how to (.) I don't know how to find the (.) journals in general (.) no . 1486987_1490029
+*S3:	it's &-uh +/. 1489850_1490690
+*S12:	you know +/.
+*S3:	+, same as a book . 1490410_1491410
+*S12:	+, okay +/. 1491251_1491751
+*S3:	+, &=typing you know just go to (.) MCAT . 1491811_1493632
+*S12:	+, mhm +/.
+*S3:	+, and then just do title (.) space or equal (.) there's an example +/. 1498316_1502533
+*S12:	+, mkay +/.
+*S3:	+, and (.) Harper's (0.7) probably the first one . 1504835_1513627
+*S12:	+, <oh really> [?] ?
+*S3:	+, and then it's a serial (.) so that tells you that it is a journal +/. 1515270_1518293
+*S12:	+, okay +... 1518194_1518694
+*S3:	+, and then it's in graduate library . 1522815_1524597
+*S3:	undergraduate does not have a call number but they also have (.) they also carry that journal . 1525579_1529465
+*S12:	+, okay +/. 1530788_1531288
+*S3:	+, and (.) it looks like it's online also (.) electronic access (.) +/. 1531068_1535114
+*S12:	+, mkay +/.
+*S3:	+, do you want me just print it for you so you don't hafta write it all or (.) . 1537225_1540029
+*S12:	I'm not sure that's the right thing (be)cause &~i . 1539569_1540990
+*S3:	oh okay . 1541933_1542513
+*S3:	do you (.) do have an &-uh article title maybe ? 1543956_1546459
+*S12:	yeah (.) for this one (.) this is the article title +... 1546219_1548963
+*S3:	we can go to indexes (.) and <I'll look> [?] back there . 1554445_1558270
+*S3:	(0.5) did you go to (.) did you do it (.) did you search on indexes ? 1557990_1567704
+*S12:	&-um I think I [/] I was doing a [/] &~k a keyword search and that's how I found all these articles but (.) &~i from Wilson's . 1568685_1575120
+*S3:	oh Wilson's ? 1575843_1576443
+*S12:	yeah .
+*S3:	okay so we'll go to (.) &=typing_throughout_interaction (0.20) oh (.) spell +... 1577656_1581304
+*S3:	okay and then just do a T equal (0.9) is that how you spell it ? 1604215_1615942
+*S12:	yup .
+*S3:	&~des what is that ? 1617544_1618264
+*S3:	despore@n [?] okay . 1618204_1619264
+*S3:	(0.6) when you do &~sear &-uh when you're searching in indexes (.) if it tells you type H O L like holdings +/. 1627395_1633704
+*S12:	mhm +/.
+*S3:	+, to see the library holdings (.) and then when you type it [/] it's not there &-uh you'll get the exact location and the call number and (.) like you know the library everything . 1633825_1643904
+*S3:	(0.27) did you go (.) to (.) try to go to (.) general references ? 1670345_1675732
+*S3:	or . 1675973_1676473
+*S12:	&-uh no +/. 1676393_1677034
+*S3:	the social +/. 1677255_1677875
+*S12:	+, I [/] I the only thing I did was I searched on (.) the Wilson thing . 1677775_1681340
+*S12:	that's where I found it at (.) that's that was the source . 1682282_1684484
+*S3:	oh okay let's see what I can do here . 1685935_1687904
+*S3:	let's do +...
+*S3:	oh (0.21) .
+*S12:	there we go . 1713465_1714925
+*S3:	okay . 1714605_1715105
+*S3:	see it says H O L for holdings . 1716107_1718088
+*S3:	so we do H O L (.) enter . 1717968_1720069
+*S12:	graduate &~libr +/.
+*S3:	+, and it's the graduate library the one &~w that we just pulled . 1722671_1725072
+*S3:	do you want me print it for you ? 1726013_1727354
+*S12:	&-uh sure . 1726954_1727994
+*S3:	okay . 1728405_1728905
+*S3:	(0.10) okay (.) it's printing so <I'll just> [/] I'll just help other person and then whenever +//. 1740315_1744497
+*S3:	I can help you up here . 1745198_1746379
+*S13:	oh (.) I just need to drop this off +/. 1746299_1747800
+*S14:	okay +/.
+*S13:	+, from the Career Center . 1747540_1748620
+*S13:	I don't know who put the center (.) that's for the reference (.) section . 1749061_1750862
+*S13:	thank you .
+*S14:	oh you're from the Career Center ? 1750582_1752103
+*S14:	okay (.) great .
+*S14:	yup .
+*S14:	sounds good . 1752684_1753464
+*S14:	thank you . 1753244_1754004
+*S3:	what is that ? 1754895_1755635
+*S14:	this gentleman is next . 1755355_1756656
+*S14:	we just picked &-uh one of (th)em got returned . 1756836_1759398
+*S3:	okay +/. 1759558_1760058
+*S14:	+, so if you can email him +/. 1759979_1761639
+*S3:	+, sure +/.
+*S14:	+, and say that they're +//. 1761219_1762500
+*S14:	it's good (.) probably until midnight . 1763241_1765102
+*S14:	here's your (.) key . 1765163_1766503
+*S3:	thank you . 1766243_1767444
+*S14:	okay ? 1767064_1767564
+*S14:	(0.11) .
+*S3:	here you go . 1779815_1780577
+*S15:	thanks .
+*S3:	sure . 1781024_1781524
+*S3:	(0.47) .
+*S14:	is this something to check in here [?] ? 1827905_1831687
+*S3:	oh (.) .
+*S14:	<just over> [?] on the chair ? 1831608_1832608
+*S3:	probably . 1832268_1832768
+*S3:	let me see . 1832828_1834069
+*S14:	yeah <looks like it> [?] just check it in and then reshelve it . 1833729_1836330
+*S14:	it's a permanent reserve . 1836531_1839733
+*S3:	yup +/.
+*S14:	+, yup ?
+*S14:	okay .
+*S14:	&=scans_book:S3 okay . 1841854_1842354
+*S3:	take it . 1843225_1844025
+*S3:	thank you . 1844587_1845327
+*S14:	I'll [?] be all set to [/] to go to (.) the meeting ? 1844927_1846789
+*S3:	yes . 1848493_1848993
+*S14:	are people <gonna be here> [?] .
+*S3:	yes . 1848753_1849253
+*S14:	<I'm going> [?] xxx (0.29) .
+*S14:	what are you doing with that &-uh phone on your back ? 1883138_1891409
+*S3:	they're recording . 1891510_1892851
+*S3:	&=laughs:S2 &=laughs hi .
+*S16:	hi &~t &~s &-um check out the PC two five nine ? 1892932_1895314
+*S16:	xxx .
+*S3:	two fifty nine ? 1895398_1896269
+*S3:	sure (0.15) can I see your m@l card (.) please ? 1896325_1914044
+*S16:	mhm .
+*S2:	want me to do it Ali ? 1919616_1920836
+*S3:	I'll do it . 1921597_1922258
+*S3:	he hasta be supervisor's signature on it otherwise they won't believe you . 1921798_1924900
+*S3:	what you know that person ? 1925801_1926882
+*S2:	no &=laughs . 1926782_1927282
+*S3:	oh (.) &=scans_card okay (.) I'll do it +... 1927923_1929944
+*S3:	it's due in two hours (.) so it should be today at &-uh four forty five . 1934355_1938959
+*S16:	two forty five ? 1938960_1939920
+*S3:	you're all set . 1939641_1941122
+*S16:	thanks .
+*S3:	sure . 1941283_1941783
+*S3:	(1.20) .
+*S2:	I like the first floor desk better . 1962065_1962565
+*S3:	why do you like it better ? 2028025_2029226
+*S2:	quieter .
+*S3:	I don't like it there . 2033679_2034780
+*S3:	+, huh ? 2035844_2036344
+*S2:	not as many people xxx .
+*S3:	yeah (.) that's true but (.) it's boring there isn't it ? 2041135_2044937
+*S2:	Dave was talking about you the other day .
+*S3:	okay +... 2051082_2051582
+*S3:	he's quitting .
+*S2:	he said you're a bad person . 2051642_2055364
+*S3:	yeah (.) I know . 2058075_2058695
+*S2:	no he didn't say that .
+*S2:	&=laughs I'm just trying to get something started . 2058295_2059537
+*S2:	he doesn't work here anymore . 2059437_2064126
+*S3:	I know he quit . 2066793_2067734
+*S17:	xxx .
+*S2:	the what ?
+*S17:	camera .
+*S2:	oh (.) digital camera ?
+*S2:	can I see your ID ?
+*S17:	xxx <no I don't have it> [?] .
+*S2:	xxx borrow it on Friday instead ? 2081975_2086522
+*S2:	no because you have to get put back on the waiting list so <you'll (.) be> [?] another week .
+*S2:	can I see your keys ?
+*S2:	<are those> [?] your keys .
+*S3:	no . 2088186_2088686
+*S3:	(1.8) .
+*S3:	can I help you ? 2161245_2162165
+*S3:	hi . 2161865_2162365
+*S18:	yes (.) I'm looking for room sixteen . 2162166_2164108
+*S3:	okay (.) all the rooms are behind us kind of . 2165230_2168674
+*S18:	okay +/. 2168655_2169155
+*S3:	and the &~s +/.
+*S18:	+, I only found up to fifteen &=laughs . 2169296_2170597
+*S3:	okay . 2170818_2171318
+*S3:	if you'll go straight +/. 2171759_2172820
+*S18:	uhuh +/.
+*S3:	+, and make a (.) right around the corner +/. 2172941_2175904
+*S18:	+, uhuh +/.
+*S3:	+, go through the double doors you'll pass the copy room (.) and it'll be on your right hand side (.) if you'll pass it (.) and around the corner make left . 2176305_2182854
+*S3:	it's right next to the elevator . 2182735_2184056
+*S18:	+, okay . 2184357_2184857
+*S3:	+, it's kind_of (.) &=gesture so you're going straight +/. 2185178_2188342
+*S18:	+, okay +/.
+*S3:	+, you're making right +/. 2188123_2189144
+*S18:	+, right +/. 2189004_2189504
+*S3:	+, and then (.) make left around the corner . 2189706_2191994
+*S18:	+, okay . 2191896_2192396
+*S3:	+, you'll get in there . 2192097_2193039
+*S18:	okay (.) thank you . 2192679_2193481
+*S3:	sure . 2193584_2194084
+*S3:	(1.7) .
+*S3:	hi . 2263557_2264057
+*S19:	xxx .
+*S3:	okay (.) hold on just one second . 2263838_2265544
+*S3:	(0.8) okay (.) you're all set . 2276015_2277175
+*S3:	thank you . 2276895_2277656
+*S19:	thank you .
+*S19:	&=scans_book:S1 .
+*S2:	xxx staff when I check it in (.) right ? 2277216_2279037
+*S3:	no (.) well that means that he hasta put either his social security number (.) or his bar code number . 2287905_2293289
+*S2:	oh . 2293250_2293750
+*S3:	that's cool (.) do you have his record down (.) up there ? 2293350_2297594
+*S3:	okay . 2297794_2298294
+*S3:	&~d could you just put the (.) ID number (0.21) thank you . 2298355_2304940
+*S3:	(1.22) .
+*S14:	xxx okay ?
+*S2:	okay +/.
+*S14:	+, xxx okay ? 2401618_2402118
+*S14:	xxx .
+*S2:	check these in ? 2402679_2405480
+*S14:	yup .
+*S14:	xxx .
+*S3:	oh (.) okay . 2405020_2405861
+*S3:	yeah we'll just check them in and then (.) put it in truck [?] . 2406302_2408883
+*S20:	hello .
+*S3:	hi there . 2408684_2409604
+*S20:	I have to find a book ?
+*S20:	I am (.) a <exchange student here> [?] from another [?] xxx .
+*S3:	okay . 2414635_2415135
+*S3:	can I see your &-uh m@l card ? 2415075_2416836
+*S3:	do you have an m@l card with you ? 2417577_2419057
+*S20:	no (.) actually I didn't receive anything . 2418898_2421679
+*S3:	oh (.) you &~did you didn't receive an email ? 2421559_2423000
+*S20:	well (.) except for +//.
+*S20:	but [?] I can check back after (.) October second . 2422840_2424801
+*S3:	okay (.) would you come up to this computer +..? 2427504_2429004
+*S3:	do you have your m@l card with you so I can check your record ? 2432625_2435228
+*S10:	I'm sorry ? 2435068_2435648
+*S3:	do you have an m@l card ? 2435749_2436870
+*S20:	&-uh you mean a . 2436751_2437631
+*S3:	your (.) your library card (.) do you have it with you ? 2438453_2441116
+*S20:	&~ye yes (.) this one ?
+*S20:	(0.5) .
+*S3:	thank you . 2446204_2446904
+*S3:	&=scans_card (0.6) &~a &-uh what's the (.) book title ? 2453985_2455786
+*S20:	&-um Similar [?] xxx Theory and Architecture [?] .
+*S3:	okay +... 2461171_2461671
+*S3:	it's probably here . 2462953_2464073
+*S3:	hold on just one second . 2463814_2464954
+*S3:	(0.30) it's due on December twentieth . 2496925_2498226
+*S3:	you're all set . 2498507_2499328
+*S20:	<pardon me I have> [?] a question +/. 2498908_2501952
+*S3:	I'm sorry ? 2504157_2504978
+*S20:	+, actually I think last summer some time I &-uh filled out a form +/. 2504698_2508724
+*S3:	+, uhuh +/.
+*S20:	+, and asked the library to extend xxx by email . 2512032_2514798
+*S3:	+, okay +/. 2514418_2514918
+*S20:	+, I haven't received any email . 2514519_2515680
+*S3:	okay I can check it out here also hold on . 2515320_2517384
+*S3:	&=pause_while_typing it is saying that +/. 2526185_2527226
+*S3:	+, it's sending you an email yeah is that your email address ? 2527226_2529990
+*S20:	right [/] right . 2530071_2531452
+*S3:	yeah and (.) so it's sending you an email . 2531774_2533616
+*S20:	oh (.) I haven't got any notice xxx xxx . 2533436_2534958
+*S3:	do you have &-uh engineering account (.) or ITD ? 2535440_2538384
+*S20:	yeah . 2538124_2538624
+*S20:	I have (.) &~a an &-uh ITD or engin [: engineering] or you said I xxx . 2538885_2543410
+*S3:	it probably would send to your ITD account . 2542950_2545072
+*S20:	&-uh but <I for three months can't do that> [?] it will (.) be forwarded to my UCS account . 2545293_2551701
+*S3:	you [/] you want it to be forwarded to engineering ? 2552002_2553504
+*S20:	&-uh how (a)bout maybe &-uh is it okay maybe you could send it to CAEN account ? 2554025_2559452
+*S3:	sure . 2559133_2559633
+*S3:	I'll try to do that here <and then> [?] . 2559333_2561135
+*S20:	<you [/] you email> [?] ?
+*S3:	<how your> [?] email ?
+*S30:	<I'm sorry> [?] xxx called [?] xxx . 2560775_2561576
+*S3:	my doctor (.) or your doctor ? 2576348_2582496
+*S30:	yeah (.) xxx I'm sorry . 2582537_2583417
+*S20:	oh .
+*S30:	yeah (.) <you can call me> [?] . 2583077_2584078
+*S3:	okay . 2583658_2584158
+*S3:	okay yeah it's I [/] &~s I put it on order so I put your engineering &-uh email address (.) so it should come to your engineering +/. 2583818_2588304
+*S20:	okay +/.
+*S3:	+, account . 2588244_2588744
+*S3:	okay ? 2588665_2589165
+*S20:	thanks a_lot .
+*S3:	sure . 2589606_2590106
+*S3:	(0.8) .
+*S3:	see my tooth ? 2589827_2591548
+*S2:	no I didn't notice . 2591369_2592550
+*S2:	you got a .
+*S3:	can you tell ? 2598900_2602644
+*S2:	no (.) have you got a tooth removed ?
+*S3:	no . 2604465_2604965
+*S3:	it (.) there's an infection there (.) somehow . 2605786_2608268
+*S3:	I know . 2608989_2609529
+*S3:	&=laughs .
+*S2:	sounds like fun .
+*S3:	yeah right &=laughs (0.18) . 2613314_2614154
+*S3:	have you been helped ? 2632825_2633745
+*S21:	yeah . 2633746_2634246
+*S3:	oh he's taking &~ca . 2634927_2635707
+*S22:	I haven't .
+*S3:	do you need help ? 2637129_2637989
+*S2:	I just came to return this book .
+*S3:	okay (.) thank you . 2639331_2640632
+*S2:	<do I need to pay for these> [?] ?
+*S3:	oh (.) I don't +//. 2641774_2642794
+*S3:	I have to check it in and see what's &=scans_book yep you got dollar twenty five charge for it . 2642475_2653334
+*S3:	(0.20) be right with you . 2675365_2681724
+*S3:	(0.36) this is your receipt . 2713045_2713825
+*S3:	that's your change . 2714506_2715386
+*S3:	thank you . 2716067_2716847
+*S22:	thank you . 2716507_2724853
+*S22:	(0.6) .
+*S2:	xxx .
+*S3:	huh ? 2724413_2724913
+*S2:	it says cannot +//. 2725634_2726934
+*S2:	when I did it the first time (.) it says cannot renew renewal limit . 2726995_2729939
+*S2:	it's reserve so it's just checking it out for the first time . 2729740_2733706
+*S3:	well it probably wasn't checked in . 2736192_2737834
+*S3:	(0.5) .
+*S2:	<well that's enough> [?] &=laughs there's nothing wrong with xxx . 2752969_2754890
+*S23:	yeah (.) somebody owes like (.) two hundred dollars now .
+*S2:	&=laughs I hope not .
+*S3:	no (.) I'm taking care of it . 2754511_2755651
+*S2:	was it checked in ? 2757433_2758513
+*S2:	did I screw up ?
+*S23:	&=laughs see you later .
+*S3:	it was cool . 2758153_2759614
+*S3:	no it wasn't checked in +/. 2761295_2762636
+*S2:	oh +/.
+*S3:	+, but (.) &~di they didn't get any fines so go ahead and check it out . 2763117_2767700
+*S3:	just check it out again . 2767921_2768982
+*S2:	+, just go xxx +/.
+*S3:	+, &~sca no no . 2770123_2770903
+*S3:	scan it . 2771124_2771924
+*S3:	&=scans_book:S2 okay . 2776136_2776636
+*S3:	(0.14) .
+*S24:	can you check this out too ?
+*S3:	sure . 2792115_2792615
+*S3:	can you come up to this computer +..? 2793996_2795137
+*S3:	okay I just need you to fill out the bottom part for me please . 2799201_2802243
+*S3:	and I'll need to see your m@l card . 2802264_2803504
+*S2:	also (.) is there a xxx like the software that's available . 2805826_2807412
+*S3:	yup (.) it's right here . 2808320_2809323
+*S3:	<for a while> [?] (0.9) we have that +..? 2820385_2821605
+*S3:	I didn't know that . 2821265_2825428
+*S2:	yeah (.) if you get it . 2827330_2828210
+*S3:	did we just get it like recently ? 2827770_2829231
+*S2:	&-um I don't know I just asked and he said yeah we have it so (.) . 2829252_2832374
+*S3:	wow . 2832614_2833114
+*S3:	I didn't know that we have &-um Millennium version (.) Two Thousand . 2834735_2838280
+*S2:	<why do we have Two Thousand> [?] ? 2838361_2839903
+*S3:	Millennium . 2840345_2840845
+*S3:	<we had> [/] we had Professional (.) I put Professional on my computer . 2840926_2843650
+*S3:	it's terrible (.) horrible . 2844412_2846114
+*S2:	I got &-um <Millennium for my> [?] +...
+*S2:	xxx .
+*S3:	see (be)cause it's not even listed here +... 2849885_2851627
+*S2:	<that's Millennium> [?] .
+*S3:	this is Two Thousand right ? 2852369_2853430
+*S2:	right (.) no this is ME . 2853090_2857016
+*S2:	yeah . 2856636_2857136
+*S3:	okay (.) did it say here +... 2860362_2862244
+*S3:	see it's not saying that [?] . 2864665_2865926
+*S3:	nice (.) I'll have to check it out again . 2867168_2869130
+*S3:	(0.8) can I see your m@l card ? 2868830_2879043
+*S24:	sure . 2878844_2879344
+*S24:	but this is just the Microsoft products are there any other products that you have ? 2880785_2883849
+*S24:	software ?
+*S3:	no .
+*S2:	Alina .
+*S3:	uhuh .
+*S2:	&-uh she lost her wallet and she's supposed to be checking out right now (.) a digital camera +/. 2883429_2886072
+*S3:	uhuh +/.
+*S2:	+, so I just <put her social security number> [?] in . 2885712_2893663
+*S3:	you can +//. 2895665_2896265
+*S3:	yeah (.) put a social security number and then match the names from their picture ID xxx and if that's (.) then that's cool . 2896245_2903355
+*S24:	here (.) and actually my license is my social security number so it's right there .
+*S3:	we have Visual Studio (.) here . 2908322_2910404
+*S2:	that's [?] +/.
+*S3:	+, yes (.) right there . 2911386_2912440
+*S3:	(0.20) .
+*S3:	it's due on twenty eight . 2932235_2934898
+*S3:	at exactly same time three o'clock (.) two minutes (.) I'm just kidding you . 2934538_2938364
+*S3:	and (.) yeah it's like dollar per hour charge if it's late +/. 2938705_2941689
+*S24:	alright +/.
+*S3:	+, so make sure it's not late . 2941590_2943412
+*S24:	I'll try to have it in [?] +... 2943433_2944514
+*S3:	I'll just take it out_of there . 2947265_2953813
+*S3:	(0.5) okay . 2953954_2954454
+*S24:	thank you .
+*S3:	all set sure . 2954054_2954854
+*S3:	(0.7) .
+*S3:	hi .
+*S26:	where might I find a &-uh Webster's Dictionary ? 2964665_2966707
+*S3:	oh dictionaries would be up +/. 2966428_2968330
+*S3:	+, in the at the reference yeah and in_order_to find them you have to search in the computer in the MIRLYN and see +/. 2967970_2972897
+*S26:	+, oh yeah +/. 2972617_2973157
+*S3:	+, exactly the call number and everything because they shelve by call numbers . 2973338_2976523
+*S26:	okay so I would look in (.) xxx . 2976583_2977624
+*S3:	this little section . 2979195_2980635
+*S26:	oh this little xxx +/.
+*S3:	+, she probably would know better than me (.) she might (.) even know like exactly the location . 2980876_2985199
+*S3:	(0.8) .
+*S3:	<A fifteen> [?] . 2985760_2992524
+*S2:	<A &~twen> [?] .
+*S3:	<two (.) U> [?] (0.39) . 2994813_2995423
+*S2:	xxx .
+*S3:	(o)kay hold on . 3034165_3043718
+*S3:	(0.8) .
+*S3:	can you repeat your address ? 3043258_3044499
+*S25:	&-um my current one or my permanent [/] permanent one ? 3044480_3047344
+*S3:	both of them . 3046964_3047804
+*S25:	okay my permanent is &~six thirty oh [: zero] s@l six thirty oh [: zero] four Slater Drive Ypsilanti +/. 3048165_3052067
+*S3:	uhuh +/.
+*S25:	+, four eight one nine seven (.) and my current one is two eight six five Marine (.) number nine B . 3056350_3059632
+*S3:	okay (.) thank you . 3059152_3059832
+*S25:	yep .
+*S3:	all set . 3059392_3059992
+*S2:	it just (.) select one . 3059552_3060313
+*S3:	select the active one . 3061914_3063214
+*S2:	&-uh two .
+*S3:	two ?
+*S3:	and then (.) go ahead . 3066315_3068192
+*S3:	(0.25) .
+*S27:	hi . 3094235_3094735
+*S3:	hi . 3094476_3094976
+*S25:	can I get my license back ?
+*S25:	it's like (.) all I have right now . 3095579_3098626
+*S25:	&=laughs thank you very much . 3098648_3099789
+*S2:	<no problem> [?] .
+*S2:	<have a good day> [?] .
+*S25:	thank you . 3099590_3100471
+*S25:	(0.28) .
+*S3:	you know what ? 3131895_3132675
+*S3:	I want it . 3132615_3133476
+*S3:	I'm taking it home +... 3133176_3134257
+*S2:	like (.) Millennium ME or something . 3136761_3139244
+*S3:	<that's what> [/] that's what it is . 3139204_3140666
+*S3:	(be)cause I put the Thousand one on my computer . 3140346_3142949
+*S3:	it's (.) so bad . 3144251_3145352
+*S2:	see your key ? 3145773_3146513
+*S3:	&~i no .
+*S2:	no ? 3146534_3147034
+*S3:	you have to check it out to me now +... 3148715_3149796
+*S3:	hi . 3149356_3149856
+*S27:	&-um is there a (.) lost and found section ? 3149396_3154282
+*S3:	sure . 3156625_3157125
+*S27:	&-um I'm &~lo I lost my calculator (.) I think it was here . 3158047_3160530
+*S3:	okay (.) which one ? 3160370_3161551
+*S27:	&-um it's a TI eighty five +/. 3161152_3163093
+*S3:	okay +/. 3163134_3163634
+*S27:	+, with &-uh (.) orange .
+*S3:	okay hold on just one second . 3165445_3166873
+*S3:	(0.23) nope (.) sorry . 3190255_3190855
+*S27:	thanks . 3190955_3191455
+*S3:	sure (.) sorry about that . 3193056_3194437
+*S2:	how would I find out when &-uh Christmas break ? 3194417_3197699
+*S2:	is there something around here (.) that's &~g would say +//. 3198760_3201101
+*S2:	I know you don't know but +/. 3201122_3202522
+*S3:	okay (.) good +/. 3202143_3202883
+*S2:	+, is there something around here ? 3202783_3205464
+*S2:	+, shit (.) I don't know . 3209437_3212540
+*S3:	+, I don't +/. 3213322_3214423
+*S2:	+, I gotta make (.) a reservation . 3214083_3215104
+*S3:	oh . 3215165_3215665
+*S3:	I don't know . 3215225_3215885
+*S3:	sorry . 3216166_3216666
+*S2:	you should know (.) you work here . 3216466_3218328
+*S3:	come on +//. 3218269_3219029
+*S3:	oh break here ? 3218790_3219770
+*S3:	&~l &~i like at work ? 3220232_3221032
+*S2:	like when do you have to come in +//. 3220993_3222153
+*S2:	when does work resume after Christmas ? 3224946_3227047
+*S3:	oh well you have +//. 3226747_3227468
+*S3:	I thought you're &~las asking like generally (.) like school break . 3227068_3230009
+*S2:	that should be like a good indication <of &~s the time that we come back for> [?] school . 3229709_3234813
+*S3:	okay I think I have it in my email hold on let me see . 3234473_3237394
+*S3:	check it out to me . 3237485_3238345
+*S2:	check it out for you ? 3237925_3238825
+*S3:	well actually I can do it never mind . 3240407_3242147
+*S2:	it's a three day +/.
+*S3:	+, I'll have to fill a form . 3242008_3244509
+*S3:	forgot . 3245670_3246170
+*S2:	for three day long ? 3245930_3246670
+*S3:	well I'll have it for longer (be)cause I need to fix my computer first . 3248632_3251654
+*S2:	did you make it <for the> [?] . 3251494_3252594
+*S3:	huh ? 3252935_3253435
+*S2:	it's cool you can put like (.) you can like do videos and stuff (.) it's got like a media player . 3254137_3259226
+*S3:	I [/] I do video on my Ninety_Eight . 3258947_3260248
+*S2:	I don't know it's just (.) I didn't have it on my Ninety_Eight . 3260309_3262092
+*S3:	no I do I have Net Meeting (.) for camera and then sounds and everything . 3263995_3268500
+*S2:	never mind (.) &=laughs:S3 it's still better . 3268541_3271184
+*S3:	I know it is I [/] &~d I [/] I just need to remove &-uh Two Thousand Professional and then (.) put this one on . 3270944_3276892
+*S3:	(0.18) nope (.) I don't think we have it . 3296115_3297617
+*S3:	I don't have it . 3299043_3300104
+*S2:	but [?] we do &=alarm_sounds .
+*S3:	excuse_me &=laughs .
+*S2:	&=laughs see (.) <they need to> [?] you're the boss .
+*S3:	so ? 3311527_3312027
+*S3:	(0.46) what time do you start school ? 3358055_3359415
+*S2:	when do I start ? 3360457_3361177
+*S3:	no I mean after your Christmas break ? 3361357_3363018
+*S3:	what time are you guys coming back &~t for school ? 3362899_3364780
+*S2:	I don't know . 3365681_3366381
+*S3:	what kind of student (.) are you ? 3367542_3369163
+*S2:	I wish I knew . 3368763_3369584
+*S2:	(0.4) <are they> [/] are they done already [?] ? 3374531_3376342
+*S3:	no . 3376023_3376523
+*S3:	oh_my_god .
+*S2:	two seventy six is not that much [?] (1.8) .
+*S3:	for these from now it's Friday (.) right ? 3450145_3451727
+*S2:	I don't know .
+*S3:	huh ? 3453854_3454354
+*S2:	<I have no clue> [?] .
+*S3:	come on . 3457583_3458344
+*S2:	[- fra] no sé .
+*S3:	[- fra] por qué ?
+*S3:	[- fra] por qué no ?
+*S3:	&=laughs is that what you say ? 3465565_3466525
+*S2:	xxx Spanish +...
+*S3:	today is twenty fifth . 3466085_3466926
+*S3:	today's Wednesday ? 3467167_3468649
+*S2:	xxx .
+*S3:	it's Saturday . 3468409_3469210
+*S3:	(0.9) cool +... 3491017_3491517
+*S3:	how nice . 3491257_3491878
+*S2:	finding the day <is off for &-uh> [?] .
+*S3:	how do you uninstall (.) like remove (.) software from your computer ? 3492739_3497382
+*S2:	huh ? 3498303_3498803
+*S3:	how do you remove software from your computer ? 3498963_3501024
+*S2:	I have no idea what the hell you're talking about . 3503866_3506708
+*S3:	like (.) if I have Windows Two Thousand I have (.) Windows Ninety_Eight and I want to remove Two Thousand (.) how do I do it ? 3506448_3512133
+*S2:	you just save it on a disk . 3511673_3512773
+*S2:	I think they like (.) when I installed &-uh mine (.) they just kept it on my computer . 3513815_3518141
+*S28:	hello .
+*S2:	hello .
+*S28:	&-um I was wondering if you could direct me to this ? 3519905_3523050
+*S28:	like where I would (.) find this call number . 3523251_3524954
+*S2:	is it xxx ?
+*S28:	yeah &=simultaneous_conversations .
+*S2:	&-um all the xxx are in the basement .
+*S28:	okay +/.
+*S2:	+, so you'll just go down into the basement and you can just take the elevator (.) and +/. 3533176_3539624
+*S28:	+, okay +/.
+*S2:	+, if I'm not mistaken like (.) A through E xxx . 3539184_3540325
+*S2:	is there like a xxx section (.) you don't know ?
+*S3:	xxx .
+*S2:	down there ?
+*S2:	okay (.) thank you . 3539845_3540565
+*S3:	hi .
+*S3:	thank you .
+*S3:	(0.5) .
+*S3:	hi (.) how are you . 3540126_3540786
+*S29:	I'm actually doing a project on (.) these flat panel displays I was wondering if I could just look at it for a second . 3540346_3544070
+*S29:	(be)cause like +/. 3544492_3545292
+*S3:	sure +/.
+*S29:	+, well (.) there's some information back here . 3544892_3546554
+*S3:	+, oh (.) okay +/. 3546154_3546694
+*S29:	+, how is it to use ? 3549658_3550699
+*S29:	is it &=end_simultaneous_conversations .
+*S3:	monitor's are &~e I don't know . 3550420_3551461
+*S3:	they're .
+*S29:	is it pretty normal like it's not any different than any other monitor ? 3551061_3556270
+*S3:	yeah I don't see any difference but +/. 3556010_3557332
+*S29:	okay +/. 3556892_3557392
+*S3:	+, they look nice . 3556972_3557793
+*S29:	huh ? 3557473_3557973
+*S3:	they look nice . 3557533_3558494
+*S29:	they look nice (.) does it (.) is it like angle dependent to look at or (.) no not really (.) okay . 3558425_3561836
+*S3:	not at all &=laughs . 3561978_3563502
+*S29:	<I don't know> [?] I should've just gone back to <a computer> [?] &=laughs:S3 I think there was a (.) address back here or something .
+*S29:	(0.7) they don't flicker or anything like that (.) <when you use (th)em> [?] +..?
+*SUM:	nah (.) xxx I'm assuming that they're (.) extremely expensive .
+*S29:	yeah (.) &~i no idea .
+*SUM:	I think they're over [?] a thousand (.) somewhere near [?] a thousand xxx .
+*S29:	really ? 3563082_3563582
+*S29:	wow +...
+*SUM:	they've got (th)em on display at the &-uh Union (.) the Computer Computer Showcase at the Union .
+*S29:	oh do they ?
+*S2:	I got a (.) when I was looking for a computer (.) xxx .
+*S29:	yeah (.) xxx .
+*S2:	<you gonna drop this off or> [?] .
+*S31:	sure (.) just wanna leave those for (.) scanning .
+*S2:	xxx .
+*S3:	yeah .
+*S2:	<do you have this for a certain person> [?] ?
+*S31:	pardon ? 3616635_3617135
+*S2:	do you have to leave this for a person or just for a .
+*S31:	for &-uh the scanning to be &-uh put on to the web page . 3620218_3623641
+*S2:	oh (.) okay .
+*S31:	there's a guy who does that . 3625583_3627064
+*S31:	&-um and that's &-uh something we need pretty soon . 3628005_3632233
+*S31:	but &-uh I don't know where it goes . 3632775_3634377
+*S2:	<I'll give it to somebody else who knows> [?] .
+*S31:	&=laughs okay (.) good . 3635901_3636702
+*S31:	sounds good thanks .
+*S31:	(0.16) .
+*S2:	oh .
+*S3:	you <watch your head> [?] . 3655545_3656526
+*S2:	I don't know (.) <the hell that is> [?] .
+*S3:	what is that ? 3657508_3658269
+*S2:	it's something for scanning . 3658691_3665382
+*S2:	&=laughs <need to give it to you or should I> [?] .
+*S3:	no . 3665203_3665703
+*S3:	what if I'm not there ? 3665303_3666464
+*S2:	<you have two hours> [?] xxx .
+*S3:	oh (.) my god .
+*S3:	here is . 3671875_3672555
+*S2:	scans . 3672155_3672655
+*S3:	says it says new scans . 3672835_3674036
+*S2:	yeah .
+*S3:	just drop it there . 3674677_3675617
+*S2:	xxx .
+*S3:	easy ? 3677659_3678159
+*S2:	well [?] +/.
+*S3:	+, come on . 3680380_3681181
+*S2:	why ?
+*S3:	it's easy . 3682502_3683182
+*S2:	xxx .
+*S3:	oh (.) okay . 3684683_3685343
+*S3:	huh ? 3686224_3686724
+*S2:	don't [?] <want any> [?] .
+*S3:	so ? 3687793_3688293
+*S3:	(0.24) .
+*S3:	I feel like I'm a singer here with all this &=laughs microphone stuff . 3713235_3716479
+*S2:	two hundred and fifty dollars <for a> [?] ticket . 3716099_3721627
+*S3:	to where ?
+*S2:	to see my parents in North Carolina . 3721387_3722889
+*S3:	that's not too bad . 3722729_3725132
+*S2:	I just got one the other day for two hundred . 3729275_3731937
+*S3:	go to Priceline . 3731637_3732217
+*S2:	yeah (.) but Priceline <I don't know> [?] you like (.) you never know what time you're gonna leave . 3732458_3737581
+*S3:	really ? 3738162_3738662
+*S2:	yeah . 3738462_3738962
+*S3:	they don't tell you ? 3740163_3741224
+*S2:	they don't +//. 3740824_3741804
+*S2:	well (.) once they make the reservation they tell you but +/. 3741645_3744587
+*S3:	so +/. 3745748_3746248
+*S2:	+, and [?] and &-uh like before you know you can leave any time during the day . 3746249_3749531
+*S2:	see what I'm saying ? 3750513_3751473
+*S2:	so I have an exam +//. 3751894_3752714
+*S2:	I wanna leave the day &~a the same day after my exam but I can't because what if they make my reservations for that morning ? 3753295_3759003
+*S2:	so I hafta make (th)em for the next day but then they might make my reservations for late that night so I got a whole day wasted . 3760446_3766174
+*S3:	oh (.) well why don't you try it there ? 3768195_3770236
+*S2:	I'm gonna try . 3770376_3771297
+*S3:	huh ? 3771858_3772358
+*S2:	I'll try . 3772038_3773038
+*S3:	see ?
+*S2:	+, it's just annoying . 3772779_3773799
+*S2:	it's cheap (.) annoying though . 3773900_3776421
+*S2:	(0.8) cheap is not always better .
+*S32:	hi I'm here with <Ann &~Ar Arbor Library round> [?] is it alright if I go back and get the books <copied there> [?] .
+*S2:	<that's fine> [?] .
+*S33:	hi . 3796316_3796816
+*S3:	hi there . 3796417_3797057
+*S33:	it's a book . 3797924_3799309
+*S33:	&=hands_call_number_to_s3 .
+*S3:	okay . 3799573_3800073
+*S3:	(0.19) .
+*S3:	could I see your m@l card +..? 3820045_3821546
+*S3:	thank you . 3822027_3822787
+*S34:	how many hours can I take this out for ? 3822407_3825750
+*S3:	two hours . 3825371_3825931
+*S34:	okay . 3825731_3826231
+*S3:	&=scans_book here you go . 3826672_3829154
+*S3:	(0.6) it's due at five twenty . 3839985_3840745
+*S34:	thank you . 3840365_3841065
+*S2:	<do they have to check (th)em out before they take (th)em> [?] ? 3840925_3844667
+*S2:	<do they check> [?] . 3844688_3845368
+*S3:	well (.) I mean I know her but (.) you know you have to just &~s at least see the (.) they have a pink card (.) on there (.) you have to see that &~be before you let her . 3844968_3853794
+*S2:	<I mean we don't> [?] have to check the books out ? 3853474_3855034
+*S3:	no we don't hafta but before her (.) you know letting her in you have to see &~som . 3854815_3858440
+*S2:	not [?] about that . 3858060_3859502
+*S3:	yeah I know her so that's fine and you know as long as I'm here I mean that's fine but if don't know (.) who they are (.) yeah . 3859142_3864891
+*S2:	next time . 3864912_3865652
+*S3:	next time . 3865293_3865953
+*S2:	who wants this xxx .
+*S3:	I do . 3870375_3870975
+*S3:	&=laughs:S2 see ? 3870535_3871035
+*S2:	Windows Two Thousand . 3870615_3871896
+*S2:	&=laughs:S3 did you check it out ? 3872017_3875241
+*S3:	huh ? 3874801_3875301
+*S2:	did you check it out again ? 3874901_3877003
+*S3:	software ? 3877785_3878285
+*S2:	yeah . 3879227_3879727
+*S3:	yeah I did . 3879427_3880047
+*S3:	no I need to remove the first (.) the Two Thousand first and then (.) put this one in . 3881229_3885574
+*S3:	my computer's just piece of crap right now it just . 3886195_3887816
+*S2:	what kind of computer is it ? 3887436_3888536
+*S3:	&-uh it's Pentium three (.) Intel (.) HP +//. 3889998_3893421
+*S3:	I was gonna say can I help you (.) &=laughs +/. 3895643_3897384
+*S35:	oh +/.
+*S3:	+, I was gonna say do you need some help [?] &=laughs but (.) my printer won't work . 3898045_3903111
+*S2:	printer won't work ? 3903011_3903812
+*S2:	why . 3903432_3903932
+*S3:	I don't know why I wish &-uh it would . 3903492_3905795
+*S2:	you shouldn't ha(ve) bought a HP . 3905455_3906756
+*S3:	huh ? 3906336_3906836
+*S2:	well you shouldn't ha(ve) bought HP . 3906416_3908899
+*S3:	I thought they were good +... 3908439_3912644
+*S2:	&-uh Dell or &-um Gateway . 3915585_3918468
+*S3:	really ? 3919570_3920070
+*S3:	okay next time I won't . 3921393_3922674
+*S2:	Gateway &~s I had Gateway but it sucks because they charge you like a hundred and twenty dollars for shipping . 3923976_3928562
+*S3:	oh +/. 3928543_3929043
+*S2:	+, (be)cause they only make (th)em in like (.) Montana or something . 3930005_3933527
+*S3:	I wouldn't mind pay &~l a hundred extra dollars to +//. 3934508_3937329
+*S3:	if I will know <if it &~sh they'll> [?] work for like (.) two more years . 3936889_3939791
+*S2:	I haven't had any problems with mine . 3939691_3941753
+*S3:	really ? 3941333_3941833
+*S2:	it was cheap too . 3941953_3944234
+*S2:	it was like (.) twelve ninety nine . 3945276_3952085
+*S2:	so that's not bad +...
+*S3:	yeah it's .
+*S2:	and it came with a free upgrade to &-uh Windows the Millennium thing . 3951986_3956111
+*S2:	what else did it come with ? 3956853_3957974
+*S2:	free printer . 3957634_3958374
+*S3:	really ? 3959135_3959635
+*S2:	+, seventeen inch monitor . 3960356_3961516
+*S3:	+, wow +/. 3962578_3963078
+*S2:	+, free one year AOL +... 3963699_3965019
+*S2:	+, really ? 3964659_3965159
+*S2:	+, <you know that &~ch> [?] computers are cheap these days man . 3964840_3970184
+*S3:	I know not laptops still . 3973265_3974947
+*S2:	oh &~lap that's what I wanted to get . 3974908_3976810
+*S2:	laptops are so expensive <same thing> [?] . 3977312_3979034
+*S3:	if you go &-uh (0.4) Winbook or something like that (.) like [/] &~wi like W I N book (.) I think they have cheap laptops for like a thousand dollars . 3980135_3992223
+*S3:	oh +/.
+*S3:	+, not bad but . 3993444_3994524
+*S2:	e@l bay .
+*S3:	no . 3996747_3997247
+*S3:	they're pretty though . 3996947_3997948
+*S2:	they're pretty ? 3997708_4001793
+*S2:	&=laughs .
+*S3:	I mean the only thing I need it for is just to do my homework you know Microsoft Word Excel Access at the most PowerPoint . 4001534_4007321
+*S3:	and it's all has in there I mean (.) they have +//. 4007803_4009404
+*S3:	and it's like free AOL or something for one year . 4009425_4012066
+*S2:	yeah .
+*S3:	+, so I mean I get everything I need . 4013828_4015509
+*S35:	can I see the paper punch real quick ?
+*S2:	xxx hey (.) where's the hole puncher xxx .
+*S3:	the hole puncher ? 4015169_4020834
+*S2:	yeah . 4020934_4021434
+*S3:	it's right there <do you want me to get it> [?] ?
+*S3:	or [?] (0.14) .
+*S2:	xxx .
+*S3:	huh ? 4052258_4052758
+*S2:	I said xxx . 4052338_4052878
+*S3:	yeah &~w sure . 4052498_4053238
+*S3:	&=laughs:S2 so David's not gonna come here anymore ? 4055420_4057261
+*S2:	no . 4057821_4058321
+*S3:	that's all ? 4058982_4059762
+*S3:	he's done ? 4059543_4060243
+*S2:	yeah he's stupid man . 4059863_4061864
+*S3:	oh +/. 4063685_4064185
+*S2:	+, Dave doesn't know what he wants to do . 4064266_4066168
+*S3:	he hates me probably . 4067290_4068491
+*S2:	I don't like it [?] . 4068472_4069873
+*S2:	I don't like working in the basement man . 4069553_4074920
+*S3:	what do you do there ? 4074540_4075701
+*S2:	I have to work at the help desk . 4075422_4077784
+*S3:	so ? 4078525_4079025
+*S2:	I hate it it's so quiet down there . 4078565_4081688
+*S3:	I know . 4081729_4082269
+*S3:	well you could do some shelving you know just make yourself busy . 4083091_4085995
+*S35:	thanks .
+*S2:	shelving's +/.
+*S3:	sure . 4088359_4088859
+*S2:	+, even more boring . 4091323_4092123
+*S3:	give me a break . 4091784_4092664
+*S2:	no but (.) I don't mind working up here <because there's these> [?] people walking around <and like noises (.) but down it's just> [?] xxx (1.28) . 4093365_4095005
+*S3:	hey . 4194115_4194615
+*S3:	oh (.) thank you . 4194175_4195236
+*S3:	&=scans_book (0.5) .
+*S3:	no here . 4203909_4204669
+*S3:	those two +//. 4204810_4205651
+*S3:	do you know where the &~maili mailing room is ? 4205371_4207473
+*S2:	no . 4207254_4207754
+*S2:	&=laughs <I'm gonna recycle it> [?] .
+*S3:	you do ? 4209775_4210415
+*S2:	yeah . 4210557_4211057
+*S3:	okay . 4211119_4211619
+*S2:	it's next to the like +/. 4211421_4212743
+*S3:	yes +/.
+*S2:	+, &-uh (.) lounge . 4213187_4214209
+*S3:	yes . 4213889_4214389
+*S3:	thank you . 4214953_4215734
+*S2:	<you're welcome> [?] .
+*S2:	(1.30) .
+*S3:	today's what ? 4307015_4307915
+*S2:	huh ?
+*S3:	+, twenty fifth +... 4312762_4313703
+*S3:	huh ?
+*S3:	huh ?
+*S3:	can you hear me for the first time +..? 4313323_4315044
+*S3:	huh ?
+*S3:	huh ?
+*S3:	&=laughs (0.30) what is that ? 4354445_4355248
+*S3:	oh &=laughs:S2 (0.16) . 4355373_4355873
+*S3:	you remind me of Dave now . 4373575_4374836
+*S2:	here (.) my &-uh &=laughs I talked to xxx . 4374396_4375216
+*S3:	huh ? 4374756_4375256
+*S2:	I said I talked to xxx <(be)cause he says it's> [?] . 4375758_4378922
+*S3:	do you wanna show that ? 4378502_4380464
+*S2:	&=laughs no I'm kidding .
+*S3:	okay . 4389225_4389725
+*S3:	(0.5) .
+*S36:	can you like check out like (.) CDs from another library like [/] &~an like (.) the undergraduate library . 4394528_4400912
+*S36:	+, you can like check out CDs like you [/] you can check out books ? 4401953_4404054
+*S3:	I believe so . 4405535_4406635
+*S36:	do you know which (.) library ? 4406336_4409018
+*S2:	I know the &-um do you live in the dorms ? 4409619_4411520
+*S36:	yeah I live in &-uh +//. 4411160_4412701
+*S36:	yeah . 4412341_4412841
+*S36:	+, yeah I live in Couzens yeah they have yeah [/] yeah they have it . 4412422_4415784
+*S2:	I [/] &~do I know the &-uh dorm libraries have it (.) but as far as the &-uh other libraries the only one I would think <that would do it> [?] is the UGLI . 4418755_4428521
+*S36:	okay [?] +/.
+*S2:	but +/.
+*S36:	+, alright [?] .
+*S2:	dorms is the only one that I know of <where you can check (th)em out> [?] . 4428141_4431583
+*S36:	alright .
+*S36:	thank you .
+*S2:	you're welcome .
+*S3:	wow (.) you actually know something . 4431384_4432764
+*S2:	I know <more than you> [?] xxx .
+*S3:	really ? 4435995_4436495
+*S2:	the library system . 4436596_4437797
+*S37:	hi .
+*S37:	do you have any machines that +//.
+*S37:	where you can check your email ?
+*S2:	you can +//.
+*S2:	there's a computer lab over there (.) <with like PCs> [?] . 4443969_4446693
+*S37:	oh you can use them ? 4446273_4447034
+*S37:	okay .
+*S2:	yeah .
+*S37:	alright .
+*S2:	isn't there a sign that says don't check email ?
+*S2:	&=laughs who cares .
+*S3:	oh (.) my (.) god . 4456315_4457115
+*S3:	oh_my_god .
+*S2:	Marina's not here so (.) I gotta sit up straight . 4456855_4463404
+*S3:	I'm here . 4463105_4463805
+*S2:	&=laughs you don't count .
+*S3:	oh really ? 4464366_4465087
+*S2:	I gotta sit up straight . 4464947_4467330
+*S2:	so I look inviting . 4468012_4468832
+*S2:	<all like Marina> [?] she's nice . 4472541_4476349
+*S3:	who's nice ? 4476029_4476730
+*S2:	Marina .
+*S3:	yeah (.) she's very nice . 4477413_4478514
+*S2:	weren't there people on the waiting list for the one thing ? 4486166_4490169
+*S3:	for what ? 4489789_4490669
+*S2:	for the &-uh . 4490309_4491190
+*S3:	for Millennium ? 4490750_4491390
+*S3:	nah .
+*S3:	they didn't know that we have it . 4491190_4492551
+*S3:	I didn't know that we have it . 4492191_4493612
+*S3:	we probably got them like &~pro I don't know (.) day or two ago . 4493532_4496834
+*S3:	(be)cause I was waiting for that and [/] &~y and that we were <we're gonna> [/] we're gonna get it . 4497235_4500619
+*S2:	I saw it at Best Buy yesterday . 4500339_4501179
+*S2:	it was &~i yeah yesterday . 4501360_4502641
+*S3:	how much was it ? 4504685_4505886
+*S2:	fifty bucks . 4506147_4507288
+*S3:	that [/] that's all ? 4507149_4508149
+*S2:	yeah (.) I think (be)cause it's just the upgrade . 4507849_4511514
+*S3:	yeah .
+*S3:	I need Word . 4514695_4515515
+*S3:	I need like (.) Office Two Thousand . 4515576_4517498
+*S2:	I all I think all that shit comes on it . 4518900_4526850
+*S2:	+, yes it does .
+*S2:	+, it hasta (be)cause I got like six or seven new things on it when I . 4526871_4528853
+*S3:	are you kidding me +..? 4528393_4529594
+*S2:	<that was it> [?] . 4529134_4529794
+*S2:	what +/. 4531385_4531885
+*S3:	yeah [?] +/.
+*S2:	+, Word is so basic all you need is (.) you don't need a new Word . 4532406_4536690
+*S3:	I don't even have the real like you know +/. 4537391_4539352
+*S2:	<the real> [?] Word ?
+*S3:	+, the one right now I have Works but not (0.7) . 4539293_4541594
+*S2:	this doesn't look like my desktop [?] . 4549415_4550382
+*S2:	(0.29) .
+*S38:	excuse_me .
+*S3:	hi . 4583766_4584266
+*S38:	&-um I got this notice from the library's help desk (.) but I have returned this book on that day +/. 4583826_4588595
+*S3:	okay +/.
+*S38:	+, this book was a reserved book on the second floor (.) xxx (0.23) . 4589478_4592704
+*S3:	do you know when did you return it ? 4617885_4619507
+*S38:	I'm sorry ? 4619228_4620429
+*S3:	do you know when you returned it ? 4620390_4622634
+*S38:	when ? 4623136_4623636
+*S3:	uhuh +/.
+*S38:	+, the time ? 4623316_4624518
+*S38:	around nine o'clock . 4624358_4625399
+*S3:	oh (.) today ? 4626162_4626822
+*S38:	yes (.) that date . 4626623_4627423
+*S38:	I turned it in to a guy in this desk (.) around nine o'clock . 4631509_4635079
+*S3:	okay (.) let me check on it . 4634759_4636082
+*S3:	hold on just one second . 4635682_4636844
+*S3:	&=leaves_service_desk (0.23) .
+*S2:	xxx that's not it (.) h@l two +... 4668141_4670625
+*S2:	this one ? 4670205_4670925
+*S2:	it might not be back here .
+*S2:	is it ? 4670646_4672950
+*S3:	do you want second glasses maybe ? 4673351_4675054
+*S2:	&=laughs well if you weren't in the way .
+*S3:	&=laughs &=returns_to_service_desk yeah the book is right here . 4682425_4684007
+*S38:	yes ?
+*S3:	sorry about that (.) I'm just taking care of fine right now let's see . 4685570_4688374
+*S2:	sure .
+*S2:	(1.20) .
+*S3:	so you're all set . 4768185_4769266
+*S3:	I'm taking care of fine . 4769488_4770769
+*S38:	okay . 4771131_4771631
+*S3:	+, and then yeah just &~sor . 4771271_4772413
+*S38:	you will cancel the fine ? 4772113_4774217
+*S3:	yeah (.) I'm doing that right now . 4774218_4775760
+*S38:	okay .
+*S3:	+, okay ? 4775681_4776181
+*S3:	sorry about that . 4775982_4777023
+*S38:	no problem . 4776804_4777364
+*S38:	(0.12) .
+*S3:	would you stop complaining ? 4789525_4790513
+*S2:	<this is a good recording> [?] xxx I'm going to the bathroom I'll be back .
+*S2:	(1.35) .
+*R3:	hi . 4895628_4896128
+*R3:	we're trying to find all the right angles . 4895709_4897498
+*S3:	okay . 4897583_4898083
+*S3:	&=laughs:R3 (0.17) .
+*S3:	hi (.) how are you ? 4917465_4918468
+*S39:	I'd like to make a couple returns please . 4918068_4919533
+*S39:	what's up Amy ? 4919596_4920840
+*S3:	okay +... 4920983_4921483
+*S3:	&=scans_book (0.20) &=scans_book (0.5) .
+*S39:	I think this one says nine optical discs on the outside but I think it actually has ten discs in it . 4952005_4955777
+*S39:	(be)cause .
+*S3:	yeah (.) I know . 4956923_4957784
+*S3:	&=laughs:S39 (0.10) okay (.) thank you . 4969615_4970996
+*S39:	thanks . 4971558_4972058
+*S3:	sure . 4972519_4973019
+*S39:	oh do I owe anything for this one ? 4972599_4973920
+*S39:	I think this one might be a little bit . 4973521_4976124
+*S3:	oh (.) I don't see anything yet but hold on +... 4975704_4977546
+*S3:	nope (.) you're cool . 4980071_4981031
+*S39:	alright (.) thank you . 4980692_4982453
+*S3:	sure .
+*S40:	hi (.) do you +/. 4982034_4982914
+*S3:	hi +/. 4982494_4982994
+*S40:	+, have a stapler I can borrow ?
+*S3:	&-uh there's one down at information desk . 4984695_4986697
+*S40:	oh (.) okay +/.
+*S3:	+, we don't have (.) one up here . 4986838_4988380
+*S3:	I have a big industrial one (.) the huge one . 4988381_4990603
+*S40:	oh (.) okay . 4990304_4990844
+*S3:	(o)kay ?
+*S40:	see you (0.39) .
+*S3:	excuse_me .
+*S3:	(1.4) .
+*S3:	what are you looking for ? 5093865_5094885
+*S2:	this teacher said she's give a [/] a book to &-uh a student to have (.) to return it and then like I guess the student returned it late . 5094605_5102831
+*S2:	<I need something to write on> [?] . 5103752_5105873
+*S3:	that's the personal copy ? 5106934_5108254
+*S2:	huh ?
+*S3:	that's the personal copy ? 5109635_5110635
+*S3:	&~i it wasn't in the reserve was it ? 5111256_5112857
+*S2:	no (.) I don't know . 5112397_5113318
+*S3:	well (.) &=phone_conversation_next_1:42 this is Elena can I help you ? 5114439_5120104
+*S3:	+, okay (.) was it checked out in your name or (.) okay can I get your social security number please ? 5134465_5140094
+*S3:	+, okay [/] okay [/] okay (0.7) and what was the (.) oh . 5142035_5156904
+*SUM:	xxx .
+*S3:	and you said you received a note ? 5159885_5161406
+*S3:	+, for overdue (.) do you know how long was it overdue ? 5162508_5164791
+*S3:	+, (0.8) okay . 5165453_5165953
+*S3:	(0.6) I +//.
+*S3:	do you know what (.) you didn't get any fine any (.) nothing [?] and (.) there's (.) it's not on your record . 5179105_5184437
+*S3:	I mean you won't get fined just because you're a faculty . 5184399_5186784
+*S3:	so (.) you don't hafta &~wo and I can't really know (.) when was it checked in (be)cause you're not getting any fine the only (.) way I can see the return date is if you would get fined so I can just go back to the record and see when it was returned +/. 5187745_5200984
+*S3:	+, it's been returned (.) I know that but &~w yeah what I'm saying is I don't know the exactly date (be)cause you're not getting a fine (.) okay ? 5203185_5210170
+*SUM:	xxx .
+*S3:	oh (.) no it [/] it got returned . 5212793_5214274
+*SUM:	<thank you> [?] .
+*S3:	yup .
+*S3:	sure [/] sure have a nice day . 5216545_5218650
+*S3:	okay bye [/] bye . 5219053_5220034
+*S3:	(0.35) &=recordingrelated_conversation .
+*S2:	I'm gonna talk . 5277098_5278259
+*S3:	huh ? 5277980_5278480
+*S2:	I'm gonna chat . 5278080_5282329
+*S3:	no . 5282030_5282530
+*S3:	don't say that &~ca no (.) I said no . 5282110_5284174
+*S3:	&=laughs:S2 (0.35) .
+*S3:	huh ? 5321055_5321555
+*S2:	<I can't even do this> [?] .
+*S3:	okay . 5324419_5324919
+*S3:	oh it's a reserve book ? 5326582_5327904
+*S2:	yeah .
+*S3:	it hasta stay on the shelf for fifteen minutes before you can check it out again . 5328405_5331829
+*S3:	so you have to return it and then come back in +/. 5332130_5334173
+*S41:	okay +/.
+*S3:	+, fifteen minutes . 5333813_5334653
+*S3:	okay ? 5334454_5334954
+*S3:	(0.4) we don't need your +/. 5338355_5339275
+*S41:	+, oh okay +/.
+*S3:	+, card you're all set +... 5338995_5340055
+*S3:	hang on . 5341897_5342657
+*S3:	if you go to patron (.) and then select the current (.) and then you type the name (.) and they'll have like all these numbers with different stuff you +/. 5343098_5351464
+*S41:	+, mhm +/.
+*S3:	+, can do (.) and for &~t you +//. 5351064_5351804
+*S3:	renew is fourteen . 5353035_5353895
+*S3:	so if you'll go to fourteen (.) and then just renew . 5354015_5356537
+*S3:	but you cannot renew the reserve book (.) right ? 5356277_5358198
+*S3:	right ? 5359199_5359699
+*S2:	yeah . 5359780_5360280
+*S3:	okay . 5360360_5360860
+*S3:	so just gonna (.) check it in . 5361601_5363422
+*S3:	put it on the shelf please . 5364624_5366004
+*S3:	&=recording_related_conversation (0.42) .
+*S3:	oh: (.) you're like a little kid . 5410145_5411645
+*S2:	ha [/] ha .
+*S3:	ha [/] ha [/] ha . 5411506_5412686
+*S2:	I tried to xxx what's the point of xxx .
+*S3:	yeah right whatever . 5420432_5421452
+*S3:	&=laughs:S3 Dave number two . 5422814_5424094
+*S2:	I'm worse than Dave .
+*S3:	yeah I can tell +... 5426675_5427635
+*S2:	who do you think Dave learned from ?
+*S3:	huh ? 5432500_5433000
+*S3:	oh_my_god (.) listen to him . 5434863_5436844
+*S3:	(0.13) .
+*S3:	me ? 5451675_5452175
+*S3:	&=laughs I'm good . 5454891_5455913
+*S3:	did I say (.) cancel +... 5480815_5482037
+*S3:	cancel .
+*S3:	(0.33) .
+*S3:	&=laughs yeah (.) you wish . 5482519_5485164
+*S3:	hey (.) can I please use my computer ? 5500135_5503061
+*S2:	that's your computer . 5503042_5504766
+*S3:	no I need this one I have I'm in my attachment I need this computer . 5504526_5507232
+*S3:	sorry . 5507254_5507754
+*S3:	(0.39) .
+*S2:	xxx .
+*S3:	you too +... 5525914_5527138
+*S2:	<yeah (.) but I have to use it there> [?] . 5526999_5528303
+*S3:	huh ?
+*S2:	McDonald's .
+*S3:	well the cafe two . 5542208_5543489
+*S2:	what ? 5543250_5543750
+*S3:	the cafe . 5556265_5556825
+*S2:	how much is <the cafe two> [?] ? 5556585_5559571
+*S3:	it's not bad . 5561777_5562638
+*S3:	I don't know (.) five bucks . 5563501_5565384
+*S3:	(0.7) yeah he [/] he just doesn't like you +... 5574415_5576577
+*S3:	what (.) do you talk to ? 5590225_5594133
+*S3:	(0.12) here (.) this one is ready . 5593753_5594955
+*S2:	for ?
+*S3:	for (.) putting back (.) there . 5595357_5598624
+*S3:	(0.6) .
+*S2:	put it in the thing ? 5608126_5609110
+*S3:	yeah hold on I'm [/] I'm giving you the second one (0.8) . 5608711_5610624
+*S42:	hi (.) the copiers in here has &-uh eaten my copy card (.) it won't give it back .
+*S42:	(0.6) .
+*S3:	okay (.) . 5629665_5630165
+*S42:	<it took> [/] it took it and won't (.) give it back . 5631828_5634232
+*S42:	it sounded like it's running but it won't (.) give my card back . 5634032_5637157
+*S3:	how much was in there ? 5638460_5639762
+*S42:	it's thirty cents or something +... 5639782_5641184
+*S2:	<who takes care of those problems> [?] ?
+*S3:	&-um no (.) graduate library +... 5646225_5648007
+*S3:	I can give you (.) a note (.) a form you have to fill out and then go to . 5650513_5654660
+*S42:	yeah (.) I mean I don't care about the money that was on the card (.) really I just +//. 5654220_5656924
+*S42:	I need to make some copies (.) and I've got &~ch two dollars worth of change (.) but none of the copiers that take change work . 5656765_5662074
+*S3:	I can give you copy card (.) you can make a +/. 5661694_5664398
+*S2:	okay (.) that would +/.
+*S3:	+, copy and then (.) just bring it back to us . 5664199_5666522
+*S42:	that would be good .
+*S3:	okay ? 5666403_5666903
+*S3:	hold on just one second . 5666743_5667684
+*S42:	&~ou &~tha the copy card machine just takes bills . 5670925_5672807
+*S42:	and I don't have any bills . 5672908_5673949
+*S42:	and I can't get my copy card back . 5674250_5675812
+*S42:	&=laughs yeah [?] &-uh if I could take this book out_of here I could but it's [/] &-uh it's a journal so (.) &=simultaneous_conversations . 5675532_5683764
+*S43:	xxx yeah I got an email yesterday about &-uh a digital camera that was in for me but I wasn't able to make it . 5688555_5693578
+*S43:	can I pick it up today or is it too late ? 5693298_5695219
+*S2:	<what time> [?] ?
+*S43:	close to six PM . 5696780_5697881
+*S43:	I was in my +//. 5698581_5699362
+*S43:	I was at work at the time (.) . 5699042_5700342
+*S2:	got your +//.
+*S2:	can I see your m@l card ?
+*S43:	yeah sure .
+*S2:	xxx .
+*S43:	no problem (0.11) .
+*S3:	and &~w <do you> [/] do you know which copy machine was it ? 5700523_5703404
+*S42:	yeah it's [/] it's one in here in the copy room &-uh . 5703195_5706076
+*S3:	do you know the number of it ? 5706297_5707698
+*S3:	or &=end_simultaneous_conversations . 5707338_5707838
+*S42:	&-uh (.) no it's the first one (.) when you go in (.) if you turn right it's on (.) you know there's two rows ? 5707498_5713502
+*S3:	uhuh +/.
+*S42:	+, it's on the this row (.) closest to us +/. 5713843_5716164
+*S3:	+, closest to +/.
+*S42:	+, on the right .
+*S3:	okay [/] okay (be)cause I wanna (.) I was gonna put (.) a note on it so people . 5718745_5721986
+*S42:	you can actually go in there and hear it . 5721606_5723167
+*S42:	the +/. 5722727_5723227
+*S3:	oh really ? 5723128_5723828
+*S42:	+, it's [/] it's the one where the card machine is running . 5723768_5725789
+*S3:	+, okay +/.
+*S42:	+, it sounds like it's running . 5725549_5726870
+*S3:	okay I'll (.) yeah you can use this one and then bring it back there's like only three dollars two ninety eight on it +/. 5726610_5731593
+*S42:	okay +/. 5731373_5731873
+*S3:	+, just use it like (.) whatever you want +/. 5732034_5733654
+*S42:	+, okay +/.
+*S3:	+, and then just get it . 5733885_5734845
+*S42:	okay (.) I just need to make (.) a_couple_of copies .
+*S3:	yup (.) if there's anything left . 5735446_5737327
+*S42:	okay . 5737988_5738488
+*S3:	(o)kay ?
+*S42:	thank you . 5738668_5739348
+*S3:	sure (.) sorry about that . 5739249_5740389
+*S42:	mhm .
+*S3:	have you been helped sir ? 5741550_5742691
+*S43:	yeah (.) he's helping me .
+*S3:	okay (.) can I help you ? 5742791_5744032
+*S44:	is &-uh Lina Horne around ? 5743912_5745893
+*S3:	she's right behind you . 5746234_5747474
+*S2:	xxx .
+*S44:	ah . 5747054_5747554
+*S43:	oh &~y did they already ?
+*S2:	yeah .
+*S2:	&-um do you want me to put you on the waiting list ?
+*S43:	yeah might as well do that . 5751365_5752252
+*S2:	okay +/.
+*S43:	+, that's cool .
+*S43:	(0.15) .
+*S2:	I didn't know they were so strict about it .
+*S43:	yeah that was strange &~i I had like two hours to get but &-um (0.5) .
+*S2:	<I didn't know they were so strict> [?] .
+*S43:	I guess that's xxx +/.
+*S2:	yeah +/.
+*S43:	+, xxx (0.15) .
+*S2:	xxx sorry about that .
+*S43:	no problem .
+*S43:	thanks a_lot man .
+*S2:	yep [?] (0.15) .
+*S3:	hi . 5827396_5827896
+*S45:	hi . 5827721_5828221
+*S45:	mm (.) &=returns_book (0.39) .
+*S2:	hey do you know (.) about ASTN ?
+*S3:	no (.) what is it ? 5869255_5869955
+*S2:	he's [/] he's trying to find it (.) he's been on MIRLYN and he's been using keywords and it hasn't worked . 5869495_5875639
+*S3:	reference like [/] like Lina +/. 5875319_5877140
+*S2:	oh +/.
+*S3:	+, she can help him and just even show him how to do that . 5877080_5879782
+*S3:	(0.4) .
+*S3:	do you need help ? 5879842_5880802
+*S46:	hi I just want to (.) find this but all I know is the call number . 5884328_5886475
+*S46:	xxx .
+*S3:	okay (.) that's cool thank you . 5886618_5888524
+*S3:	(0.12) could I see your m@l card ? 5902165_5903205
+*S46:	oh +... 5903566_5904066
+*S3:	is it the one +/. 5906030_5906910
+*S46:	but +/.
+*S3:	+, sixty two ? 5906590_5908633
+*S46:	oh (.) yeah &-um do they have the +//. 5908213_5910435
+*S46:	what about the (.) exams like past exams ? 5910275_5912598
+*S46:	did I get the wrong one ? 5912779_5913920
+*S3:	it's &-uh old exams folder . 5914481_5916603
+*S46:	yeah . 5916484_5916984
+*S3:	+, and if you wanna just look up by your course number . 5917605_5919790
+*S2:	can I borrow hole punch ? 5919732_5921235
+*S3:	sure . 5922922_5923422
+*S3:	(0.15) .
+*S2:	thanks .
+*S3:	did you find it ? 5940945_5941925
+*S46:	no I [/] &~thou I remember finding it in the past but (.) no +... 5942487_5947113
+*S46:	(0.6) .
+*S46:	oh . 5947094_5947594
+*S3:	I (.) you can just tell me I I'll remember . 5956605_5958330
+*S46:	oh one fourteen . 5958835_5959516
+*S46:	xxx .
+*S3:	one fourteen ? 5959398_5960039
+*S46:	yeah . 5960403_5960903
+*S3:	okay . 5960563_5961063
+*S3:	(0.12) do you wanna look at it before checking out (.) or you wanna just check it out ? 5974195_5977359
+*S46:	&-uh I'll go ahead and check it out . 5977340_5980324
+*S3:	okay . 5979924_5980424
+*S3:	just need your (.) m@l card . 5980885_5982207
+*S3:	(0.4) thank you . 5982087_5986954
+*S3:	&=scans_book it's due in four hours and that'll be seven fifty four today . 5992165_5995227
+*S46:	okay (0.5) . 5997289_5997789
+*S3:	okay . 5999571_6000071
+*S3:	you're all set . 5999772_6002093
+*S46:	alright (.) thanks . 6002074_6002954
+*S3:	sure . 6002754_6003254
+*S3:	(0.12) .
+*S3:	excuse_me ?
+*S2:	I don't know I just put them &-uh in the third (.) shelf over . 6017635_6022681
+*S3:	okay (.) that's good . 6022983_6024684
+*S2:	I don't know if they <want (.) in the same order> [?] specifically (.) within the third shelf . 6024405_6030313
+*S3:	no (.) that's cool . 6029933_6030613
+*S2:	matched up the letters . 6030233_6031074
+*S3:	huh ? 6030954_6031454
+*S2:	xxx .
+*S3:	hi .
+*S47:	hi I left a water bottle on the desk there yesterday (.) so do you know where I can go look for it (.) is there lost and found ? 6037475_6044006
+*S3:	it's probably here (.) what [/] &~wa what was it ? 6043646_6044988
+*S47:	it's a yellow (.) capped water bottle . 6044548_6047011
+*S3:	okay (.) hold on just one second . 6046792_6048554
+*S3:	(0.8) nope (.) sorry . 6060055_6060655
+*S47:	that's alright (.) thank you . 6060435_6063397
+*S47:	(0.4) .
+*S3:	&~wha (un)til what time are you guys gonna be here ? 6062957_6067620
+*R2:	&-um &~wa probably sometime &~bet around five . 6067320_6069441
+*S3:	oh (.) okay +/.
+*R2:	+, <probably leaving> [?] why ?
+*S3:	oh just [/] &~wo just wondering like (.) . 6075508_6077230
+*R2:	how [/] how long are you here ? 6077211_6080355
+*S3:	I'm here (un)til four only (.) so I'm leaving like pretty soon . 6079955_6083360
+*R2:	xxx pretty soon like two or three minutes . 6082980_6084281
+*R2:	do you +/. 6083961_6084502
+*S3:	yeah +/.
+*R2:	+, know who's coming after you ? 6084062_6085683
+*S3:	I have no idea (.) but (.) someone will be here for sure . 6086405_6091194
+*R2:	okay . 6090935_6091435
+*S3:	<I don't> [/] I don't really know . 6092138_6093540
+*S3:	I can look it up on the schedule and see . 6093641_6095544
+*S3:	&=recordingrelated_conversation .
+*S3:	look at him (.) he's using my chair (.) he's using my computer (0.8) &=recordingrelated_conversation (1.56) . 6126046_6128613
+*S3:	hey Laura . 6286055_6286755
+*S3:	come on in . 6287699_6288741
+*S3:	&=laughs .
+*S48:	I'm up here (.) right ?
+*S3:	I [/] I guess . 6288381_6292149
+*S3:	did you look on the schedule ? 6292692_6293754
+*S3:	(0.4) .
+*S2:	here you go .
+*S2:	she hasta reserve this book (.) I don't know . 6301955_6312428
+*S2:	&~y is it one of these ?
+*S2:	(0.4) .
+*S2:	I don't know how to search for those [?] .
+*S3:	no (.) okay . 6312029_6312589
+*S3:	here . 6312209_6312709
+*S9:	yeah somebody already checked it out +/. 6312649_6315052
+*S3:	okay +/. 6314612_6315112
+*S9:	+, due &-um November fourth . 6315333_6316674
+*S3:	okay . 6316765_6317265
+*S3:	&=typing_throughout_utterance xxx L T L +/. 6318666_6319246
+*S2:	L T L +/. 6318806_6319846
+*S3:	+, find (.) call number (.) which is . 6321308_6325350
+*S2:	TA four oh five . 6324930_6325631
+*S3:	TA four zero five . 6325351_6326571
+*S3:	let's see .
+*S2:	dot <c@l eight (.) four two> [?] xxx +...
+*S2:	nineteen ninety nine (0.12) .
+*S3:	I'm just checking which one is closest the due date . 6349625_6351459
+*S3:	(0.5) that one's nineteen (0.5) .
+*S2:	what's that E in xxx . 6351040_6351884
+*S3:	huh ? 6365935_6366435
+*S2:	put a E in .
+*S3:	item (.) one . 6368201_6369624
+*S3:	like see ? 6370367_6371128
+*S3:	it has three copies (.) right ? 6371029_6373034
+*S3:	and then (.) what I'm doing is I'm checking which one that like due dates on those (.) and whatever's earliest I'm gonna recall that one (be)cause (.) they had it like for like you know longer than everyone so I'm gonna do &-uh item three +... 6374235_6386734
+*S3:	now go down (un)til it says done (.) and then do S E L E (.) enter (.) recall (.) enter (.) then you go down I charged [?] already did you get an m@l card ? 6389535_6401311
+*S2:	no (.) <I didn't yet> [?] . 6400991_6402653
+*S3:	can we see your m@l card please ? 6402253_6403634
+*S2:	where do I put this xxx . 6406055_6407816
+*S3:	oh (.) I'll get it . 6407416_6408216
+*S3:	is that me do I sign it ? 6408457_6409758
+*S2:	yeah . 6409398_6409898
+*S3:	that's [/] that's me ? 6409698_6411919
+*S3:	you sure ? 6411599_6413120
+*S2:	I'm positive .
+*S49:	so now then is available ? 6412880_6414121
+*S3:	I'm sorry ? 6413901_6419204
+*S49:	now (.) this book it's available now ? 6421128_6423092
+*S3:	you'll &~gon get an email or mail saying that it's available for you on the hold shelf +/. 6422652_6426619
+*S49:	oh (.) okay +/. 6426500_6427180
+*S3:	+, right now it's still checked out . 6427161_6428864
+*S49:	okay .
+*S49:	(0.7) .
+*S3:	did you get your does +//. 6437825_6439107
+*S3:	do you have that paper with call number ? 6439329_6441234
+*S2:	I just gave it back to her .
+*S3:	can I see the [/] the call number again ? 6442861_6444524
+*S3:	(0.4) .
+*S49:	that one +..?
+*S49:	<that in> [?] wait what's name is xxx . 6454778_6456221
+*S3:	no that's that's fine I'm (.) I got it . 6455761_6457564
+*S3:	(0.10) .
+*S49:	&~i is that Advanced &-um Material (.) Mechanics and Material ? 6473843_6475645
+*S49:	the name (.) of the book ? 6476267_6477328
+*S3:	I don't know I'll tell you +/. 6476928_6477829
+*S49:	oh +/.
+*S3:	+, let me just see up here . 6477409_6478309
+*S3:	it's Advanced Mechanics of Materials . 6479011_6480713
+*S49:	yes . 6481074_6481574
+*S3:	okay . 6481134_6481634
+*S3:	(0.22) okay (.) and you're all set . 6504835_6506716
+*S49:	thank you .
+*S49:	could you please check see whether you have &-uh one &~mi oh &-uh eight five ? 6506636_6513021
+*S49:	would you mind checking because (.) . 6513262_6516104
+*S3:	&~wha I'm sorry what is that ? 6515804_6516884
+*S49:	oh (.) could you please check with the same call name (.) but &-uh &-uh an earlier &-uh year ? 6517415_6522122
+*S3:	sure . 6522203_6522703
+*S49:	okay (.) thanks . 6522463_6523164
+*S49:	(0.11) .
+*S3:	we have nineteen eighty five . 6533865_6538875
+*S49:	yeah (.) you [/] you do ? 6538795_6540298
+*S49:	so I'm going to (.) take a look now . 6539878_6542302
+*S3:	let me see if it's available . 6541922_6543044
+*S3:	(0.4) that one is missing (.) the one we have . 6547775_6550196
+*S49:	oh (0.4) . 6552218_6552718
+*S3:	they're all missing . 6556701_6557641
+*S49:	they're all missing ? 6558082_6558902
+*S3:	bye . 6559703_6560203
+*S2:	&=laughs why are you looking at me like that ? 6559963_6562444
+*S3:	nothing . 6563415_6563915
+*S3:	(0.5) yeah (.) some of (th)em are checked out (.) some of (th)em are missing so I'm just trying to check like each one and see which one is available +/. 6570099_6575763
+*S49:	okay +/. 6576023_6576523
+*S3:	+, if there is any . 6576684_6577824
+*S49:	+, okay .
+*S3:	+, yeah (.) there's one available down in the basement +/. 6578295_6580396
+*S49:	+, oh (.) okay . 6581017_6581798
+*S3:	+, with the same call number but &-uh nineteen eighty five . 6581378_6584780
+*S49:	+, nineteen eighty oh +/.
+*S3:	+, okay ? 6584361_6584861
+*S49:	but I still want to reserve the new [?] . 6584841_6586742
+*S3:	I did it . 6586402_6587203
+*S49:	thank you very much . 6587163_6588664
+*S3:	sure . 6588264_6588764
+*S3:	(0.20) .
+*R2:	xxx .
+*S3:	okay (.) .
+*R2:	xxx .
+*S3:	well &~wha oh (.) are you (.) do [/] do you &~ha . 6616545_6619667
+*R2:	<we'll have you> [?] &-um trade microphone with the woman who just xxx . 6619568_6623571
+*S3:	actually I'm waiting for a supervisor I can't leave +/. 6623151_6625493
+*R3:	you can't leave yet ? 6625153_6625933
+*S3:	+, until a supervisor gets here . 6625493_6626954
+*S3:	no (.) like we hafta have a supervisor always at the desk (.) and they're in a meeting so I have to stay until they get back and then +/. 6626995_6633523
+*R2:	+, okay +/.
+*R3:	+, okay +/.
+*S3:	+, one of them hasta take you know (.) hasta be here +/. 6634345_6637689
+*R2:	+, okay +/.
+*S3:	+, even though we have a student &~s we don't (.) supervisor hasta be at the desk and so (0.45) . 6638151_6641394
+*S3:	stop . 6688355_6688855
+*S3:	(0.13) .
+*S2:	are you done yet ?
+*S3:	huh ? 6703885_6704385
+*S2:	are you done ? 6704727_6706129
+*S3:	I'm waiting for a supervisor to get here . 6705989_6708273
+*S2:	xxx .
+*S3:	thank you . 6708695_6712623
+*S3:	(0.57) .
+*S3:	go ahead . 6769648_6770253
+*S3:	(0.45) .
+*S3:	sorry . 6814958_6815458
+*S3:	(0.55) .
+*S3:	hi .
+*S50:	xxx check these out please .
+*S3:	sure +... 6872615_6873115
+*S3:	thank you . 6876418_6877118
+*S3:	&=scans_card oops (.) is it new m@l card ? 6876758_6879660
+*S50:	huh ? 6879280_6879780
+*S3:	is it a new m@l card ? 6879440_6880300
+*S50:	I've not checked anything out on it before (.) no . 6880161_6883022
+*S3:	okay . 6884904_6885404
+*S3:	(0.11) &=scans_card there you go .
+*S3:	(0.43) .
+*S48:	<can he> [?] return a book to the Michigan Dearborn library ? 6943425_6947531
+*S48:	will it get here ? 6947672_6948473
+*S3:	it'll get here later (.) if it's not really . 6948053_6949114
+*S48:	it's got a recall on it . 6948754_6950356
+*S3:	huh ? 6949896_6950396
+*S48:	it's got a recall on it (.) so (.) should he +/. 6949997_6954003
+*S3:	yeah +/. 6953543_6954043
+*S48:	+, return it here ? 6953623_6954284
+*S3:	mhm .
+*S3:	it's due on December twentieth (.) and you're all set have a nice day . 6956375_6960541
+*S50:	you too .
+*S3:	thank you . 6960702_6962384
+*S3:	(0.22) .
+*S48:	wow .
+*S48:	<he has a thick accent> [?] .
+*S3:	what ? 6992380_6992880
+*S3:	what's was he mad ?
+*S48:	I think yeah (.) he sort_of xxx just sort of (.) like xxx . 6992480_6994101
+*S3:	I mean come on if you wanna get fined yeah of_course (.) why don't you return it (.) you know at Dearborn ? 6993701_6998264
+*S3:	but (.) you know (0.20) . 6998224_6999084
+*S3:	no &-um are you (.) back up now ? 7021905_7023787
+*S52:	&-um I'm not sure . 7023447_7025470
+*S52:	I'm (a)bout to go look and see . 7025310_7027173
+*S3:	can you ? 7026753_7027493
+*S52:	+, do you need a break or something ? 7027073_7028796
+*S3:	no (.) I'm out_of here . 7028516_7029457
+*S3:	can +/. 7029398_7029898
+*S52:	really ?
+*S3:	+, you go in and check ? 7029538_7030479
+*S3:	yeah . 7030279_7030779
+*S3:	thank you . 7031121_7031881
+*S52:	xxx .
+*S3:	I think so . 7031521_7032262
+*S3:	(0.12) .
+*S3:	oh (0.5) I don't have it here .
+*S3:	(0.20) .
+*S52:	actually your mom is <back up> [?] . 7074225_7076226
+*S52:	do you know where she is ? 7075786_7076847
+*S3:	&~sh they're in a meeting (.) all of them . 7076867_7078428
+*S52:	all of them ? 7078548_7079309
+*S3:	yes . 7079409_7079909
+*S52:	that doesn't make sense . 7080630_7081790
+*S3:	I know . 7083132_7083672
+*S52:	but (.) that's cool . 7083612_7084572
+*S52:	you can go . 7084893_7085613
+*S52:	if [?] .
+*S3:	that's fine (.) I will stay . 7085513_7087074
+*S3:	(0.8) .
+*S3:	oh come on . 7094876_7095859
+*S3:	these computers are so slow . 7097007_7098653
+*S3:	(1.44) .
+*S52:	hey (.) <you wanna> [/] you wanna leave me your key (.) then you can go ? 7202455_7205238
+*S52:	I'll give it to your mom ? 7204998_7205899
+*S52:	or (.) what ? 7206300_7207301
+*S52:	xxx .
+*S3:	are you working ? 7207642_7208382
+*S3:	are you working here ? 7208783_7209844
+*S52:	yeah (.) I'm [/] I'm working . 7209464_7210765
+*S52:	but I wasn't &-um I'm not scheduled on back up (.) but since they're in a meeting (.) I guess I'm on back up . 7210486_7214591
+*S52:	(be)cause I'm here until five thirty . 7214131_7215893
+*S52:	<I mean> [?] .
+*S3:	that's cool . 7215653_7217094
+*S52:	yeah (.) that's cool (.) but +/. 7218835_7221559
+*S3:	+, perfect .
+*S3:	here +... 7221119_7221619
+*S3:	give it to my mom (.) (be)cause I have to work . 7221480_7223422
+*S52:	give it to your mom (.) she's here until six (.) right ? 7223223_7224564
+*S3:	yeah or just put it on here on her desk (be)cause I have to work here tomorrow at like late night . 7224164_7228230
+*S52:	okay (.) what's tomorrow ? 7227911_7228731
+*S52:	Thursday ? 7229553_7230053
+*S3:	Thursday . 7229854_7230354
+*S52:	alright .
+*S52:	yeah no problem (.) I can just [/] just (.) leave it up there . 7248215_7250021
+*S52:	&=recordingrelated_conversation .
+*S52:	it's not so hard to imagine that I'm a singer . 7275645_7277827
+*S52:	I do actually sing . 7279069_7280170
+*S52:	(0.4) so where are you going ? 7283415_7284456
+*S3:	where am I going ? 7284617_7285497
+*S3:	I have an exam today . 7285297_7286558
+*S52:	oh (.) for what ? 7286779_7287900
+*S3:	business law [?] . 7287560_7290283
+*S52:	what ? 7290444_7290944
+*S52:	business +//. 7291385_7291885
+*S52:	what's your major ? 7291705_7292465
+*S3:	xxx .
+*S52:	what is it ? 7294950_7295731
+*S3:	business finance and CIS .
+*S52:	I didn't know that . 7295331_7298415
+*S52:	I'm up here thinking she's (.) I don't know an English major or something (.) you know . 7298756_7304284
+*S52:	hey (.) I ain't dissing you an English major ? 7305025_7306807
+*S48:	no (.) not yet . 7307469_7311174
+*S48:	&=laughs &=laughs:S52 undecided .
+*S52:	undecided ? 7310734_7311234
+*S48:	probably will be though .
+*S52:	probably will be ? 7314761_7315902
+*S48:	yeah .
+*S52:	why ? 7316664_7317164
+*S48:	just [?] because .
+*S48:	&=laughs (0.5) .
+*S52:	xxx .
+*S48:	runs in the family .
+*S52:	oh (.) you what you got parents that're . 7328185_7329746
+*S48:	my mom's an editor author writer (.) you know (.) all that stuff . 7329426_7333832
+*S52:	editor author writer . 7333512_7334813
+*S52:	man because . 7336957_7337717
+*S48:	she got the Hopwood and all that . 7339840_7341121
+*S52:	she got the what ? 7340822_7341622
+*S48:	Hopwood . 7341202_7341702
+*S52:	the [/] &~wha the Hopowood +/. 7341603_7342664
+*S48:	Hopwood (.) award +/. 7342875_7345256
+*S52:	+, Hopowood award ?
+*S52:	what's that ? 7345196_7346457
+*S48:	it's an award .
+*S52:	I'm not familiar with it . 7346617_7348398
+*S48:	you should be .
+*S52:	+, but &~wha but what is it though ? 7348239_7350120
+*S48:	Arthur Miller got a Hopwood . 7349780_7352161
+*S52:	Arthur Miller got a Hopwood . 7351861_7352802
+*S48:	well (.) she got it [?] for poetry though +/. 7352502_7353843
+*S52:	for poetry ? 7355364_7356024
+*S48:	+, he got it for a play (.) which is different .
+*S52:	okay (.) who so (.) you know the history of the Hopwood ? 7357415_7360316
+*S48:	no .
+*S52:	+, like who was Hopwood ? 7360517_7361497
+*S52:	like <is it> [/] &~na is it after a person (.) after a company . 7362158_7364940
+*S48:	&-um (.) you can ask my mom (.) she probably would know .
+*S52:	okay . 7364800_7365300
+*S53:	do you +/. 7364880_7365420
+*S52:	hi +/.
+*S53:	+, know where there's a phone I can call out from ? 7364980_7370924
+*S52:	to (.) where are you trying to call ? 7370564_7371544
+*S52:	just &-uh campus or (.) &=laughs don't [/] don't even worry about it [?] . 7371895_7376524
+*S52:	&-uh we got campus phones right here (.) and then off campus (.) are downstairs &-um right downstairs on the first floor (.) back on the sides of the info desk . 7380745_7388937
+*S53:	alright (.) thanks .
+*S52:	okay ? 7389138_7389638
+*S52:	yeah . 7389599_7390099
+*S52:	<she's like> [/] she's like (.) they're taping us &=laughs . 7390721_7393364
+*R3:	was she worried ? 7397246_7397986
+*S52:	no she was just like what's going on ? 7397646_7399127
+*S52:	I was like don't worry about it &=laughs . 7398667_7399668
+*R3:	I mean if anybody ever says (.) like they're freaked out +/. 7399228_7401570
+*S52:	yeah +/. 7403073_7403573
+*R3:	+, just take the camera off . 7403253_7404754
+*S52:	yeah (.) okay &=laughs yeah +... 7404625_7417533
+*S52:	&=recordingrelated_conversation (0.7) .
+*S52:	this is kinda cool . 7419865_7423167
+*S48:	hm +/.
+*S52:	+, I might wanna +... 7434855_7435495
+*S52:	they're gonna put it on the &~word &~wold the World Wide Web . 7435155_7441879
+*S48:	yeah .
+*S52:	&=laughs perhaps +... 7444221_7444721
+*S52:	what is this another paper ? 7447824_7449084
+*S48:	yeah (.) the next actually it's a good paper . 7450595_7455118
+*S48:	it's like the first really good paper I've critiqued all year . 7454758_7458340
+*S52:	really ? 7458041_7458541
+*S48:	it's pretty good (.) yeah . 7458221_7459301
+*S52:	the &~is oh is he from Israel ? 7458881_7459801
+*S48:	yeah . 7459782_7460282
+*S52:	oh man (.) oh is [/] is it a &~sh she ? 7461263_7462443
+*S48:	well actually I don't know that's [/] that's the problem . 7462003_7463504
+*S48:	because this is a xxx . 7463164_7464124
+*S52:	in the blink of an eye the Holy Land central [?] . 7464615_7466556
+*S48:	&-um he keeps on saying like (.) I've always felt peaceful going to Israel and comforted and now +/. 7467337_7473941
+*S52:	mhm +/.
+*S48:	+, there's all this stuff going on he keeps on like switching back and forth to +/. 7473562_7476664
+*S52:	+, oh (.) I would love &~t +/. 7476544_7477604
+*S48:	+, like what it was like when he saw and what must be there now like what he's imagining is right there +/. 7477805_7480708
+*S2:	+, mhm +/.
+*S48:	+, like where he was (.) but he doesn't explain why he feels comforted (.) like I don't know if he's from Israel like he has family or +/. 7480529_7488139
+*S52:	+, <I don't know> [?] +/.
+*S48:	+, if he's just you know Jewish and visiting the holy sites or . 7488000_7491344
+*S52:	yeah &=break_in_recording (0.4) . 7490884_7491384
+*S48:	that could go into your +/. 7497865_7499025
+*S52:	pop quiz ? 7498625_7499265
+*S48:	+, yeah like he'd give you a two point pop quiz +/. 7499306_7501207
+*S52:	+, uhuh +/.
+*S48:	+, and some of them were really hard so I didn't get all the questions but &-um the points would go straight to your midterm . 7501627_7507731
+*S48:	like extra credit . 7508772_7509832
+*S52:	+, mhm +/.
+*S48:	+, so I got like eight points (.) on added on the midterm . 7510533_7512574
+*S52:	+, oh sweet +/. 7512595_7513135
+*S48:	+, plus four point five out_of the five points on the extra credit . 7512775_7515198
+*S52:	+, okay +/. 7516901_7517401
+*S48:	+, and I already got a ninety five +/. 7517141_7518442
+*S52:	+, oh my goodness . 7518343_7518923
+*S48:	+, so <I didn't> [/] I didn't think I did that well I thought I maybe got a B (.) on that (be)cause I didn't know it that well +/. 7518643_7522929
+*S52:	+, yeah +/. 7524311_7524811
+*S48:	+, it's like you know hopefully a B . 7524392_7526654
+*S48:	I got it back I was like (.) is this a percent and he's like A . 7528137_7530139
+*S52:	+, you know what I'm saying (.) that's awesome I was just +/. 7529679_7533705
+*S48:	+, (be)cause I guess most of my <well there's only> [?] . 7533325_7535688
+*S52:	hi may I help you ? 7535268_7536048
+*S54:	hi (.) can I pay a fine here ?
+*S52:	yeah . 7537331_7537831
+*S52:	no problem . 7538934_7539674
+*S48:	there's only five people in the class (.) but +/. 7545627_7547589
+*S52:	oh +/.
+*S48:	+, everybody else got this really important thing wrong xxx and he was like making everybody go up there and [?] +/. 7547449_7552833
+*S52:	+, really ? 7552393_7552893
+*S48:	+, draw this diagram .
+*S52:	what class is this ? 7553174_7554054
+*S48:	xxx .
+*S52:	&~iso ice what ? 7557795_7558475
+*S52:	Ice Ages ? 7558716_7559396
+*S48:	xxx yeah a thing he went over like a zillion times and (.) they all got it wrong and he was asking to write it up there and they started writing it up I was like oh crap that doesn't look right . 7559377_7567428
+*S48:	but .
+*S52:	right here (.) dollar fine ? 7567489_7569371
+*S54:	yeah . 7569071_7569571
+*S52:	okay . 7569752_7570252
+*S48:	<that was> [?] xxx . 7569973_7570833
+*S52:	be careful . 7575935_7576717
+*S48:	oh loose pages yeah I will . 7576520_7577848
+*S48:	yeah .
+*S52:	alright . 7577610_7578110
+*S52:	code let's see &-uh (0.10) what you just kept something an [/] an hour early +//. 7580825_7595504
+*S52:	extra or something ? 7595595_7596515
+*S54:	no I renewed it over the phone but I told them the wrong title or something . 7596856_7601299
+*S52:	oh (.) see . 7603180_7603720
+*S54:	so I actually even renewed it . 7604441_7607704
+*S52:	yeah &=laughs so you tried to do it right and it still +... 7607244_7608804
+*S52:	let's see (.) xxx (0.4) okay . 7612095_7616362
+*S52:	just a moment . 7621394_7622134
+*S52:	(0.24) okay (.) you can see (.) it's nice and clear . 7646525_7649489
+*S54:	mhm +/.
+*S52:	+, and there's your receipt . 7649950_7650771
+*S54:	I'm reassured . 7650451_7651011
+*S52:	thanks . 7651252_7651752
+*S52:	here's your card . 7652093_7652854
+*S54:	thanks .
+*S54:	where's the video studio ? 7653295_7654496
+*S52:	video studio (.) first floor ? 7655098_7656860
+*S54:	mhm .
+*S52:	&-um &~b in the very back . 7657362_7659444
+*S54:	okay +/.
+*S52:	+, and if you just go down to the info desk and just right +/. 7659825_7662769
+*S54:	+, and go straight +/.
+*S52:	+, straight back yeah . 7662569_7663530
+*S54:	okay .
+*S52:	alright ?
+*S52:	hi may I help you ? 7663711_7665834
+*S52:	+, this yours ? 7665855_7666515
+*S52:	okay . 7666856_7667356
+*S52:	all set . 7670282_7670922
+*S55:	alright .
+*S55:	thank you .
+*S52:	yeah (0.4) . 7670523_7671023
+*S48:	this yours ? 7680197_7680837
+*S56:	&~y &-uh yes . 7680537_7681077
+*S48:	okay . 7680657_7681157
+*S52:	he's all set . 7680757_7681698
+*S48:	it is ? 7681258_7681918
+*S52:	yeah you (be)cause +//. 7681738_7682518
+*S52:	the thing is (.) when we check it in we just &-um &-um we just look to see if everything is here and we put our initial (.) and if it's +/. 7682559_7691444
+*S48:	right +/.
+*S52:	+, not here we don't initial it (.) you know what I'm saying ? 7691045_7693287
+*S52:	but +/. 7693088_7693588
+*S48:	+, right +/.
+*S52:	+, we +//. 7693208_7693708
+*S52:	they don't hafta wait or nothing like that (.) (be)cause (.) yeah . 7693468_7696312
+*S48:	I was just gonna (.) okay . 7696493_7700198
+*S56:	alright thank you very much .
+*S48:	can I have a pen . 7699839_7700799
+*S52:	right there (0.7) &=laughs &=recording_related_conversation . 7703084_7703804
+*S52:	yeah ? 7730517_7731017
+*S57:	+, you guys have a stapler and a &-um hole punch ? 7736185_7736837
+*S52:	yeah [/] &~m yeah . 7787349_7791273
+*S57:	&-um actually the hole punch xxx . 7797935_7800156
+*S52:	just the hole +/. 7799936_7801937
+*S57:	yeah +/. 7813397_7813897
+*S52:	+, punch ?
+*S52:	okay . 7813479_7813979
+*S52:	(0.17) .
+*S57:	thank you .
+*S52:	it's funny because (.) they took me <off the> [/] &-uh off the schedule . 7830425_7834389
+*S52:	I'm not on the schedule back there . 7834690_7836152
+*S48:	why not ?
+*S52:	well I kinda told Varina I was gonna phase [/] phase out (.) you know . 7836633_7841379
+*S48:	<so she was like> [?] +/. 7841039_7842120
+*S52:	+, she &~sh +/. 7842040_7842540
+*S48:	+, phase you out +/. 7842180_7843642
+*S52:	+, well she took me off the schedule but like I'm still here . 7843242_7845624
+*S48:	hi .
+*S52:	hi . 7846325_7846825
+*S58:	I wanna hand this back to you +/.
+*S48:	okay +/.
+*S58:	+, because it's interlibrary loan +/. 7846405_7849532
+*S48:	+, mhm +/.
+*S58:	+, so I don't wanna put in there over there . 7849232_7852379
+*S52:	+, oh that's fine &~wh +/. 7851979_7852720
+*S58:	+, (be)cause it's special okay [?] . 7852340_7853923
+*S52:	oh it's special ? 7853503_7854204
+*S58:	it's special .
+*S58:	&=laughs (0.9) .
+*S52:	I don't want it . 7864445_7865266
+*S52:	&=laughs shame on you are those your books right there ? 7867475_7869720
+*S48:	yes .
+*S52:	okay . 7870284_7870784
+*S52:	(0.4) xxx .
+*S48:	first paragraph of this thing still .
+*S52:	man (.) so you so . 7881245_7884048
+*S48:	put this off (un)til today since I discovered that this (.) transfers just like (.) easily now from Macs to PCs . 7883588_7889816
+*S52:	didn't I say that ? 7890257_7891178
+*S52:	I thought I said that . 7891579_7892600
+*S48:	well (.) I'm sure &~y +/.
+*S52:	I did say that . 7893462_7894342
+*S48:	+, okay I'm sure you're right but they're easier xxx . 7894103_7895764
+*S52:	but you but you did it though . 7896385_7897746
+*S52:	did you do it ? 7897686_7898647
+*S52:	did you try it ? 7898487_7899468
+*S52:	remember the other day we was talking about transferring it +/. 7899008_7902092
+*S48:	&~di but it +/. 7901632_7902392
+*S52:	+, and I was like (.) yeah . 7901952_7903213
+*S48:	+, yeah +/. 7902833_7903333
+*S52:	+, did you like try it <and it> [/] &~d and it worked for you ? 7903254_7905336
+*S48:	well yeah (.) it just switched into a like Word document +/. 7904916_7908020
+*S52:	yeah +/. 7907860_7908360
+*S48:	+, not even rich text <it was fine> [?] . 7907980_7910463
+*S52:	right so [/] so what did you do ? 7910063_7911424
+*S52:	did you save it as rich text and as regular or just as regular ? 7911085_7914349
+*S52:	both . 7914591_7915091
+*S52:	you did it as both ? 7914951_7915812
+*S52:	and then tried to .
+*S48:	as (.) both and printed it out xxx didn't work +/. 7915432_7916693
+*S52:	&=laughs yeah +/. 7916334_7916834
+*S48:	+, <it just> [/] it just switched everything was exactly the same . 7916414_7920179
+*S52:	+, yeah +/. 7919760_7920260
+*S48:	+, so (.) now that I know that I put this +/. 7920040_7921602
+*S52:	+, I [/] I kind of want to read this +/. 7921202_7922543
+*S48:	+, all off (un)til today +/. 7922144_7923044
+*S5:	+, but (.) do +/.
+*S48:	+, and &-uh xxx .
+*S52:	do you have to turn this back in ? 7925345_7926806
+*S52:	give +/. 7927207_7927707
+*S52:	+, this back to him ? 7927347_7928268
+*S48:	yeah staple it to that . 7927828_7929550
+*S52:	oh staple it to that . 7929130_7930030
+*S52:	when is this due ? 7929991_7930852
+*S48:	tomorrow .
+*S52:	oh man you done with this ? 7932414_7933695
+*S52:	&=laughs:S48 oh . 7934537_7935037
+*S48:	I have to write my essay .
+*S52:	I mean (be)cause I really would like to read this . 7936039_7938001
+*S48:	<when I finish with it> [?] .
+*S52:	okay . 7938102_7938602
+*S48:	<I have to pick out a> [?] new topic <for Monday's English class> [?] . 7942086_7943969
+*S52:	oh really what's that ? 7943589_7944610
+*S48:	xxx .
+*S52:	how [/] how great it is to work with someone name Joe Pin ? 7945452_7947936
+*S48:	oh yeah . 7947496_7948036
+*S52:	&=laughs you was like &~y hardly . 7947677_7949339
+*S48:	I don't think you would make a great essay xxx &=laughs . 7948999_7951423
+*S52:	&=laughs I mean (.) the essay wouldn't be that long would it ? 7954625_7957088
+*S48:	it might be . 7957309_7958650
+*S52:	oh . 7958290_7958790
+*S52:	&=reading_from_email for those of you who were not in class on Wednesday I want your midterm +... 7958350_7962095
+*S52:	placed in <the lab> [?] . 7965161_7967203
+*S52:	oh snaps +... 7966783_7967704
+*S52:	Thursday (.) both males and females (0.6) xxx huh (.) I know her . 7972466_7987184
+*S52:	xxx (0.4) <it's like> [/] &~s it's like when I don't want emails (.) I get them . 7994115_7997861
+*S48:	oh yeah +/.
+*S52:	+, and when I want them +/. 7998584_7999865
+*S48:	+, when I don't have time to check it .
+*S52:	+, I don't get them . 8000588_8002170
+*S52:	yeah +/. 8002091_8002591
+*S48:	+, yes [?] +/.
+*S52:	+, a list . 8003374_8004114
+*S48:	everybody's like (.) write back (.) yesterday .
+*S52:	and like no <it's like> [/] it's like people when &-uh I do the same thing though . 8005575_8010978
+*S52:	I respond to their email (.) and it takes them like (.) a long time to write me back . 8011659_8016382
+*S52:	but I do the same thing so it doesn't matter . 8018263_8020444
+*S48:	yeah I try not to write everybody back right away (be)cause then xxx +/. 8023797_8028600
+*S52:	yeah +/. 8028440_8028940
+*S48:	+, and I can't [/] can't do that . 8028521_8030061
+*S48:	I write everybody on Christmas break (.) &=laughs and that's [/] that's +/. 8029641_8031342
+*S52:	+, oh +/. 8031443_8031943
+*S48:	+, it .
+*S48:	I just don't have time I mean I'd +/. 8031483_8032443
+*S52:	+, that's &~h +/.
+*S48:	+, like to .
+*S52:	that's horrible . 8032023_8032643
+*S48:	I have like eighty people on my address list <like I can't write them all the time> [?] . 8032323_8034464
+*S52:	you can +/. 8036165_8036765
+*S48:	yeah +/.
+*S52:	+, even if it's just a &-uh &=laughs . 8038047_8039789
+*S48:	I just do it when I'm at work . 8039329_8040510
+*S52:	you know . 8042834_8043435
+*S52:	(be)cause I think I'm leaving here I think I'll go grab my car and &-uh go to this review session . 8043135_8049824
+*S52:	and I don't know what time that's over . 8050365_8051766
+*S52:	and then maybe I'll try to go to church tonight or something (.) got Bible class at church . 8052368_8057376
+*S48:	on Wednesday ?
+*S52:	yeah ? 8058178_8058678
+*S52:	hey . 8059661_8060161
+*S48:	it's nothing xxx +/.
+*S52:	yeah +/. 8059902_8060402
+*S48:	+, xxx <Friday so> [?] .
+*S52:	yeah yesterday I was thinking &~to it was Wednesday and (.) just like in the middle of the week I confuse my days you know . 8062515_8068599
+*S52:	yeah . 8069340_8069840
+*S48:	xxx I can't I think I'm allergic to something .
+*S52:	you allergic to something ? 8075064_8076144
+*S52:	maybe it's work . 8077255_8078215
+*S52:	&=laughs .
+*S48:	could be .
+*S52:	I notice you xxx &=laughs . 8082562_8083523
+*S48:	maybe it's you . 8083263_8086066
+*S52:	oh it may be . 8085807_8086807
+*S52:	I [/] <I do> [/] I do &-uh cause people to have allergic reactions . 8087329_8090753
+*S48:	really ? 8091014_8091514
+*S52:	yeah I'm just so &-uh &-uh (be)cause I [/] I'm so infectious you know . 8091765_8097509
+*S52:	&=laughs .
+*S48:	what's infectious about you [/] you think ? 8099290_8101632
+*S52:	just my personality . 8101953_8103173
+*S52:	everybody loves me (.) and I &=laughs . 8103594_8104934
+*S48:	that's xxx .
+*S52:	yeah that's what it is . 8107165_8108365
+*S52:	&=laughs (0.4) I'm trying to print out some &-uh reading assignments da@u [?] . 8113171_8117074
+*S52:	for my class this is what I got the exam in tomorrow . 8120935_8123257
+*S52:	so I'm gonna try to print out all the lecture notes . 8123518_8125340
+*S52:	&=laughs .
+*S48:	that's what I did <with all my anthro lectures> [?] and you know what I found out ? 8125021_8130127
+*S48:	I only got two wrong on my anthro exam +/. 8129728_8131850
+*S52:	cool +/. 8132091_8132591
+*S48:	+, and (.) there +//. 8132371_8133092
+*S48:	nobody got perfect scores +/. 8132792_8133993
+*S52:	+, huh +/. 8133914_8134414
+*S48:	+, &-um some people got one wrong like five people (.) I got two wrong . 8135175_8140682
+*S48:	so (.) he curved it two points +/. 8140302_8141643
+*S52:	+, oh yeah ? 8141904_8142504
+*S48:	+, so I have a perfect score . 8142245_8143546
+*S52:	+, cool +/. 8143286_8143786
+*S48:	+, I +//. 8143466_8143966
+*S48:	it was cool because I didn't know it was four like definitely didn't know it and I xxx +/. 8143506_8148293
+*S52:	+, mhm +/.
+*S48:	+, lucky guess or [?] (.) but (.) and that class was pretty pathetic I mean it's not +/. 8147813_8149614
+*S52:	+, oh +/.
+*S48:	+, that exciting to be ninety eighth percentile among [?] five hundred and fifty jocks xxx . 8157405_8164269
+*S52:	&=laughs ninetieth percentile to five hundred and fifty jocks . 8164109_8165630
+*S48:	<it was> [?] such a jock class .
+*S52:	+, is [/] &~th is that a jock class ? 8165510_8166531
+*S48:	oh yeah . 8166471_8167211
+*S48:	I didn't know until I was in it . 8166811_8168292
+*S52:	until you got in it . 8167872_8168833
+*S48:	+, but yeah . 8168393_8168953
+*S48:	but it's fun +/. 8168533_8169193
+*S52:	+, yeah +/.
+*S48:	+, I mean we had lots_of reading to do but it's so dumb you know that the [/] the stupidity xxx I had a hard time +/. 8168753_8171434
+*S52:	+, stupidity of the class +/. 8175825_8177165
+*S48:	+, keeping up with the work (be)cause I just can't make myself sit down and read it . 8176926_8181049
+*S52:	what is it (.) what like is the reading like +/. 8180869_8183431
+*S48:	it's like +/. 8183151_8184232
+*S52:	+, besides being boring is it . 8184072_8185353
+*S48:	the [/] &~t the text was terrible like written really badly (.) it's boring and it repeats itself . 8184913_8186834
+*S48:	and they don't even know if the stuff is true anyway <it's like I don't know> [?] .
+*S52:	wait a minute (.) that's that book <you were> [/] you were what was that one book you were reading ? 8190155_8192538
+*S48:	mhm yeah (.) but +/.
+*S52:	yeah +/.
+*S48:	+, the two ethnographies we're reading are <a_lot easier> [?] yeah (be)cause they're you know like (.) stories . 8192399_8195444
+*S52:	yeah . 8195324_8195824
+*S52:	oh .
+*S52:	Alina .
+*S48:	but after exhausting myself I'm gonna xxx this weekend &=laughs avoid [?] studying xxx .
+*S52:	where do you live ? 8211365_8212325
+*S48:	xxx .
+*S52:	why ? 8214587_8215087
+*S48:	&=laughs I live on north side of town . 8216849_8219531
+*S52:	on the north side of town . 8219191_8220552
+*S52:	you still stay with you parents ? 8221873_8223154
+*S48:	yeah . 8223014_8223514
+*S52:	okay +/. 8223634_8224134
+*S48:	+, just this year .
+*S48:	(be)cause they're not really there . 8225185_8228529
+*S52:	oh (be)cause they're not really there ? 8228730_8230191
+*S48:	yeah and I mean I was (.) last year (.) we thought my mom had cancer +/. 8229791_8232174
+*S52:	ooh +/.
+*S48:	+, so (.) yeah I started xxx so I thought I should probably (.) stick around since I wasn't that excited about the dorms <you know> [?] . 8239135_8247788
+*S52:	+, yeah +/. 8248310_8248810
+*S48:	+, xxx you know xxx it's not typical to get along with your parents at this age <you know> [?] . 8248430_8251774
+*S52:	yeah [/] yeah +/. 8252925_8254826
+*S48:	&~y you know what I mean kinda [?] xxx +/. 8254466_8255566
+*S52:	+, and you're like eighteen nineteen ? 8255226_8256767
+*S48:	eighteen . 8257888_8258388
+*S52:	eighteen . 8258849_8259349
+*S48:	and I really wasn't excited about staying in the dorms .
+*S48:	and I ended up +//. 8259749_8261570
+*S48:	I just xxx apartment next year . 8264292_8267294
+*S48:	so xxx .
+*S52:	oh yeah you found one ? 8266874_8267994
+*S48:	yeah . 8267845_8268345
+*S48:	it's right <in front> [?] xxx +/.
+*S52:	+, sweet . 8268866_8269366
+*S52:	is it up is it up north &~s also ? 8269647_8271669
+*S52:	or . 8271509_8272009
+*S48:	it's in <the Highlands> [?] xxx . 8271589_8273772
+*S52:	oh the Highlands ? 8274153_8274793
+*S52:	yeah I know where that is . 8274894_8276014
+*S48:	yep .
+*S52:	how much is &-uh the area he &~gau gave you like a price and everything ? 8279235_8282379
+*S48:	I don't know . 8282220_8282980
+*S48:	I don't remember the numbers because (.) when my sister was staying there (.) she was always like +/. 8282621_8289451
+*S48:	+, sharing a room with different amount of people you know ? 8289692_8291454
+*S52:	uhuh .
+*S52:	let me to do that . 8296895_8297820
+*S48:	hm ?
+*S52:	let me do it . 8297481_8299214
+*S52:	this thing's printing xxx (0.4) &{l=SINGING baby (.) &}l=SINGING two PTP (0.4) xxx fifty six . 8302105_8314512
+*S52:	(0.11) you can check it out though . 8330215_8331416
+*S52:	&=laughs (0.6) .
+*S48:	xxx <the worst> [?] I don't know why .
+*S48:	I mean I know why but <I don't know why still> [?] . 8332718_8343853
+*S52:	you know why but you don't know why . 8343473_8344614
+*S52:	just wanna see if this is printing right or not . 8346355_8350299
+*S48:	pulled my back moving all my furniture (.) but . 8349960_8352042
+*S52:	you was moving furniture ? 8351702_8353404
+*S59:	yeah .
+*S59:	not asking for help +/.
+*S52:	+, what kind of furniture you got ? 8354125_8355647
+*S48:	my room's got some pimp furniture +/. 8356629_8357770
+*S52:	some heavy furniture ? 8358311_8359312
+*S48:	+, oh man I don't even know why I study [?] . 8359453_8360834
+*S48:	move my desk my later . 8362355_8363415
+*S52:	oh and that should be my stuff . 8363015_8364356
+*S59:	that's great . 8364296_8366157
+*S59:	that's wonderful . 8366277_8366917
+*S59:	I wanted to make sure it +/. 8366878_8369359
+*S52:	hey +/.
+*S59:	+, was your stuff . 8368899_8369619
+*S52:	&=laughs you probably &~s &~p printing out recipes and stuff . 8369360_8371841
+*S59:	no I'm not +/. 8371621_8372341
+*S52:	+, right now (.) wasting paper . 8372342_8374523
+*S59:	+, no +/. 8374523_8375023
+*S52:	+, stuff you're not even gonna cook . 8375164_8376564
+*S59:	you shoulda (.) &=laughs:S52 I've already cooked about ten of those things . 8378147_8380931
+*S52:	oh I should've what ? 8380751_8381752
+*S52:	+, you know I'm not <on the> [/] &~s on the (.) I thought of a &-uh I could technically I could leave right now . 8381693_8386960
+*S59:	+, why ? 8386660_8387160
+*S52:	+, I'm not on the schedule . 8387942_8388943
+*S59:	you know what ? 8388783_8389444
+*S59:	talk to her because she wasn't sure how to make the schedule out . 8389965_8392828
+*S59:	she wasn't sure what shifts you work . 8392668_8394050
+*S52:	yeah I know (.) &~y yeah +//. 8394731_8395692
+*S52:	oh &=laughs she [/] she wasn't &~s . 8396193_8396914
+*S59:	I mean you're like +//. 8396634_8398176
+*S59:	yeah (.) no because there's a couple people that are aren't on there (be)cause we weren't sure (.) I mean she couldn't remember what day they were . 8397756_8403243
+*S52:	really ? 8403244_8403744
+*S59:	I think so so (.) probably [?] . 8403444_8404144
+*S52:	I'll [/] &~j I'll just let her like (.) forget for a couple more weeks maybe . 8404885_8408429
+*S52:	&=laughs .
+*S59:	xxx xxx .
+*S52:	hey were &~y were you up here already today (.) Isley ? 8413716_8416840
+*S59:	no I hadta do this last time . 8416700_8419283
+*S59:	but [?] .
+*S52:	oh was it fun ? 8419184_8420124
+*S59:	<they didn't> [?] (.) <they weren't> [?] xxx +/.
+*S52:	yeah +/. 8423235_8423735
+*S59:	+, xxx .
+*S52:	you wasn't being videotaped ? 8425158_8426079
+*S59:	no xxx . 8428223_8428723
+*S52:	oh come say hi . 8428283_8429264
+*S52:	&=laughs (0.7) .
+*S48:	xxx like if +/.
+*S52:	do +/.
+*S48:	+, <if I> [/] if I suggest changing by to on I have to like (.) &~s write that out like suggested changing by to on blah blablah@i blablah@i +/. 8437165_8443954
+*S52:	+, wait a minute what ? 8444054_8444855
+*S48:	+, it's like just little things +/. 8444535_8446717
+*S52:	+, oh really ? 8446638_8447438
+*S48:	+, I have to write them out . 8447159_8449481
+*S48:	<takes so long> [?] .
+*S52:	I mean &~b even though you're turning this in ? 8449081_8450683
+*S48:	well right . 8450984_8451584
+*S52:	I mean doesn't the teacher see ? 8452065_8453406
+*S48:	because he (.) he only looks at the [/] the marginalia so you hafta have enough (.) to make him happy (.) and then supposedly <the guy's gonna> [?] +/. 8452986_8460556
+*S52:	oh +/. 8461658_8462158
+*S48:	+, read this .
+*S48:	but really xxx .
+*S52:	who [/] who reads that right there ? 8461698_8462939
+*S52:	does it +//. 8463260_8464662
+*S52:	&~wh does your teacher read something ? 8464202_8465583
+*S48:	I think the guy (.) I don't know +/. 8465404_8466344
+*S52:	or &~sh +/.
+*S48:	+, because he says he doesn't but then he gives examples of what he thought was funny in those like in the next class so xxx . 8466215_8472079
+*S52:	oh (.) okay I see . 8471659_8473200
+*S52:	so then he does read (th)em then . 8472780_8474221
+*S52:	maybe . 8474142_8474642
+*S48:	maybe . 8475142_8475642
+*S48:	I don't know . 8475423_8476203
+*S48:	I don't know if he just reads xxx +/. 8475783_8476823
+*S52:	yeah +/. 8476584_8477084
+*S48:	+, or if he just sees something in the margin that he thinks is funny and (.) I don't know . 8478865_8484693
+*S52:	+, yeah +/. 8484293_8484793
+*S48:	+, xxx (be)cause he's never gonna read it . 8484373_8486776
+*S48:	I still have all those copies sitting <in the library that> [?] I never read . 8487417_8490481
+*S52:	+, oh it's a +/. 8491123_8491743
+*S48:	+, <I read> [/] I read his (.) you know (.) xxx . 8491263_8492204
+*S52:	oh he did one for you ? 8493405_8494725
+*S48:	yeah +/. 8494285_8494785
+*S52:	cool +/. 8495626_8496126
+*S48:	+, it's a good thing too . 8495746_8500669
+*S48:	xxx .
+*S1:	hello . 8500329_8500829
+*S52:	hello . 8500570_8501070
+*S1:	until what time <will you> [?] . 8500850_8502150
+*S52:	five thirty . 8503211_8504172
+*S1:	five thirty ? 8503832_8504472
+*S52:	mhm .
+*S52:	so you can +/. 8505433_8506213
+*S1:	okay +/.
+*S52:	+, you can hang around and scare people until then . 8506113_8508194
+*S52:	&=laughs .
+*S61:	hi +/. 8512328_8512828
+*S52:	hi +/. 8512509_8513009
+*S61:	+, can I get this bottom book please ? 8512629_8514055
+*S61:	it's in reserve .
+*S52:	yeah . 8515103_8515603
+*S52:	(0.5) pahpao@i (0.10) .
+*S59:	no you're not +//. 8530825_8531685
+*S59:	you're from &-um eight to (.) ten and I'm from +/. 8531546_8534811
+*SUF:	oh okay +/.
+*S59:	+, ten to eleven Petey's there (un)til eight . 8534551_8536734
+*S52:	whoa Peter's working &~t +/. 8537476_8538717
+*S59:	yeah +/.
+*S52:	+, (un)til eight . 8538598_8540721
+*SUF:	oh (.) Peter (.) oh .
+*S59:	yeah . 8541343_8541843
+*SUF:	&-uh she &-uh changed xxx .
+*S59:	yeah and same with this . 8545535_8548397
+*S48:	that's right .
+*S52:	yeah I like the change . 8547977_8549017
+*S52:	(0.7) make sure I don't do anything self-incriminating . 8555263_8556784
+*S52:	(0.6) thanks . 8563205_8563705
+*S61:	thank you .
+*S52:	yeah . 8565609_8566109
+*S52:	what do you just keep that for future reference ? 8568394_8570336
+*S61:	<since I've> [?] needed it so many times in the past few days it's just +/. 8570357_8573381
+*S52:	oh yeah ? 8572982_8573522
+*S61:	+, easier . 8573122_8573622
+*S61:	&=laughs .
+*S52:	that's cool . 8574104_8574924
+*S61:	why are you on film ? 8578865_8580246
+*S52:	they're &-uh working on a database for like spoken English (.) and basically &-um it's something they did over the summer also +/. 8580687_8589078
+*S62:	do you have a stapler ?
+*S52:	+, &-um xxx corpus some type of database they do for like &~Eng &-uh some +/. 8589379_8593804
+*S48:	+, xxx there's one at the xxx desk .
+*S52:	+, English society or whatever &-um and basically they just chose this place and +/. 8593545_8598311
+*S61:	+, uhuh +/.
+*S52:	+, so be it you know . 8599053_8600294
+*S52:	+, you wanna say hi ? 8601917_8602837
+*S52:	<(be)cause it> [?] .
+*S61:	nah (.) &=laughs:S52 I'm not a big fan of (.) video cameras +/. 8602518_8606182
+*S52:	oh yeah ? 8606223_8606843
+*S61:	+, and regular ones . 8606483_8607664
+*S52:	+, why ? 8609905_8610405
+*S61:	+, I won't even look at (th)em [?] . 8609965_8612348
+*S52:	you [/] you camera shy ? 8612308_8613369
+*S61:	no I just don't like (th)em . 8612929_8615312
+*S52:	just don't like (th)em ? 8614952_8615873
+*S61:	yeah . 8616635_8617135
+*S52:	okay (.) this is due back at six thirty nine . 8617076_8619419
+*S61:	thank you +/. 8619019_8619859
+*S52:	+, yup .
+*S52:	what's up man (.) &=laughs:S63 how you doing ? 8621282_8623044
+*S52:	why you laughing ? 8624385_8625125
+*S63:	how late are you here (un)til ? 8625786_8627889
+*S52:	&-uh five thirty . 8627729_8628409
+*S52:	your boy Rebez [?] . 8628670_8629491
+*S63:	what he do to you this time ? 8629271_8630192
+*S52:	well he didn't do nothing to me it's just (.) my exam score isn't nice . 8630453_8634277
+*S63:	oh I'm sorry . 8633958_8634618
+*S52:	it's yes . 8634979_8636080
+*S64:	&-um Varina would like for you to email her (.) with the schedule you're supposed +/. 8635920_8638683
+*S52:	I [/] <I know she would> [/] I know she would &~b &~b &~b but +/. 8638444_8639564
+*S64:	+, to have . 8641285_8641945
+*S52:	because (.) the emails that I send her she's like oh it's just from Pin . 8641525_8645632
+*S52:	Joe Pin I'll just delete them +/. 8645332_8646673
+*S64:	no I don't think that's right [?] +/. 8646334_8647535
+*S52:	+, and tell him to send me another one that's [/] that's how she likes to deal with me you know . 8647556_8651382
+*S64:	oh okay .
+*S63:	<okay so> [?] you're here (un)til five thirty . 8651162_8652924
+*S52:	yeah I am (.) but don't tell her that (.) you know I'll tell her five (.) five fifteen . 8653015_8657818
+*S63:	Petey should be back by five thirty right ? 8657879_8659119
+*S52:	is she here ? 8658719_8659460
+*S64:	he should be +/. 8659180_8659980
+*S52:	+, who [/] who's he ? 8659720_8660761
+*S63:	Peter . 8660721_8661221
+*S52:	oh he's on (.) gone ? 8661702_8663323
+*S63:	he's on fubar . 8663043_8663943
+*S64:	xxx .
+*S52:	fubar ? 8664564_8665064
+*S65:	what up Joe .
+*S52:	what's up man how you doing ? 8667085_8668286
+*S65:	doing pretty well thanks [?] . 8667926_8670088
+*S52:	with your <with your> [/] with your travel bag . 8669809_8671210
+*S52:	&=laughs where you going ? 8671832_8672612
+*S65:	class [/] class .
+*S52:	which class ? 8672272_8674394
+*S65:	&-um IOE three <ten lab> [?] .
+*S52:	are you IOE ? 8676098_8677058
+*S65:	huh ?
+*S52:	are you IOE ? 8677820_8678520
+*S65:	yeah . 8678180_8678680
+*S52:	is that your major ? 8678381_8679762
+*S65:	I've always been IOE .
+*S65:	since +/.
+*S52:	okay . 8680724_8681224
+*S52:	okay &~th +/. 8681655_8682155
+*S65:	+, high school .
+*S52:	that's cool . 8682775_8683516
+*S52:	high school ? 8685298_8685998
+*S52:	did he say that ? 8686799_8687639
+*S52:	I did +//. 8687640_8688180
+*S52:	I guess I'll pick on him later about being in IOE since high school . 8690922_8693204
+*S52:	&=laughs .
+*S48:	my dad was (.) <an engineer> [?] since high school . 8692844_8693964
+*S48:	went to Cass Tech .
+*S52:	five one two three four five (.) one two three four five . 8699575_8704418
+*S52:	so just because +//. 8703998_8704758
+*S52:	so if you go to Cass Tech that makes you engineering (.) since high school ? 8704919_8708081
+*S48:	no .
+*S48:	means you have a serious major since high school . 8707761_8710843
+*S52:	you have a what ? 8710543_8711343
+*S48:	+, or you used to I don't know what it's like now but . 8710943_8712744
+*S52:	wait a minute Cass Tech ? 8713055_8714295
+*S52:	is that a like a (.) technical (.) high school ? 8714275_8717597
+*S48:	I'm not sure how it works now but it used to be they took (.) +/. 8717238_8720239
+*S52:	but it used to be ? 8720240_8721260
+*S48:	+, like the top couple of students out_of every high school in Detroit +/. 8721460_8724742
+*S52:	+, and went to Cass Tech ? 8724382_8725343
+*S48:	+, and (.) xxx Cass Tech and you would have like a major (.) xxx . 8724923_8727564
+*S52:	wait isn't Cass Tech big though ? 8729675_8731256
+*S52:	wasn't it big ? 8731657_8732357
+*S48:	yeah +/.
+*S52:	+, so like +/. 8731958_8732498
+*S48:	+, it was big .
+*S52:	+, hm .
+*S48:	he said his locker was like on the eighth floor or something . 8732078_8735402
+*S52:	his what ? 8738406_8738966
+*S48:	eighth &~fl his locker (.) eighth floor .
+*S52:	eighth floor ? 8742151_8742832
+*S48:	mhm <it was a> [?] very tall building .
+*S48:	&=laughs:S52 .
+*S52:	yeah . 8744294_8744794
+*S52:	cancel <I want to see if I> [?] . 8747195_8749237
+*S48:	I don't wanna do this .
+*S48:	&=laughs I'm so sleepy .
+*S52:	what ? 8753384_8753884
+*S48:	xxx like at least eight hours (.) everyday [?] . 8753504_8757089
+*S52:	oh that's not bad . 8757411_8758291
+*S52:	I mean . 8757871_8758391
+*S48:	just writing out xxx I mean xxx . 8758112_8759994
+*S52:	what's [/] what's the (.) I mean that's probably the most you do for the class . 8760195_8764357
+*S52:	do the critiques maybe do a paper . 8765378_8766959
+*S48:	yeah but I'm doing two critiques and I . 8766839_8769601
+*S52:	hi .
+*S52:	what's up .
+*S66:	I want to check out (.) videotape number PC two five six . 8769141_8775164
+*S52:	&-uh can I see that ? 8775715_8777135
+*S66:	&-um PC two five six . 8776755_8782799
+*S52:	xxx okay IOE . 8783980_8784661
+*S52:	PC +/. 8784241_8784741
+*S66:	two five six +/. 8784281_8784961
+*S52:	+, two five six ? 8784521_8786742
+*S52:	okay . 8789384_8789884
+*S52:	at first is was like (.) I was confused . 8790485_8793048
+*S52:	(0.7) hey stranger (.) how are you ? 8799657_8802240
+*S52:	yes . 8802942_8803442
+*S60:	I forgot all about you . 8804043_8805484
+*S52:	I know you did +/. 8805305_8806105
+*S60:	xxx you have to send me an email +/. 8805705_8807027
+*S52:	+, and I [/] <&~w I> [/] &~w I [/] &~w I was telling everybody (.) I was like +/. 8806887_8809771
+*S60:	+, you have to send me an email +/. 8809852_8811534
+*S52:	+, I was like (.) I was like that Varina she just wants to give me a hard time as usual . 8811134_8813217
+*S60:	yeah that's what my husband says he says you know you're gone for two weeks nobody remembers who you are . 8812857_8817524
+*S60:	&-uh oh who's this guy ?
+*S52:	yeah you know . 8817084_8817884
+*S52:	and <we're both> [/] we're both we're both on mic right now . 8818165_8821408
+*S60:	who's this guy ? 8821049_8821929
+*S52:	have you been on video ? 8821489_8822550
+*S52:	you know . 8822230_8823511
+*S60:	&-uh oh .
+*S60:	no . 8823912_8824412
+*S60:	are you ? 8824333_8824893
+*S52:	you [/] you yeah let's &=laughs . 8824453_8825574
+*S60:	Joe (0.5) .
+*S52:	you know what they was doing this summer ? 8826876_8833164
+*S52:	yeah (.) see you forgot . 8833675_8835316
+*S52:	you gotta say hi and stuff . 8835296_8836917
+*S52:	&=laughs she got (0.4) can I see your ID ? 8838379_8844364
+*S60:	Joe you are so (.) &=laughs:S52 send me an email okay ? 8849195_8857263
+*S52:	okay (0.6) what you been eating ? 8857723_8858984
+*SUM:	yeah .
+*S52:	yeah ? 8858604_8859104
+*SUM:	yeah (0.15) . 8858744_8859244
+*S66:	how long is this resource xxx .
+*S52:	it's [/] &-uh it's two hours a two hour checkout . 8876385_8878628
+*S66:	oh +/.
+*S52:	+, so it's due back at six forty three . 8878849_8880552
+*S52:	okay ? 8880713_8881213
+*S66:	thanks .
+*S52:	yeah . 8881434_8881934
+*S52:	xxx (0.10) xxx (0.25) okay (.) alright (.) print . 8922997_8926762
+*S52:	as long as this printer works I will be happy . 8926523_8930869
+*S48:	&=laughs I got my hair trimmed last night and it's all really curly xxx . 8931751_8933893
+*S52:	alright .
+*S52:	you got your hair trimmed ? 8937425_8938646
+*S48:	mhm .
+*S48:	does it look curlier ?
+*S52:	&~h &~h hold on let me look . 8940950_8942011
+*S52:	&=laughs:S48 wait a minute when you trim your hair it looks curlier ? 8943814_8945956
+*S48:	well yeah . 8945616_8946217
+*S48:	it's shorter <it doesn't> [?] weigh it down as much .
+*S52:	oh +/. 8946898_8947398
+*S48:	+, but it's kind_of flattening out xxx . 8946938_8949401
+*S52:	okay . 8951184_8951684
+*S52:	well I remember +/. 8951755_8952515
+*S52:	+, when you had it like put up &~l last week or +/. 8953216_8956578
+*S48:	+, what +/.
+*S52:	+, I don't know you had a (.) maybe [/] maybe one of those on there and I was like (.) I just I was like Laura ? 8957759_8965524
+*S52:	then you took it down I was like oh . 8966055_8967716
+*S48:	oh I had my jacket (.) over my hair . 8967316_8969318
+*S48:	I just put my jacket <over my hair> [?] . 8968899_8970160
+*S52:	oh is that what it was ? 8969780_8970660
+*S52:	(be)cause I was like man (.) your hair looked different . 8970260_8973144
+*S48:	yeah it was xxx kinda straight . 8972904_8976468
+*S52:	kinda straight ? 8977290_8978030
+*S52:	kinda straight ? 8978572_8979192
+*S52:	yeah it was kinda straight . 8978912_8979773
+*S48:	if I don't (.) take a +/. 8979513_8980894
+*S52:	so like +/. 8986122_8986762
+*S48:	+, shower in the morning and +/. 8987204_8988405
+*S52:	+, uhuh +/.
+*S48:	+, brush it a little bit (.) xxx straight . 8987965_8990267
+*S52:	so like (.) a perm to you (.) is curlier . 8990028_8991209
+*S52:	is that right ? 8991149_8991790
+*S52:	when you +/. 8992251_8992931
+*S48:	yeah +/.
+*S52:	+, get a perm you get a it's like a curl curly hair ? 8992551_8995194
+*S48:	yeah but (.) mine's [?] natural .
+*S52:	but I'm just saying . 8996375_8997315
+*S48:	a perm would be a nightmare to me . 8997015_9000798
+*S48:	&=laughs .
+*S52:	have you had one before ? 9000338_9001399
+*S48:	no . 9002200_9002700
+*S52:	like &~wh the purpose of a perm though is to like (.) give you curls or something ? 9003821_9007324
+*S48:	yeah . 9007104_9007604
+*S48:	well for me it might be either way I don't know (be)cause I got some pretty bad frizz xxx . 9010337_9015984
+*S52:	you got some what frizz ? 9018328_9019349
+*S48:	oh yeah .
+*S48:	my dad's got nap so that's how I got my curls . 9020471_9021912
+*S52:	he got what ? 9021532_9022132
+*S52:	nap ? 9021773_9022273
+*S48:	my mom's got barely wavy hair +/. 9021833_9023194
+*S52:	oh yeah ? 9022914_9023534
+*S48:	+, my dad's got hair like yours almost . 9023115_9026837
+*S52:	oh does he ? 9027558_9029380
+*S48:	yeah . 9028940_9029440
+*S52:	wow . 9030881_9031381
+*S52:	cool . 9031141_9031641
+*S48:	he's whiter than me so I don't where he got it . 9031342_9034704
+*S52:	&=laughs you never know . 9034244_9035064
+*S52:	(0.20) twenty four xxx (0.10) does &-uh he have questions about xxx +... 9065065_9066165
+*S52:	you know what'd be crazy (.) is like (.) couple years down the road (.) I'm surfing the web and I run into (.) this database . 9082685_9090455
+*S52:	&=laughs and like . 9092578_9093219
+*S48:	it's like your picture on the front . 9093460_9094961
+*S48:	&=laughs .
+*S52:	<yeah or> [/] yeah or [/] or actually recognize my voice or something . 9094601_9097204
+*S52:	and I was like cool . 9097845_9098569
+*S48:	you're like looking up some word and be like +/. 9098171_9099343
+*S52:	you know +/.
+*S48:	+, that's me .
+*S48:	&=laughs okay if I'm (.) I know like when you have a direct quote (.) the question mark is inside the quote (.) but what if you just like have a word that's in quotes (.) at the end of a sentence +/. 9105735_9115501
+*S48:	+, and you're xxx by asking a question but it's not in the quote does it go outside or inside ? 9116302_9119744
+*S52:	&~s say it again . 9120945_9121645
+*S48:	I don't have a whole quote I just have a word +//. 9121325_9125671
+*S48:	hi .
+*S67:	hi .
+*S67:	thank you .
+*S48:	thanks .
+*S52:	oh the you can just (.) what ? 9125271_9127093
+*S48:	does it go inside or outside if I'm just quoting (.) the word ? 9126733_9130258
+*S48:	is it like this ? 9130038_9131179
+*S48:	or is it (.) this ? 9132542_9133463
+*S52:	hm .
+*S52:	I would think it'd be in the quote +/. 9139215_9140877
+*S4:	yeah yeah xxx +/. 9140817_9141858
+*S52:	+, (be)cause outside of the quote is &~ug I mean it's ugly . 9141679_9145464
+*S52:	I mean +/. 9145224_9145764
+*S48:	+, is it ?
+*S52:	+, you know what I'm saying ? 9145425_9146506
+*S48:	but I mean does +/. 9146286_9148449
+*S52:	(be)cause +/.
+*S48:	+, the [/] the whole sentence just this is in quotes . 9148029_9151494
+*S52:	right (be)cause if you put +... 9153485_9154565
+*S52:	lemme think about that one . 9156967_9158108
+*S48:	I usually just avoid that sort of sentence structure . 9157748_9162011
+*S48:	&=laughs:S52 xxx .
+*S52:	you know what I'm saying . 9161711_9162631
+*S52:	why don't you just put +/. 9162872_9163812
+*S48:	or explain (.) xxx +/. 9163412_9163972
+*S52:	+, why don't you put look [/] look [/] look (.) look the word (.) tadris@q [/] tadris@q +/. 9164353_9166874
+*S52:	+, comma (.) can you explain it ? 9169465_9171706
+*S52:	&=laughs:S48 you [/] you know what I'm saying ? 9172987_9174007
+*S48:	it'd be a dash actually but I think I'm gonna tell him to explain it . 9173708_9179492
+*S52:	oh yeah explain the word xxx not that he's really gonna explain it and then give it back to you or something you know . 9179032_9183294
+*S48:	yeah I know +/. 9182874_9183474
+*S52:	+, do you not know what it means ? 9183735_9184876
+*S48:	well I +//. 9184676_9185397
+*S48:	he used it in class the other day but the way he used it in here is really important for the meaning xxx &=audio_disturbance . 9184957_9193351
+*S52:	is this yours ? 9193052_9193792
+*S52:	oh that's Amy's . 9193733_9194574
+*S52:	(0.10) <always [/] always> [?] . 9205997_9207018
+*S48:	xxx books .
+*S52:	what ? 9208301_9208801
+*S48:	it's like everything's been today . 9208402_9210524
+*S52:	yeah +... 9210866_9211366
+*S52:	it's probably somebody exam or something . 9214191_9215934
+*S52:	(0.16) .
+*S68:	yeah could I &-uh check out this book right here ? 9233287_9236311
+*S52:	is that PC ? 9235891_9236511
+*S68:	yeah PC sixty one yeah +/. 9236251_9238113
+*S52:	+, six one ?
+*S52:	(0.15) what class is this for ? 9252465_9253726
+*S68:	ah it's just a (.) what's that ? 9253366_9255849
+*S52:	what class ? 9256410_9257050
+*S52:	what class is this for ? 9257231_9258312
+*S68:	personal .
+*S52:	PC sixty one ? 9259975_9263840
+*S68:	yeah +/. 9263700_9264200
+*S52:	+, PC six one (.) for that's a intro to &~f whoa xxx +/. 9264061_9266383
+*S52:	+, lemme see . 9266043_9267284
+*S68:	+, oh +/.
+*S52:	+, yeah that's right . 9267605_9268386
+*S52:	intro to physical systems +/. 9268227_9269409
+*S68:	+, oh is that it ? 9269310_9270071
+*S68:	okay [/] okay +/. 9269812_9270412
+*S52:	+, dynamics (.) . 9270092_9270592
+*S68:	I thought <this was a different book> [?] I'm sorry . 9270674_9273260
+*S52:	gonna be thirty sixty . 9272901_9273722
+*S68:	okay xxx (0.7) . 9273563_9274063
+*S52:	so that means you haven't seen this book before huh ? 9281645_9283847
+*S68:	no I haven't . 9283487_9285109
+*S52:	&=laughs is this +//. 9286071_9286811
+*S52:	this isn't the textbook for the class ? 9286452_9288013
+*S68:	&-uh I took it last semester so <they musta used a different one> [?] . 9288535_9293862
+*S52:	oh (.) okay . 9293542_9294402
+*S52:	(0.5) see your card . 9294844_9295564
+*S68:	xxx .
+*S52:	oh well look at here . 9298665_9299505
+*S52:	+, say what ? 9301030_9301670
+*S48:	+, <campus phone> [?] +/.
+*S52:	+, good (.) why don't you like do a little skip or something ? 9302673_9305679
+*S52:	you know . 9306181_9306781
+*S52:	&=laughs .
+*S68:	thanks a_lot .
+*S52:	yeah (0.7) . 9306421_9306921
+*S48:	xxx .
+*S52:	&=laughs hey (.) keeps [/] keeps [/] keeps them interested you know what I'm saying . 9320365_9323511
+*S52:	eighteen fifty one (.) okay it's due back at six fifty one . 9324495_9327601
+*S68:	alright thank you very much . 9327222_9328604
+*S52:	yeah (0.8) they got investigator's signature (.) participant's name (.) I think I'll be an investigator today . 9328575_9342884
+*S48:	called the AATA xxx the other day (.) question and they said you've reached the Ann Arbor Transportation Authority (.) something [/] something an information specialist will be on the line to help you shortly I was like +/. 9346006_9357113
+*S52:	ain't that funny ? 9356693_9357413
+*S48:	+, I'm in Ann Arbor .
+*S52:	you know (.) I smell food . 9357454_9358634
+*S52:	you smell food ? 9359155_9359975
+*S52:	you got food ? 9361196_9361996
+*S52:	I wanna know who got some food . 9361676_9363878
+*S48:	how weird (.) I just keep xxx +/.
+*S52:	+, it's like (.) it's like McDonald's or something (.) you know (.) it's like onions . 9366780_9372183
+*S52:	I don't know what I smell . 9372144_9373484
+*S52:	you know . 9374305_9374865
+*S52:	hi .
+*S69:	hi . 9375767_9376267
+*S52:	thanks . 9376207_9376707
+*S69:	uhuh .
+*S52:	who do you work with ? 9377329_9378390
+*S69:	&-um Engineering Career Resource Center . 9378811_9380873
+*S52:	Engineering Career Resource Center . 9380574_9382536
+*S52:	where's that at . 9382436_9383297
+*S69:	ECRC .
+*S69:	right down xxx . 9383718_9384559
+*S52:	is that like in Chrysler or something ? 9384840_9386641
+*S69:	yeah it's right by the Chrysler on the left hand side of it . 9386402_9388624
+*S52:	oh okay and so you do you all operate like (.) organize these &-uh +/. 9388445_9392651
+*S69:	mhm +/.
+*S52:	+, interviews and stuff . 9392711_9393612
+*S69:	yep the &~w through Web Walk Up . 9393833_9396196
+*S69:	it's on the internet yeah . 9395736_9397498
+*S52:	Web Walk Up ?
+*S52:	oh okay (.) cool . 9397118_9399982
+*S69:	yep . 9399863_9400363
+*S63:	xxx .
+*S52:	what ? 9400824_9401324
+*S63:	if Peter isn't here at five thirty +/. 9402215_9405116
+*S52:	yeah +/. 9404976_9405476
+*S63:	+, call me at Groundworks . 9405076_9405937
+*S63:	I gotta dub something real quick but I should be back before then . 9406197_9408558
+*S52:	what &~d &~wh what do I look like calling you ? 9408159_9409599
+*S63:	unless you don't want to go home . 9409720_9411380
+*S52:	see that &~th the lower calls the higher . 9413682_9416424
+*S52:	you call me . 9416424_9417304
+*S52:	&=laughs .
+*S48:	xxx .
+*S52:	say what ? 9421885_9422545
+*S52:	what'd you say ? 9423187_9423927
+*S48:	<you don't tell people> [?] Laith's stupid [?] .
+*S52:	Laith ?
+*S52:	yeah .
+*S48:	Laith xxx .
+*S52:	he [/] he kinda has . 9425851_9429696
+*S48:	Laith's xxx +/.
+*S52:	+, you know he graduated from &-uh music school . 9430037_9432861
+*S48:	yeah . 9432601_9433101
+*S52:	his father +/. 9434324_9435064
+*S48:	a professor &=laughs +/.
+*S52:	+, is a professor I found that out (.) I was like man . 9435825_9439208
+*S70:	just wanted to return this .
+*S48:	thanks .
+*S48:	xxx there's some books back there by his dad you know .
+*S52:	no (be)cause he &-uh <he wrote> [/] he wrote a book . 9440791_9443634
+*S52:	yeah . 9443795_9444295
+*S52:	I gotta take I gotta use one of his books (.) for one of my classes . 9444817_9448180
+*S52:	I was like man I was asking Laith you know any of this stuff ? 9448942_9451064
+*S52:	and he's like . 9451435_9452195
+*S48:	I gotta start reading my mom's book . 9451815_9454639
+*S48:	she like .
+*S52:	what's +//. 9454279_9454779
+*S52:	your mom wrote a book ? 9454459_9455260
+*S48:	yeah she like gave it to me at Easter I still haven't read it . 9454920_9458144
+*S48:	I started it the other day but then I (.) didn't have time to read it . 9457684_9462330
+*S52:	what it is &-uh what is it about ? 9461870_9463211
+*S52:	what's it for ? 9462831_9463491
+*S48:	it's (.) hard to explain it's like a +/. 9463071_9465714
+*S52:	MICASE (.) mm +/.
+*S48:	+, it's like a compiled &-um women's guide to spiritual gifts . 9474626_9477614
+*S52:	+, really +/. 9477214_9477714
+*S48:	+, like from (.) xxx you know where there all listed and stuff (.) (be)cause she has all sorts of stuff (.) it's really cool I mean xxx everybody xxx helpful xxx like specifically women but (.) I don't know she just uses that all women illustration stuff xxx . 9481875_9495444
+*S52:	huh +... 9497929_9498429
+*S52:	nah .
+*S52:	(0.13) region ? 9514405_9514905
+*S52:	Midwest baby . 9517360_9518543
+*S52:	bow (0.11) major (0.11) third year bio [: biology] +... 9520395_9524613
+*S52:	<type or position of employment> [?] xxx okay . 9548735_9552197
+*S52:	why not (.) that makes sense . 9552038_9558584
+*S52:	xxx (0.8) <this side> [?] (0.4) . 9578075_9580257
+*S68:	what's going on there [?] +/. 9580858_9584901
+*S52:	what's up +/.
+*S68:	+, &-uh can I try this one ? 9584521_9585402
+*S68:	&-uh .
+*S52:	right here &-uh obviously you didn't like the book huh ? 9584962_9586663
+*S68:	yeah this one didn't have what I needed . 9586223_9587884
+*S68:	xxx .
+*S52:	tau [?] sixteen eight (.) k@l thirty six two one . 9593365_9596674
+*S52:	alright .
+*S52:	now [?] (0.11) okay thirty six two one . 9639355_9639855
+*S52:	(0.11) tau [/] tau [/] tau seventeen xxx (0.15) think this is right (0.12) <look at me> [/] look at me (.) okay hopefully this is right . 9643390_9654844
+*S52:	(0.5) what's your name James ? 9658665_9659645
+*S68:	yeah (0.7) . 9659765_9660265
+*S52:	&=offers_card:S68 I don't need it . 9659946_9671413
+*S68:	okay .
+*S52:	twenty five +... 9671294_9672514
+*S52:	(o)kay .
+*S68:	when's that due ?
+*S52:	six fifty seven . 9678915_9680257
+*S68:	alright thanks a_lot . 9679917_9685004
+*S52:	yeah (0.4) wow . 9686487_9687107
+*S52:	time is moving man . 9686667_9688128
+*S48:	<should holy> [/] &~c should holy city capitalized ? 9687749_9690452
+*S52:	holy city ? 9690753_9691353
+*S52:	that's not the name of it . 9690994_9692034
+*S48:	the holy city of Jerusalem . 9693686_9694607
+*S52:	well Jerusalem is the name of it . 9694607_9695889
+*S48:	<but isn't> [?] the whole thing a title sort_of ? 9695429_9698873
+*S48:	it's referred that so much .
+*S52:	what the holy city ? 9703019_9704180
+*S48:	the holy city . 9703880_9705722
+*S52:	well you could capitalize it (.) the holy city . 9705302_9707724
+*S48:	xxx question +/.
+*S52:	+, but you don't hafta . 9708105_9709025
+*S52:	(be)cause like if you put +//. 9708906_9711428
+*S52:	does he have Jerusalem there too ? 9711429_9712910
+*S48:	yeah holy city of Jerusalem . 9712551_9713771
+*S52:	or does he just say the holy city ? 9713992_9715474
+*S48:	well +/. 9716796_9717296
+*S52:	what is it ? 9717257_9717977
+*S48:	+, it kinda &~ch interchanges +//. 9717517_9718958
+*S48:	the holy city of Jerusalem got <the strip> [?] a holy city (.) that's not capitalized . 9719059_9723224
+*S48:	xxx .
+*S52:	unhunh .
+*S52:	(be)cause if he says the holy city +/. 9724625_9726548
+*S48:	that's capitalized +/.
+*S52:	+, and don't say the of Jerusalem (.) I'd probably say yeah (.) you know (.) but if it's just . 9727131_9731762
+*S48:	it's +//. 9731843_9732343
+*S48:	having it not capitalized like (.) holy city of Jerusalem is sort_of like describing it as that but it's (.) not original you know (.) it's not like just an adjective it's like &~th sort_of a title of it (.) but you know (.) so I don't know . 9732545_9745284
+*S52:	the holy city of Ann Arbor . 9746125_9747806
+*S52:	&=laughs:S48 the holy city of (.) Detroit . 9749189_9751773
+*S48:	&=laughs which [?] is not exactly the same . 9751653_9753736
+*S52:	but +/. 9753456_9753956
+*S48:	+, (be)cause this is like (.) different to that . 9753516_9755859
+*S52:	+, as the holy city ? 9756481_9757561
+*S48:	+, I'll just put it in as a question I'm sure he knows since he's . 9757242_9759484
+*S52:	you're just <trying to> [/] &~f trying to give him a hard time . 9760545_9764291
+*S52:	&=laughs .
+*S48:	actually most of my comments in here are not xxx +/. 9763871_9768861
+*S52:	oh really ? 9769002_9769822
+*S48:	+, <this is> [?] a really good paper . 9769643_9770664
+*S52:	+, wow +/. 9770284_9770784
+*S48:	+, I was just confused as to why he felt <comforted when he's telling> [?] the story about (.) going back there and seeing all this like army stuff and he felt before I was like . 9772245_9783921
+*S52:	what is he ? 9783561_9784222
+*S52:	is he Palestinian (.) or [/] or Jewish ? 9783762_9784682
+*S48:	I think he's Jewish . 9784302_9785063
+*S52:	oh okay +/. 9784683_9785343
+*S48:	+, that's the impression I get but +/. 9784923_9786104
+*S52:	+, so like +/. 9787485_9788145
+*S48:	+, (be)cause he seems to sort_of side with the Jewish idea here but +/. 9787906_9791356
+*S52:	+, just a little bit . 9790956_9792038
+*S48:	+, I don't know . 9791598_9792278
+*S48:	see that's what [?] I need more explanation xxx (0.7) . 9792260_9793442
+*S52:	oh <I was> [/] I was thinking (.) I saw some activity going on (.) I was like [/] like &~th they're getting restless . 9800265_9809624
+*S52:	<like [/] like> [/] like [/] like <let's go> [/] let's go eat lunch now (.) you know . 9811995_9815679
+*S52:	&=laughs:S48 I mean dinner . 9815320_9815960
+*S48:	xxx you just like started speaking some other language . 9815760_9818724
+*S48:	&=laughs:S52 I suppose you could learn Russian .
+*S48:	Latin ?
+*S48:	&=laughs .
+*S52:	I wonder did Alina (.) did she do any of that kinda stuff ? 9824945_9828289
+*S48:	no but I don't know you wouldn't be able . 9827929_9830031
+*S52:	but they don't want any Russian or Latin they want English . 9829712_9832355
+*S48:	I know it's xxx but her accent's so heavy xxx +/. 9832115_9836060
+*S52:	yeah yeah +/. 9837563_9838204
+*S48:	+, I mean it's not a heavy accent it's just she's sort_of xxx . 9838395_9841396
+*S52:	she's kind_of lazy with her &-uh +/. 9842397_9844338
+*S48:	yeah +/. 9845599_9846099
+*S52:	+, I mean (be)cause &~sh she doesn't finish sentences +/. 9845719_9848961
+*S48:	+, mhm +/.
+*S52:	+, you know (.) she just says stuff . 9849562_9852824
+*S52:	it's funny . 9852724_9853364
+*S48:	I don't like this xxx complain about anybody else's xxx +/. 9859869_9863412
+*S52:	you don't what ? 9863593_9864453
+*S48:	+, xxx xxx .
+*S52:	I've &~nev please +/. 9864053_9864653
+*S48:	so irritating xxx +/. 9864374_9864994
+*S52:	+, who in the world . 9864754_9865554
+*S48:	hear it on the tape xxx .
+*S52:	&~b I can't say the same (.) but (.) &~l &=laughs:S48 why would you (.) no you know what I'm saying why would you ? 9869105_9876916
+*S48:	(be)cause it's annoying it's just (.) xxx . 9876476_9880361
+*S52:	you annoy your own self ? 9879941_9881022
+*S48:	yeah it sounds so dumb . 9881043_9882444
+*S52:	like <people that> [/] people that talk like this (.) waa [/] waa xxx that kind of talk . 9882475_9886060
+*S52:	you know some people got voices like those nasal voices . 9885960_9888343
+*S52:	that would be annoying . 9888885_9889886
+*S52:	&=laughs:S48 but other than that (.) you know . 9889566_9890867
+*S48:	my brother always used to say I sound like Candice &-um Bergen is that her name ? 9890448_9894994
+*S48:	yeah .
+*S52:	Candice Bergen yeah +/. 9897415_9898275
+*S48:	+, and when I was little too like he always xxx no (.) inflection in my voice . 9897875_9904739
+*S52:	no inflection . 9905480_9906140
+*S52:	&=laughs:S48 oh so [/] so is that why you're (.) taking writing classes ? 9907221_9910684
+*S52:	so do [/] do you .
+*S48:	yeah so I can improve the &~t quality of my voice . 9910684_9911964
+*S48:	&=laughs .
+*S52:	your inflection . 9914155_9914815
+*S52:	you was like if I can write &~in +/. 9916798_9918099
+*S48:	sound better on paper +/. 9917919_9919460
+*S52:	+, if I can write inflection (.) then maybe I can talk inflection . 9919121_9922664
+*S52:	<that was> [?] it's possible (0.4) like we're halfway through this semester (.) you know ? 9924235_9932592
+*S48:	+, mhm +/.
+*S52:	+, almost (.) kinda . 9933134_9933834
+*S52:	so (.) I need to get it together . 9935955_9939853
+*S52:	it's like (0.4) <I got some> [/] &~ch I got some chocolate chip cookies in the (.) <in my> [/] &-uh in my [/] &-uh my backpack you want some ? 9943085_9953132
+*S48:	yes [?] .
+*S52:	see I'm +/. 9954874_9955474
+*S48:	I'm very hungry +/. 9955054_9955694
+*S52:	+, it's like my computer (.) xxx oh they're turning off they're tearing down . 9956325_9963754
+*S52:	(0.4) and I need to print this too . 9968262_9970584
+*S52:	see now I can really just (.) act crazy . 9971825_9974968
+*S52:	Varina knows she +//. 9978193_9979374
+*S52:	oh whoa (0.4) see Varina knows that they're actually (.) taping this to see how their student employees (.) conduct themselves . 9979535_9989549
+*S48:	+, &=laughs mhm this is all Varina's idea isn't it ?
+*S52:	+, oh yeah . 9990191_9990891
+*S52:	you already know . 9991733_9992714
+*S52:	she was just so she can look at the tapes tomorrow oh he was talking about cookies ? 9993535_9996679
+*S52:	oh really ? 9996780_9997460
+*S52:	in his backpack ? 9997481_9998201
+*S48:	so much for that idea about you know subtle security . 9998242_10000184
+*S52:	you know what I'm saying ? 10000545_10001506
+*S52:	(be)cause see if this works (.) pretty well (.) then they're gonna have (th)em in each of the &~com sections you know . 10001246_10007114
+*S52:	well they got cameras over there anyway . 10007375_10008775
+*S52:	&=laughs (0.7) .
+*S48:	in her office she's got a whole wall full of like (.) monitors <for all the cameras> [?] &=laughs . 10010917_10020584
+*S52:	yeah . 10020264_10020764
+*S52:	oh that'd be cool . 10020384_10021124
+*S52:	I'd be her friend .
+*S48:	&=laughs you better be her friend . 10020744_10021584
+*S52:	hey you know . 10024255_10024935
+*S52:	(0.6) tell you the truth (.) I wouldn't mind getting a nap you know . 10030924_10034428
+*S52:	(0.4) <five eight> [?] +... 10034108_10037612
+*S52:	call numbers (0.17) oh check it out (.) &=laughs &=laughs:S48 this [?] sucker ain't working . 10042265_10052578
+*S52:	&=laughs:S48 (0.6) .
+*S48:	maybe I should steal those (.) nice little . 10073496_10075598
+*S52:	the little balls ? 10075678_10078400
+*S48:	mhm (0.5) .
+*S52:	see (.) I guess I &~w this [?] was moving around so much +... 10079702_10083384
+*S52:	oh it's still stuck . 10086535_10087475
+*S52:	(0.7) oh well +/. 10093824_10094424
+*S52:	+, you all leaving ? 10096748_10097649
+*R2:	&-uh I think we're pretty close to packing up . 10097489_10100773
+*S52:	pretty close to packing up ? 10100333_10101794
+*S48:	xxx .
+*S52:	hey I [/] I do that . 10104575_10108300
+*S52:	&=laughs:S48 I [//] do I do that to you ? 10107920_10108901
+*S48:	say (.) you say when am I leaving ? 10108461_10112768
+*S48:	seven . 10112548_10113048
+*S48:	seven ? 10112769_10113269
+*S52:	seven ? 10112949_10113449
+*S48:	+, &=laughs when are you leaving ? 10113550_10114531
+*S48:	five thirty .
+*S48:	five thirty ? 10114231_10115673
+*S48:	&=laughs .
+*S52:	five thirty ? 10115914_10116554
+*S52:	&=laughs .
+*S48:	when are you leaving ?
+*S48:	when am I leaving ?
+*S48:	yeah (.) when are you leaving ? 10122266_10123327
+*S48:	&=laughs five thirty .
+*S48:	five thirty ?
+*S48:	&=laughs .
+*S52:	but you know (.) but you know what (.) it's not all the time (.) just some of the time +/. 10123788_10129591
+*S48:	it's not every sentence +/.
+*S52:	+, yeah just on little stuff . 10129912_10132774
+*S52:	see that's little stuff (.) &=laughs:S48 get outta here . 10132674_10134114
+*S52:	&=laughs you paying me too much attention . 10135455_10136775
+*S52:	&=laughs:S48 whenever you get to know me that well (.) I was like oh man +... 10139838_10143140
+*S52:	people are out observing (.) Joe Pin . 10145682_10148864
+*S48:	I just observe (.) xxx .
+*S52:	no [/] no that's cool to observe . 10151265_10152486
+*S52:	(0.5) it's like (.) she has (0.10) . 10152387_10159224
+*S48:	I hadta defend (.) getting a good grade in xxx it was pathetic . 10172170_10173751
+*S52:	I wanted to +//. 10174473_10175153
+*S52:	you what ? 10176776_10177336
+*S48:	<hate that> [?] .
+*S52:	what ? 10176956_10177456
+*S48:	defend getting a good grade . 10177056_10179179
+*S52:	what you mean ? 10178779_10179439
+*S48:	xxx thing . 10179019_10179519
+*S52:	what do you mean defend ? 10179179_10180120
+*S52:	you got a good grade and you have to prove why ? 10179740_10181482
+*S48:	I just hadta +//. 10181042_10181662
+*S48:	I mean people like (.) you know . 10181302_10183044
+*S52:	oh the other students ? 10183545_10184285
+*S48:	yeah xxx xxx +/. 10183946_10184446
+*S52:	to other students ? 10184026_10184726
+*S48:	+, yeah . 10185509_10186009
+*S52:	that's why you don't show (th)em . 10185590_10186691
+*S48:	this guy who like didn't (.) come to class and +/. 10186311_10187654
+*S52:	<yeah me> [?] +/.
+*S48:	+, and he got he still got like a B and he was just like oh I expected better xxx and was like what did you do ? 10187234_10191984
+*S48:	I was like (.) good [?] .
+*S48:	&=laughs I didn't want to tell I got a hundred and seven point five .
+*S52:	+, out_of a hundred +/. 10202525_10205206
+*S48:	+, <I was like> [?] good and (.) then he's like +/.
+*S52:	+, I mean how's my computer +/. 10204866_10205847
+*S48:	+, you dork I was like thanks . 10205727_10207728
+*S52:	+, how's my computer +/. 10207368_10208008
+*S48:	+, I just came to class . 10207728_10208568
+*S48:	never had xxx . 10209089_10210090
+*S52:	oh (be)cause he +//. 10213472_10214493
+*S52:	(be)cause you came to class . 10214033_10215333
+*S52:	and he didn't . 10216094_10216874
+*S48:	xxx xxx .
+*S52:	check my voice mail . 10219745_10220966
+*S48:	oh . 10222671_10223171
+*S52:	you know those are &~Al yeah (.) those are Alina's keys +... 10222711_10224854
+*S52:	I'm not that &-uh (0.4) wow I got five new messages . 10229115_10235062
+*S52:	ooh . 10235083_10235583
+*S52:	and they probably &=laughs watch (th)em all be the same person . 10237205_10239748
+*S52:	&=laughs .
+*S48:	it's Varina .
+*S48:	Joe (.) you needed to send me an email . 10239549_10242832
+*S52:	I didn't hear this message . 10246415_10247515
+*S48:	hi .
+*S71:	hi I was just trying to check out a book xxx . 10247275_10255500
+*S48:	oh okay .
+*S48:	xxx .
+*S52:	what is it ? 10255140_10255781
+*S48:	she said her &-um .
+*S52:	my computer's not working . 10256141_10257422
+*S48:	her account is inactive she doesn't know why .
+*S52:	okay (0.20) . 10260844_10261344
+*S52:	you know you could do some of this stuff . 10281515_10283196
+*S52:	just checking to see why accounts are inactive . 10284459_10286962
+*S52:	<it could> [/] it could just be simple stuff . 10287443_10289405
+*S71:	but [?] what I really need to know is how I can make it active again .
+*S71:	&=laughs .
+*S52:	we'll find out . 10290607_10291748
+*S52:	let's see . 10293151_10293851
+*S52:	which account do you use ? 10294853_10296254
+*S52:	+, which account are you using ? 10297525_10298906
+*S71:	should be a student (.) a graduate student . 10299607_10303950
+*S52:	are you a &-uh like a (.) GEO or something ? 10303670_10306652
+*S52:	or GSI ?
+*S71:	not right now +/.
+*S52:	not right &~n +/.
+*S71:	+, not this term .
+*S52:	okay . 10308314_10308814
+*S52:	(be)cause see both of (th)em are inactive and I'm trying to figure out which one I'm supposed to be looking at . 10309615_10313420
+*S52:	okay I'll look at the first one then +... 10313741_10315282
+*S52:	whoa .
+*S52:	let's see . 10314883_10316444
+*S52:	V [?] +...
+*S52:	three . 10316024_10316524
+*S52:	<let me see> [/] let me see let me see . 10325125_10326405
+*S52:	eleven (.) no . 10327126_10329567
+*S52:	no . 10331469_10331969
+*S52:	what's today's day ? 10335291_10336272
+*S52:	it looks like the only thing +//. 10336452_10337653
+*S52:	are you . 10337433_10338053
+*S48:	do you want a banana Joe ? 10337673_10339854
+*S71:	twenty fifth .
+*S52:	I don't know where's it been ? 10339434_10340394
+*S52:	are you (.) . 10340595_10341255
+*S48:	up on the desk I don't know .
+*S52:	are you currently taking classes ? 10342137_10343879
+*S52:	or .
+*S71:	no I don't have any classes this term . 10343960_10346242
+*S52:	are you registered ? 10345883_10346603
+*S71:	&-um no but I'm gonna be . 10346704_10347604
+*S71:	I was registered for the summer and +/. 10347205_10348906
+*S52:	that +/.
+*S71:	+, I'm gonna be registered for the . 10348466_10350829
+*S52:	is why your account is inactive . 10351250_10353212
+*S71:	well I am a graduate student xxx . 10353133_10353993
+*S52:	well what are you doing right now though ? 10357395_10359196
+*S71:	right now I'm writing my dissertation xxx . 10358837_10359757
+*S52:	that should do +//. 10361280_10362240
+*S52:	that should be something (.) but let's see I'm trying to think . 10361981_10366086
+*S52:	do you have any (.) anything from your department with you or (.) +/. 10366427_10372454
+*S52:	+, (be)cause typically how it is [/] is &-um usually if you're not like registered for a class after a certain day your &~ac library account expires . 10372995_10385291
+*S71:	I thought that they would like send me a message or something . 10385673_10387234
+*S52:	no it just does it automatically . 10388335_10389255
+*S71:	<oh boy> [?] (.) <yeah well> [?] this is for my (.) so if I bring you something from my department +/. 10389276_10396265
+*S52:	I hate that question . 10398288_10399409
+*S71:	+, if I bring you like a letter from my department that says I exist then +/. 10399310_10403154
+*S71:	+, that would do it ? 10407386_10408166
+*S71:	is that what you're saying ? 10407706_10409207
+*S52:	yeah that's fine . 10408887_10409847
+*S52:	I guess . 10411169_10411689
+*S52:	&-um it's just policy . 10411329_10412029
+*S52:	what I'm gonna do +//. 10412710_10413650
+*S52:	what I mean <what are you> [/] &~d what are you trying to do right now ? 10413350_10415431
+*S71:	I'm just trying to check a couple books out . 10414991_10418333
+*S52:	turn (th)em in ? 10418174_10419294
+*S71:	check them out . 10418834_10419594
+*S52:	check them out . 10419154_10419834
+*S52:	okay . 10420985_10421485
+*S52:	I'm gonna do something I'm gonna just go ahead and (.) make it active for today . 10421185_10424607
+*S71:	okay +/.
+*S52:	+, but like you might want to grab something for the so the next time . 10425087_10428229
+*S71:	+, <I will> [?] do that .
+*S52:	+, the reason why I say that about the (.) printer question (.) is (be)cause like (.) they all supposed to be working (.) you know what I'm saying ? 10430231_10436214
+*S52:	but look . 10438015_10438716
+*S52:	where am I ? 10439925_10441973
+*S71:	<do you have my> [?] card ?
+*S52:	I do . 10441533_10442093
+*S71:	just checking .
+*S52:	(0.4) I wouldn't <tell on her> [?] .
+*S52:	&=laughs:S48 okay <you can> [/] you can check out books now . 10452805_10455426
+*S71:	thank you +/.
+*S52:	+, for today . 10456047_10456727
+*S71:	downstairs ? 10457889_10458389
+*S52:	downstairs up here (.) you know . 10458229_10459190
+*S71:	well as long as I'm here . 10459310_10462312
+*S71:	&=laughs .
+*S52:	yep (.) now what is wrong with this &~compu . 10462393_10463593
+*S48:	is this still on her ? 10463193_10464354
+*S52:	yeah (0.8) xxx (0.6) &=singing xxx (0.7) . 10464314_10464814
+*S48:	&-um so (.) that's two items instead of &-uh . 10489966_10491688
+*S52:	okay (.) so make sure you see two items . 10491228_10492409
+*S48:	oh no it's [?] not here it [?] just &-um +/. 10492169_10495213
+*S52:	well &~re +/. 10494773_10495273
+*S48:	+, took it off the . 10494873_10497296
+*S52:	what did you do ? 10496856_10497636
+*S48:	it just (.) beeped off of the mousepad [?] . 10497176_10500761
+*S52:	have you checked have you checked out anything yet ? 10500481_10502643
+*S48:	no . 10502284_10502784
+*S52:	okay well just (.) scan it . 10503115_10504756
+*S48:	it says there's an incorrect +/. 10504337_10505738
+*S52:	+, don't +//.
+*S52:	that's [/] that's just little stuff . 10507782_10509284
+*S52:	I mean it does that sometimes . 10510887_10511988
+*S48:	it doesn't usually say has two items . 10511748_10514933
+*S52:	well you know . 10515234_10516014
+*S52:	you got little electrons running around in the system (.) and an electron might +/. 10517335_10521701
+*S48:	oh yeah right [?] explain to me Joe &=laughs +/. 10521301_10523023
+*S52:	+, no really . 10522583_10523123
+*S52:	electron might (.) decide hey I wanna be a [/] a two item (.) barcode today . 10524285_10530194
+*S48:	+, mm +/.
+*S52:	+, I'm telling you . 10532355_10533276
+*S52:	most kinda interference and stuff +/. 10533638_10535583
+*S48:	+, yeah it's just electrons being annoying . 10535303_10538632
+*S52:	+, just I mean that's what it is . 10538353_10539414
+*S52:	(0.21) I think I'm gonna just turn my computer off and turn it back on . 10559895_10562858
+*S52:	see what happens . 10563580_10564320
+*S52:	(0.6) well hello . 10569969_10570689
+*S72:	<how are you> [?] ?
+*S52:	how are you ? 10571451_10572331
+*S52:	I'm doing (.) great . 10572492_10573433
+*S72:	is [?] xxx here [?] ?
+*S52:	haven't seen him (.) I think what he said was (.) you know I need a longer break (.) I think I'll get here about ten . 10575225_10583450
+*S72:	xxx .
+*S52:	no &=laughs . 10583210_10583710
+*S73:	no &-um can you guys sign out headphones ? 10584311_10587013
+*S73:	am I allowed to do that ? 10586873_10587873
+*S52:	yes +/. 10587493_10587993
+*S73:	+, can I have a (.) set ? 10587633_10589314
+*S52:	I'm [/] I'm gonna shut this down . 10590035_10591156
+*S48:	were these just in the (.) thing (.) Joe ?
+*S52:	yes .
+*S73:	you don't you don't hafta be an engineering student to log on to these computers do you ? 10590736_10597770
+*S52:	&-uh no . 10597450_10597990
+*S73:	I didn't think so okay good . 10597530_10599654
+*S73:	just making sure .
+*S73:	(0.12) .
+*S52:	whoa [?] +...
+*S52:	<where's the> [?] barcode +..? 10617535_10622381
+*S52:	these are funky ain't they ? 10622082_10623022
+*S52:	(0.4) now but if you have problems (.) with the computers +/. 10627390_10630354
+*S73:	yeah +/. 10630294_10630794
+*S52:	+, &-um you wanna (.) go to the CAEN office . 10631755_10634118
+*S52:	so if you like go to the computers and have a problem (.) you will want to go to the CAEN office (.) and ask +/. 10634199_10639366
+*S73:	+, oh yeah +/. 10639307_10639847
+*S52:	+, talk to them . 10639427_10640227
+*S73:	that's what I'm worried about (be)cause (.) I think the computers here all +//. 10640148_10643212
+*S73:	you +//.
+*S73:	they don't +//. 10643032_10643633
+*S73:	you don't hafta have a CAEN account though I don't think . 10643273_10644694
+*S73:	+, I think I heard somewhere that you might . 10647075_10648437
+*S52:	yeah (.) just go try it first and see what happens . 10649259_10651823
+*S73:	yeah +/.
+*S52:	+, okay (.) see your ID ? 10652966_10654768
+*S52:	baba@b .
+*S52:	hope it works . 10657213_10658134
+*S73:	it never does this card sucks .
+*S52:	it's probably the scanner more than the card . 10661085_10663186
+*S52:	or a combination . 10664107_10664727
+*S73:	&=laughs:S74 they said I need to go get a new one (be)cause the back is worn off . 10666629_10669191
+*S52:	you want to ? 10669611_10670492
+*S52:	you know you can get it for free right ? 10671273_10672874
+*S73:	yeah . 10672554_10673054
+*S73:	right . 10672854_10673354
+*S73:	if I have one . 10672994_10673774
+*S52:	wow (.) I'll do that in a minute . 10675775_10676876
+*S52:	(0.10) .
+*S73:	no way .
+*S73:	that's awesome .
+*S52:	what ? 10678217_10678717
+*S73:	+, I'll take one of those . 10678417_10688403
+*S52:	take one of what ? 10689835_10690535
+*S73:	those +...
+*S73:	I didn't even know that you had the (.) you could do that . 10690175_10694741
+*S52:	&-uh you can't . 10694481_10697444
+*S52:	(0.7) yeah (.) if [/] if we think (.) that you need another card (0.4) J E F (.) there you go . 10704275_10716164
+*S73:	thanks a_lot . 10715704_10716364
+*S52:	and this is due (.) at nine fourteen . 10717345_10720649
+*S52:	can you remember that ? 10721350_10722311
+*S73:	I can remember that . 10721991_10723312
+*S52:	alright .
+*S73:	thanks a_lot .
+*S52:	yup .
+*S52:	okay . 10723333_10723833
+*S52:	hi . 10723774_10724274
+*S74:	&-um I need to get a book that's reserved (.) I don't have the call number I just know the title it's xxx . 10723934_10731083
+*S52:	is it for a class ? 10732965_10734005
+*S74:	yeah . 10733946_10734446
+*S52:	what class ? 10734687_10735307
+*S74:	&-um IOE two oh [: zero] one . 10735148_10737410
+*S52:	two oh [: zero] one ? 10736970_10737650
+*S48:	<what's the sheet when you work> [?] ? 10737531_10742918
+*S52:	&-uh you tell me . 10742498_10743458
+*S52:	come on tell me . 10744300_10745421
+*S52:	you forgot ? 10745842_10746442
+*S48:	I know there is one . 10746743_10747924
+*S48:	I've seen it .
+*S52:	but you forgot . 10748125_10748885
+*S52:	on the two thirteen &-um in the back where it says reserve processing that sheet . 10750186_10755870
+*S52:	IOE two oh [: zero] one ? 10757591_10758672
+*S52:	what's the +/. 10759092_10759712
+*S74:	mhm +/.
+*S52:	+, name of the book ? 10759292_10760113
+*S75:	&-um Engineering +//. 10759793_10760553
+*S75:	it's by Sullivan . 10761114_10761794
+*S52:	okay check it out (.) we have &-uh all of our courses that we have reserve books (.) are in these binders . 10763145_10770609
+*S52:	you know so the next time (.) just to make it easier on yourself . 10771110_10773851
+*S52:	just come here (.) open it up (.) boom Engineering Economics Sullivan . 10773952_10778194
+*S52:	okay ? 10778645_10779145
+*S74:	okay +/. 10779545_10780045
+*S52:	+, PC sixty two . 10779786_10780666
+*S52:	(0.12) see your card . 10780286_10783328
+*S48:	<oh I'm not gonna go skiing> [?] this one ? 10795017_10797019
+*S52:	we'll do something +//. 10796579_10797359
+*S52:	yeah . 10798301_10798801
+*S48:	<just that goes on the book> [?] ? 10798442_10799522
+*S52:	<wait a minute> [/] wait a minute . 10800064_10800944
+*S52:	this is what you was asking about right ? 10800585_10802206
+*S52:	for reserves ? 10802027_10802667
+*S48:	just the information we need to put it in there . 10802668_10806352
+*S48:	she's just giving this to +/. 10806533_10807634
+*S52:	what is this ? 10807174_10807894
+*S48:	+, be put on reserve . 10809806_10811809
+*S75:	I +/.
+*S52:	he +/. 10812410_10812910
+*S75:	+, wanted to +/.
+*S75:	+, scan it .
+*S52:	you want it scanned +/. 10812450_10813351
+*S74:	yeah +/.
+*S52:	+, and that's it ? 10813372_10814152
+*S52:	+, yeah that's it +/. 10813692_10815093
+*S52:	+, not put on +//. 10814633_10815574
+*S74:	+, no +/. 10815254_10815754
+*S52:	+, okay . 10815975_10816475
+*S52:	see [/] see that's one thing (.) when they bring these ask (th)em if they want it scanned or put on (.) PCs like reserve . 10816416_10822564
+*S48:	+, okay +/.
+*S52:	+, he just wanted it scanned so just put scan +/. 10823025_10825093
+*S48:	+, so +/.
+*S52:	+, only and drop it in the +/. 10824995_10826480
+*S48:	+, that's it ? 10826040_10827103
+*S52:	+, back .
+*S52:	yeah .
+*S48:	okay (0.10) . 10826703_10827203
+*S52:	&=laughs you need a new card . 10837765_10838866
+*S52:	&=laughs &=laughs:S74 .
+*S48:	so I just put this back there with the reserve anyway ? 10838806_10842632
+*S52:	you know where the (.) you know where the &-uh no you put (th)em in the scan bin (.) in the back . 10844315_10849302
+*S48:	oh [/] &~s oh okay . 10849243_10850024
+*S52:	yeah make sure both of (th)em are marked to be scanned okay scan only (.) okay . 10850225_10862484
+*S52:	(0.14) xxx (0.6) xxx okay +... 10886555_10887055
+*S52:	there you go . 10886735_10890004
+*S52:	(0.10) hey can you see if this is rebooted +..? 10903665_10905365
+*S52:	hey Laura . 10907887_10908568
+*S48:	what ?
+*S52:	can you see if this &~c computer has &~r turned back on ? 10908868_10912070
+*S48:	what (.) just .
+*S52:	&-um has rebooted . 10913071_10914091
+*S52:	is it on down there ? 10915072_10916213
+*S52:	okay . 10918174_10918674
+*S52:	it's (0.10) okay this is due back at &~n seven seventeen . 10929835_10932136
+*S74:	okay .
+*S52:	and here's a &-uh slip to get a new card (.) from &-uh registrar down there . 10932757_10937340
+*S74:	&=laughs okay .
+*S52:	okay ? 10937361_10937861
+*S52:	you want &-uh pay a fine ? 10938301_10942644
+*S76:	to pay a (.) to pay a +/.
+*S76:	yeah xxx .
+*S52:	okay (0.16) which account do you use right now the GEO account ? 10942855_10961684
+*S76:	yeah .
+*S52:	xxx ?
+*S52:	hm +...
+*S52:	is it this fine right here ? 10968625_10969926
+*S52:	this four dollar ? 10969886_10970627
+*S76:	yes (.) the +//.
+*S76:	yeah +/.
+*S52:	+, okay . 10970828_10971328
+*S52:	there you go . 10972070_10977016
+*S76:	so I see +/.
+*S52:	paid +/.
+*S76:	+, you have to pay right ?
+*S76:	for the .
+*S52:	say what ? 10978078_10978698
+*S52:	G GO GEO account ? 10978318_10979860
+*S52:	&-um why did it charge ? 10980621_10983144
+*S52:	how long have you had this GEO account ? 10983745_10985187
+*S76:	oh (.) for a while .
+*S52:	for a while ? 10987653_10988373
+*S52:	well I can look into this first (.) if you want me to . 10990138_10993844
+*S52:	<why is this doing> [?] xxx +...
+*S52:	<return to> [?] (0.6) ten twenty forty to ten twenty forty (.) oh (.) was this a reserve book ? 11054868_11059216
+*S76:	yeah .
+*S52:	okay &~w &-um they do get fined . 11059337_11061139
+*S76:	okay +/.
+*S52:	+, even on the GEO account . 11061581_11063023
+*S52:	okay ? 11063164_11063664
+*S77:	I've got one of those &-uh disks like you gave that girl (.) like stuck in my computer (.) and it won't come out_of the A drive . 11065715_11071538
+*S48:	is it a Mac ? 11071839_11072719
+*S77:	no . 11072419_11072919
+*S48:	it's a PC ? 11072460_11074301
+*S77:	yeah . 11074121_11074621
+*S48:	&-um why don't you ask CAEN ? 11075462_11076422
+*S77:	they're closed . 11077283_11078003
+*S48:	they're closed ? 11077843_11078664
+*S52:	oh wow . 11078764_11079384
+*S77:	do you have like &-uh tweezers or something ? 11082068_11083369
+*S77:	I can try to pry it out_of there . 11083169_11084731
+*S52:	try giving him a &-uh paperclip . 11084351_11085652
+*S48:	paperclip ?
+*S52:	yeah . 11086114_11086614
+*S48:	okay +/.
+*S52:	+, what is it on ? 11087555_11088436
+*S52:	what is it in ? 11087996_11088656
+*S52:	a PC ? 11088296_11088817
+*S77:	yeah . 11088357_11088857
+*S48:	<that's long> [?] if you wanna try that I don't know . 11088437_11089758
+*S52:	PC . 11089378_11089878
+*S77:	I mean it's just gonna slip right off of there . 11089658_11091901
+*S52:	wait a minute a PC ? 11094265_11095205
+*S52:	hm I'm not familiar . 11096989_11098090
+*S52:	we use Macs . 11098471_11099452
+*S77:	<well Mac you [/] you can't use it here> [?] . 11099333_11100333
+*S48:	Macs you have to trash the disk to get it out but PCs should have a thing . 11099914_11103358
+*S77:	yeah +/. 11103339_11103839
+*S52:	yeah +/. 11104180_11104680
+*S77:	+, it doesn't work . 11105022_11105702
+*S77:	&=laughs .
+*S76:	yeah .
+*S48:	yeah . 11105883_11106383
+*S52:	ooh . 11106023_11106523
+*S77:	yeah exactly .
+*S48:	so (.) it's really stuck . 11106103_11107064
+*S52:	hm (.) I don't think we'd be able to do anything . 11109405_11110988
+*S52:	&-um . 11111791_11112291
+*S76:	you could reboot it .
+*S52:	lemme [/] lemme ask back there in back . 11112974_11114837
+*S78:	excuse_me you don't have a stapler like behind the desk that I could use ?
+*S77:	no it won't (.) I need the disk to get out (.) so I can get off the damn computer xxx . 11114498_11117343
+*S76:	when you reboot it [/] it should go out .
+*S76:	reboot it again .
+*S77:	the disk'll pop out ?
+*S76:	<I think> [/] I think for the Mac it [/] it pop out .
+*S77:	how does it pop out by itself though ? 11130235_11132219
+*S48:	for Macs you have to .
+*S75:	for Macs it pop out .
+*S77:	I [/] I'm not on a Mac I'm [/] I'm on a PC . 11133264_11135388
+*S48:	yeah PCs always have a button .
+*S77:	yeah (.) and the button doesn't work . 11134969_11137374
+*S48:	is it like there's something wrong with the button or just like it xxx .
+*S77:	yeah [/] yeah &~th and it won't even read my A drive like the whole drive is screwed up and there wasn't a note on it that said don't use it . 11143005_11150349
+*S48:	uhuh .
+*S77:	yeah .
+*S48:	CAEN's closed (.) I mean we can . 11149949_11151250
+*S77:	you don't have any tools or anything (.) that I could (.) use ? 11154793_11157274
+*S48:	not really +/.
+*S77:	+, pliers or something ? 11159115_11159995
+*S77:	needlenose pliers ?
+*S52:	here's your change and &-uh your account has been cleared (.) okay ? 11159776_11163862
+*S48:	no (.) xxx scissors and that's not gonna help but .
+*S52:	&-uh PC PC . 11164484_11166707
+*S77:	do you know anywhere where I could get tools ? 11167889_11169451
+*S77:	&=laughs pliers +...
+*S52:	no we don't +/. 11170254_11171154
+*S77:	+, needlenose ?
+*S52:	these people are all gone . 11175225_11176605
+*S52:	we I mean we have people that like (.) do work around the building (.) but they leave at four . 11177847_11183832
+*S77:	sure +/. 11183632_11184132
+*S52:	+, and I can't believe CAEN closed . 11184193_11186174
+*S52:	&-uh and so wait a minute you tried rebooting (.) the computer ? 11190658_11193541
+*S77:	no . 11193382_11193882
+*S52:	you &~sh is your stuff saved ? 11194664_11197066
+*S52:	is it . 11197708_11198328
+*S77:	it's all on a disk and I was trying to read it +/. 11198008_11200071
+*S52:	but is it saved on the +/. 11199611_11201012
+*S77:	+, it won't read on the disk . 11200572_11201633
+*S52:	oh you're just trying to read something off the disk ? 11201213_11202574
+*S77:	yeah (.) and now it's stuck in there (.) and it won't come out . 11202745_11205929
+*S77:	(be)cause the button's broke +... 11205569_11207591
+*S77:	&=laughs if you can believe all that . 11211157_11212519
+*S52:	man to tell you the truth I don't know what to tell you man . 11213981_11216304
+*S52:	&-uh (0.6) who's back there ? 11216985_11224210
+*S52:	just Danielle or somebody ? 11224410_11225451
+*S48:	I don't know . 11225191_11225891
+*SUF:	&-uh Lona's back there . 11226712_11228713
+*S52:	who ? 11228373_11228873
+*S52:	who ? 11229254_11229754
+*S52:	Lona ?
+*S52:	(0.12) hey yall don't know (.) excuse_me (.) yall don't know any special trick to &-um get a disk out_of a PC do you ? 11243035_11251134
+*S52:	like I know about the Macs but not the &~P (be)cause the you know that the PCs have the little button (.) and like if you put a disk in there and it's just the button don't even work . 11251285_11258951
+*S52:	so .
+*S79:	no I don't (be)cause (.) I never work with the PCs +/. 11258671_11262114
+*S52:	yeah +/. 11262374_11262874
+*S79:	+, Zip disk xxx CAEN (.) xxx .
+*S52:	they're closed . 11266755_11267455
+*S79:	closed ? 11267496_11267996
+*S52:	he went over there <maybe they're> [/] &~m maybe they're closed for a business meeting I don't know . 11268597_11272362
+*S79:	yeah but they &~sh . 11272262_11273143
+*S52:	well he went over there and . 11273344_11274665
+*S79:	yeah . 11274966_11275466
+*S79:	I don't know xxx . 11275306_11278991
+*S52:	you think they might know something ? 11279672_11281013
+*S79:	yep +/.
+*S52:	+, a trick ? 11281074_11281594
+*S79:	yeah because they might &-uh work on PC xxx . 11284648_11287732
+*S52:	&-uh maybe . 11287272_11287832
+*S52:	I'll send him over anybody &~any get him away from us . 11287532_11290194
+*S52:	&=laughs .
+@End
