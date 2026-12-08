@@ -1,0 +1,1169 @@
+@UTF8
+@PID:	11312/a-00065590-1
+@Begin
+@Languages:	eng
+@Participants:	S1 Teacher, SUM Student, SS Student, S2 Student, S3 Student, S4 Student, SUF Student
+@Options:	CA
+@ID:	eng|MICASE|S1|20;|female|NS||Teacher|JG||
+@ID:	eng|MICASE|SUM|20;|male|NS||Student|JU||
+@ID:	eng|MICASE|SS|20;||NS||Student|JU||
+@ID:	eng|MICASE|S2|20;|male|NS||Student|JU||
+@ID:	eng|MICASE|S3|20;|female|NS||Student|JU||
+@ID:	eng|MICASE|S4|20;|male|NS||Student|JU||
+@ID:	eng|MICASE|SUF|20;|female|NS||Student|JU||
+@Media:	dis150ju130, audio
+@Date:	10-JAN-2001
+@Situation:	Planetarium, Angell Hall and Classroom, Mason Hall
+*S1:	this is the evening sky in Ann Arbor as it will look tonight at about (.) seven PM . 37295_42719
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|evening-Ger noun|sky adp|in propn|Ann propn|Arbor sconj|as pron|it-Prs-Nom-S3 aux|will-Fin-S verb|look-Inf-S noun|tonight adp|at adv|about num|seven noun|pm .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|COMPOUND 5|0|ROOT 6|7|CASE 7|5|NMOD 8|7|FLAT 9|12|MARK 10|12|NSUBJ 11|12|AUX 12|5|ADVCL 13|12|OBL-UNMARKED 14|17|CASE 15|16|ADVMOD 16|17|NUMMOD 17|12|OBL 18|5|PUNCT
+*SUM:	are you serious ?
+%mor:	aux|be-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 adj|serious-S1 ?
+%gra:	1|3|COP 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*S1:	+, and the reason we know it's Ann Arbor is because the sky is very blue . 42359_48704
+%mor:	cconj|and det|the-Def-Art noun|reason pron|we-Prs-Nom-P1 verb|know-Fin-Ind-Pres-P1 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 propn|Ann propn|Arbor aux|be-Fin-Ind-Pres-S3 sconj|because det|the-Def-Art noun|sky aux|be-Fin-Ind-Pres-S3 adv|very adj|blue-S1 .
+%gra:	1|16|CC 2|3|DET 3|16|NSUBJ-OUTER 4|5|NSUBJ 5|3|ACL-RELCL 6|8|NSUBJ 7|8|COP 8|3|ACL-RELCL 9|8|FLAT 10|16|COP 11|16|MARK 12|13|DET 13|16|NSUBJ 14|16|COP 15|16|ADVMOD 16|0|ROOT 17|16|PUNCT
+*S1:	and very light polluted if we go out to a rural area (.) it'll look a little bit darker (.) and you'll see (.) probably five times as many stars . 49465_57564
+%mor:	cconj|and adv|very adj|light-S1 verb|pollute-Part-Past-S sconj|if pron|we-Prs-Nom-P1 verb|go-Fin-Ind-Pres-P1 adv|out adp|to det|a-Ind-Art adj|rural-S1 noun|area pron|it-Prs-Nom-S3~aux|will-Fin-S verb|look-Inf-S det|a-Ind-Art adj|little-S1 noun|bit adj|dark-Cmp-S1 cconj|and pron|you-Prs-Nom-S2~aux|will-Fin-S verb|see-Inf-S adv|probably num|five noun|time-Plur adv|as adj|many-S1 noun|star-Plur-Acc .
+%gra:	1|15|CC 2|3|ADVMOD 3|4|ADVMOD 4|15|ADVCL 5|7|MARK 6|7|NSUBJ 7|4|ADVCL 8|7|ADVMOD 9|12|CASE 10|12|DET 11|12|AMOD 12|7|OBL 13|15|NSUBJ 14|15|AUX 15|0|ROOT 16|18|DET 17|18|AMOD 18|19|OBL-UNMARKED 19|15|XCOMP 20|23|CC 21|23|NSUBJ 22|23|AUX 23|15|CONJ 24|26|ADVMOD 25|26|NUMMOD 26|28|OBL-UNMARKED 27|28|ADVMOD 28|29|AMOD 29|23|OBJ 30|15|PUNCT
+*S1:	so before we get started here &-uh I'd like to point out a_couple_of different ways of orienting ourselves in here first of all if you look to the four corners of the planetarium (.) we see north up here (.) and west (.) south (.) east . 58365_71743
+%mor:	adv|so sconj|before pron|we-Prs-Nom-P1 aux|get-Fin-Ind-Pres-P1 verb|start-Part-Past-S adv|here pron|I-Prs-Nom-S1~aux|would-Fin-S verb|like-Inf-S part|to verb|point-Inf-S adp|out adj|acoupleof-S1 adj|different-S1 noun|way-Plur-Acc sconj|of verb|orient-Ger-S pron|ourselves-Prs-Acc-reflx-P1 adp|in adv|here adj|first-S1 adp|of det|all-Def-Tot sconj|if pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adp|to det|the-Def-Art num|four noun|corner-Plur adp|of det|the-Def-Art noun|planetarium pron|we-Prs-Nom-P1 verb|see-Fin-Ind-Pres-P1 adv|north adp|up adv|here cconj|and adv|west adv|south adv|east .
+%gra:	1|9|ADVMOD 2|5|MARK 3|5|NSUBJ-PASS 4|5|AUX-PASS 5|9|ADVCL 6|5|ADVMOD 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|11|MARK 11|9|XCOMP 12|11|COMPOUND-PRT 13|15|AMOD 14|15|AMOD 15|11|OBJ 16|17|MARK 17|15|ACL 18|17|OBJ 19|20|CASE 20|17|OBL 21|17|ADVMOD 22|23|CASE 23|21|OBL 24|26|MARK 25|26|NSUBJ 26|11|ADVCL 27|30|CASE 28|30|DET 29|30|NUMMOD 30|26|OBL 31|33|CASE 32|33|DET 33|30|NMOD 34|35|NSUBJ 35|33|ACL-RELCL 36|35|ADVMOD 37|35|COMPOUND-PRT 38|35|ADVMOD 39|42|CC 40|41|ADVMOD 41|42|ADVMOD 42|38|CONJ 43|9|PUNCT
+*S1:	and these are the actual directions of the building . 73155_75778
+%mor:	cconj|and pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 det|the-Def-Art adj|actual-S1 noun|direction-Plur adp|of det|the-Def-Art noun|building-Ger .
+%gra:	1|6|CC 2|6|NSUBJ 3|6|COP 4|6|DET 5|6|AMOD 6|0|ROOT 7|9|CASE 8|9|DET 9|6|NMOD 10|6|PUNCT
+*S1:	so this is actual north if you've got a good sense of (.) geography if you go outside the building and look in that direction that's north (.) for those of you who don't have that if you think about where North Campus is (.) that's north . 75999_87074
+%mor:	adv|so pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 adj|actual-S1 noun|north sconj|if pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|get-Part-Past-S-irr det|a-Ind-Art adj|good-S1 noun|sense-Acc adp|of noun|geography sconj|if pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Pres-S2 adp|outside det|the-Def-Art noun|building-Ger cconj|and verb|look-Fin-Ind-Pres-S2 adp|in det|that-Def-Dem-Sing noun|direction pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adv|north adp|for pron|that-Dem-P1 adp|of pron|you-Prs-Acc-S2 pron|who-Rel aux|do-Fin-Ind-Pres-P3~part|not verb|have-Inf-S pron|that-Dem sconj|if pron|you-Prs-Nom-S2 verb|think-Fin-Ind-Pres-S2 adp|about adv|where propn|North propn|Campus aux|be-Fin-Ind-Pres-S3 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 noun|north .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|COP 4|5|AMOD 5|0|ROOT 6|9|MARK 7|9|NSUBJ 8|9|AUX 9|5|ADVCL 10|12|DET 11|12|AMOD 12|9|OBJ 13|14|CASE 14|12|NMOD 15|17|MARK 16|17|NSUBJ 17|9|ADVCL 18|20|CASE 19|20|DET 20|17|OBL 21|22|CC 22|9|CONJ 23|25|CASE 24|25|DET 25|22|OBL 26|28|NSUBJ 27|28|COP 28|25|ACL-RELCL 29|30|CASE 30|28|OBL 31|32|CASE 32|30|NMOD 33|36|NSUBJ 34|36|AUX 35|36|ADVMOD 36|30|ACL-RELCL 37|36|OBJ 38|40|MARK 39|40|NSUBJ 40|36|ADVCL 41|42|CASE 42|40|OBL 43|44|COMPOUND 44|48|NSUBJ 45|42|COP 46|48|NSUBJ 47|48|COP 48|40|CCOMP 49|5|PUNCT
+*S1:	this point (.) directly above my head (.) what do I call that if I'm an astronomer ? 88125_92348
+%mor:	det|this-Def-Dem-Sing noun|point adv|directly adp|above pron|my-Prs-Gen-S1 noun|head pron|what-Int-S1 aux|do-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 verb|call-Inf-S sconj|that sconj|if pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 det|a-Ind-Art noun|astronomer ?
+%gra:	1|2|DET 2|10|DISLOCATED 3|2|ADVMOD 4|6|CASE 5|6|NMOD-POSS 6|2|NMOD 7|10|OBJ 8|10|AUX 9|10|NSUBJ 10|0|ROOT 11|16|MARK 12|16|MARK 13|16|NSUBJ 14|16|COP 15|16|DET 16|10|ADVCL 17|10|PUNCT
+*SS:	the zenith . 92528_93148
+%mor:	det|the-Def-Art noun|zenith .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	the zenith . 93169_93809
+%mor:	det|the-Def-Art noun|zenith .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	okay ? 94230_94730
+%mor:	intj|okay ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	and we've got a line that runs (.) from north to south (.) passing through the zenith what do we call that ? 94630_100354
+%mor:	cconj|and pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-irr det|a-Ind-Art noun|line-Acc pron|that-Rel verb|run-Fin-Ind-Pres-S3 adp|from noun|north adp|to noun|south verb|pass-Ger-S adp|through det|the-Def-Art noun|zenith pron|what-Int-S1 aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|call-Inf-S pron|that-Dem ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|8|NSUBJ 8|6|ACL-RELCL 9|10|CASE 10|8|OBL 11|12|CASE 12|8|OBL 13|8|ADVCL 14|16|CASE 15|16|DET 16|13|OBL 17|20|OBJ 18|20|AUX 19|20|NSUBJ 20|4|PARATAXIS 21|20|OBJ 22|4|PUNCT
+*SS:	meridian .
+%mor:	propn|meridian .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	the meridian (.) and if I've got stars &-uh crossing (.) which way are they gonna cross this way or this way ? 101535_108465
+%mor:	det|the-Def-Art noun|meridian cconj|and sconj|if pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|get-Part-Past-S-irr noun|star-Plur-Acc verb|cross-Ger-S det|which-Def-Int noun|way-Acc aux|be-Fin-Ind-Pres-P3 pron|they-Prs-Nom-P3 verb|go-Part-Pres-S~part|to verb|cross-Inf-S det|this-Def-Dem-Sing noun|way cconj|or det|this-Def-Dem-Sing noun|way ?
+%gra:	1|2|DET 2|14|NSUBJ 3|7|CC 4|7|MARK 5|7|NSUBJ 6|7|AUX 7|14|ADVCL 8|7|OBJ 9|8|ACL 10|11|DET 11|9|OBJ 12|14|AUX 13|14|NSUBJ 14|0|ROOT 15|16|MARK 16|14|XCOMP 17|18|DET 18|16|OBL-UNMARKED 19|21|CC 20|21|DET 21|18|CONJ 22|14|PUNCT
+*S1:	to my point of view will they move from the east to the west or the west to the east ? 109006_112631
+%mor:	adp|to pron|my-Prs-Gen-S1 noun|point adp|of noun|view aux|will-Fin-S pron|they-Prs-Nom-P3 verb|move-Inf-S adp|from det|the-Def-Art noun|east adp|to det|the-Def-Art noun|west cconj|or det|the-Def-Art noun|west adp|to det|the-Def-Art noun|east ?
+%gra:	1|3|CASE 2|3|NMOD-POSS 3|8|OBL 4|5|CASE 5|3|NMOD 6|8|AUX 7|8|NSUBJ 8|0|ROOT 9|11|CASE 10|11|DET 11|8|OBL 12|14|CASE 13|14|DET 14|8|OBL 15|17|CC 16|17|DET 17|14|CONJ 18|20|CASE 19|20|DET 20|17|NMOD 21|8|PUNCT
+*SS:	east to west . 112231_114113
+%mor:	adv|east adp|to noun|west .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|1|PUNCT
+*S1:	east to west . 113814_114554
+%mor:	adv|east adp|to noun|west .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|1|PUNCT
+*S1:	okay if I start here (.) and I draw a line (.) all the way around the base of the dome (.) what's that line going to represent ? 115385_123110
+%mor:	intj|okay sconj|if pron|I-Prs-Nom-S1 verb|start-Fin-Ind-Pres-S1 adv|here cconj|and pron|I-Prs-Nom-S1 verb|draw-Fin-Ind-Pres-S1 det|a-Ind-Art noun|line-Acc det|all-Def-Tot det|the-Def-Art noun|way adp|around det|the-Def-Art noun|base adp|of det|the-Def-Art noun|dome pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 det|that-Def-Dem-Sing noun|line verb|go-Part-Pres-S part|to verb|represent-Inf-S ?
+%gra:	1|8|DISCOURSE 2|4|MARK 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|8|CC 7|8|NSUBJ 8|4|CONJ 9|10|DET 10|8|OBJ 11|13|DET-PREDET 12|13|DET 13|8|OBL-UNMARKED 14|16|CASE 15|16|DET 16|8|OBL 17|19|CASE 18|19|DET 19|16|NMOD 20|24|OBJ 21|23|COP 22|23|DET 23|16|ACL-RELCL 24|23|ACL 25|26|MARK 26|24|XCOMP 27|4|PUNCT
+*SS:	the equator ?
+%mor:	det|the-Def-Art noun|equator ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	&-um actually (.) no . 123771_127754
+%mor:	adv|actually intj|no .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*S2:	damn . 127434_127934
+%mor:	intj|damn .
+%gra:	1|0|ROOT 2|1|PUNCT
+*SS:	the horizon ?
+%mor:	det|the-Def-Art noun|horizon ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	nope and that's because the celestial equator is about here so farther up in the sky . 128655_133421
+%mor:	intj|nope cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 sconj|because det|the-Def-Art adj|celestial-S1 noun|equator aux|be-Fin-Ind-Pres-S3 adv|about adv|here adv|so adv|far adv|up adp|in det|the-Def-Art noun|sky .
+%gra:	1|11|DISCOURSE 2|11|CC 3|11|NSUBJ-OUTER 4|11|COP 5|11|MARK 6|8|DET 7|8|AMOD 8|11|NSUBJ 9|11|COP 10|11|ADVMOD 11|0|ROOT 12|14|ADVMOD 13|14|ADVMOD 14|11|ADVMOD 15|17|CASE 16|17|DET 17|14|OBL 18|11|PUNCT
+*S1:	and I'll tell you in a minute why I know that . 133642_135464
+%mor:	cconj|and pron|I-Prs-Nom-S1~aux|will-Fin-S verb|tell-Inf-S pron|you-Prs-Acc-S2 adp|in det|a-Ind-Art noun|minute adv|why pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|that-Dem .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|IOBJ 6|8|CASE 7|8|DET 8|4|OBL 9|11|ADVMOD 10|11|NSUBJ 11|8|ACL-RELCL 12|11|OBJ 13|4|PUNCT
+*S1:	so what would we be seeing ? 135504_136786
+%mor:	adv|so pron|what-Int-S1 aux|would-Fin-S pron|we-Prs-Nom-P1 aux|be-Inf-S verb|see-Part-Pres-S ?
+%gra:	1|6|ADVMOD 2|6|OBJ 3|6|AUX 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|6|PUNCT
+*SS:	horizon . 136606_137106
+%mor:	noun|horizon .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	horizon okay &-um so horizon what's the definition of that +..? 138208_142774
+%mor:	noun|horizon intj|okay adv|so noun|horizon pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|definition adp|of pron|that-Dem +..?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|4|ADVMOD 4|1|APPOS 5|8|NSUBJ 6|8|COP 7|8|DET 8|4|ACL-RELCL 9|10|CASE 10|8|NMOD 11|1|PUNCT
+*S1:	okay (.) it's a +//. 146045_147686
+%mor:	intj|okay pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art +//.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT 5|3|PUNCT
+*S1:	okay here's my zenith (.) and if I go ninety degrees to any side (.) that's as far down as I can see . 147747_154554
+%mor:	intj|okay adv|here~aux|be-Fin-Ind-Pres-S3 pron|my-Prs-Gen-S1 noun|zenith cconj|and sconj|if pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Pres-S1 num|ninety noun|degree-Plur-Acc adp|to det|any-Def-Ind noun|side pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adv|as adv|far adv|down sconj|as pron|I-Prs-Nom-S1 aux|can-Fin-S verb|see-Inf-S .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|5|COP 4|5|NMOD-POSS 5|2|NSUBJ 6|19|CC 7|9|MARK 8|9|NSUBJ 9|19|ADVCL 10|11|NUMMOD 11|9|OBJ 12|14|CASE 13|14|DET 14|9|OBL 15|19|NSUBJ 16|19|COP 17|18|ADVMOD 18|19|ADVMOD 19|5|CONJ 20|23|MARK 21|23|NSUBJ 22|23|AUX 23|19|ADVCL 24|2|PUNCT
+*S1:	so ninety degrees to (.) any side of the (.) zenith is the horizon (.) and the celestial equator (.) passes (.) ninety degrees below the North Pole . 154815_165889
+%mor:	adv|so num|ninety noun|degree-Plur adp|to det|any-Def-Ind noun|side adp|of det|the-Def-Art noun|zenith aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|horizon cconj|and det|the-Def-Art adj|celestial-S1 noun|equator verb|pass-Fin-Ind-Pres-S3 num|ninety noun|degree-Plur-Acc adp|below det|the-Def-Art propn|North propn|Pole .
+%gra:	1|12|DISCOURSE 2|3|NUMMOD 3|12|NSUBJ 4|6|CASE 5|6|DET 6|3|NMOD 7|9|CASE 8|9|DET 9|6|NMOD 10|12|COP 11|12|DET 12|0|ROOT 13|17|CC 14|16|DET 15|16|AMOD 16|17|NSUBJ 17|12|CONJ 18|19|NUMMOD 19|17|OBJ 20|23|CASE 21|23|DET 22|23|COMPOUND 23|17|OBL 24|12|PUNCT
+*S1:	and how do we know where the North Pole is ? 166711_168433
+%mor:	cconj|and adv|how aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|know-Inf-S adv|where det|the-Def-Art propn|North propn|Pole aux|be-Fin-Ind-Pres-S3 ?
+%gra:	1|5|CC 2|5|ADVMOD 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|CCOMP 7|9|DET 8|9|COMPOUND 9|10|NSUBJ 10|6|COP 11|5|PUNCT
+*S1:	what's a good reference point ? 168353_169414
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|good-S1 noun|reference noun|point ?
+%gra:	1|0|ROOT 2|6|COP 3|6|DET 4|6|AMOD 5|6|COMPOUND 6|1|NSUBJ 7|1|PUNCT
+*SS:	Polaris .
+%mor:	propn|Polaris .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	Polaris and how do we find Polaris ? 171315_173556
+%mor:	propn|Polaris cconj|and adv|how aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|find-Inf-S propn|Polaris-Acc ?
+%gra:	1|6|VOCATIVE 2|3|CC 3|6|ADVMOD 4|6|AUX 5|6|NSUBJ 6|0|ROOT 7|6|OBJ 8|6|PUNCT
+*S3:	Ursa Minor xxx ?
+%mor:	propn|Ursa propn|Minor ?
+%gra:	1|0|ROOT 2|1|FLAT 3|1|PUNCT
+*S1:	Ursa Minor (.) it's part of Ursa Minor (.) and what points to it ? 175557_179980
+%mor:	propn|Ursa propn|Minor pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 noun|part adp|of propn|Ursa propn|Minor cconj|and pron|what-Int-S1 verb|point-Fin-Ind-Pres-S3 adp|to pron|it-Prs-Acc-S3 ?
+%gra:	1|2|COMPOUND 2|5|NSUBJ 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|8|CASE 7|8|COMPOUND 8|5|NMOD 9|11|CC 10|11|NSUBJ 11|5|CONJ 12|13|CASE 13|11|OBL 14|5|PUNCT
+*SS:	Ursa Major .
+%mor:	propn|Ursa propn|Major .
+%gra:	1|0|ROOT 2|1|FLAT 3|1|PUNCT
+*S1:	Ursa Major . 180741_181461
+%mor:	propn|Ursa propn|Major .
+%gra:	1|0|ROOT 2|1|FLAT 3|1|PUNCT
+*S1:	okay and (.) we find those in the northern part of the sky +/. 181962_186104
+%mor:	intj|okay cconj|and pron|we-Prs-Nom-P1 verb|find-Fin-Ind-Pres-P1 pron|that-Dem-P1 adp|in det|the-Def-Art adj|northern-S1 noun|part adp|of det|the-Def-Art noun|sky +/.
+%gra:	1|4|DISCOURSE 2|4|CC 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|9|CASE 7|9|DET 8|9|AMOD 9|4|OBL 10|12|CASE 11|12|DET 12|9|NMOD 13|4|PUNCT
+*S2:	that is a spoon +/.
+%mor:	pron|that-Dem aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|spoon +/.
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*S1:	+, we've got (.) Big Dipper over here can everybody see that ? 186575_189758
+%mor:	pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-irr adj|Big-S1 propn|Dipper-Acc adv|over adv|here aux|can-Fin-S pron|everybody-Tot-S1 verb|see-Inf-S pron|that-Dem ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|AMOD 5|3|OBJ 6|7|ADVMOD 7|3|ADVMOD 8|10|AUX 9|10|NSUBJ 10|3|PARATAXIS 11|10|OBJ 12|3|PUNCT
+*SS:	mhm .
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	okay so the Big Dipper +//. 191180_192782
+%mor:	intj|okay adv|so det|the-Def-Art adj|Big-S1 propn|Dipper +//.
+%gra:	1|5|DISCOURSE 2|5|DISCOURSE 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*S1:	in winter it's standing on its tail . 192582_195024
+%mor:	adp|in noun|winter pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|stand-Part-Pres-S adp|on pron|its-Prs-Gen-S3 noun|tail .
+%gra:	1|2|CASE 2|5|OBL 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|8|CASE 7|8|NMOD-POSS 8|5|OBL 9|5|PUNCT
+*S1:	so the tail's down here (.) and here's the dipper (.) and we use these two stars here (.) to point (.) to Polaris . 195165_201614
+%mor:	adv|so det|the-Def-Art noun|tail~aux|be-Fin-Ind-Pres-S3 adv|down adv|here cconj|and adv|here~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|dipper cconj|and pron|we-Prs-Nom-P1 verb|use-Fin-Ind-Pres-P1 det|this-Def-Dem-Plur num|two noun|star-Plur-Acc adv|here part|to verb|point-Inf-S adp|to propn|Polaris .
+%gra:	1|6|DISCOURSE 2|3|DET 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|8|CC 8|6|CONJ 9|11|COP 10|11|DET 11|6|CONJ 12|14|CC 13|14|NSUBJ 14|6|CONJ 15|17|DET 16|17|NUMMOD 17|14|OBJ 18|14|ADVMOD 19|20|MARK 20|14|ADVCL 21|22|CASE 22|20|OBL 23|6|PUNCT
+*S1:	now there's actually nothing very distinguished about Polaris it's very dim (.) and it's not particularly exciting . 202476_208344
+%mor:	adv|now pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 adv|actually pron|nothing-Neg-S1 adv|very adj|distinguished-S1 adp|about propn|Polaris pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|very adj|dim-S1 cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adv|particularly adj|exciting-S1 .
+%gra:	1|3|ADVMOD 2|3|EXPL 3|0|ROOT 4|3|ADVMOD 5|3|NSUBJ 6|7|ADVMOD 7|5|AMOD 8|9|CASE 9|7|OBL 10|13|NSUBJ 11|13|COP 12|13|ADVMOD 13|3|PARATAXIS 14|19|CC 15|19|NSUBJ 16|19|COP 17|19|ADVMOD 18|19|ADVMOD 19|13|CONJ 20|3|PUNCT
+*S1:	but (.) everything in the sky rotates around that because that's very close (.) to the North Pole . 208765_214336
+%mor:	cconj|but pron|everything-Tot-S1 adp|in det|the-Def-Art noun|sky verb|rotate-Fin-Ind-Pres-S3 adp|around pron|that-Dem sconj|because pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|very adj|close-S1 adp|to det|the-Def-Art propn|North propn|Pole .
+%gra:	1|6|CC 2|6|NSUBJ 3|5|CASE 4|5|DET 5|2|NMOD 6|0|ROOT 7|8|CASE 8|6|OBL 9|13|MARK 10|13|NSUBJ 11|13|COP 12|13|ADVMOD 13|6|ADVCL 14|17|CASE 15|17|DET 16|17|COMPOUND 17|13|OBL 18|6|PUNCT
+*S1:	so I'm going to crank this around and hope that you don't get sick . 214457_217864
+%mor:	adv|so pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to verb|crank-Inf-S pron|this-Dem-S1 adv|around cconj|and verb|hope-Fin-Ind-Pres-S1 sconj|that pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|get-Inf-S adj|sick-S1 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|6|ADVMOD 9|10|CC 10|4|CONJ 11|15|MARK 12|15|NSUBJ 13|15|AUX 14|15|ADVMOD 15|10|CCOMP 16|15|XCOMP 17|4|PUNCT
+*S1:	&=laughs but what you'll want to see is that all the stars that are within a certain number of degrees from Polaris never rise or set what do we call those ? 218105_226491
+%mor:	cconj|but pron|what-Int-S1 pron|you-Prs-Nom-S2~aux|will-Fin-S verb|want-Inf-S part|to verb|see-Inf-S aux|be-Fin-Ind-Pres-S3 sconj|that det|all-Def-Tot det|the-Def-Art noun|star-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 adp|within det|a-Ind-Art adj|certain-S1 noun|number adp|of noun|degree-Plur adp|from propn|Polaris adv|never verb|rise-Fin-Ind-Pres-P3 cconj|or verb|set-Fin-Ind-Pres-P3 pron|what-Int-S1 aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|call-Inf-S pron|that-Dem-P1 ?
+%gra:	1|24|CC 2|24|NSUBJ-OUTER 3|5|NSUBJ 4|5|AUX 5|2|ACL-RELCL 6|7|MARK 7|5|XCOMP 8|24|COP 9|24|MARK 10|12|DET-PREDET 11|12|DET 12|24|NSUBJ 13|18|NSUBJ 14|18|COP 15|18|CASE 16|18|DET 17|18|AMOD 18|12|ACL-RELCL 19|20|CASE 20|18|NMOD 21|22|CASE 22|20|NMOD 23|24|ADVMOD 24|0|ROOT 25|26|CC 26|24|CONJ 27|30|OBJ 28|30|AUX 29|30|NSUBJ 30|26|CCOMP 31|30|OBJ 32|24|PUNCT
+*SS:	circumpolar .
+%mor:	adj|circumpolar-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	circumpolar stars . 227552_228733
+%mor:	adj|circumpolar-S1 noun|star-Plur .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*S1:	so if I keep my pointer there +/. 229113_230834
+%mor:	adv|so sconj|if pron|I-Prs-Nom-S1 verb|keep-Fin-Ind-Pres-S1 pron|my-Prs-Gen-S1 noun|pointer-Acc adv|there +/.
+%gra:	1|4|ADVMOD 2|4|MARK 3|4|NSUBJ 4|0|ROOT 5|6|NMOD-POSS 6|4|OBJ 7|4|ADVMOD 8|4|PUNCT
+*S2:	oh shit +/.
+%mor:	intj|oh intj|shit +/.
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S1:	+, &=rotates_ceiling everything else moves and we all get sick . 231725_233967
+%mor:	pron|everything-Tot-S1 adj|else-S1 verb|move-Fin-Ind-Pres-S3 cconj|and pron|we-Prs-Nom-P1 det|all-Def-Tot verb|get-Fin-Ind-Pres-P1 adj|sick-S1 .
+%gra:	1|3|NSUBJ 2|1|AMOD 3|0|ROOT 4|7|CC 5|7|NSUBJ 6|5|DET 7|3|CONJ 8|7|XCOMP 9|3|PUNCT
+*S1:	&=laughs and we go backwards in time . 235649_237029
+%mor:	cconj|and pron|we-Prs-Nom-P1 verb|go-Fin-Ind-Pres-P1 adv|backwards adp|in noun|time .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|6|CASE 6|3|OBL 7|3|PUNCT
+*S1:	and that's even more fun . 237370_238611
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|even adv|more adj|fun-S1 .
+%gra:	1|6|CC 2|6|NSUBJ 3|6|COP 4|5|ADVMOD 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*S2:	make it go really [/] really fast . 240573_242034
+%mor:	verb|make-Fin-Imp-S pron|it-Prs-Acc-S3 verb|go-Inf-S adv|really adv|fast .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|5|ADVMOD 5|3|ADVMOD 6|1|PUNCT
+*S2:	&=laughs .
+*S1:	okay so that's how the sky is going to move (.) a_couple_of other things that we can do in here &-um this is a representation of (.) the (.) grid (.) that we use to divide the sky (.) so these lines that run (.) north south what do we call those ? 244325_260934
+%mor:	intj|okay adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|how det|the-Def-Art noun|sky aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|move-Inf-S adj|acoupleof-S1 adj|other-S1 noun|thing-Plur-Acc pron|that-Rel pron|we-Prs-Nom-P1 aux|can-Fin-S verb|do-Inf-S adp|in adv|here pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|representation adp|of det|the-Def-Art noun|grid pron|that-Rel pron|we-Prs-Nom-P1 verb|use-Fin-Ind-Pres-P1 part|to verb|divide-Inf-S det|the-Def-Art noun|sky-Acc adv|so det|this-Def-Dem-Plur noun|line-Plur pron|that-Rel verb|run-Fin-Ind-Pres-P3 adv|north adv|south pron|what-Int-S1 aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|call-Inf-S pron|that-Dem-P1 ?
+%gra:	1|5|DISCOURSE 2|5|ADVMOD 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|7|DET 7|9|NSUBJ 8|9|AUX 9|5|ADVCL-RELCL 10|11|MARK 11|9|XCOMP 12|14|AMOD 13|14|AMOD 14|11|OBJ 15|18|OBJ 16|18|NSUBJ 17|18|AUX 18|14|ACL-RELCL 19|20|CASE 20|18|OBL 21|24|NSUBJ 22|24|COP 23|24|DET 24|5|PARATAXIS 25|27|CASE 26|27|DET 27|24|NMOD 28|32|OBJ 29|30|NSUBJ 30|27|ACL-RELCL 31|32|MARK 32|30|ADVCL 33|34|DET 34|32|OBJ 35|45|ADVMOD 36|37|DET 37|45|NSUBJ 38|39|NSUBJ 39|37|ACL-RELCL 40|39|ADVMOD 41|39|ADVMOD 42|45|OBJ 43|45|AUX 44|45|NSUBJ 45|24|PARATAXIS 46|45|OBJ 47|5|PUNCT
+*S3:	declination .
+%mor:	noun|declination .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	declination (.) and the ones that run this way ? 262165_265329
+%mor:	noun|declination cconj|and det|the-Def-Art noun|one-Plur pron|that-Rel verb|run-Fin-Ind-Pres-P3 det|this-Def-Dem-Sing noun|way-Acc ?
+%gra:	1|0|ROOT 2|4|CC 3|4|DET 4|1|CONJ 5|6|NSUBJ 6|4|ACL-RELCL 7|8|DET 8|6|OBJ 9|1|PUNCT
+*SS:	right ascension . 265310_265951
+%mor:	adj|right-S1 noun|ascension .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S1:	okay that's a measure of right ascension . 266272_267774
+%mor:	intj|okay pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|measure adp|of adj|right-S1 noun|ascension .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|8|CASE 7|8|AMOD 8|5|NMOD 9|5|PUNCT
+*S1:	it's actually flipped when we talk about it these lines the lines of right ascension (.) because they measure how far (.) east or west we are &-uh when we look up here (.) this part we've got numbers that have degrees so here is thirty sixty &-uh we're at zero (.) fifteen thirty forty five . 268085_283733
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|actually verb|flip-Part-Past-S adv|when pron|we-Prs-Nom-P1 verb|talk-Fin-Ind-Pres-P1 adp|about pron|it-Prs-Acc-S3 det|this-Def-Dem-Plur noun|line-Plur det|the-Def-Art noun|line-Plur-Acc adp|of adj|right-S1 noun|ascension sconj|because pron|they-Prs-Nom-P3 verb|measure-Fin-Ind-Pres-P3 adv|how adv|far adv|east cconj|or noun|west pron|we-Prs-Nom-P1 aux|be-Fin-Ind-Pres-P1 adv|when pron|we-Prs-Nom-P1 verb|look-Fin-Ind-Pres-P1 adp|up adv|here det|this-Def-Dem-Sing noun|part pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-irr noun|number-Plur-Acc pron|that-Rel verb|have-Fin-Ind-Pres-P3 noun|degree-Plur-Acc adv|so adv|here aux|be-Fin-Ind-Pres-S3 num|thirty num|sixty pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 adp|at num|zero num|fifteen num|thirty num|forty num|five .
+%gra:	1|4|NSUBJ-PASS 2|4|AUX-PASS 3|4|ADVMOD 4|0|ROOT 5|7|ADVMOD 6|7|NSUBJ 7|4|ADVCL 8|9|CASE 9|7|OBL 10|11|DET 11|7|OBL-UNMARKED 12|13|DET 13|7|OBJ 14|16|CASE 15|16|AMOD 16|13|NMOD 17|19|MARK 18|19|NSUBJ 19|4|ADVCL 20|21|ADVMOD 21|22|ADVMOD 22|19|CCOMP 23|24|CC 24|22|CONJ 25|26|NSUBJ 26|22|COP 27|29|ADVMOD 28|29|NSUBJ 29|36|ADVCL 30|29|COMPOUND-PRT 31|29|ADVMOD 32|33|DET 33|29|OBL-UNMARKED 34|36|NSUBJ 35|36|AUX 36|4|PARATAXIS 37|36|OBJ 38|39|NSUBJ 39|37|ACL-RELCL 40|39|OBJ 41|42|ADVMOD 42|36|PARATAXIS 43|42|COP 44|45|NUMMOD 45|42|NSUBJ 46|53|NSUBJ 47|53|COP 48|53|CASE 49|53|NUMMOD 50|53|NUMMOD 51|53|NUMMOD 52|53|NUMMOD 53|42|PARATAXIS 54|4|PUNCT
+*S1:	so what we find is that (.) if we divide (.) the number of degrees in an orbit so three hundred and sixty degrees (.) we divide that by twenty four hours in a day (.) we find that there are fifteen (.) degree zones and that represents one hour of movement . 285855_301634
+%mor:	adv|so pron|what-Rel-S1 pron|we-Prs-Nom-P1 verb|find-Fin-Ind-Pres-P1 aux|be-Fin-Ind-Pres-S3 sconj|that sconj|if pron|we-Prs-Nom-P1 verb|divide-Fin-Ind-Pres-P1 det|the-Def-Art noun|number-Acc adp|of noun|degree-Plur adp|in det|a-Ind-Art noun|orbit adv|so num|three num|hundred cconj|and num|sixty noun|degree-Plur pron|we-Prs-Nom-P1 verb|divide-Fin-Ind-Pres-P1 sconj|that adp|by num|twenty num|four noun|hour-Plur adp|in det|a-Ind-Art noun|day pron|we-Prs-Nom-P1 verb|find-Fin-Ind-Pres-P1 sconj|that pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 num|fifteen noun|degree noun|zone-Plur cconj|and pron|that-Dem verb|represent-Fin-Ind-Pres-S3 num|one noun|hour-Acc adp|of noun|movement .
+%gra:	1|24|ADVMOD 2|34|NSUBJ-OUTER 3|4|NSUBJ 4|2|ACL-RELCL 5|34|COP 6|34|MARK 7|9|MARK 8|9|NSUBJ 9|34|ADVCL 10|11|DET 11|9|OBJ 12|13|CASE 13|11|NMOD 14|16|CASE 15|16|DET 16|9|OBL 17|22|ADVMOD 18|19|COMPOUND 19|22|NUMMOD 20|21|CC 21|19|CONJ 22|9|OBL-UNMARKED 23|24|NSUBJ 24|0|ROOT 25|34|MARK 26|29|CASE 27|28|COMPOUND 28|29|NUMMOD 29|34|OBL 30|32|CASE 31|32|DET 32|29|NMOD 33|34|NSUBJ 34|24|CCOMP 35|37|MARK 36|37|EXPL 37|34|CCOMP 38|40|NUMMOD 39|40|COMPOUND 40|37|NSUBJ 41|43|CC 42|43|NSUBJ 43|37|CONJ 44|45|NUMMOD 45|43|OBJ 46|47|CASE 47|45|NMOD 48|24|PUNCT
+*S1:	so in twenty four hours we'll have seen all of these stars pass this point (.) and we'll be back to where we started . 302495_308794
+%mor:	adv|so adp|in num|twenty num|four noun|hour-Plur pron|we-Prs-Nom-P1~aux|will-Fin-S aux|have-Inf-S verb|see-Part-Past-S-irr det|all-Def-Tot adp|of det|this-Def-Dem-Plur noun|star-Plur verb|pass-Inf-S det|this-Def-Dem-Sing noun|point-Acc cconj|and pron|we-Prs-Nom-P1~aux|will-Fin-S aux|be-Inf-S adv|back adp|to adv|where pron|we-Prs-Nom-P1 verb|start-Fin-Ind-Past-P1 .
+%gra:	1|9|ADVMOD 2|5|CASE 3|5|NUMMOD 4|5|NUMMOD 5|9|OBL 6|9|NSUBJ 7|9|AUX 8|9|AUX 9|0|ROOT 10|9|OBJ 11|13|CASE 12|13|DET 13|10|NMOD 14|9|XCOMP 15|16|DET 16|14|OBJ 17|21|CC 18|21|NSUBJ 19|21|AUX 20|21|COP 21|9|CONJ 22|23|CASE 23|21|OBL 24|25|NSUBJ 25|23|ADVCL-RELCL 26|9|PUNCT
+*S1:	so this line here is representing the celestial equator (.) it's actually a bit lower than it ought to be but (.) assume that [/] that represents the celestial equator (.) what then does this dashed line here represent with the months written ? 309275_322272
+%mor:	adv|so det|this-Def-Dem-Sing noun|line adv|here aux|be-Fin-Ind-Pres-S3 verb|represent-Part-Pres-S det|the-Def-Art adj|celestial-S1 noun|equator-Acc pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|actually det|a-Ind-Art noun|bit adj|low-Cmp-S1 sconj|than pron|it-Prs-Nom-S3 aux|ought-Fin-S part|to aux|be-Inf-S cconj|but verb|assume-Inf-S pron|that-Rel verb|represent-Fin-Ind-Pres-S3 det|the-Def-Art adj|celestial-S1 noun|equator-Acc pron|what-Rel-S1 adv|then verb|do-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing verb|dash-Part-Past-S noun|line-Acc adv|here verb|represent-Fin-Ind-Pres-P3 adp|with det|the-Def-Art noun|month-Plur verb|write-Part-Past-S-irr ?
+%gra:	1|6|ADVMOD 2|3|DET 3|6|NSUBJ 4|3|ADVMOD 5|6|AUX 6|0|ROOT 7|9|DET 8|9|AMOD 9|6|OBJ 10|15|NSUBJ 11|15|COP 12|15|ADVMOD 13|14|DET 14|15|OBL-UNMARKED 15|6|PARATAXIS 16|18|MARK 17|18|NSUBJ 18|15|ADVCL 19|20|MARK 20|18|XCOMP 21|22|CC 22|15|CONJ 23|24|NSUBJ 24|22|CCOMP 25|27|DET 26|27|AMOD 27|24|OBJ 28|30|NSUBJ 29|30|ADVMOD 30|27|ACL-RELCL 31|33|DET 32|33|AMOD 33|30|OBJ 34|30|ADVMOD 35|6|PARATAXIS 36|38|CASE 37|38|DET 38|35|OBL 39|38|ACL 40|6|PUNCT
+*SS:	the ecliptic .
+%mor:	det|the-Def-Art noun|ecliptic .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	the ecliptic . 322674_323314
+%mor:	det|the-Def-Art noun|ecliptic .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	so they're not lined up (.) and (.) another thing to look at (.) no not that (.) there we go . 323735_330593
+%mor:	adv|so pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 part|not verb|line-Part-Past-S adp|up cconj|and det|another-Def-Ind noun|thing-Ger part|to verb|look-Inf-S adp|at intj|no part|not sconj|that pron|there-Dem-S1 pron|we-Prs-Nom-P1 verb|go-Fin-Ind-Pres-P1 .
+%gra:	1|5|ADVMOD 2|5|NSUBJ-PASS 3|5|AUX-PASS 4|5|ADVMOD 5|0|ROOT 6|5|COMPOUND-PRT 7|9|CC 8|9|DET 9|5|CONJ 10|11|MARK 11|9|ACL 12|13|CASE 13|18|DISCOURSE 14|18|ADVMOD 15|18|MARK 16|18|EXPL 17|18|NSUBJ 18|11|ADVCL 19|5|PUNCT
+*S1:	&-uh this line is running across the meridian so if we start at the base here we've got zero ten twenty (.) degrees all the way up to ninety degrees being at the zenith (.) Polaris (.) what number is Polaris associated with ? 331875_345152
+%mor:	det|this-Def-Dem-Sing noun|line aux|be-Fin-Ind-Pres-S3 verb|run-Part-Pres-S adp|across det|the-Def-Art noun|meridian adv|so sconj|if pron|we-Prs-Nom-P1 verb|start-Fin-Ind-Pres-P1 adp|at det|the-Def-Art noun|base adv|here pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-irr num|zero num|ten num|twenty noun|degree-Plur-Acc det|all-Def-Tot det|the-Def-Art noun|way adp|up adp|to num|ninety noun|degree-Plur aux|be-Part-Pres-S adp|at det|the-Def-Art noun|zenith propn|Polaris det|what-Def-Int noun|number aux|be-Fin-Ind-Pres-S3 propn|Polaris verb|associate-Part-Past-S adp|with ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|18|ADVMOD 9|11|MARK 10|11|NSUBJ 11|18|ADVCL 12|14|CASE 13|14|DET 14|11|OBL 15|11|ADVMOD 16|18|NSUBJ 17|18|AUX 18|4|PARATAXIS 19|22|NUMMOD 20|22|NUMMOD 21|22|NUMMOD 22|18|OBJ 23|25|DET-PREDET 24|25|DET 25|18|OBL-UNMARKED 26|29|CASE 27|26|FIXED 28|29|NUMMOD 29|18|OBL 30|34|COP 31|34|CASE 32|34|DET 33|34|COMPOUND 34|29|ACL 35|36|DET 36|39|NSUBJ-PASS 37|38|COP 38|34|ACL-RELCL 39|38|ACL 40|39|OBL 41|4|PUNCT
+*S2:	forty two . 344832_346053
+%mor:	num|forty num|two .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|2|PUNCT
+*S1:	forty two . 346885_347866
+%mor:	num|forty num|two .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|2|PUNCT
+*S1:	and forty two is what +... 348247_349728
+%mor:	cconj|and num|forty num|two aux|be-Fin-Ind-Pres-S3 pron|what-Int-S1 +...
+%gra:	1|5|CC 2|3|NUMMOD 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*S1:	forty two degrees of +... 349348_353273
+%mor:	num|forty num|two noun|degree-Plur adp|of +...
+%gra:	1|3|NUMMOD 2|3|NUMMOD 3|0|ROOT 4|3|PUNCT 5|3|PUNCT
+*S1:	altitude . 355097_355597
+%mor:	noun|altitude .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	oh +/. 356178_356678
+%mor:	intj|oh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, so altitude is the number of degrees from the horizon (.) to a star . 356238_360584
+%mor:	adv|so noun|altitude aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|number adp|of noun|degree-Plur adp|from det|the-Def-Art noun|horizon adp|to det|a-Ind-Art noun|star .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|7|CASE 7|5|NMOD 8|10|CASE 9|10|DET 10|7|NMOD 11|13|CASE 12|13|DET 13|5|NMOD 14|5|PUNCT
+*S1:	so this star here would be at what altitude to us ? 360945_364208
+%mor:	adv|so det|this-Def-Dem-Sing noun|star adv|here aux|would-Fin-S aux|be-Inf-S adp|at det|what-Def-Int noun|altitude adp|to pron|we-Prs-Acc-P1 ?
+%gra:	1|9|DISCOURSE 2|3|DET 3|9|NSUBJ 4|3|ADVMOD 5|9|AUX 6|9|COP 7|9|CASE 8|9|DET 9|0|ROOT 10|11|CASE 11|9|NMOD 12|9|PUNCT
+*S2:	twenty six . 363929_364769
+%mor:	num|twenty num|six .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|2|PUNCT
+*S1:	yeah about twenty six (.) and this one would be at (.) . 366492_369596
+%mor:	intj|yeah adv|about num|twenty num|six cconj|and det|this-Def-Dem-Sing noun|one aux|would-Fin-S aux|be-Inf-S adp|at .
+%gra:	1|4|DISCOURSE 2|3|ADVMOD 3|4|COMPOUND 4|0|ROOT 5|10|CC 6|7|DET 7|10|NSUBJ 8|10|AUX 9|10|COP 10|4|CONJ 11|4|PUNCT
+*S4:	<be at> [?] eighty . 369136_369916
+%mor:	aux|be-Fin-Imp-S adp|at num|eighty .
+%gra:	1|3|COP 2|3|CASE 3|0|ROOT 4|3|PUNCT
+*S1:	eighty degrees of altitude . 371700_372921
+%mor:	num|eighty noun|degree-Plur adp|of noun|altitude .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|4|CASE 4|2|NMOD 5|2|PUNCT
+*S1:	so altitude is determined by the observer . 373222_375464
+%mor:	adv|so noun|altitude aux|be-Fin-Ind-Pres-S3 verb|determine-Part-Past-S adp|by det|the-Def-Art noun|observer .
+%gra:	1|4|ADVMOD 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL-AGENT 8|4|PUNCT
+*S1:	just like circumpolar stars (.) a star can't say oh I'm circumpolar (.) all the time (.) because circumpolarity depends on the observer . 375755_384381
+%mor:	adv|just adp|like adj|circumpolar-S1 noun|star-Plur det|a-Ind-Art noun|star aux|can-Fin-S~part|not verb|say-Inf-S intj|oh pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adj|circumpolar-S1 det|all-Def-Tot det|the-Def-Art noun|time sconj|because noun|circumpolarity verb|depend-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|observer .
+%gra:	1|4|ADVMOD 2|4|CASE 3|4|AMOD 4|9|OBL 5|6|DET 6|9|NSUBJ 7|9|AUX 8|9|ADVMOD 9|0|ROOT 10|13|DISCOURSE 11|13|NSUBJ 12|13|COP 13|9|CCOMP 14|16|DET-PREDET 15|16|DET 16|13|OBL-UNMARKED 17|19|MARK 18|19|NSUBJ 19|13|ADVCL 20|22|CASE 21|22|DET 22|19|OBL 23|9|PUNCT
+*S1:	to somebody at the North Pole (.) there are gonna be a_lot_of circumpolar stars . 384802_388164
+%mor:	adp|to pron|somebody-Ind-S1 adp|at det|the-Def-Art propn|North propn|Pole pron|there-Int-S1 aux|be-Fin-Ind-Pres-P3 verb|go-Part-Pres-S~part|to aux|be-Inf-S propn|alotof adj|circumpolar-S1 noun|star-Plur .
+%gra:	1|2|CASE 2|9|OBL 3|6|CASE 4|6|DET 5|6|COMPOUND 6|2|NMOD 7|9|EXPL 8|9|AUX 9|0|ROOT 10|14|MARK 11|14|COP 12|14|COMPOUND 13|14|AMOD 14|9|XCOMP 15|9|PUNCT
+*S1:	and somebody at the equator isn't going to see many at all . 388565_391209
+%mor:	cconj|and pron|somebody-Ind-S1 adp|at det|the-Def-Art noun|equator aux|be-Fin-Ind-Pres-S3~part|not verb|go-Part-Pres-S part|to verb|see-Inf-S adj|many-S1 adp|at det|all-Def-Tot .
+%gra:	1|8|CC 2|8|NSUBJ 3|5|CASE 4|5|DET 5|2|NMOD 6|8|AUX 7|8|ADVMOD 8|0|ROOT 9|10|MARK 10|8|XCOMP 11|10|OBJ 12|13|CASE 13|10|OBL 14|8|PUNCT
+*S1:	or won't see any . 391751_393012
+%mor:	cconj|or aux|will-Fin-S~part|not verb|see-Fin-Imp-S det|any-Def-Ind .
+%gra:	1|4|CC 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*S1:	so circumpolarity and altitude and things like that are defined by where you are (.) observing from . 393154_399004
+%mor:	adv|so noun|circumpolarity cconj|and noun|altitude cconj|and noun|thing-Plur adp|like pron|that-Dem aux|be-Fin-Ind-Pres-P3 verb|define-Part-Past-S adp|by adv|where pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Pres-S2 verb|observe-Part-Pres-S adp|from .
+%gra:	1|10|ADVMOD 2|10|NSUBJ-PASS 3|4|CC 4|2|CONJ 5|6|CC 6|2|CONJ 7|8|CASE 8|6|NMOD 9|10|AUX-PASS 10|0|ROOT 11|12|CASE 12|10|OBL 13|15|NSUBJ 14|15|AUX 15|12|ADVCL-RELCL 16|15|OBL 17|10|PUNCT
+*S1:	so &-um what we would find if we went outside tonight (.) there are +//. 402519_407674
+%mor:	adv|so pron|what-Rel-S1 pron|we-Prs-Nom-P1 aux|would-Fin-S verb|find-Inf-S sconj|if pron|we-Prs-Nom-P1 verb|go-Fin-Ind-Past-P1-irr adv|outside noun|tonight adv|there verb|be-Fin-Ind-Pres-P3 +//.
+%gra:	1|12|ADVMOD 2|12|NSUBJ 3|5|NSUBJ 4|5|AUX 5|2|ACL-RELCL 6|8|MARK 7|8|NSUBJ 8|5|ADVCL 9|8|ADVMOD 10|8|OBL-UNMARKED 11|8|ADVMOD 12|0|ROOT 13|12|PUNCT
+*S1:	I know this is a stellar course (.) so we're looking mostly at stars (.) but there are a few planets that are really [/] really bright right now (.) so you ought to be able to find those . 407675_417254
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|stellar-S1 noun|course sconj|so pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|look-Part-Pres-S adv|mostly adp|at noun|star-Plur cconj|but pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 det|a-Ind-Art adj|few-S1 noun|planet-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 adv|really adj|bright-S1 adv|right adv|now adv|so pron|you-Prs-Nom-S2 aux|ought-Fin-S part|to aux|be-Inf-S adj|able-S1 part|to verb|find-Inf-S pron|that-Dem-P1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|7|NSUBJ 4|7|COP 5|7|DET 6|7|AMOD 7|2|CCOMP 8|11|ADVMOD 9|11|NSUBJ 10|11|AUX 11|2|PARATAXIS 12|14|ADVMOD 13|14|CASE 14|11|OBL 15|17|CC 16|17|EXPL 17|2|CONJ 18|20|DET 19|20|AMOD 20|17|NSUBJ 21|24|NSUBJ 22|24|COP 23|24|ADVMOD 24|20|ACL-RELCL 25|26|ADVMOD 26|24|ADVMOD 27|29|ADVMOD 28|29|NSUBJ 29|2|PARATAXIS 30|32|MARK 31|32|COP 32|29|XCOMP 33|34|MARK 34|32|XCOMP 35|34|OBJ 36|2|PUNCT
+*S1:	if we went out (.) and it's (.) six or seven PM so just after it's getting dark (.) if we look over here to the southwestern part of the sky (.) about here (.) there will be a very (.) bright object (.) that's larger than any star that you'll see in the sky (.) any guesses on what that would be ? 417695_437194
+%mor:	sconj|if pron|we-Prs-Nom-P1 verb|go-Fin-Ind-Past-P1-irr adp|out cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 num|six cconj|or num|seven noun|pm adv|so adv|just sconj|after pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Pres-S adj|dark-S1 sconj|if pron|we-Prs-Nom-P1 verb|look-Fin-Ind-Pres-P1 adp|over adv|here adp|to det|the-Def-Art adj|southwestern-S1 noun|part adp|of det|the-Def-Art noun|sky adp|about adv|here pron|there-Int-S1 aux|will-Fin-S verb|be-Inf-S det|a-Ind-Art adv|very adj|bright-S1 noun|object pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adj|large-Cmp-S1 adp|than det|any-Def-Ind noun|star pron|that-Rel pron|you-Prs-Nom-S2~aux|will-Fin-S verb|see-Inf-S adp|in det|the-Def-Art noun|sky det|any-Def-Ind noun|guesse-Plur-Acc adp|on pron|what-Rel-S1 pron|that-Dem aux|would-Fin-S aux|be-Inf-S ?
+%gra:	1|3|MARK 2|3|NSUBJ 3|35|ADVCL 4|3|COMPOUND-PRT 5|11|CC 6|11|NSUBJ 7|11|COP 8|11|NUMMOD 9|10|CC 10|8|CONJ 11|3|CONJ 12|17|ADVMOD 13|17|ADVMOD 14|17|MARK 15|17|NSUBJ 16|17|AUX 17|35|ADVCL 18|17|XCOMP 19|21|MARK 20|21|NSUBJ 21|17|ADVCL 22|23|CASE 23|21|OBL 24|27|CASE 25|27|DET 26|27|AMOD 27|21|OBL 28|30|CASE 29|30|DET 30|27|NMOD 31|32|CASE 32|21|OBL 33|35|EXPL 34|35|AUX 35|0|ROOT 36|39|DET 37|38|ADVMOD 38|39|AMOD 39|35|NSUBJ 40|42|NSUBJ 41|42|COP 42|39|ACL-RELCL 43|45|CASE 44|45|DET 45|42|OBL 46|49|OBJ 47|49|NSUBJ 48|49|AUX 49|45|ACL-RELCL 50|52|CASE 51|52|DET 52|49|OBL 53|54|DET 54|49|OBJ 55|56|CASE 56|54|NMOD 57|59|NSUBJ 58|56|AUX 59|56|ACL-RELCL 60|35|PUNCT
+*S4:	Jupiter .
+%mor:	propn|Jupiter .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	nope not Jupiter +/. 438445_439345
+%mor:	intj|nope part|not propn|Jupiter +/.
+%gra:	1|3|DISCOURSE 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*S4:	oh +/.
+%mor:	intj|oh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, good guess . 439185_439865
+%mor:	adj|good-S1 noun|guess .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*S2:	Saturn ? 440246_440746
+%mor:	propn|Saturn ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	not Saturn (.) good guess . 441007_442447
+%mor:	part|not propn|Saturn adj|good-S1 noun|guess .
+%gra:	1|4|ADVMOD 2|4|COMPOUND 3|4|AMOD 4|0|ROOT 5|4|PUNCT
+*S3:	Venus ? 442508_443008
+%mor:	propn|Venus ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	Venus . 443408_443908
+%mor:	propn|Venus .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	yeah it's gonna be Venus . 444049_445169
+%mor:	intj|yeah pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S~part|to aux|be-Inf-S propn|Venus .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|MARK 6|7|COP 7|4|XCOMP 8|4|PUNCT
+*S1:	so that'll be over here (.) and the other two that were mentioned Saturn (.) and Jupiter will be over here . 445490_451994
+%mor:	adv|so pron|that-Dem~aux|will-Fin-S aux|be-Inf-S adv|over adv|here cconj|and det|the-Def-Art adj|other-S1 num|two pron|that-Rel aux|be-Fin-Ind-Past-P3-irr verb|mention-Part-Past-S propn|Saturn cconj|and propn|Jupiter aux|will-Fin-S aux|be-Inf-S adp|over adv|here .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|AUX 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|20|CC 8|10|DET 9|10|AMOD 10|20|NSUBJ 11|13|NSUBJ-PASS 12|13|AUX-PASS 13|10|ACL-RELCL 14|13|XCOMP 15|16|CC 16|14|CONJ 17|20|AUX 18|20|COP 19|20|CASE 20|6|CONJ 21|6|PUNCT
+*S2:	oh +/.
+%mor:	intj|oh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, so (.) Jupiter is (.) halfway in size between Saturn and Venus and that's very bright (.) and Saturn is a little tiny dot but it's got a very intense brightness to it . 452635_464214
+%mor:	adv|so propn|Jupiter aux|be-Fin-Ind-Pres-S3 adv|halfway adp|in noun|size adp|between propn|Saturn cconj|and propn|Venus cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|very adj|bright-S1 cconj|and propn|Saturn aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|little-S1 adj|tiny-S1 noun|dot cconj|but pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-irr det|a-Ind-Art adv|very adj|intense-S1 noun|brightness-Acc adp|to pron|it-Prs-Acc-S3 .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|COP 4|6|ADVMOD 5|6|CASE 6|0|ROOT 7|8|CASE 8|6|NMOD 9|10|CC 10|8|CONJ 11|15|CC 12|15|NSUBJ 13|15|COP 14|15|ADVMOD 15|6|CONJ 16|22|CC 17|22|NSUBJ 18|22|COP 19|22|DET 20|22|AMOD 21|22|AMOD 22|15|CONJ 23|26|CC 24|26|NSUBJ 25|26|AUX 26|15|CONJ 27|30|DET 28|29|ADVMOD 29|30|AMOD 30|26|OBJ 31|32|CASE 32|26|OBL 33|6|PUNCT
+*S1:	and what you'll notice about planets besides the fact that they're going to be much brighter (.) than any of the stars (.) is that the planets don't appear to twinkle . 465245_473523
+%mor:	cconj|and pron|what-Rel-S1 pron|you-Prs-Nom-S2~aux|will-Fin-S verb|notice-Inf-S adp|about noun|planet-Plur adp|besides det|the-Def-Art noun|fact sconj|that pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|go-Part-Pres-S part|to aux|be-Inf-S adv|much adj|bright-Cmp-S1 sconj|than det|any-Def-Ind adp|of det|the-Def-Art noun|star-Plur aux|be-Fin-Ind-Pres-S3 sconj|that det|the-Def-Art noun|planet-Plur aux|do-Fin-Ind-Pres-P3~part|not verb|appear-Inf-S part|to verb|twinkle-Inf-S .
+%gra:	1|30|CC 2|30|NSUBJ-OUTER 3|5|NSUBJ 4|5|AUX 5|2|ACL-RELCL 6|7|CASE 7|5|OBL 8|10|CASE 9|10|DET 10|5|OBL 11|14|MARK 12|14|NSUBJ 13|14|AUX 14|10|ACL 15|18|MARK 16|18|COP 17|18|ADVMOD 18|14|XCOMP 19|30|MARK 20|24|NSUBJ 21|23|CASE 22|23|DET 23|20|NMOD 24|30|COP 25|30|MARK 26|27|DET 27|30|NSUBJ 28|30|AUX 29|30|ADVMOD 30|0|ROOT 31|32|MARK 32|30|XCOMP 33|30|PUNCT
+*S1:	so if you stare at them they'll have a constant brightness (.) and most stars will seem to have some change (.) in their apparent brightness when you look at them . 473985_481984
+%mor:	adv|so sconj|if pron|you-Prs-Nom-S2 verb|stare-Fin-Ind-Pres-S2 adp|at pron|they-Prs-Acc-P3 pron|they-Prs-Nom-P3~aux|will-Fin-S verb|have-Inf-S det|a-Ind-Art adj|constant-S1 noun|brightness-Acc cconj|and adj|most-Sup-S1 noun|star-Plur aux|will-Fin-S verb|seem-Inf-S part|to verb|have-Inf-S det|some-Def-Ind noun|change-Acc adp|in pron|their-Prs-Gen-P3 adj|apparent-S1 noun|brightness adv|when pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adp|at pron|they-Prs-Acc-P3 .
+%gra:	1|9|ADVMOD 2|4|MARK 3|4|NSUBJ 4|9|ADVCL 5|6|CASE 6|4|OBL 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|12|DET 11|12|AMOD 12|9|OBJ 13|17|CC 14|15|AMOD 15|17|NSUBJ 16|17|AUX 17|9|CONJ 18|19|MARK 19|17|XCOMP 20|21|DET 21|19|OBJ 22|25|CASE 23|25|NMOD-POSS 24|25|AMOD 25|21|NMOD 26|28|ADVMOD 27|28|NSUBJ 28|19|ADVCL 29|30|CASE 30|28|OBL 31|9|PUNCT
+*S1:	now I'm going to move the sky forward just a little bit (.) mkay this is what the sky would look like if you went outside at say eight thirty tonight . 483425_492604
+%mor:	adv|now pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to verb|move-Inf-S det|the-Def-Art noun|sky-Acc adv|forward adv|just det|a-Ind-Art adj|little-S1 noun|bit adv|mkay pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 det|the-Def-Art noun|sky aux|would-Fin-S verb|look-Inf-S adp|like sconj|if pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Past-S2-irr adv|outside adp|at verb|say-Inf-S num|eight num|thirty noun|tonight .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|8|DET 8|6|OBJ 9|6|ADVMOD 10|13|ADVMOD 11|13|DET 12|13|AMOD 13|14|OBL-UNMARKED 14|6|ADVMOD 15|17|NSUBJ 16|17|COP 17|4|PARATAXIS 18|19|DET 19|21|NSUBJ 20|21|AUX 21|17|ACL-RELCL 22|21|OBL 23|25|MARK 24|25|NSUBJ 25|21|ADVCL 26|25|ADVMOD 27|28|MARK 28|25|ADVCL 29|31|NUMMOD 30|31|NUMMOD 31|28|OBL-UNMARKED 32|4|PUNCT
+*S1:	and (.) Venus will be (.) lower that'll be way down here (.) closer to your horizon (.) and Jupiter and Saturn will be overhead . 493665_502211
+%mor:	cconj|and propn|Venus aux|will-Fin-S aux|be-Inf-S adj|low-Cmp-S1 pron|that-Rel~aux|will-Fin-S aux|be-Inf-S adv|way adv|down adv|here adj|close-Cmp-S1 adp|to pron|your-Prs-Gen-S2 noun|horizon cconj|and propn|Jupiter cconj|and propn|Saturn aux|will-Fin-S aux|be-Inf-S noun|overhead .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|COP 5|0|ROOT 6|11|NSUBJ 7|11|AUX 8|11|COP 9|11|ADVMOD 10|11|ADVMOD 11|5|ADVCL-RELCL 12|11|ADVMOD 13|15|CASE 14|15|NMOD-POSS 15|12|OBL 16|22|CC 17|22|NSUBJ 18|19|CC 19|17|CONJ 20|22|AUX 21|22|COP 22|5|CONJ 23|5|PUNCT
+*S1:	and if you look right here (.) we see it looks like somebody made a mistake . 502791_507114
+%mor:	cconj|and sconj|if pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adv|right adv|here pron|we-Prs-Nom-P1 verb|see-Fin-Ind-Pres-P1 pron|it-Prs-Nom-S3 verb|look-Fin-Ind-Pres-S3 sconj|like pron|somebody-Ind-S1 verb|make-Fin-Ind-Past-S3-irr det|a-Ind-Art noun|mistake-Acc .
+%gra:	1|8|CC 2|4|MARK 3|4|NSUBJ 4|8|ADVCL 5|6|ADVMOD 6|4|ADVMOD 7|8|NSUBJ 8|0|ROOT 9|10|NSUBJ 10|8|CCOMP 11|13|MARK 12|13|NSUBJ 13|10|ADVCL 14|15|DET 15|13|OBJ 16|8|PUNCT
+*S1:	because it's all fuzzy (.) and dim . 507666_510512
+%mor:	sconj|because pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|all adj|fuzzy-S1 cconj|and adj|dim-S1 .
+%gra:	1|5|MARK 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|7|CC 7|5|CONJ 8|5|PUNCT
+*S1:	this represents the Pleiades (.) and the Pleiades are a star cluster . 510874_515124
+%mor:	pron|this-Dem-S1 verb|represent-Fin-Ind-Pres-S3 det|the-Def-Art propn|Pleiades-Acc cconj|and det|the-Def-Art propn|Pleiades-Plur aux|be-Fin-Ind-Pres-P3 det|a-Ind-Art noun|star noun|cluster .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|11|CC 6|7|DET 7|11|NSUBJ 8|11|COP 9|11|DET 10|11|COMPOUND 11|2|CONJ 12|2|PUNCT
+*S1:	so if I took out a pair of binoculars tonight (.) and looked at the Pleiades (.) I would be able to see more than a hundred stars all grouped together (.) there . 515525_524030
+%mor:	adv|so sconj|if pron|I-Prs-Nom-S1 verb|take-Fin-Ind-Past-S1-irr adp|out det|a-Ind-Art noun|pair-Acc adp|of noun|binocular-Plur noun|tonight cconj|and verb|look-Fin-Ind-Past-S1 adp|at det|the-Def-Art propn|Pleiades-Plur pron|I-Prs-Nom-S1 aux|would-Fin-S aux|be-Inf-S adj|able-S1 part|to verb|see-Inf-S adj|more-Cmp-S1 adp|than det|a-Ind-Art num|hundred noun|star-Plur-Acc det|all-Def-Tot verb|group-Fin-Ind-Past-P3 adv|together adv|there .
+%gra:	1|19|ADVMOD 2|4|MARK 3|4|NSUBJ 4|19|ADVCL 5|4|COMPOUND-PRT 6|7|DET 7|4|OBJ 8|9|CASE 9|7|NMOD 10|4|OBL-UNMARKED 11|12|CC 12|4|CONJ 13|15|CASE 14|15|DET 15|12|OBL 16|19|NSUBJ 17|19|AUX 18|19|COP 19|0|ROOT 20|21|MARK 21|19|XCOMP 22|25|ADVMOD 23|22|FIXED 24|25|DET 25|26|NUMMOD 26|21|OBJ 27|28|ADVMOD 28|26|ACL-RELCL 29|28|ADVMOD 30|28|ADVMOD 31|19|PUNCT
+*S1:	and the Pleiades tonight and Jupiter and Saturn (.) will be forming a triangle . 524551_529734
+%mor:	cconj|and det|the-Def-Art propn|Pleiades noun|tonight cconj|and propn|Jupiter cconj|and propn|Saturn aux|will-Fin-S aux|be-Inf-S verb|form-Part-Pres-S det|a-Ind-Art noun|triangle-Acc .
+%gra:	1|11|CC 2|3|DET 3|11|NSUBJ 4|11|OBL-UNMARKED 5|6|CC 6|3|CONJ 7|8|CC 8|6|CONJ 9|11|AUX 10|11|AUX 11|0|ROOT 12|13|DET 13|11|OBJ 14|11|PUNCT
+*S1:	so if you can find one you can find the others . 530415_532456
+%mor:	adv|so sconj|if pron|you-Prs-Nom-S2 aux|can-Fin-S verb|find-Inf-S noun|one-Acc pron|you-Prs-Nom-S2 aux|can-Fin-S verb|find-Inf-S det|the-Def-Art noun|other-Plur-Acc .
+%gra:	1|9|ADVMOD 2|5|MARK 3|5|NSUBJ 4|5|AUX 5|9|ADVCL 6|5|OBJ 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|11|DET 11|9|OBJ 12|9|PUNCT
+*S1:	the Pleiades if you stare directly at them they'll disappear because they're rather faint . 532676_536839
+%mor:	det|the-Def-Art propn|Pleiades-Plur sconj|if pron|you-Prs-Nom-S2 verb|stare-Fin-Ind-Pres-S2 adv|directly adp|at pron|they-Prs-Acc-P3 pron|they-Prs-Nom-P3~aux|will-Fin-S verb|disappear-Inf-S sconj|because pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|rather adj|faint-S1 .
+%gra:	1|2|DET 2|11|NSUBJ 3|5|MARK 4|5|NSUBJ 5|11|ADVCL 6|5|ADVMOD 7|8|CASE 8|5|OBL 9|11|NSUBJ 10|11|AUX 11|0|ROOT 12|16|MARK 13|16|NSUBJ 14|16|COP 15|16|ADVMOD 16|11|ADVCL 17|11|PUNCT
+*S2:	yeah I noticed +/. 536539_537500
+%mor:	intj|yeah pron|I-Prs-Nom-S1 verb|notice-Fin-Ind-Past-S1 +/.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*S4:	yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, that they .
+%mor:	sconj|that pron|they-Prs-Nom-P3 .
+%gra:	1|2|MARK 2|0|ROOT 3|2|PUNCT
+*S1:	so if you look here like if you look just a little bit aways [: away] from it so that they're slightly out_of the corner of your eye you'll be able to see them . 537860_543964
+%mor:	adv|so sconj|if pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adv|here adp|like sconj|if pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adv|just det|a-Ind-Art adj|little-S1 noun|bit adv|away adp|from pron|it-Prs-Acc-S3 sconj|so sconj|that pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|slightly verb|outaof-Fin-Pres-S det|the-Def-Art noun|corner-Acc adp|of pron|your-Prs-Gen-S2 noun|eye pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S adj|able-S1 part|to verb|see-Inf-S pron|they-Prs-Acc-P3 .
+%gra:	1|31|ADVMOD 2|4|MARK 3|4|NSUBJ 4|31|ADVCL 5|4|ADVMOD 6|4|COMPOUND-PRT 7|9|MARK 8|9|NSUBJ 9|4|ADVCL 10|14|ADVMOD 11|13|DET 12|13|AMOD 13|14|OBL-UNMARKED 14|9|ADVMOD 15|16|CASE 16|14|OBL 17|22|MARK 18|17|FIXED 19|22|NSUBJ 20|22|AUX 21|22|ADVMOD 22|9|ADVCL 23|24|DET 24|22|OBJ 25|27|CASE 26|27|NMOD-POSS 27|24|NMOD 28|31|NSUBJ 29|31|AUX 30|31|COP 31|0|ROOT 32|33|MARK 33|31|XCOMP 34|33|OBJ 35|31|PUNCT
+*S1:	it's because our eye doesn't have enough receptors &-uh if you look directly at something &-uh it loses its sensitivity . 544255_549698
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 sconj|because pron|our-Prs-Gen-P1 noun|eye aux|do-Fin-Ind-Pres-S3~part|not verb|have-Inf-S adj|enough-S1 noun|receptor-Plur-Acc sconj|if pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adv|directly adp|at pron|something-Ind-S1 pron|it-Prs-Nom-S3 verb|lose-Fin-Ind-Pres-S3 pron|its-Prs-Gen-S3 noun|sensitivity-Acc .
+%gra:	1|8|NSUBJ-OUTER 2|8|COP 3|8|MARK 4|5|NMOD-POSS 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|0|ROOT 9|10|AMOD 10|8|OBJ 11|13|MARK 12|13|NSUBJ 13|8|ADVCL 14|13|ADVMOD 15|16|CASE 16|13|OBL 17|18|NSUBJ 18|16|ACL-RELCL 19|20|NMOD-POSS 20|18|OBJ 21|8|PUNCT
+*S2:	huh +/.
+%mor:	intj|huh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, so you wanna look slightly away from those . 550939_552860
+%mor:	adv|so pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|look-Inf-S adv|slightly adv|away adp|from pron|that-Dem-P1 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|7|ADVMOD 7|5|ADVMOD 8|9|CASE 9|5|OBL 10|3|PUNCT
+*S1:	&-um let me turn these lights up just a little bit more (.) to make a point . 554882_558364
+%mor:	verb|let-Fin-Imp-S pron|I-Prs-Acc-S1 verb|turn-Inf-S det|this-Def-Dem-Plur noun|light-Plur-Acc adp|up adv|just det|a-Ind-Art adj|little-S1 noun|bit adj|more-Cmp-S1 part|to verb|make-Inf-S det|a-Ind-Art noun|point-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|5|DET 5|3|OBJ 6|3|COMPOUND-PRT 7|11|ADVMOD 8|10|DET 9|10|AMOD 10|11|OBL-UNMARKED 11|3|ADVMOD 12|13|MARK 13|11|ADVCL 14|15|DET 15|13|OBJ 16|1|PUNCT
+*S1:	when we look in the sky in the evening (.) we'll see a big arch (.) of stars here (.) and these are all pretty bright . 558695_568041
+%mor:	adv|when pron|we-Prs-Nom-P1 verb|look-Fin-Ind-Pres-P1 adp|in det|the-Def-Art noun|sky adp|in det|the-Def-Art noun|evening-Ger pron|we-Prs-Nom-P1~aux|will-Fin-S verb|see-Inf-S det|a-Ind-Art adj|big-S1 noun|arch-Acc adp|of noun|star-Plur adv|here cconj|and pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 adv|all adv|pretty adj|bright-S1 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|12|ADVCL 4|6|CASE 5|6|DET 6|3|OBL 7|9|CASE 8|9|DET 9|3|OBL 10|12|NSUBJ 11|12|AUX 12|0|ROOT 13|15|DET 14|15|AMOD 15|12|OBJ 16|17|CASE 17|15|NMOD 18|17|ADVMOD 19|24|CC 20|24|NSUBJ 21|24|COP 22|24|ADVMOD 23|24|ADVMOD 24|12|CONJ 25|12|PUNCT
+*S1:	and right here we can see Orion's belt (.) and that's very recognizable . 568541_573224
+%mor:	cconj|and adv|right adv|here pron|we-Prs-Nom-P1 aux|can-Fin-S verb|see-Inf-S propn|Orion~part|s noun|belt-Acc cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|very adj|recognizable-S1 .
+%gra:	1|6|CC 2|3|ADVMOD 3|6|ADVMOD 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|9|NMOD-POSS 8|7|CASE 9|6|OBJ 10|14|CC 11|14|NSUBJ 12|14|COP 13|14|ADVMOD 14|6|CONJ 15|6|PUNCT
+*S1:	the trick to remember is that (.) in here everything looks very close together (.) but Orion's belt when you look at it (.) in real life (.) is going to look (.) much bigger . 573585_583021
+%mor:	det|the-Def-Art noun|trick part|to verb|remember-Inf-S aux|be-Fin-Ind-Pres-S3 sconj|that adp|in adv|here pron|everything-Tot-S1 verb|look-Fin-Ind-Pres-S3 adv|very adj|close-S1 adv|together cconj|but propn|Orion~part|s noun|belt adv|when pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adp|at pron|it-Prs-Acc-S3 adp|in adj|real-S1 noun|life aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|look-Inf-S adv|much adj|big-Cmp-S1 .
+%gra:	1|2|DET 2|10|NSUBJ-OUTER 3|4|MARK 4|2|ACL 5|10|COP 6|10|MARK 7|8|CASE 8|10|OBL 9|10|NSUBJ 10|0|ROOT 11|12|ADVMOD 12|10|XCOMP 13|10|ADVMOD 14|27|CC 15|17|NMOD-POSS 16|15|CASE 17|27|NSUBJ 18|20|ADVMOD 19|20|NSUBJ 20|17|ACL 21|22|CASE 22|20|OBL 23|25|CASE 24|25|AMOD 25|20|OBL 26|27|AUX 27|10|CONJ 28|29|MARK 29|27|XCOMP 30|31|ADVMOD 31|29|XCOMP 32|10|PUNCT
+*S1:	it's going to take up a huge part of the sky . 582742_584584
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|take-Inf-S adp|up det|a-Ind-Art adj|huge-S1 noun|part-Acc adp|of det|the-Def-Art noun|sky .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|COMPOUND-PRT 7|9|DET 8|9|AMOD 9|5|OBJ 10|12|CASE 11|12|DET 12|9|NMOD 13|3|PUNCT
+*S1:	so (.) you gotta look for something a little bit bigger (.) but you'll be able to see this arch of stars (.) and Orion . 585025_591449
+%mor:	adv|so pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Past-S2-irr~part|to verb|look-Inf-S adp|for pron|something-Ind-S1 det|a-Ind-Art adj|little-S1 noun|bit adj|big-Cmp-S1 cconj|but pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S adj|able-S1 part|to verb|see-Inf-S det|this-Def-Dem-Sing noun|arch-Acc adp|of noun|star-Plur cconj|and propn|Orion .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|7|CASE 7|5|OBL 8|10|DET 9|10|AMOD 10|11|OBL-UNMARKED 11|5|XCOMP 12|16|CC 13|16|NSUBJ 14|16|AUX 15|16|COP 16|3|CONJ 17|18|MARK 18|16|XCOMP 19|20|DET 20|18|OBJ 21|22|CASE 22|20|NMOD 23|24|CC 24|22|CONJ 25|3|PUNCT
+*S1:	and what I'm going to do is just briefly run through (.) the stars that are in this part of the sky . 592330_598494
+%mor:	cconj|and pron|what-Rel-S1 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 adv|just adv|briefly verb|run-Inf-S adp|through det|the-Def-Art noun|star-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 adp|in det|this-Def-Dem-Sing noun|part adp|of det|the-Def-Art noun|sky .
+%gra:	1|11|CC 2|11|NSUBJ-OUTER 3|5|NSUBJ 4|5|AUX 5|2|ACL-RELCL 6|7|MARK 7|5|XCOMP 8|11|COP 9|11|ADVMOD 10|11|ADVMOD 11|0|ROOT 12|14|CASE 13|14|DET 14|11|OBL 15|19|NSUBJ 16|19|COP 17|19|CASE 18|19|DET 19|14|ACL-RELCL 20|22|CASE 21|22|DET 22|19|NMOD 23|11|PUNCT
+*S1:	so that when you go outside tonight you'll be able to already (.) identify certain things if you're sitting in the south and want to move like over where you can see better (.) that might be (.) wise . 598755_608247
+%mor:	sconj|so sconj|that adv|when pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Pres-S2 adv|outside noun|tonight pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S adj|able-S1 part|to adv|already verb|identify-Inf-S adj|certain-S1 noun|thing-Plur-Acc sconj|if pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|sit-Part-Pres-S adp|in det|the-Def-Art noun|south cconj|and verb|want-Fin-Ind-Pres-S2 part|to verb|move-Inf-S adp|like adp|over adv|where pron|you-Prs-Nom-S2 aux|can-Fin-S verb|see-Inf-S adj|good-Cmp-S1 pron|that-Rel aux|might-Fin-S aux|be-Inf-S adj|wise-S1 .
+%gra:	1|11|ADVMOD 2|1|FIXED 3|5|ADVMOD 4|5|NSUBJ 5|11|ADVCL 6|5|ADVMOD 7|5|OBL-UNMARKED 8|11|NSUBJ 9|11|AUX 10|11|COP 11|0|ROOT 12|14|MARK 13|14|ADVMOD 14|11|XCOMP 15|16|AMOD 16|14|OBJ 17|20|MARK 18|20|NSUBJ 19|20|AUX 20|14|ADVCL 21|23|CASE 22|23|DET 23|20|OBL 24|25|CC 25|11|CONJ 26|27|MARK 27|25|XCOMP 28|27|COMPOUND-PRT 29|30|CASE 30|33|ADVMOD 31|33|NSUBJ 32|33|AUX 33|27|ADVCL 34|33|XCOMP 35|38|NSUBJ 36|38|AUX 37|38|COP 38|34|ADVCL-RELCL 39|11|PUNCT
+*S1:	yeah and you'll be able to see better (.) from here . 608629_611672
+%mor:	intj|yeah cconj|and pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S adj|able-S1 part|to verb|see-Inf-S adj|good-Cmp-S1 adp|from adv|here .
+%gra:	1|6|DISCOURSE 2|6|CC 3|6|NSUBJ 4|6|AUX 5|6|COP 6|0|ROOT 7|8|MARK 8|6|XCOMP 9|8|XCOMP 10|11|CASE 11|8|OBL 12|6|PUNCT
+*S1:	can you see okay there ? 611252_612113
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|see-Inf-S adj|okay-S1 adv|there ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|3|ADVMOD 6|3|PUNCT
+*S1:	&=pause_while_students_move okay &-um let's start with Orion (.) does anybody know what Orion's occupation is ? 627975_633242
+%mor:	intj|okay verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|start-Inf-S adp|with propn|Orion aux|do-Fin-Ind-Pres-S3 pron|anybody-Ind-S1 verb|know-Inf-S pron|what-Int-S1 propn|Orion~part|s noun|occupation aux|be-Fin-Ind-Pres-S3 ?
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|6|CASE 6|4|OBL 7|9|AUX 8|9|NSUBJ 9|2|PARATAXIS 10|9|OBJ 11|13|NMOD-POSS 12|11|CASE 13|10|NSUBJ 14|10|COP 15|2|PUNCT
+*SUF:	hunter .
+%mor:	noun|hunter .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	hunter . 633302_633802
+%mor:	noun|hunter .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	(o)kay so he's a hunter so he's got a_couple_of weapons with him (.) but what we see he's wearing a belt (.) and (.) these four points (.) here (.) form a rectangle and we can imagine that they are being (.) cinched [: clinched] by this belt so he's wearing a tunic (.) cinched [: clinched] by a belt . 635745_652754
+%mor:	intj|okay adv|so pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|hunter sconj|so pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-irr noun|acoupleof noun|weapon-Plur-Acc adp|with pron|he-Prs-Acc-S3 cconj|but pron|what-Rel-S1 pron|we-Prs-Nom-P1 verb|see-Fin-Ind-Pres-P1 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|wear-Part-Pres-S det|a-Ind-Art noun|belt-Acc cconj|and det|this-Def-Dem-Plur num|four noun|point-Plur adv|here verb|form-Fin-Ind-Pres-P3 det|a-Ind-Art noun|rectangle-Acc cconj|and pron|we-Prs-Nom-P1 aux|can-Fin-S verb|imagine-Inf-S sconj|that pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 aux|be-Part-Pres-S verb|clinch-Part-Past-S adp|by det|this-Def-Dem-Sing noun|belt sconj|so pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|wear-Part-Pres-S det|a-Ind-Art noun|tunic-Acc verb|clinch-Part-Past-S adp|by det|a-Ind-Art noun|belt .
+%gra:	1|6|DISCOURSE 2|6|ADVMOD 3|6|NSUBJ 4|6|COP 5|6|DET 6|0|ROOT 7|10|ADVMOD 8|10|NSUBJ 9|10|AUX 10|6|PARATAXIS 11|12|COMPOUND 12|10|OBJ 13|14|CASE 14|10|OBL 15|21|CC 16|21|NSUBJ-OUTER 17|18|NSUBJ 18|16|ACL-RELCL 19|21|NSUBJ 20|21|AUX 21|6|CONJ 22|23|DET 23|21|OBJ 24|29|CC 25|27|DET 26|27|NUMMOD 27|29|NSUBJ 28|27|ADVMOD 29|6|CONJ 30|31|DET 31|29|OBJ 32|35|CC 33|35|NSUBJ 34|35|AUX 35|29|CONJ 36|40|MARK 37|40|NSUBJ-PASS 38|40|AUX 39|40|AUX-PASS 40|35|CCOMP 41|43|CASE 42|43|DET 43|40|OBL-AGENT 44|47|MARK 45|47|NSUBJ 46|47|AUX 47|35|ADVCL 48|49|DET 49|47|OBJ 50|49|ACL 51|53|CASE 52|53|DET 53|50|OBL-AGENT 54|6|PUNCT
+*S1:	dangling from his belt (.) is a scabbard (.) and actually (.) &~they it looks like there are three stars that make up the sword here . 653135_660509
+%mor:	verb|dangle-Ger-S adp|from pron|his-Prs-Gen-S3 noun|belt aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|scabbard cconj|and adv|actually pron|it-Prs-Nom-S3 verb|look-Fin-Ind-Pres-S3 sconj|like pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 num|three noun|star-Plur pron|that-Rel verb|make-Fin-Ind-Pres-P3 adp|up det|the-Def-Art noun|sword-Acc adv|here .
+%gra:	1|7|CSUBJ 2|4|CASE 3|4|NMOD-POSS 4|1|OBL 5|7|COP 6|7|DET 7|0|ROOT 8|11|CC 9|11|ADVMOD 10|11|EXPL 11|7|CONJ 12|14|MARK 13|14|EXPL 14|11|ADVCL 15|16|NUMMOD 16|14|NSUBJ 17|18|NSUBJ 18|16|ACL-RELCL 19|18|COMPOUND-PRT 20|21|DET 21|18|OBJ 22|18|ADVMOD 23|7|PUNCT
+*S1:	the middle one is the Orion Nebula . 660630_662654
+%mor:	det|the-Def-Art adj|middle-S1 noun|one aux|be-Fin-Ind-Pres-S3 det|the-Def-Art propn|Orion propn|Nebula .
+%gra:	1|3|DET 2|3|AMOD 3|7|NSUBJ 4|7|COP 5|7|DET 6|7|COMPOUND 7|0|ROOT 8|7|PUNCT
+*S1:	so &-uh that's another thing if you've got a telescope it's a_lot_of fun to look at (.) and in this arm (.) you go out to his elbow here and out to his hand . 663355_673082
+%mor:	adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|thing-Ger sconj|if pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|get-Part-Past-S-irr det|a-Ind-Art noun|telescope-Acc pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|alotof-S1 adj|fun-S1 part|to verb|look-Inf-S adp|at cconj|and adp|in det|this-Def-Dem-Sing noun|arm pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Pres-S2 adv|out adp|to pron|his-Prs-Gen-S3 noun|elbow adv|here cconj|and adv|out adp|to pron|his-Prs-Gen-S3 noun|hand .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|9|MARK 7|9|NSUBJ 8|9|AUX 9|5|ADVCL 10|11|DET 11|9|OBJ 12|15|EXPL 13|15|COP 14|15|ADVMOD 15|5|PARATAXIS 16|17|MARK 17|15|XCOMP 18|17|OBL 19|24|CC 20|22|CASE 21|22|DET 22|24|OBL 23|24|NSUBJ 24|5|CONJ 25|24|ADVMOD 26|28|CASE 27|28|NMOD-POSS 28|24|OBL 29|24|ADVMOD 30|31|CC 31|29|CONJ 32|34|CASE 33|34|NMOD-POSS 34|31|OBL 35|5|PUNCT
+*S1:	&-uh this is a club . 673622_675063
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|club .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*S1:	so he's carrying a club . 675284_676524
+%mor:	adv|so pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|carry-Part-Pres-S det|a-Ind-Art noun|club-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*S1:	and (.) in this hand here we see four stars that are kind of curved . 677385_681773
+%mor:	cconj|and adp|in det|this-Def-Dem-Sing noun|hand adv|here pron|we-Prs-Nom-P1 verb|see-Fin-Ind-Pres-P1 num|four noun|star-Plur-Acc pron|that-Rel aux|be-Fin-Ind-Pres-P3 noun|kind adp|of verb|curved-Part-Past-S .
+%gra:	1|7|CC 2|4|CASE 3|4|DET 4|7|OBL 5|4|ADVMOD 6|7|NSUBJ 7|0|ROOT 8|9|NUMMOD 9|7|OBJ 10|14|NSUBJ 11|14|COP 12|14|ADVMOD 13|12|FIXED 14|9|ACL-RELCL 15|7|PUNCT
+*S1:	that's his shield . 681975_682896
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 noun|shield .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|NMOD-POSS 4|0|ROOT 5|4|PUNCT
+*S1:	so in his right arm he's got a club (.) in his left arm he has a shield . 683117_686784
+%mor:	adv|so adp|in pron|his-Prs-Gen-S3 adj|right-S1 noun|arm pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-irr det|a-Ind-Art noun|club-Acc adp|in pron|his-Prs-Gen-S3 adj|left-S1 noun|arm pron|he-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art noun|shield-Acc .
+%gra:	1|8|ADVMOD 2|5|CASE 3|5|NMOD-POSS 4|5|AMOD 5|8|OBL 6|8|NSUBJ 7|8|AUX 8|0|ROOT 9|10|DET 10|8|OBJ 11|14|CASE 12|14|NMOD-POSS 13|14|AMOD 14|8|OBL 15|16|NSUBJ 16|8|PARATAXIS 17|18|DET 18|16|OBJ 19|8|PUNCT
+*S1:	and (.) there are two stars here that are bright enough that we (.) should learn what they are . 687705_693109
+%mor:	cconj|and pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 num|two noun|star-Plur adv|here pron|that-Rel aux|be-Fin-Ind-Pres-P3 adj|bright-S1 adv|enough sconj|that pron|we-Prs-Nom-P1 aux|should-Fin-S verb|learn-Inf-S pron|what-Rel-S1 pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|5|NUMMOD 5|3|NSUBJ 6|5|ADVMOD 7|9|NSUBJ 8|9|COP 9|5|ACL-RELCL 10|9|ADVMOD 11|14|MARK 12|14|NSUBJ 13|14|AUX 14|9|ADVCL 15|14|OBJ 16|17|NSUBJ 17|15|ACL-RELCL 18|3|PUNCT
+*S1:	this star up here is called Betelgeuse . 693249_695350
+%mor:	det|this-Def-Dem-Sing noun|star adp|up adv|here aux|be-Fin-Ind-Pres-S3 verb|call-Part-Past-S propn|Betelgeuse .
+%gra:	1|2|DET 2|6|NSUBJ-PASS 3|2|COMPOUND-PRT 4|2|ADVMOD 5|6|AUX-PASS 6|0|ROOT 7|6|XCOMP 8|6|PUNCT
+*S1:	and &-uh anybody heard of that name before ? 696512_698893
+%mor:	cconj|and pron|anybody-Ind-S1 verb|hear-Fin-Ind-Past-S3-irr adp|of det|that-Def-Dem-Sing noun|name adv|before ?
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|ADVMOD 8|3|PUNCT
+*S2:	yeah .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*SS:	yeah . 698733_699233
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	yeah . 699134_699634
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	the Disney cartoon or Disney movie was named after that star . 700395_703857
+%mor:	det|the-Def-Art propn|Disney noun|cartoon cconj|or propn|Disney noun|movie aux|be-Fin-Ind-Past-S3-irr verb|name-Part-Past-S adp|after det|that-Def-Dem-Sing noun|star .
+%gra:	1|3|DET 2|3|COMPOUND 3|8|NSUBJ-PASS 4|6|CC 5|6|COMPOUND 6|3|CONJ 7|8|AUX-PASS 8|0|ROOT 9|11|CASE 10|11|DET 11|8|OBL 12|8|PUNCT
+*S1:	this star is very red (.) so (.) it tells you right there that (.) this star is relatively cool . 704458_711242
+%mor:	det|this-Def-Dem-Sing noun|star aux|be-Fin-Ind-Pres-S3 adv|very adj|red-S1 adv|so pron|it-Prs-Nom-S3 verb|tell-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 adv|right adv|there sconj|that det|this-Def-Dem-Sing noun|star aux|be-Fin-Ind-Pres-S3 adv|relatively adj|cool-S1 .
+%gra:	1|2|DET 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|8|ADVMOD 7|8|NSUBJ 8|5|PARATAXIS 9|8|IOBJ 10|11|ADVMOD 11|8|ADVMOD 12|17|MARK 13|14|DET 14|17|NSUBJ 15|17|COP 16|17|ADVMOD 17|8|CCOMP 18|5|PUNCT
+*S1:	and this star down here +//. 712063_713484
+%mor:	cconj|and det|this-Def-Dem-Sing noun|star adp|down adv|here +//.
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*S1:	oh I didn't even tell you what this +//. 713244_714744
+%mor:	intj|oh pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Past-S1-irr~part|not adv|even verb|tell-Inf-S pron|you-Prs-Acc-S2 pron|what-Int-S1 pron|this-Dem-S1 +//.
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|AUX 4|6|ADVMOD 5|6|ADVMOD 6|0|ROOT 7|6|IOBJ 8|6|OBJ 9|8|NSUBJ 10|6|PUNCT
+*S1:	this is his right shoulder (.) or his right armpit (.) you know he's holding the club up so (.) that's Betelgeuse and then down on his left side (.) this is his left leg or his left knee or his left foot (.) depending on who you talk to (.) and that is Rigel . 714345_729364
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 adj|right-S1 noun|shoulder cconj|or pron|his-Prs-Gen-S3 adj|right-S1 noun|armpit pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|hold-Part-Pres-S det|the-Def-Art noun|club-Acc adp|up adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 propn|Betelgeuse cconj|and adv|then adv|down adp|on pron|his-Prs-Gen-S3 adj|left-S1 noun|side pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 adj|left-S1 noun|leg cconj|or pron|his-Prs-Gen-S3 adj|left-S1 noun|knee cconj|or pron|his-Prs-Gen-S3 adj|left-S1 noun|foot verb|depend-Part-Pres-S adp|on pron|who-Int pron|you-Prs-Nom-S2 verb|talk-Fin-Ind-Pres-S2 adp|to cconj|and pron|that-Dem aux|be-Fin-Ind-Pres-S3 propn|Rigel .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|NMOD-POSS 4|5|AMOD 5|0|ROOT 6|9|CC 7|9|NMOD-POSS 8|9|AMOD 9|5|CONJ 10|11|NSUBJ 11|5|PARATAXIS 12|14|NSUBJ 13|14|AUX 14|11|CCOMP 15|16|DET 16|14|OBJ 17|14|COMPOUND-PRT 18|21|ADVMOD 19|21|NSUBJ 20|21|COP 21|5|PARATAXIS 22|33|CC 23|24|ADVMOD 24|21|CONJ 25|28|CASE 26|28|NMOD-POSS 27|28|AMOD 28|21|CONJ 29|33|NSUBJ 30|33|COP 31|33|NMOD-POSS 32|33|AMOD 33|21|CONJ 34|37|CC 35|37|NMOD-POSS 36|37|AMOD 37|33|CONJ 38|41|CC 39|41|NMOD-POSS 40|41|AMOD 41|33|CONJ 42|44|CASE 43|42|FIXED 44|33|NMOD 45|46|NSUBJ 46|44|ACL-RELCL 47|46|OBL 48|51|CC 49|51|NSUBJ 50|51|COP 51|33|CONJ 52|5|PUNCT
+*S1:	so we've got Betelgeuse and Rigel (.) anybody know what Orion is hunting ? 730705_736433
+%mor:	adv|so pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-irr propn|Betelgeuse-Acc cconj|and propn|Rigel pron|anybody-Ind-S1 verb|know-Inf-S pron|what-Rel-S1 propn|Orion aux|be-Fin-Ind-Pres-S3 verb|hunt-Part-Pres-S ?
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|7|CC 7|5|CONJ 8|5|CONJ 9|4|XCOMP 10|13|OBJ 11|13|NSUBJ 12|13|AUX 13|9|CCOMP 14|4|PUNCT
+*S2:	a bear ? 738517_739137
+%mor:	det|a-Ind-Art noun|bear ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	(o)kay not hunting a bear +/. 738898_740820
+%mor:	intj|okay part|not verb|hunt-Part-Pres-S det|a-Ind-Art noun|bear-Acc +/.
+%gra:	1|3|DISCOURSE 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*S2:	dang +/. 740601_741101
+%mor:	noun|dang +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, no good [/] good guess &-uh . 741382_742883
+%mor:	det|no-Def-Neg adj|good-S1 noun|guess .
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*S2:	(be)cause of Ursa that's why . 742423_743544
+%mor:	adp|because adp|of propn|Ursa pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|why .
+%gra:	1|3|CASE 2|1|FIXED 3|6|OBL 4|6|NSUBJ 5|6|COP 6|0|ROOT 7|6|PUNCT
+*S4:	a bull ?
+%mor:	det|a-Ind-Art noun|bull ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	Ursa the bears are both in the north Ursa Minor is here +/. 745225_748449
+%mor:	propn|Ursa det|the-Def-Art noun|bear-Plur aux|be-Fin-Ind-Pres-P3 adv|both adp|in det|the-Def-Art noun|north propn|Ursa propn|Minor aux|be-Fin-Ind-Pres-S3 adv|here +/.
+%gra:	1|12|NSUBJ 2|3|DET 3|1|APPOS 4|12|COP 5|10|ADVMOD 6|10|CASE 7|10|DET 8|10|COMPOUND 9|10|COMPOUND 10|12|NSUBJ 11|12|COP 12|0|ROOT 13|12|PUNCT
+*S2:	dang +/.
+%mor:	noun|dang +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, Ursa Major is here +/. 748550_749852
+%mor:	propn|Ursa propn|Major aux|be-Fin-Ind-Pres-S3 adv|here +/.
+%gra:	1|4|NSUBJ 2|1|FLAT 3|4|COP 4|0|ROOT 5|4|PUNCT
+*S2:	+, dang +/. 749692_750192
+%mor:	noun|dang +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, other guesses ? 750954_751635
+%mor:	adj|other-S1 noun|guesse-Plur ?
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*S1:	it is an animal . 751816_752637
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|animal .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*S3:	a bull ? 752677_753258
+%mor:	det|a-Ind-Art noun|bull ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S4:	Taurus ?
+%mor:	propn|Taurus ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	Taurus . 753459_753959
+%mor:	propn|Taurus .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	Taurus is a bull . 754380_755461
+%mor:	propn|Taurus aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|bull .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*S1:	and that is who he's fighting . 755663_756964
+%mor:	cconj|and pron|that-Dem aux|be-Fin-Ind-Pres-S3 pron|who-Rel pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|fight-Part-Pres-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|7|NSUBJ 6|7|AUX 7|4|ACL-RELCL 8|4|PUNCT
+*S1:	what we're going to do is (.) the belt is here (.) we'll go to the right (.) and we get to this star (.) this is Aldebaran (.) and Aldebaran is the eye of Taurus . 757355_768584
+%mor:	pron|what-Int-S1 pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|belt aux|be-Fin-Ind-Pres-S3 adv|here pron|we-Prs-Nom-P1~aux|will-Fin-S verb|go-Inf-S adp|to det|the-Def-Art noun|right cconj|and pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Pres-P1 adp|to det|this-Def-Dem-Sing noun|star pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 propn|Aldebaran cconj|and propn|Aldebaran aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|eye adp|of propn|Taurus .
+%gra:	1|11|NSUBJ-OUTER 2|4|NSUBJ 3|4|AUX 4|1|ACL-RELCL 5|6|MARK 6|4|XCOMP 7|11|COP 8|9|DET 9|11|NSUBJ 10|11|COP 11|0|ROOT 12|14|NSUBJ 13|14|AUX 14|11|CCOMP 15|17|CASE 16|17|DET 17|14|OBL 18|26|CC 19|20|NSUBJ 20|26|CONJ 21|23|CASE 22|23|DET 23|20|OBL 24|26|NSUBJ 25|26|COP 26|14|CONJ 27|31|CC 28|31|NSUBJ 29|31|COP 30|31|DET 31|26|CONJ 32|33|CASE 33|31|NMOD 34|11|PUNCT
+*S1:	Taurus is a little bit unfortunate &-uh in the way he's drawn . 769265_773234
+%mor:	propn|Taurus aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|little-S1 noun|bit adj|unfortunate-S1 adp|in det|the-Def-Art noun|way pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|draw-Part-Past-S-irr .
+%gra:	1|6|NSUBJ 2|6|COP 3|5|DET 4|5|AMOD 5|6|OBL-UNMARKED 6|0|ROOT 7|9|CASE 8|9|DET 9|6|OBL 10|12|NSUBJ-PASS 11|12|AUX-PASS 12|9|ACL-RELCL 13|6|PUNCT
+*S1:	but he's got two very distinguishing features and those are his horns . 773556_776923
+%mor:	cconj|but pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-irr num|two adv|very verb|distinguish-Ger-S noun|feature-Plur-Acc cconj|and pron|that-Dem-P1 aux|be-Fin-Ind-Pres-P3 pron|his-Prs-Gen-S3 noun|horn-Plur .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|8|NUMMOD 6|7|ADVMOD 7|8|AMOD 8|4|OBJ 9|13|CC 10|13|NSUBJ 11|13|COP 12|13|NMOD-POSS 13|4|CONJ 14|4|PUNCT
+*S1:	and (.) if we start at Aldebaran (.) and we move out here (.) that's one horn (.) we move out here (.) that's the other horn . 777505_785717
+%mor:	cconj|and sconj|if pron|we-Prs-Nom-P1 verb|start-Fin-Ind-Pres-P1 adp|at propn|Aldebaran cconj|and pron|we-Prs-Nom-P1 verb|move-Fin-Ind-Pres-P1 adp|out adv|here pron|that-Dem~aux|be-Fin-Ind-Pres-S3 num|one noun|horn pron|we-Prs-Nom-P1 verb|move-Fin-Ind-Pres-P1 adp|out adv|here pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|other-S1 noun|horn .
+%gra:	1|15|CC 2|4|MARK 3|4|NSUBJ 4|15|ADVCL 5|6|CASE 6|4|OBL 7|9|CC 8|9|NSUBJ 9|4|CONJ 10|9|COMPOUND-PRT 11|9|ADVMOD 12|15|NSUBJ 13|15|COP 14|15|NUMMOD 15|0|ROOT 16|17|NSUBJ 17|15|ACL-RELCL 18|17|COMPOUND-PRT 19|17|ADVMOD 20|24|NSUBJ 21|24|COP 22|24|DET 23|24|AMOD 24|15|PARATAXIS 25|15|PUNCT
+*S1:	now what we notice (.) okay . 785578_787059
+%mor:	adv|now pron|what-Rel-S1 pron|we-Prs-Nom-P1 verb|notice-Fin-Ind-Pres-P1 intj|okay .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|ACL-RELCL 5|4|DISCOURSE 6|2|PUNCT
+*S1:	height of horn (.) height of Orion . 787140_789463
+%mor:	noun|height adp|of noun|horn noun|height adp|of propn|Orion .
+%gra:	1|0|ROOT 2|4|CASE 3|4|COMPOUND 4|1|NMOD 5|6|CASE 6|4|NMOD 7|1|PUNCT
+*S1:	&=laughs:SUm &=laughs no wonder Orion was a little bit scared . 792285_794247
+%mor:	det|no-Def-Neg noun|wonder propn|Orion aux|be-Fin-Ind-Past-S3-irr det|a-Ind-Art adj|little-S1 noun|bit adj|scared-S1 .
+%gra:	1|2|DET 2|0|ROOT 3|8|NSUBJ 4|8|COP 5|7|DET 6|7|AMOD 7|8|OBL-UNMARKED 8|2|APPOS 9|2|PUNCT
+*S1:	so (.) Taurus here now the rest of his body is really impressive . 795289_798774
+%mor:	adv|so propn|Taurus adv|here adv|now det|the-Def-Art noun|rest adp|of pron|his-Prs-Gen-S3 noun|body aux|be-Fin-Ind-Pres-S3 adv|really adj|impressive-S1 .
+%gra:	1|12|ADVMOD 2|12|NSUBJ 3|12|ADVMOD 4|12|ADVMOD 5|6|DET 6|12|NSUBJ 7|9|CASE 8|9|NMOD-POSS 9|6|NMOD 10|12|COP 11|12|ADVMOD 12|0|ROOT 13|12|PUNCT
+*S1:	this is his head . 799476_800517
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 noun|head .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|NMOD-POSS 4|0|ROOT 5|4|PUNCT
+*S1:	and his head is actually made up of the stars in another cluster called the (.) Hyades . 800798_805104
+%mor:	cconj|and pron|his-Prs-Gen-S3 noun|head aux|be-Fin-Ind-Pres-S3 adv|actually verb|make-Part-Past-S-irr adp|up adp|of det|the-Def-Art noun|star-Plur adp|in det|another-Def-Ind noun|cluster verb|call-Part-Past-S det|the-Def-Art propn|Hyades .
+%gra:	1|6|CC 2|3|NMOD-POSS 3|6|NSUBJ-PASS 4|6|AUX-PASS 5|6|ADVMOD 6|0|ROOT 7|6|COMPOUND-PRT 8|10|CASE 9|10|DET 10|6|OBL 11|13|CASE 12|13|DET 13|10|NMOD 14|13|ACL 15|16|DET 16|14|XCOMP 17|6|PUNCT
+*S1:	so this is the Hyades that's the Pleiades . 806085_808148
+%mor:	adv|so pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art propn|Hyades-Plur pron|that-Rel~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art propn|Pleiades .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|9|NSUBJ 7|9|COP 8|9|DET 9|5|ACL-RELCL 10|5|PUNCT
+*S1:	so his head is here and his body (.) is here . 808751_811796
+%mor:	adv|so pron|his-Prs-Gen-S3 noun|head aux|be-Fin-Ind-Pres-S3 adv|here cconj|and pron|his-Prs-Gen-S3 noun|body aux|be-Fin-Ind-Pres-S3 adv|here .
+%gra:	1|5|ADVMOD 2|3|NMOD-POSS 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|10|CC 7|8|NMOD-POSS 8|10|NSUBJ 9|10|COP 10|5|CONJ 11|5|PUNCT
+*S1:	not terribly impressive . 813922_815044
+%mor:	part|not adv|terribly adj|impressive-S1 .
+%gra:	1|3|ADVMOD 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*S1:	I think this is part of his body too but (.) kinda hard to see a bull but he does have impressive horns (.) and the Pleiades is riding on his back . 815105_822816
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 noun|part adp|of pron|his-Prs-Gen-S3 noun|body adv|too cconj|but adv|kinda adj|hard-S1 part|to verb|see-Inf-S det|a-Ind-Art noun|bull-Acc cconj|but pron|he-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3 verb|have-Inf-S adj|impressive-S1 noun|horn-Plur-Acc cconj|and det|the-Def-Art propn|Pleiades aux|be-Fin-Ind-Pres-S3 verb|ride-Part-Pres-S adp|on pron|his-Prs-Gen-S3 noun|back .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|NSUBJ 4|5|COP 5|2|CCOMP 6|8|CASE 7|8|NMOD-POSS 8|5|NMOD 9|5|ADVMOD 10|12|CC 11|12|ADVMOD 12|5|CONJ 13|14|MARK 14|12|XCOMP 15|16|DET 16|14|OBJ 17|20|CC 18|20|NSUBJ 19|20|AUX 20|2|CONJ 21|22|AMOD 22|20|OBJ 23|27|CC 24|25|DET 25|27|NSUBJ 26|27|AUX 27|20|CONJ 28|30|CASE 29|30|NMOD-POSS 30|27|OBL 31|2|PUNCT
+*S1:	so is Orion hunting by himself ? 824640_826442
+%mor:	adv|so aux|be-Fin-Ind-Pres-S3 propn|Orion noun|hunting-Ger adp|by pron|himself-Prs-Acc-reflx-S3 ?
+%gra:	1|4|ADVMOD 2|4|COP 3|4|COMPOUND 4|0|ROOT 5|6|CASE 6|4|NMOD 7|4|PUNCT
+*SS:	no . 827584_828084
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	no he has with him two companions what kind of animals are they ? 827985_831347
+%mor:	intj|no pron|he-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 adp|with pron|he-Prs-Acc-S3 num|two noun|companion-Plur-Acc det|what-Def-Int noun|kind adp|of noun|animal-Plur aux|be-Fin-Ind-Pres-P3 pron|they-Prs-Nom-P3 ?
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|CASE 5|3|OBL 6|7|NUMMOD 7|3|OBJ 8|9|DET 9|13|NSUBJ 10|11|CASE 11|9|NMOD 12|13|COP 13|3|PARATAXIS 14|3|PUNCT
+*SS:	dogs . 831027_831527
+%mor:	noun|dog-Plur .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	dogs so he's got two hunting dogs with him . 831788_834369
+%mor:	noun|dog-Plur adv|so pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-irr num|two noun|hunting-Ger noun|dog-Plur-Acc adp|with pron|he-Prs-Acc-S3 .
+%gra:	1|5|VOCATIVE 2|5|ADVMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|8|NUMMOD 7|8|COMPOUND 8|5|OBJ 9|10|CASE 10|5|OBL 11|5|PUNCT
+*S1:	we can get to the first hunting dog by following the belt down to the left . 834910_838973
+%mor:	pron|we-Prs-Nom-P1 aux|can-Fin-S verb|get-Inf-S adp|to det|the-Def-Art adj|first-S1 noun|hunting-Ger noun|dog sconj|by verb|follow-Part-Pres-S det|the-Def-Art noun|belt-Acc adv|down adp|to det|the-Def-Art noun|left .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|8|CASE 5|8|DET 6|8|AMOD 7|8|COMPOUND 8|3|OBL 9|10|MARK 10|3|ADVCL 11|12|DET 12|10|OBJ 13|10|ADVMOD 14|16|CASE 15|16|DET 16|10|OBL 17|3|PUNCT
+*S1:	and this star is Sirius . 839814_840954
+%mor:	cconj|and det|this-Def-Dem-Sing noun|star aux|be-Fin-Ind-Pres-S3 propn|Sirius .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*S1:	Sirius is the Dog Star (.) by nickname . 842255_844898
+%mor:	propn|Sirius aux|be-Fin-Ind-Pres-S3 det|the-Def-Art propn|dog propn|Star adp|by noun|nickname .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|COMPOUND 5|0|ROOT 6|7|CASE 7|5|NMOD 8|5|PUNCT
+*S1:	and Sirius other than (.) the moon and the planets is the brightest thing that you'll see in the sky . 844998_851146
+%mor:	cconj|and propn|Sirius adj|other-S1 adp|than det|the-Def-Art noun|moon cconj|and det|the-Def-Art noun|planet-Plur aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|brightest-Sup-S1 noun|thing-Ger pron|that-Rel pron|you-Prs-Nom-S2~aux|will-Fin-S verb|see-Inf-S adp|in det|the-Def-Art noun|sky .
+%gra:	1|13|CC 2|13|NSUBJ 3|2|AMOD 4|6|CASE 5|6|DET 6|3|OBL 7|9|CC 8|9|DET 9|6|CONJ 10|13|COP 11|13|DET 12|13|AMOD 13|0|ROOT 14|17|OBJ 15|17|NSUBJ 16|17|AUX 17|13|ACL-RELCL 18|20|CASE 19|20|DET 20|17|OBL 21|13|PUNCT
+*S1:	so tonight Sirius will be very bright (.) and Sirius is part of Canis Major the big dog . 851187_857274
+%mor:	adv|so noun|tonight propn|Sirius aux|will-Fin-S aux|be-Inf-S adv|very adj|bright-S1 cconj|and propn|Sirius aux|be-Fin-Ind-Pres-S3 noun|part adp|of propn|Canis propn|Major det|the-Def-Art adj|big-S1 noun|dog .
+%gra:	1|7|ADVMOD 2|7|OBL-UNMARKED 3|7|NSUBJ 4|7|AUX 5|7|COP 6|7|ADVMOD 7|0|ROOT 8|11|CC 9|11|NSUBJ 10|11|COP 11|7|CONJ 12|13|CASE 13|11|NMOD 14|13|FLAT 15|17|DET 16|17|AMOD 17|13|APPOS 18|7|PUNCT
+*S1:	and this is actually drawn pretty well . 857635_859617
+%mor:	cconj|and pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 adv|actually verb|draw-Part-Past-S-irr adv|pretty adv|well .
+%gra:	1|5|CC 2|5|NSUBJ-PASS 3|5|AUX-PASS 4|5|ADVMOD 5|0|ROOT 6|7|ADVMOD 7|5|ADVMOD 8|5|PUNCT
+*S1:	up here we have the head (.) and if Sirius is the eye (.) these four stars are his ears (.) and these four are his mouth . 860259_870334
+%mor:	adv|up adv|here pron|we-Prs-Nom-P1 verb|have-Fin-Ind-Pres-P1 det|the-Def-Art noun|head-Acc cconj|and sconj|if propn|Sirius aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|eye det|this-Def-Dem-Plur num|four noun|star-Plur aux|be-Fin-Ind-Pres-P3 pron|his-Prs-Gen-S3 noun|ear-Plur cconj|and det|this-Def-Dem-Plur num|four aux|be-Fin-Ind-Pres-P3 pron|his-Prs-Gen-S3 noun|mouth .
+%gra:	1|4|ADVMOD 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|18|CC 8|12|MARK 9|12|NSUBJ 10|12|COP 11|12|DET 12|18|ADVCL 13|15|DET 14|15|NUMMOD 15|18|NSUBJ 16|18|COP 17|18|NMOD-POSS 18|4|CONJ 19|24|CC 20|21|DET 21|24|NSUBJ 22|24|COP 23|24|NMOD-POSS 24|18|CONJ 25|4|PUNCT
+*S1:	so he's yapping at something (.) so his head is very large (.) then these stars form his backbone (.) and his tail (.) and his back legs are here and his front legs are there . 870575_882350
+%mor:	adv|so pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|yapp-Part-Pres-S adp|at pron|something-Ind-S1 sconj|so pron|his-Prs-Gen-S3 noun|head aux|be-Fin-Ind-Pres-S3 adv|very adj|large-S1 adv|then det|this-Def-Dem-Plur noun|star-Plur verb|form-Fin-Ind-Pres-P3 pron|his-Prs-Gen-S3 noun|backbone-Acc cconj|and pron|his-Prs-Gen-S3 noun|tail cconj|and pron|his-Prs-Gen-S3 noun|back noun|leg-Plur aux|be-Fin-Ind-Pres-P3 adv|here cconj|and pron|his-Prs-Gen-S3 adj|front-S1 noun|leg-Plur aux|be-Fin-Ind-Pres-P3 adv|there .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|CASE 6|4|OBL 7|12|MARK 8|9|NMOD-POSS 9|12|NSUBJ 10|12|COP 11|12|ADVMOD 12|4|ADVCL 13|16|ADVMOD 14|15|DET 15|16|NSUBJ 16|4|PARATAXIS 17|18|NMOD-POSS 18|16|OBJ 19|27|CC 20|21|NMOD-POSS 21|27|NSUBJ 22|27|CC 23|25|NMOD-POSS 24|25|COMPOUND 25|27|NSUBJ 26|27|COP 27|16|CONJ 28|33|CC 29|31|NMOD-POSS 30|31|AMOD 31|33|NSUBJ 32|33|COP 33|27|CONJ 34|4|PUNCT
+*S1:	so a big head and a little body . 882451_885014
+%mor:	adv|so det|a-Ind-Art adj|big-S1 noun|head cconj|and det|a-Ind-Art adj|little-S1 noun|body .
+%gra:	1|4|DISCOURSE 2|4|DET 3|4|AMOD 4|0|ROOT 5|8|CC 6|8|DET 7|8|AMOD 8|4|CONJ 9|4|PUNCT
+*S1:	can we call see how that works ? 885255_886555
+%mor:	aux|can-Fin-S pron|we-Prs-Nom-P1 verb|call-Inf-S verb|see-Inf-S adv|how pron|that-Dem verb|work-Fin-Ind-Pres-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|4|OBJ 6|7|NSUBJ 7|5|ADVCL-RELCL 8|3|PUNCT
+*SS:	yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, does it remind you of a particular type of dog ? 887096_889257
+%mor:	aux|do-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 verb|remind-Inf-S pron|you-Prs-Acc-S2 adp|of det|a-Ind-Art adj|particular-S1 noun|type adp|of noun|dog ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|8|CASE 6|8|DET 7|8|AMOD 8|3|OBL 9|10|CASE 10|8|NMOD 11|3|PUNCT
+*S1:	I always I don't know the name for these but if you draw a little bowtie (.) on his neck (.) and put him on a sweatshirt (.) look (.) you've seen those right ? 891319_900124
+%mor:	pron|I-Prs-Nom-S1 adv|always pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S det|the-Def-Art noun|name-Acc adp|for pron|this-Dem-P1 cconj|but sconj|if pron|you-Prs-Nom-S2 verb|draw-Fin-Ind-Pres-S2 det|a-Ind-Art adj|little-S1 noun|bowtie-Acc adp|on pron|his-Prs-Gen-S3 noun|neck cconj|and verb|put-Fin-Ind-Pres-S1 pron|he-Prs-Acc-S3 adp|on det|a-Ind-Art noun|sweatshirt noun|look pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|see-Part-Past-S-irr det|that-Def-Dem-Plur adj|right-S1 ?
+%gra:	1|6|NSUBJ 2|6|ADVMOD 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|8|DET 8|6|OBJ 9|10|CASE 10|6|OBL 11|30|CC 12|14|MARK 13|14|NSUBJ 14|30|ADVCL 15|17|DET 16|17|AMOD 17|14|OBJ 18|20|CASE 19|20|NMOD-POSS 20|14|OBL 21|22|CC 22|14|CONJ 23|22|OBJ 24|27|CASE 25|27|DET 26|27|COMPOUND 27|22|OBL 28|30|NSUBJ 29|30|AUX 30|6|CONJ 31|32|DET 32|30|OBJ 33|6|PUNCT
+*S2:	those are basset hounds . 899845_901586
+%mor:	pron|that-Dem-P1 aux|be-Fin-Ind-Pres-P3 noun|basset noun|hound-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|COMPOUND 4|0|ROOT 5|4|PUNCT
+*S1:	no they're not basset hounds are they ? 901247_902708
+%mor:	intj|no pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 part|not noun|basset noun|hound-Plur aux|be-Fin-Ind-Pres-P3 pron|they-Prs-Nom-P3 ?
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|COP 4|6|ADVMOD 5|6|COMPOUND 6|0|ROOT 7|8|COP 8|6|PARATAXIS 9|6|PUNCT
+*S2:	they're not ? 902328_903169
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 part|not ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*S1:	aren't they some sort of terrier ? 902929_904110
+%mor:	aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 det|some-Def-Ind noun|sort adp|of noun|terrier ?
+%gra:	1|5|COP 2|5|ADVMOD 3|5|NSUBJ 4|5|DET 5|0|ROOT 6|7|CASE 7|5|NMOD 8|5|PUNCT
+*S3:	they're Scottish terriers . 903870_905272
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|Scottish-S1 noun|terrier-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|AMOD 4|0|ROOT 5|4|PUNCT
+*S1:	Scottish terrier . 905052_905913
+%mor:	adj|Scottish-S1 noun|terrier .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*S1:	I think it looks like a Scottish terrier . 906014_907575
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|it-Prs-Nom-S3 verb|look-Fin-Ind-Pres-S3 adp|like det|a-Ind-Art adj|Scottish-S1 noun|terrier .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|8|CASE 6|8|DET 7|8|AMOD 8|4|OBL 9|2|PUNCT
+*S1:	so you can make your own decisions about that . 908237_910379
+%mor:	adv|so pron|you-Prs-Nom-S2 aux|can-Fin-S verb|make-Inf-S pron|your-Prs-Gen-S2 adj|own-S1 noun|decision-Plur-Acc adp|about pron|that-Dem .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|NMOD-POSS 6|7|AMOD 7|4|OBJ 8|9|CASE 9|7|NMOD 10|4|PUNCT
+*S1:	the other (.) dog we get to when we start +//. 910901_913884
+%mor:	det|the-Def-Art adj|other-S1 noun|dog pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Pres-P1 adp|to adv|when pron|we-Prs-Nom-P1 verb|start-Fin-Ind-Pres-P1 +//.
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|5|NSUBJ 5|3|ACL-RELCL 6|5|OBL 7|9|ADVMOD 8|9|NSUBJ 9|5|ADVCL 10|3|PUNCT
+*S1:	these are Orion's shoulders (.) so we start up here (.) and if we go to the left (.) through Betelgeuse and keep going (.) we get to this star here (.) and it's pretty bright (.) and the star's name is Procyon (.) and cyan means blue (.) so it's a bluer star . 913895_931064
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 propn|Orion~part|s noun|shoulder-Plur adv|so pron|we-Prs-Nom-P1 verb|start-Fin-Ind-Pres-P1 adp|up adv|here cconj|and sconj|if pron|we-Prs-Nom-P1 verb|go-Fin-Ind-Pres-P1 adp|to det|the-Def-Art noun|left adp|through propn|Betelgeuse cconj|and verb|keep-Fin-Ind-Pres-P1 verb|go-Ger-S pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Pres-P1 adp|to det|this-Def-Dem-Sing noun|star adv|here cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|pretty adj|bright-S1 cconj|and det|the-Def-Art noun|star~part|s noun|name aux|be-Fin-Ind-Pres-S3 propn|Procyon cconj|and propn|cyan verb|mean-Fin-Ind-Pres-S3 adj|blue-S1 sconj|so pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|bluer-Cmp-S1 noun|star .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|NMOD-POSS 4|3|CASE 5|0|ROOT 6|8|ADVMOD 7|8|NSUBJ 8|5|PARATAXIS 9|8|COMPOUND-PRT 10|8|ADVMOD 11|24|CC 12|14|MARK 13|14|NSUBJ 14|24|ADVCL 15|17|CASE 16|17|DET 17|14|OBL 18|19|CASE 19|14|OBL 20|21|CC 21|14|CONJ 22|21|XCOMP 23|24|NSUBJ 24|5|CONJ 25|27|CASE 26|27|DET 27|24|OBL 28|24|ADVMOD 29|33|CC 30|33|NSUBJ 31|33|COP 32|33|ADVMOD 33|24|CONJ 34|40|CC 35|36|DET 36|38|NMOD-POSS 37|36|CASE 38|40|NSUBJ 39|40|COP 40|33|CONJ 41|43|CC 42|43|NSUBJ 43|40|CONJ 44|43|XCOMP 45|50|MARK 46|50|NSUBJ 47|50|COP 48|50|DET 49|50|AMOD 50|43|ADVCL 51|5|PUNCT
+*S1:	Procyon part of a very complex (.) constellation (.) (o)kay ? 932135_935881
+%mor:	propn|Procyon noun|part adp|of det|a-Ind-Art adv|very adj|complex-S1 noun|constellation adj|okay-S1 ?
+%gra:	1|2|COMPOUND 2|0|ROOT 3|8|CASE 4|8|DET 5|6|ADVMOD 6|7|AMOD 7|8|COMPOUND 8|2|NMOD 9|2|PUNCT
+*S1:	watch out . 936624_937384
+%mor:	verb|watch-Fin-Imp-S adp|out .
+%gra:	1|0|ROOT 2|1|COMPOUND-PRT 3|1|PUNCT
+*S1:	&=sound_effect &=points_to_constellation did ya catch it ? 939209_940170
+%mor:	aux|do-Fin-Ind-Past-S3-irr part|you verb|catch-Inf-S pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*S1:	<this star> [/] this star (.) two stars . 940612_942354
+%mor:	det|this-Def-Dem-Sing noun|star num|two noun|star-Plur .
+%gra:	1|2|DET 2|4|COMPOUND 3|4|NUMMOD 4|0|ROOT 5|4|PUNCT
+*S1:	&=laughs whole thing .
+%mor:	adj|whole-S1 noun|thing-Ger .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*S1:	&=laughs so not something I'd be terribly frightened of but it must be a very vicious hunting dog . 944555_949180
+%mor:	adv|so part|not pron|something-Ind-S1 pron|I-Prs-Nom-S1~aux|would-Fin-S aux|be-Inf-S adv|terribly adj|frighten-S1 adp|of cconj|but pron|it-Prs-Nom-S3 aux|must-Fin-S aux|be-Inf-S det|a-Ind-Art adv|very adj|vicious-S1 noun|hunting-Ger noun|dog .
+%gra:	1|3|DISCOURSE 2|3|ADVMOD 3|0|ROOT 4|8|NSUBJ 5|8|AUX 6|8|COP 7|8|ADVMOD 8|3|ACL-RELCL 9|8|OBL 10|18|CC 11|18|NSUBJ 12|18|AUX 13|18|COP 14|18|DET 15|16|ADVMOD 16|18|AMOD 17|18|COMPOUND 18|3|CONJ 19|3|PUNCT
+*S1:	so that's the one star that's the other star . 949482_951884
+%mor:	adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art num|one noun|star pron|that-Rel~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|other-S1 noun|star .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|COP 4|6|DET 5|6|NUMMOD 6|0|ROOT 7|11|NSUBJ 8|11|COP 9|11|DET 10|11|AMOD 11|6|ACL-RELCL 12|6|PUNCT
+*S1:	very impressive . 953106_953907
+%mor:	adv|very adj|impressive-S1 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*S1:	and just for fun &-uh do we see the star here [/] here [/] here those three ? 954468_959414
+%mor:	cconj|and adv|just adp|for noun|fun aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|see-Inf-S det|the-Def-Art noun|star-Acc adv|here det|that-Def-Dem-Plur num|three ?
+%gra:	1|7|CC 2|4|ADVMOD 3|4|CASE 4|7|OBL 5|7|AUX 6|7|NSUBJ 7|0|ROOT 8|9|DET 9|7|OBJ 10|7|ADVMOD 11|12|DET 12|7|OBL-UNMARKED 13|7|PUNCT
+*SUF:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, they're very faint &-uh that area of the sky (.) is called Monoceros . 960525_965729
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|very adj|faint-S1 det|that-Def-Dem-Sing noun|area adp|of det|the-Def-Art noun|sky aux|be-Fin-Ind-Pres-S3 verb|call-Part-Past-S propn|Monoceros .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|6|DET 6|11|NSUBJ-PASS 7|9|CASE 8|9|DET 9|6|NMOD 10|11|AUX-PASS 11|4|CCOMP 12|11|XCOMP 13|4|PUNCT
+*S1:	Monoceros is a unicorn . 966771_968151
+%mor:	propn|Monoceros aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|unicorn .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*S1:	so (.) that takes even more imagination . 968772_970934
+%mor:	adv|so pron|that-Rel verb|take-Fin-Ind-Pres-S3 adv|even adj|more-Cmp-S1 noun|imagination-Acc .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|ADVMOD 5|6|AMOD 6|3|OBJ 7|3|PUNCT
+*S1:	&-uh Monoceros actually wasn't named though until like the late sixteen hundreds . 971845_975472
+%mor:	propn|Monoceros adv|actually aux|be-Fin-Ind-Past-S3-irr~part|not verb|name-Part-Past-S adv|though adp|until adp|like det|the-Def-Art adj|late-S1 num|sixteen noun|hundred-Plur .
+%gra:	1|5|NSUBJ-PASS 2|5|ADVMOD 3|5|AUX-PASS 4|5|ADVMOD 5|0|ROOT 6|5|ADVMOD 7|12|CASE 8|12|CASE 9|12|DET 10|12|AMOD 11|12|NUMMOD 12|5|OBL 13|5|PUNCT
+*S1:	so (.) the Greeks named the dogs but (.) I think it was the Dutch who named Monoceros . 975895_980003
+%mor:	adv|so det|the-Def-Art propn|Greek-Plur verb|name-Fin-Ind-Past-P3 det|the-Def-Art noun|dog-Plur-Acc cconj|but pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr det|the-Def-Art propn|dutch pron|who-Rel verb|name-Fin-Ind-Past-S3 propn|Monoceros-Acc .
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CC 8|9|NSUBJ 9|4|CONJ 10|13|NSUBJ 11|13|COP 12|13|DET 13|9|CCOMP 14|15|NSUBJ 15|13|ACL-RELCL 16|15|OBJ 17|4|PUNCT
+*S1:	a constellation by the way doesn't necessarily mean just a picture in <the sky> [/] the sky is divided into like (.) sixty odd (.) regions and each of those regions is called a constellation whether or not there're any recognizable stars in it . 981485_995264
+%mor:	det|a-Ind-Art noun|constellation adp|by det|the-Def-Art noun|way aux|do-Fin-Ind-Pres-S3~part|not adv|necessarily verb|mean-Inf-S adv|just det|a-Ind-Art noun|picture adp|in det|the-Def-Art noun|sky aux|be-Fin-Ind-Pres-S3 verb|divide-Part-Past-S adp|into intj|like num|sixty adj|odd-S1 noun|region-Plur cconj|and det|each-Def-Tot adp|of det|that-Def-Dem-Plur noun|region-Plur aux|be-Fin-Ind-Pres-S3 verb|call-Part-Past-S det|a-Ind-Art noun|constellation sconj|whether cconj|or part|not pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 det|any-Def-Ind adj|recognizable-S1 noun|star-Plur adp|in pron|it-Prs-Acc-S3 .
+%gra:	1|2|DET 2|9|NSUBJ 3|5|CASE 4|5|DET 5|2|NMOD 6|9|AUX 7|9|ADVMOD 8|9|ADVMOD 9|0|ROOT 10|12|ADVMOD 11|12|DET 12|17|NSUBJ-PASS 13|15|CASE 14|15|DET 15|12|NMOD 16|17|AUX-PASS 17|9|CCOMP 18|22|CASE 19|22|DISCOURSE 20|22|NUMMOD 21|22|AMOD 22|17|OBL 23|29|CC 24|29|NSUBJ-PASS 25|27|CASE 26|27|DET 27|24|NMOD 28|29|AUX-PASS 29|9|CONJ 30|31|DET 31|29|XCOMP 32|36|MARK 33|32|FIXED 34|32|FIXED 35|36|EXPL 36|29|ADVCL 37|39|DET 38|39|AMOD 39|36|NSUBJ 40|41|CASE 41|39|NMOD 42|9|PUNCT
+*S1:	there are two more (.) constellations that we should learn before we leave . 996665_1000807
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 num|two adj|more-Cmp-S1 noun|constellation-Plur pron|that-Rel pron|we-Prs-Nom-P1 aux|should-Fin-S verb|learn-Inf-S sconj|before pron|we-Prs-Nom-P1 verb|leave-Fin-Ind-Pres-P1 .
+%gra:	1|2|EXPL 2|0|ROOT 3|5|NUMMOD 4|5|AMOD 5|2|NSUBJ 6|9|OBJ 7|9|NSUBJ 8|9|AUX 9|5|ACL-RELCL 10|12|MARK 11|12|NSUBJ 12|9|ADVCL 13|2|PUNCT
+*S1:	okay these (.) three stars here (.) make up Orion's head . 1001408_1005071
+%mor:	intj|okay det|this-Def-Dem-Plur num|three noun|star-Plur adv|here verb|make-Fin-Ind-Pres-P3 adp|up propn|Orion~part|s noun|head-Acc .
+%gra:	1|6|DISCOURSE 2|4|DET 3|4|NUMMOD 4|6|NSUBJ 5|4|ADVMOD 6|0|ROOT 7|6|COMPOUND-PRT 8|10|NMOD-POSS 9|8|CASE 10|6|OBJ 11|6|PUNCT
+*S1:	and what is he wearing on his head ? 1006032_1007973
+%mor:	cconj|and pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 verb|wear-Part-Pres-S adp|on pron|his-Prs-Gen-S3 noun|head ?
+%gra:	1|5|CC 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|8|CASE 7|8|NMOD-POSS 8|5|OBL 9|5|PUNCT
+*S1:	guesses (.) he's a hunter . 1008714_1009774
+%mor:	verb|guess-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|hunter .
+%gra:	1|0|ROOT 2|5|NSUBJ 3|5|COP 4|5|DET 5|1|CCOMP 6|1|PUNCT
+*S4:	a helmet .
+%mor:	det|a-Ind-Art noun|helmet .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S1:	helmet nope good guess though another guess ? 1011225_1014566
+%mor:	noun|helmet intj|nope adj|good-S1 noun|guess sconj|though det|another-Def-Ind noun|guess ?
+%gra:	1|4|NSUBJ 2|4|DISCOURSE 3|4|AMOD 4|0|ROOT 5|7|MARK 6|7|DET 7|4|NMOD 8|4|PUNCT
+*S2:	an orange safety hat ? 1014327_1015807
+%mor:	det|a-Ind-Art adj|orange-S1 noun|safety noun|hat ?
+%gra:	1|4|DET 2|4|AMOD 3|4|COMPOUND 4|0|ROOT 5|4|PUNCT
+*S2:	&=laughs .
+*S1:	a safety hat that would probably be wise but he's not that advanced . 1015788_1019330
+%mor:	det|a-Ind-Art noun|safety noun|hat pron|that-Rel aux|would-Fin-S adv|probably aux|be-Inf-S adj|wise-S1 cconj|but pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adv|that adj|advanced-S1 .
+%gra:	1|3|DET 2|3|COMPOUND 3|0|ROOT 4|8|NSUBJ 5|8|AUX 6|8|ADVMOD 7|8|COP 8|3|ACL-RELCL 9|14|CC 10|14|NSUBJ 11|14|COP 12|14|ADVMOD 13|14|ADVMOD 14|3|CONJ 15|3|PUNCT
+*S1:	&=laughs .
+*SUF:	xxx .
+*S2:	seriously that's what they wear . 1020651_1022052
+%mor:	adv|seriously pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|they-Prs-Nom-P3 verb|wear-Fin-Ind-Pres-P3 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|6|NSUBJ 6|4|ACL-RELCL 7|4|PUNCT
+*S2:	I'm not kidding .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 part|not verb|kid-Part-Pres-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*S3:	that was good .
+%mor:	pron|that-Dem aux|be-Fin-Ind-Past-S3-irr adj|good-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*S1:	&=laughs okay he's wearing a baseball cap . 1021992_1026174
+%mor:	intj|okay pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|wear-Part-Pres-S det|a-Ind-Art noun|baseball noun|cap-Acc .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET 6|7|COMPOUND 7|4|OBJ 8|4|PUNCT
+*SUM:	hm ?
+%mor:	intj|hm ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, yup &-uh I know baseball wasn't invented back when Orion was first around . 1027995_1031198
+%mor:	intj|yup pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 noun|baseball aux|be-Fin-Ind-Past-S3-irr~part|not verb|invent-Part-Past-S adv|back adv|when propn|Orion aux|be-Fin-Ind-Past-S3-irr adv|first adv|around .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|7|NSUBJ-PASS 5|7|AUX-PASS 6|7|ADVMOD 7|3|CCOMP 8|7|ADVMOD 9|13|ADVMOD 10|13|NSUBJ 11|13|COP 12|13|ADVMOD 13|7|ADVCL 14|3|PUNCT
+*S1:	but I know he's wearing a cap (.) or at least for our purposes he's wearing a cap (.) because if we (.) draw a straight line up through his head (.) we get to this star (.) and that star is called Capella . 1031459_1042514
+%mor:	cconj|but pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|wear-Part-Pres-S det|a-Ind-Art noun|cap-Acc cconj|or adp|at adj|least-Sup-S1 adp|for pron|our-Prs-Gen-P1 noun|purpose-Plur pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|wear-Part-Pres-S det|a-Ind-Art noun|cap-Acc sconj|because sconj|if pron|we-Prs-Nom-P1 verb|draw-Fin-Ind-Pres-P1 det|a-Ind-Art adj|straight-S1 noun|line-Acc adv|up adp|through pron|his-Prs-Gen-S3 noun|head pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Pres-P1 adp|to det|this-Def-Dem-Sing noun|star cconj|and det|that-Def-Dem-Sing noun|star aux|be-Fin-Ind-Pres-S3 verb|call-Part-Past-S propn|Capella .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|NSUBJ 5|6|AUX 6|3|CCOMP 7|8|DET 8|6|OBJ 9|17|CC 10|14|ADVMOD 11|10|FIXED 12|14|CASE 13|14|NMOD-POSS 14|17|OBL 15|17|NSUBJ 16|17|AUX 17|3|CONJ 18|19|DET 19|17|OBJ 20|32|MARK 21|23|MARK 22|23|NSUBJ 23|32|ADVCL 24|26|DET 25|26|AMOD 26|23|OBJ 27|23|ADVMOD 28|30|CASE 29|30|NMOD-POSS 30|23|OBL 31|32|NSUBJ 32|17|ADVCL 33|35|CASE 34|35|DET 35|32|OBL 36|40|CC 37|38|DET 38|40|NSUBJ-PASS 39|40|AUX-PASS 40|32|CONJ 41|40|XCOMP 42|3|PUNCT
+*S1:	so cap &~ella (.) Capella cap (.) so that'll be your way of remembering that and (.) that's good to know because when (.) these stars first get over the horizon (.) Capella will rise before a_lot_of the other things in the sky . 1043315_1057994
+%mor:	adv|so verb|cap-Fin-Imp-S propn|Capella noun|cap-Acc adv|so pron|that-Dem~aux|will-Fin-S aux|be-Inf-S pron|your-Prs-Gen-S2 noun|way sconj|of verb|remember-Ger-S pron|that-Dem cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|good-S1 part|to verb|know-Inf-S sconj|because adv|when det|this-Def-Dem-Plur noun|star-Plur adv|first verb|get-Fin-Ind-Pres-P3 adp|over det|the-Def-Art noun|horizon propn|Capella aux|will-Fin-S verb|rise-Inf-S adp|before verb|alotof-Fin-S det|the-Def-Art adj|other-S1 noun|thing-Plur-Acc adp|in det|the-Def-Art noun|sky .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|COMPOUND 4|2|OBJ 5|10|ADVMOD 6|10|NSUBJ 7|10|AUX 8|10|COP 9|10|NMOD-POSS 10|2|PARATAXIS 11|12|MARK 12|10|ACL 13|12|OBJ 14|17|CC 15|17|EXPL 16|17|COP 17|2|CONJ 18|19|MARK 19|17|CSUBJ 20|31|MARK 21|25|ADVMOD 22|23|DET 23|25|NSUBJ 24|25|ADVMOD 25|31|ADVCL 26|28|CASE 27|28|DET 28|25|OBL 29|31|NSUBJ 30|31|AUX 31|19|ADVCL 32|33|MARK 33|31|ADVCL 34|36|DET 35|36|AMOD 36|33|OBJ 37|39|CASE 38|39|DET 39|36|NMOD 40|2|PUNCT
+*S1:	so if you can find Orion (.) before the (.) Sirius and (.) Procyon &~a are up above the horizon you'll be able to see Capella . 1058255_1066734
+%mor:	adv|so sconj|if pron|you-Prs-Nom-S2 aux|can-Fin-S verb|find-Inf-S propn|Orion-Acc sconj|before det|the-Def-Art propn|Sirius cconj|and propn|Procyon aux|be-Fin-Ind-Pres-P3 adv|up adp|above det|the-Def-Art noun|horizon pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S adj|able-S1 part|to verb|see-Inf-S propn|Capella-Acc .
+%gra:	1|20|ADVMOD 2|5|MARK 3|5|NSUBJ 4|5|AUX 5|20|ADVCL 6|5|OBJ 7|13|MARK 8|9|DET 9|13|NSUBJ 10|11|CC 11|9|CONJ 12|13|COP 13|5|ADVCL 14|16|CASE 15|16|DET 16|13|OBL 17|20|NSUBJ 18|20|AUX 19|20|COP 20|0|ROOT 21|22|MARK 22|20|XCOMP 23|22|OBJ 24|20|PUNCT
+*S1:	Capella is part of a five sided constellation (.) called &{l=PRON__PHONoreega Auriga &}l=PRON__PHONoreega or &{l=PRON__PHONorayga Auriga (.) &}l=PRON__PHONorayga and &-uh he's a charioteer but &~w we'll talk about him more in two weeks when we come back (.) so just so you know that's Capella (.) and then the final constellation we want to talk about before you leave (.) is this constellation right here . 1067005_1088235
+%mor:	propn|Capella aux|be-Fin-Ind-Pres-S3 noun|part adp|of det|a-Ind-Art num|five verb|sided-Part-Past-S noun|constellation verb|call-Part-Past-S propn|Auriga cconj|or propn|Auriga cconj|and pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|charioteer cconj|but pron|we-Prs-Nom-P1~aux|will-Fin-S verb|talk-Inf-S adp|about pron|he-Prs-Acc-S3 adv|more adp|in num|two noun|week-Plur adv|when pron|we-Prs-Nom-P1 verb|come-Fin-Ind-Pres-P1 adv|back adv|so adv|just adv|so pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 propn|Capella cconj|and adv|then det|the-Def-Art adj|final-S1 noun|constellation pron|we-Prs-Nom-P1 verb|want-Fin-Ind-Pres-P1 part|to verb|talk-Inf-S adp|about sconj|before pron|you-Prs-Nom-S2 verb|leave-Fin-Ind-Pres-S2 aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|constellation adv|right adv|here .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|8|CASE 5|8|DET 6|8|NUMMOD 7|8|AMOD 8|3|NMOD 9|8|ACL 10|9|XCOMP 11|12|CC 12|10|CONJ 13|17|CC 14|17|NSUBJ 15|17|COP 16|17|DET 17|3|CONJ 18|21|CC 19|21|NSUBJ 20|21|AUX 21|3|CONJ 22|23|CASE 23|21|OBL 24|21|ADVMOD 25|27|CASE 26|27|NUMMOD 27|21|OBL 28|30|ADVMOD 29|30|NSUBJ 30|21|ADVCL 31|30|ADVMOD 32|36|ADVMOD 33|36|ADVMOD 34|36|ADVMOD 35|36|NSUBJ 36|3|PARATAXIS 37|39|NSUBJ 38|39|COP 39|36|CCOMP 40|55|CC 41|55|ADVMOD 42|44|DET 43|44|AMOD 44|55|NSUBJ 45|46|NSUBJ 46|44|ACL-RELCL 47|48|MARK 48|46|XCOMP 49|48|OBL 50|52|MARK 51|52|NSUBJ 52|48|ADVCL 53|55|COP 54|55|DET 55|36|CONJ 56|57|ADVMOD 57|55|ADVMOD 58|3|PUNCT
+*S1:	we get there (.) by starting at Rigel (.) and tracing a line through Betelgeuse (.) and arching . 1088655_1094302
+%mor:	pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Pres-P1 adv|there sconj|by verb|start-Part-Pres-S adp|at propn|Rigel cconj|and verb|trace-Part-Pres-S det|a-Ind-Art noun|line-Acc adp|through propn|Betelgeuse cconj|and verb|arch-Part-Pres-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|5|MARK 5|2|ADVCL 6|7|CASE 7|5|OBL 8|9|CC 9|5|CONJ 10|11|DET 11|9|OBJ 12|13|CASE 13|9|OBL 14|15|CC 15|13|CONJ 16|2|PUNCT
+*S1:	and we have two bright stars right next to each_other (.) and they represent (.) the heads of (.) Gemini (.) the twins . 1094724_1101894
+%mor:	cconj|and pron|we-Prs-Nom-P1 verb|have-Fin-Ind-Pres-P1 num|two adj|bright-S1 noun|star-Plur-Acc adv|right adv|next adp|to noun|eachother cconj|and pron|they-Prs-Nom-P3 verb|represent-Fin-Ind-Pres-P3 det|the-Def-Art noun|head-Plur-Acc adp|of propn|Gemini det|the-Def-Art noun|twin-Plur .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|NUMMOD 5|6|AMOD 6|3|OBJ 7|8|ADVMOD 8|3|ADVMOD 9|10|CASE 10|8|OBL 11|13|CC 12|13|NSUBJ 13|3|CONJ 14|15|DET 15|13|OBJ 16|17|CASE 17|15|NMOD 18|19|DET 19|17|APPOS 20|3|PUNCT
+*S1:	so these are brothers up in the sky (.) their names are Castor and Pollux (.) has anybody heard those names before ? 1103035_1109386
+%mor:	adv|so pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 noun|brother-Plur adp|up adp|in det|the-Def-Art noun|sky pron|their-Prs-Gen-P3 noun|name-Plur aux|be-Fin-Ind-Pres-P3 propn|Castor cconj|and propn|Pollux aux|have-Fin-Ind-Pres-S3 pron|anybody-Ind-S1 verb|hear-Part-Past-S-irr det|that-Def-Dem-Plur noun|name-Plur-Acc adv|before ?
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|ADVMOD 6|8|CASE 7|8|DET 8|4|OBL 9|10|NMOD-POSS 10|12|NSUBJ 11|12|COP 12|4|PARATAXIS 13|14|CC 14|12|CONJ 15|17|AUX 16|17|NSUBJ 17|12|CONJ 18|19|DET 19|17|OBJ 20|17|ADVMOD 21|4|PUNCT
+*S3:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, Face Off the movie ?
+%mor:	verb|face-Fin-Imp-S adp|off det|the-Def-Art noun|movie ?
+%gra:	1|0|ROOT 2|4|CASE 3|4|DET 4|1|OBL 5|1|PUNCT
+*S2:	+, yeah +/. 1110770_1111270
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, yeah okay so you'll +/. 1112292_1113634
+%mor:	intj|yeah intj|okay adv|so pron|you-Prs-Nom-S2~aux|will-Fin-S +/.
+%gra:	1|5|DISCOURSE 2|5|DISCOURSE 3|5|DISCOURSE 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*S3:	+, oh yeah +/.
+%mor:	intj|oh intj|yeah +/.
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*S1:	+, have no trouble remembering those names (.) and what we actually see are two stick figures doing the wave . 1113565_1119671
+%mor:	verb|have-Fin-Ind-Pres-P3 det|no-Def-Neg noun|trouble-Acc verb|remember-Ger-S det|that-Def-Dem-Plur noun|name-Plur-Acc cconj|and pron|what-Rel-S1 pron|we-Prs-Nom-P1 adv|actually verb|see-Fin-Ind-Pres-P1 aux|be-Fin-Ind-Pres-P3 num|two noun|stick noun|figure-Plur verb|do-Ger-S det|the-Def-Art noun|wave-Acc .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|3|ACL 5|6|DET 6|4|OBJ 7|15|CC 8|15|NSUBJ 9|11|NSUBJ 10|11|ADVMOD 11|8|ACL-RELCL 12|15|COP 13|15|NUMMOD 14|15|COMPOUND 15|1|CONJ 16|15|ACL 17|18|DET 18|16|OBJ 19|1|PUNCT
+*S1:	&=laughs &~a yeah we do . 1120113_1121634
+%mor:	intj|yeah pron|we-Prs-Nom-P1 aux|do-Fin-Ind-Pres-P1 .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*S1:	&=laughs so this stick figure here (.) if we started his head (.) there's his body (.) and two legs (.) and his arms (.) and here is the second twin (.) his body (.) two legs (.) and his arms . 1122895_1136234
+%mor:	adv|so det|this-Def-Dem-Sing noun|stick verb|figure-Fin-Ind-S adv|here sconj|if pron|we-Prs-Nom-P1 verb|start-Fin-Ind-Past-P1 pron|his-Prs-Gen-S3 noun|head-Acc pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 noun|body cconj|and num|two noun|leg-Plur cconj|and pron|his-Prs-Gen-S3 noun|arm-Plur cconj|and adv|here aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|second-S1 noun|twin pron|his-Prs-Gen-S3 noun|body num|two noun|leg-Plur cconj|and pron|his-Prs-Gen-S3 noun|arm-Plur .
+%gra:	1|12|ADVMOD 2|3|DET 3|4|NSUBJ 4|12|ADVCL 5|4|ADVMOD 6|8|MARK 7|8|NSUBJ 8|4|ADVCL 9|10|NMOD-POSS 10|8|OBJ 11|12|EXPL 12|0|ROOT 13|14|NMOD-POSS 14|12|NSUBJ 15|17|CC 16|17|NUMMOD 17|14|CONJ 18|20|CC 19|20|NMOD-POSS 20|14|CONJ 21|22|CC 22|12|CONJ 23|26|COP 24|26|DET 25|26|AMOD 26|22|NSUBJ 27|28|NMOD-POSS 28|30|COMPOUND 29|30|NUMMOD 30|26|CONJ 31|33|CC 32|33|NMOD-POSS 33|30|CONJ 34|12|PUNCT
+*S1:	so they're holding hands (.) &=laughs:SUm doing the wave . 1136415_1138858
+%mor:	adv|so pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|hold-Part-Pres-S noun|hand-Plur-Acc verb|do-Part-Pres-S det|the-Def-Art noun|wave-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|4|ADVCL 7|8|DET 8|6|OBJ 9|4|PUNCT
+*S1:	right there in the sky . 1139060_1140141
+%mor:	adv|right adv|there adp|in det|the-Def-Art noun|sky .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*S1:	two stick figures . 1140683_1141623
+%mor:	num|two noun|stick noun|figure-Plur .
+%gra:	1|3|NUMMOD 2|3|COMPOUND 3|0|ROOT 4|3|PUNCT
+*S1:	and once again when we come down in two weeks (.) again (.) we'll talk more about (.) who they are . 1142085_1147614
+%mor:	cconj|and adv|once adv|again adv|when pron|we-Prs-Nom-P1 verb|come-Fin-Ind-Pres-P1 adp|down adp|in num|two noun|week-Plur adv|again pron|we-Prs-Nom-P1~aux|will-Fin-S verb|talk-Inf-S adj|more-Cmp-S1 adp|about pron|who-Int pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 .
+%gra:	1|14|CC 2|14|ADVMOD 3|14|ADVMOD 4|6|ADVMOD 5|6|NSUBJ 6|14|ADVCL 7|6|COMPOUND-PRT 8|10|CASE 9|10|NUMMOD 10|6|OBL 11|6|ADVMOD 12|14|NSUBJ 13|14|AUX 14|0|ROOT 15|14|OBJ 16|17|CASE 17|14|OBL 18|19|NSUBJ 19|17|ACL-RELCL 20|14|PUNCT
+*S1:	so to review quickly (.) what constellation is this ? 1148475_1151718
+%mor:	adv|so part|to verb|review-Inf-S adv|quickly det|what-Def-Int noun|constellation aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 ?
+%gra:	1|3|ADVMOD 2|3|MARK 3|0|ROOT 4|3|ADVMOD 5|6|DET 6|8|NSUBJ 7|8|COP 8|3|ADVCL 9|3|PUNCT
+*SS:	Orion .
+%mor:	propn|Orion .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	Orion (.) and this star is (.) . 1152380_1154763
+%mor:	propn|Orion cconj|and det|this-Def-Dem-Sing noun|star aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|5|NSUBJ 2|4|CC 3|4|DET 4|1|CONJ 5|0|ROOT 6|5|PUNCT
+*SS:	Betelgeuse .
+%mor:	propn|Betelgeuse .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	Betelgeuse .
+%mor:	propn|Betelgeuse .
+%gra:	1|0|ROOT 2|1|PUNCT
+*SS:	Rigel .
+%mor:	propn|Rigel .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	Rigel (.) and if we follow the belt to the right (.) this is Aldebaran and what constellation is this ? 1156686_1162593
+%mor:	propn|Rigel cconj|and sconj|if pron|we-Prs-Nom-P1 verb|follow-Fin-Ind-Pres-P1 det|the-Def-Art noun|belt-Acc adp|to det|the-Def-Art noun|right pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 propn|Aldebaran cconj|and det|what-Def-Int noun|constellation aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 ?
+%gra:	1|13|VOCATIVE 2|13|CC 3|5|MARK 4|5|NSUBJ 5|13|ADVCL 6|7|DET 7|5|OBJ 8|10|CASE 9|10|DET 10|5|OBL 11|13|NSUBJ 12|13|COP 13|0|ROOT 14|18|CC 15|16|DET 16|18|NSUBJ 17|18|COP 18|13|CONJ 19|13|PUNCT
+*SS:	Taurus . 1162334_1162834
+%mor:	propn|Taurus .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	Taurus and riding on his back ? 1163375_1165177
+%mor:	propn|Taurus cconj|and verb|ride-Part-Pres-S adp|on pron|his-Prs-Gen-S3 noun|back ?
+%gra:	1|0|ROOT 2|3|CC 3|1|CONJ 4|6|CASE 5|6|NMOD-POSS 6|3|OBL 7|1|PUNCT
+*S1:	+, the Pleiades (.) okay ? 1165899_1167682
+%mor:	det|the-Def-Art propn|Pleiades intj|okay ?
+%gra:	1|2|DET 2|0|ROOT 3|2|DISCOURSE 4|2|PUNCT
+*S1:	if we (.) look for his two companions the first one here is (.) what's this one ? 1168244_1173052
+%mor:	sconj|if pron|we-Prs-Nom-P1 verb|look-Fin-Ind-Pres-P1 adp|for pron|his-Prs-Gen-S3 num|two noun|companion-Plur det|the-Def-Art adj|first-S1 noun|one adv|here aux|be-Fin-Ind-Pres-S3 pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|one ?
+%gra:	1|3|MARK 2|3|NSUBJ 3|13|ADVCL 4|7|CASE 5|7|NMOD-POSS 6|7|NUMMOD 7|3|OBL 8|10|DET 9|10|AMOD 10|13|NSUBJ 11|10|ADVMOD 12|13|COP 13|0|ROOT 14|16|COP 15|16|DET 16|13|NSUBJ 17|13|PUNCT
+*SS:	Canis Major . 1172833_1174054
+%mor:	propn|Canis propn|Major .
+%gra:	1|0|ROOT 2|1|FLAT 3|1|PUNCT
+*S1:	Canis Major the big dog and the star is Sirius (.) and Canis Minor (.) this star is (.) Procyon . 1174045_1181577
+%mor:	propn|Canis propn|Major det|the-Def-Art adj|big-S1 noun|dog cconj|and det|the-Def-Art noun|star aux|be-Fin-Ind-Pres-S3 propn|Sirius cconj|and propn|Canis propn|Minor det|this-Def-Dem-Sing noun|star aux|be-Fin-Ind-Pres-S3 propn|Procyon .
+%gra:	1|10|NSUBJ 2|1|FLAT 3|5|DET 4|5|AMOD 5|1|APPOS 6|8|CC 7|8|DET 8|5|CONJ 9|10|COP 10|0|ROOT 11|12|CC 12|10|CONJ 13|10|CONJ 14|15|DET 15|17|NSUBJ 16|17|COP 17|10|CONJ 18|10|PUNCT
+*S1:	and what we find Procyon (.) is on the same side as Pollux . 1182359_1185664
+%mor:	cconj|and pron|what-Rel-S1 pron|we-Prs-Nom-P1 verb|find-Fin-Ind-Pres-P1 propn|Procyon-Acc aux|be-Fin-Ind-Pres-S3 adp|on det|the-Def-Art adj|same-S1 noun|side adp|as propn|Pollux .
+%gra:	1|10|CC 2|10|NSUBJ 3|4|NSUBJ 4|2|ACL-RELCL 5|4|OBJ 6|10|COP 7|10|CASE 8|10|DET 9|10|AMOD 10|0|ROOT 11|12|CASE 12|10|NMOD 13|10|PUNCT
+*S1:	and Castor the other twin (.) is on the same side of the sky as +/. 1187245_1191690
+%mor:	cconj|and propn|Castor det|the-Def-Art adj|other-S1 noun|twin aux|be-Fin-Ind-Pres-S3 adp|on det|the-Def-Art adj|same-S1 noun|side adp|of det|the-Def-Art noun|sky adv|as +/.
+%gra:	1|10|CC 2|10|NSUBJ 3|5|DET 4|5|AMOD 5|2|APPOS 6|10|COP 7|10|CASE 8|10|DET 9|10|AMOD 10|0|ROOT 11|13|CASE 12|13|DET 13|10|NMOD 14|10|ADVMOD 15|10|PUNCT
+*S2:	Capella +/.
+%mor:	propn|Capella +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, Capella . 1191431_1191931
+%mor:	propn|Capella .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	so (.) Castor and Capella are close (.) Pollux and Procyon are close . 1192652_1197218
+%mor:	adv|so propn|Castor cconj|and propn|Capella aux|be-Fin-Ind-Pres-P3 adj|close-S1 propn|Pollux cconj|and propn|Procyon aux|be-Fin-Ind-Pres-P3 adj|close-S1 .
+%gra:	1|6|ADVMOD 2|6|NSUBJ 3|4|CC 4|2|CONJ 5|6|COP 6|0|ROOT 7|11|NSUBJ 8|9|CC 9|7|CONJ 10|11|COP 11|6|CONJ 12|6|PUNCT
+*S1:	and once again we got to Capella by going through the head of Orion . 1197960_1201304
+%mor:	cconj|and adv|once adv|again pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Past-P1-irr adp|to propn|Capella sconj|by verb|go-Part-Pres-S adp|through det|the-Def-Art noun|head adp|of propn|Orion .
+%gra:	1|5|CC 2|3|ADVMOD 3|5|ADVMOD 4|5|NSUBJ 5|0|ROOT 6|7|CASE 7|5|OBL 8|9|MARK 9|5|ADVCL 10|12|CASE 11|12|DET 12|9|OBL 13|14|CASE 14|12|NMOD 15|5|PUNCT
+*S1:	so (.) questions about where those things are ? 1202645_1205689
+%mor:	adv|so noun|question-Plur adp|about adv|where det|that-Def-Dem-Plur noun|thing-Plur aux|be-Fin-Ind-Pres-P3 ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|CASE 4|2|NMOD 5|6|DET 6|4|NSUBJ 7|4|COP 8|2|PUNCT
+*S1:	the point above my head just to review is +/. 1207172_1209334
+%mor:	det|the-Def-Art noun|point adp|above pron|my-Prs-Gen-S1 noun|head adv|just part|to verb|review-Inf-S aux|be-Fin-Ind-Pres-S3 +/.
+%gra:	1|2|DET 2|0|ROOT 3|5|CASE 4|5|NMOD-POSS 5|2|NMOD 6|8|ADVMOD 7|8|MARK 8|2|ACL 9|8|COP 10|2|PUNCT
+*SS:	+, zenith +/.
+%mor:	noun|zenith +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, zenith the line north south (.) through the zenith +/. 1210136_1212960
+%mor:	noun|zenith det|the-Def-Art noun|line-Acc adv|north adv|south adp|through det|the-Def-Art noun|zenith +/.
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|1|ADVMOD 5|1|ADVMOD 6|8|CASE 7|8|DET 8|5|OBL 9|1|PUNCT
+*SS:	+, meridian +/.
+%mor:	propn|meridian +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, meridian (.) the line around the base of the dome +/. 1213161_1215544
+%mor:	propn|meridian det|the-Def-Art noun|line-Acc adp|around det|the-Def-Art noun|base adp|of det|the-Def-Art noun|dome +/.
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|6|CASE 5|6|DET 6|3|NMOD 7|9|CASE 8|9|DET 9|6|NMOD 10|1|PUNCT
+*SS:	+, horizon +/.
+%mor:	noun|horizon +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, horizon (.) the celestial equator runs here &-um questions then ? 1216255_1224644
+%mor:	noun|horizon det|the-Def-Art adj|celestial-S1 noun|equator verb|run-Fin-Ind-Pres-S3 adv|here noun|question-Plur-Acc adv|then ?
+%gra:	1|5|OBL-UNMARKED 2|4|DET 3|4|AMOD 4|5|NSUBJ 5|0|ROOT 6|5|ADVMOD 7|5|OBJ 8|5|ADVMOD 9|5|PUNCT
+*S1:	okay if you don't have any questions (.) we'll meet [/] meet back in the room up on the fifth floor in two weeks there's no class next week (.) if you have questions you can stay after or talk to me in office hours on Monday or send me an email . 1225895_1237264
+%mor:	intj|okay sconj|if pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|have-Inf-S det|any-Def-Ind noun|question-Plur-Acc pron|we-Prs-Nom-P1~aux|will-Fin-S verb|meet-Inf-S adv|back adp|in det|the-Def-Art noun|room adp|up adp|on det|the-Def-Art adj|fifth-S1 noun|floor adp|in num|two noun|week-Plur pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|no-Def-Neg noun|class adj|next-S1 noun|week sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 noun|question-Plur-Acc pron|you-Prs-Nom-S2 aux|can-Fin-S verb|stay-Inf-S adv|after cconj|or verb|talk-Inf-S adp|to pron|I-Prs-Acc-S1 adp|in noun|office noun|hour-Plur adp|on propn|Monday cconj|or verb|send-Inf-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|email-Acc .
+%gra:	1|11|DISCOURSE 2|6|MARK 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|11|ADVCL 7|8|DET 8|6|OBJ 9|11|NSUBJ 10|11|AUX 11|0|ROOT 12|11|ADVMOD 13|15|CASE 14|15|DET 15|11|OBL 16|11|COMPOUND-PRT 17|20|CASE 18|20|DET 19|20|AMOD 20|11|OBL 21|23|CASE 22|23|NUMMOD 23|20|NMOD 24|25|EXPL 25|11|PARATAXIS 26|27|DET 27|25|NSUBJ 28|29|AMOD 29|25|OBL-UNMARKED 30|32|MARK 31|32|NSUBJ 32|36|ADVCL 33|32|OBJ 34|36|NSUBJ 35|36|AUX 36|27|ACL-RELCL 37|36|ADVMOD 38|39|CC 39|36|CONJ 40|41|CASE 41|39|OBL 42|44|CASE 43|44|COMPOUND 44|39|OBL 45|46|CASE 46|39|OBL 47|48|CC 48|36|CONJ 49|48|IOBJ 50|51|DET 51|48|OBJ 52|11|PUNCT
+*SUF:	so there's homework due next week ?
+%mor:	adv|so pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|homework adj|due-S1 adj|next-S1 noun|week ?
+%gra:	1|3|ADVMOD 2|3|EXPL 3|0|ROOT 4|3|NSUBJ 5|7|AMOD 6|7|AMOD 7|3|OBL-UNMARKED 8|3|PUNCT
+*S1:	homework is due in two weeks .
+%mor:	noun|homework aux|be-Fin-Ind-Pres-S3 adj|due-S1 adp|in num|two noun|week-Plur .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|CASE 5|6|NUMMOD 6|3|OBL 7|3|PUNCT
+*SUF:	oh okay .
+%mor:	intj|oh intj|okay .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S1:	not in one week .
+%mor:	part|not adp|in num|one noun|week .
+%gra:	1|4|ADVMOD 2|4|CASE 3|4|NUMMOD 4|0|ROOT 5|4|PUNCT
+*S1:	xxx &=break_in_recording:_NEW_CLASS_SECTION_FOLLOWS .
+*S1:	and we'll still wait another two minutes for people to show up . 1283235_1286699
+%mor:	cconj|and pron|we-Prs-Nom-P1~aux|will-Fin-S adv|still verb|wait-Inf-S det|another-Def-Ind num|two noun|minute-Plur-Acc sconj|for noun|person-Plur part|to verb|show-Inf-S adp|up .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|8|DET 7|8|NUMMOD 8|5|OBJ 9|12|MARK 10|12|NSUBJ 11|12|MARK 12|5|ADVCL 13|12|COMPOUND-PRT 14|5|PUNCT
+*S1:	I had somebody (.) this is my fourth semester teaching and my first semester (.) like the third week of lab (.) a person in the back was like &-uh we didn't go over this in lecture . 1286659_1296272
+%mor:	pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr pron|somebody-Ind-S1 pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 pron|my-Prs-Gen-S1 adj|fourth-S1 noun|semester noun|teaching-Ger cconj|and pron|my-Prs-Gen-S1 adj|first-S1 noun|semester adp|like det|the-Def-Art adj|third-S1 noun|week adp|of noun|lab det|a-Ind-Art noun|person adp|in det|the-Def-Art noun|back aux|be-Fin-Ind-Past-S3-irr sconj|like pron|we-Prs-Nom-P1 aux|do-Fin-Ind-Past-P1-irr~part|not verb|go-Inf-S adp|over pron|this-Dem-S1 adp|in noun|lecture .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|9|NSUBJ 5|9|COP 6|9|NMOD-POSS 7|9|AMOD 8|9|COMPOUND 9|3|ACL-RELCL 10|30|CC 11|13|NMOD-POSS 12|13|AMOD 13|30|NSUBJ-OUTER 14|17|CASE 15|17|DET 16|17|AMOD 17|13|NMOD 18|19|CASE 19|17|NMOD 20|21|DET 21|17|CONJ 22|24|CASE 23|24|DET 24|21|NMOD 25|30|COP 26|30|MARK 27|30|NSUBJ 28|30|AUX 29|30|ADVMOD 30|2|CONJ 31|32|CASE 32|30|OBL 33|34|CASE 34|30|OBL 35|2|PUNCT
+*S1:	like yeah [/] yeah we did this morning . 1296353_1298054
+%mor:	intj|like intj|yeah pron|we-Prs-Nom-P1 verb|do-Fin-Ind-Past-P1-irr det|this-Def-Dem-Sing noun|morning-Acc-Ger .
+%gra:	1|4|DISCOURSE 2|4|DISCOURSE 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*S1:	no we didn't I [/] I know I was there and it turned out he was in the wrong place he was supposed to be next door (.) so we don't want to go three or four weeks (un)til we discover we're in the wrong place . 1298555_1306533
+%mor:	intj|no pron|we-Prs-Nom-P1 aux|do-Fin-Ind-Past-P1-irr~part|not pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adv|there cconj|and pron|it-Prs-Nom-S3 verb|turn-Fin-Ind-Past-S3 adp|out pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adp|in det|the-Def-Art adj|wrong-S1 noun|place pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr verb|suppose-Part-Past-S part|to aux|be-Inf-S adj|next-S1 noun|door adv|so pron|we-Prs-Nom-P1 aux|do-Fin-Ind-Pres-P1~part|not verb|want-Inf-S part|to verb|go-Inf-S num|three cconj|or num|four noun|week-Plur sconj|until pron|we-Prs-Nom-P1 verb|discover-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 adp|in det|the-Def-Art adj|wrong-S1 noun|place .
+%gra:	1|6|DISCOURSE 2|3|NSUBJ 3|6|REPARANDUM 4|6|ADVMOD 5|6|NSUBJ 6|0|ROOT 7|9|NSUBJ 8|9|COP 9|6|CCOMP 10|12|CC 11|12|NSUBJ 12|6|CONJ 13|12|COMPOUND-PRT 14|19|NSUBJ 15|19|COP 16|19|CASE 17|19|DET 18|19|AMOD 19|12|CCOMP 20|22|NSUBJ-PASS 21|22|AUX-PASS 22|19|ACL-RELCL 23|26|MARK 24|26|COP 25|26|AMOD 26|22|XCOMP 27|31|ADVMOD 28|31|NSUBJ 29|31|AUX 30|31|ADVMOD 31|6|PARATAXIS 32|33|MARK 33|31|XCOMP 34|37|NUMMOD 35|36|CC 36|34|CONJ 37|33|OBL-UNMARKED 38|40|MARK 39|40|NSUBJ 40|33|ADVCL 41|46|NSUBJ 42|46|COP 43|46|CASE 44|46|DET 45|46|AMOD 46|40|CCOMP 47|6|PUNCT
+*SUF:	oh &=laughs +/. 1306214_1306714
+%mor:	intj|oh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, &=laughs so if you're not here for Hughes' session of Astro one oh [: zero] two (.) this is your best time to exit (0.5) and while we're waiting (.) on the tables we have some celestial spheres . 1307115_1322274
+%mor:	adv|so sconj|if pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 part|not adv|here adp|for propn|Hughes~part|s noun|session adp|of propn|Astro num|one num|zero num|two pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 pron|your-Prs-Gen-S2 adj|good-Sup-S1 noun|time part|to verb|exit-Inf-S cconj|and sconj|while pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|wait-Part-Pres-S adp|on det|the-Def-Art noun|table-Plur pron|we-Prs-Nom-P1 verb|have-Fin-Ind-Pres-P1 det|some-Def-Ind adj|celestial-S1 noun|sphere-Plur-Acc .
+%gra:	1|20|ADVMOD 2|6|MARK 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|20|ADVCL 7|10|CASE 8|10|NMOD-POSS 9|8|CASE 10|6|OBL 11|12|CASE 12|10|NMOD 13|14|COMPOUND 14|12|NUMMOD 15|12|NUMMOD 16|20|NSUBJ 17|20|COP 18|20|NMOD-POSS 19|20|AMOD 20|0|ROOT 21|22|MARK 22|20|ACL 23|32|CC 24|27|MARK 25|27|NSUBJ 26|27|AUX 27|32|ADVCL 28|30|CASE 29|30|DET 30|27|OBL 31|32|NSUBJ 32|20|CONJ 33|35|DET 34|35|AMOD 35|32|OBJ 36|20|PUNCT
+*S1:	&=addresses_entering_student we're just getting started (.) and the ones on the outside tables you can spin to make the stars rise and set and the one in the middle (.) has lots_of names on it so if you want to find a particular favorite star that's the place to look +... 1322625_1336634
+%mor:	pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 adv|just aux|get-Part-Pres-S verb|start-Part-Past-S cconj|and det|the-Def-Art noun|one-Plur adp|on det|the-Def-Art adj|outside-S1 noun|table-Plur pron|you-Prs-Nom-S2 aux|can-Fin-S verb|spin-Inf-S part|to verb|make-Inf-S det|the-Def-Art noun|star-Plur-Acc verb|rise-Inf-S cconj|and verb|set-Inf-S cconj|and det|the-Def-Art noun|one adp|in det|the-Def-Art noun|middle verb|have-Fin-Ind-Pres-S3 noun|lotsof noun|name-Plur-Acc adp|on pron|it-Prs-Acc-S3 sconj|so sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|find-Inf-S det|a-Ind-Art adj|particular-S1 adj|favorite-S1 noun|star-Acc pron|that-Rel~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|place part|to verb|look-Inf-S +...
+%gra:	1|5|NSUBJ-PASS 2|5|AUX 3|5|ADVMOD 4|5|AUX-PASS 5|0|ROOT 6|15|CC 7|8|DET 8|15|NSUBJ 9|12|CASE 10|12|DET 11|12|AMOD 12|8|NMOD 13|15|NSUBJ 14|15|AUX 15|5|CONJ 16|17|MARK 17|15|ADVCL 18|19|DET 19|17|OBJ 20|17|XCOMP 21|22|CC 22|20|CONJ 23|29|CC 24|25|DET 25|29|NSUBJ 26|28|CASE 27|28|DET 28|25|NMOD 29|15|CONJ 30|31|COMPOUND 31|29|OBJ 32|33|CASE 33|29|OBL 34|47|MARK 35|37|MARK 36|37|NSUBJ 37|29|ADVCL 38|39|MARK 39|37|XCOMP 40|43|DET 41|43|AMOD 42|43|AMOD 43|39|OBJ 44|47|NSUBJ 45|47|COP 46|47|DET 47|43|ACL-RELCL 48|49|MARK 49|47|ACL 50|5|PUNCT
+*S1:	and no one's taking me up on my offer can I see that globe that you have there can you just slide that this way ? 1339335_1343794
+%mor:	cconj|and det|no-Def-Neg pron|one-Neg-S1~aux|be-Fin-Ind-Pres-S3 verb|take-Part-Pres-S pron|I-Prs-Acc-S1 adp|up adp|on pron|my-Prs-Gen-S1 noun|offer aux|can-Fin-S pron|I-Prs-Nom-S1 verb|see-Inf-S det|that-Def-Dem-Sing noun|globe-Acc pron|that-Rel pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 adv|there aux|can-Fin-S pron|you-Prs-Nom-S2 adv|just verb|slide-Inf-S sconj|that det|this-Def-Dem-Sing noun|way ?
+%gra:	1|13|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|13|ADVCL 6|5|OBJ 7|5|COMPOUND-PRT 8|10|CASE 9|10|NMOD-POSS 10|5|OBL 11|13|AUX 12|13|NSUBJ 13|0|ROOT 14|15|DET 15|13|OBJ 16|18|OBJ 17|18|NSUBJ 18|15|ACL-RELCL 19|18|ADVMOD 20|23|AUX 21|23|NSUBJ 22|23|ADVMOD 23|13|PARATAXIS 24|26|DET 25|26|DET 26|23|OBL-UNMARKED 27|13|PUNCT
+*S1:	we'll be doing (.) an exercise with these next week (.) and what we find you can pull this out_of the crate [?] (.) and set it back in so that we're at a different location on the globe (.) and then stars (.) rise and set . 1345595_1359494
+%mor:	pron|we-Prs-Nom-P1~aux|will-Fin-S aux|be-Inf-S verb|do-Part-Pres-S det|a-Ind-Art noun|exercise-Acc adp|with det|this-Def-Dem-Plur adj|next-S1 noun|week cconj|and pron|what-Rel-S1 pron|we-Prs-Nom-P1 verb|find-Fin-Ind-Pres-P1 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|pull-Inf-S det|this-Def-Dem-Sing noun|outof-Acc det|the-Def-Art noun|crate-Acc cconj|and verb|set-Inf-S pron|it-Prs-Acc-S3 adv|back adp|in sconj|so sconj|that pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 adp|at det|a-Ind-Art adj|different-S1 noun|location adp|on det|the-Def-Art noun|globe cconj|and adv|then noun|star-Plur verb|rise-Fin-Ind-Pres-P3 cconj|and verb|set-Fin-Ind-Pres-P1 .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|10|CASE 8|10|DET 9|10|AMOD 10|4|OBL 11|17|CC 12|17|NSUBJ-OUTER 13|14|NSUBJ 14|12|ACL-RELCL 15|17|NSUBJ 16|17|AUX 17|4|CONJ 18|19|DET 19|17|OBJ 20|21|DET 21|17|OBJ 22|23|CC 23|17|CONJ 24|23|OBJ 25|23|ADVMOD 26|23|COMPOUND-PRT 27|34|MARK 28|27|FIXED 29|34|NSUBJ 30|34|COP 31|34|CASE 32|34|DET 33|34|AMOD 34|23|ADVCL 35|37|CASE 36|37|DET 37|34|NMOD 38|41|CC 39|41|ADVMOD 40|41|NSUBJ 41|34|CONJ 42|43|CC 43|41|CONJ 44|4|PUNCT
+*S1:	so in two weeks (.) &~yo you'll now come excited because you know what we'll be talking about . 1359895_1364461
+%mor:	adv|so adp|in num|two noun|week-Plur pron|you-Prs-Nom-S2~aux|will-Fin-S adv|now verb|come-Inf-S verb|excite-Part-Past-S sconj|because pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|what-Rel-S1 pron|we-Prs-Nom-P1~aux|will-Fin-S aux|be-Inf-S verb|talk-Part-Pres-S adp|about .
+%gra:	1|8|ADVMOD 2|4|CASE 3|4|NUMMOD 4|8|OBL 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|0|ROOT 9|8|XCOMP 10|12|MARK 11|12|NSUBJ 12|8|ADVCL 13|12|OBJ 14|17|NSUBJ 15|17|AUX 16|17|AUX 17|13|ACL-RELCL 18|8|PUNCT 19|8|PUNCT
+*S1:	you here for Astro one oh [: zero] two ? 1367147_1368568
+%mor:	pron|you-Prs-Acc-S2 adv|here adp|for propn|Astro num|one num|zero num|two ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|4|NUMMOD 6|7|NUMMOD 7|4|NUMMOD 8|2|PUNCT
+*S1:	good . 1369050_1369550
+%mor:	adj|good-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	&=laughs:SUm just wanna make sure . 1369170_1371994
+%mor:	adv|just verb|want-Fin-Ind-Pres-S1~part|to verb|make-Inf-S adj|sure-S1 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|4|XCOMP 6|2|PUNCT
+*S1:	(0.8) (o)kay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	I'll go ahead and pass out a copy of the course syllabus and give you time to read through that before we talk about it . 1380325_1387034
+%mor:	pron|I-Prs-Nom-S1~aux|will-Fin-S verb|go-Inf-S adv|ahead cconj|and verb|pass-Inf-S adp|out det|a-Ind-Art noun|copy-Acc adp|of det|the-Def-Art noun|course noun|syllabus cconj|and verb|give-Inf-S pron|you-Prs-Acc-S2 noun|time-Acc part|to verb|read-Inf-S adp|through pron|that-Dem sconj|before pron|we-Prs-Nom-P1 verb|talk-Fin-Ind-Pres-P1 adp|about pron|it-Prs-Acc-S3 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|6|CC 6|3|CONJ 7|6|COMPOUND-PRT 8|9|DET 9|6|OBJ 10|13|CASE 11|13|DET 12|13|COMPOUND 13|9|NMOD 14|15|CC 15|3|CONJ 16|15|IOBJ 17|15|OBJ 18|19|MARK 19|17|ACL 20|21|CASE 21|19|OBL 22|24|MARK 23|24|NSUBJ 24|19|ADVCL 25|26|CASE 26|24|OBL 27|3|PUNCT
+*S1:	&=pause_while_handing_out_syllabus two ? 1421663_1422163
+%mor:	num|two ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	okay . 1422229_1422729
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	(0.8) for those of you who have come in since the explanation was given we won't always have people taping our class (.) they're just wanting to (.) get a sample of different types of classes to record so don't be intimidated by it . 1431165_1441704
+%mor:	adp|for pron|that-Dem-P1 adp|of pron|you-Prs-Acc-S2 pron|who-Rel aux|have-Fin-Ind-Pres-P3 verb|come-Part-Past-S-irr adp|in sconj|since det|the-Def-Art noun|explanation aux|be-Fin-Ind-Past-S3-irr verb|give-Part-Past-S-irr pron|we-Prs-Nom-P1 aux|will-Fin-S~part|not adv|always verb|have-Inf-S noun|person-Plur-Acc verb|tape-Ger-S pron|our-Prs-Gen-P1 noun|class-Acc pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|just verb|want-Part-Pres-S part|to verb|get-Inf-S det|a-Ind-Art noun|sample-Acc adp|of adj|different-S1 noun|type-Plur adp|of noun|class-Plur part|to verb|record-Inf-S adv|so aux|do-Fin-Imp-S~part|not aux|be-Fin-Imp-S verb|intimidate-Part-Past-S adp|by pron|it-Prs-Acc-S3 .
+%gra:	1|2|CASE 2|18|OBL 3|4|CASE 4|2|NMOD 5|7|NSUBJ 6|7|AUX 7|2|ACL-RELCL 8|7|COMPOUND-PRT 9|13|MARK 10|11|DET 11|13|NSUBJ-PASS 12|13|AUX-PASS 13|7|ADVCL 14|18|NSUBJ 15|18|AUX 16|18|ADVMOD 17|18|ADVMOD 18|0|ROOT 19|18|OBJ 20|19|ACL 21|22|NMOD-POSS 22|20|OBJ 23|26|NSUBJ 24|26|AUX 25|26|ADVMOD 26|19|ACL-RELCL 27|28|MARK 28|26|XCOMP 29|30|DET 30|28|OBJ 31|33|CASE 32|33|AMOD 33|30|NMOD 34|35|CASE 35|33|NMOD 36|37|MARK 37|28|ADVCL 38|42|ADVMOD 39|42|AUX 40|42|ADVMOD 41|42|AUX-PASS 42|26|PARATAXIS 43|44|CASE 44|42|OBL-AGENT 45|18|PUNCT
+*S1:	(0.5) &~everybo body's avoiding looking in that direction and they don't record you that way . 1448045_1451209
+%mor:	noun|body~aux|be-Fin-Ind-Pres-S3 verb|avoid-Part-Pres-S verb|look-Ger-S adp|in det|that-Def-Dem-Sing noun|direction cconj|and pron|they-Prs-Nom-P3 aux|do-Fin-Ind-Pres-P3~part|not verb|record-Inf-S pron|you-Prs-Acc-S2 det|that-Def-Dem-Sing noun|way .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|7|CASE 6|7|DET 7|4|OBL 8|12|CC 9|12|NSUBJ 10|12|AUX 11|12|ADVMOD 12|3|CONJ 13|12|OBJ 14|15|DET 15|12|OBL-UNMARKED 16|3|PUNCT
+*S1:	&=laughs okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	(0.5) have we all had a chance to read through this then ? 1457021_1459464
+%mor:	aux|have-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 det|all-Def-Tot verb|have-Part-Past-S-irr det|a-Ind-Art noun|chance-Acc part|to verb|read-Inf-S adp|through pron|this-Dem-S1 adv|then ?
+%gra:	1|4|AUX 2|4|NSUBJ 3|2|DET 4|0|ROOT 5|6|DET 6|4|OBJ 7|8|MARK 8|6|ACL 9|10|CASE 10|8|OBL 11|8|ADVMOD 12|4|PUNCT
+*S1:	(o)kay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	my approach to this course having taught it for four semesters (.) is to make the discussion section as much of a lab as possible (.) so (.) we'll do our best to correspond with what's going on in lecture but that won't always work because sometimes there are (.) lab exercises that are just so important we can't skip them (.) even if they're about a lecture that happened two weeks ago . 1464145_1486945
+%mor:	pron|my-Prs-Gen-S1 noun|approach adp|to det|this-Def-Dem-Sing noun|course aux|have-Part-Pres-S verb|teach-Part-Past-S-irr pron|it-Prs-Acc-S3 adp|for num|four noun|semester-Plur aux|be-Fin-Ind-Pres-S3 part|to verb|make-Inf-S det|the-Def-Art noun|discussion noun|section-Acc adv|as adj|much-S1 adp|of det|a-Ind-Art noun|lab sconj|as adj|possible-S1 sconj|so pron|we-Prs-Nom-P1~aux|will-Fin-S verb|do-Inf-S pron|our-Prs-Gen-P1 adj|good-Sup-S1 part|to verb|correspond-Inf-S adp|with pron|what-Rel-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|on adp|in noun|lecture cconj|but pron|that-Dem aux|will-Fin-S~part|not adv|always verb|work-Inf-S sconj|because adv|sometimes pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 noun|lab noun|exercise-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 adv|just adv|so adj|important-S1 pron|we-Prs-Nom-P1 aux|can-Fin-S~part|not verb|skip-Inf-S pron|they-Prs-Acc-P3 adv|even sconj|if pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adp|about det|a-Ind-Art noun|lecture pron|that-Rel verb|happen-Fin-Ind-Past-S3 num|two noun|week-Plur adv|ago .
+%gra:	1|2|NMOD-POSS 2|14|NSUBJ-OUTER 3|5|CASE 4|5|DET 5|2|NMOD 6|7|AUX 7|2|ACL 8|7|OBJ 9|11|CASE 10|11|NUMMOD 11|7|OBL 12|14|COP 13|14|MARK 14|0|ROOT 15|17|DET 16|17|COMPOUND 17|14|OBJ 18|19|ADVMOD 19|14|ADVMOD 20|22|CASE 21|22|DET 22|19|OBL 23|24|MARK 24|19|ADVCL 25|28|MARK 26|28|NSUBJ 27|28|AUX 28|14|ADVCL 29|30|NMOD-POSS 30|28|OBJ 31|32|MARK 32|30|ACL 33|34|CASE 34|32|OBL 35|36|AUX 36|34|ACL-RELCL 37|36|COMPOUND-PRT 38|39|CASE 39|36|OBL 40|45|CC 41|45|NSUBJ 42|45|AUX 43|45|ADVMOD 44|45|ADVMOD 45|28|CONJ 46|49|MARK 47|49|ADVMOD 48|49|EXPL 49|45|ADVCL 50|51|COMPOUND 51|49|NSUBJ 52|56|NSUBJ 53|56|COP 54|56|ADVMOD 55|56|ADVMOD 56|51|ACL-RELCL 57|60|NSUBJ 58|60|AUX 59|60|ADVMOD 60|56|CCOMP 61|60|OBJ 62|68|ADVMOD 63|68|MARK 64|68|NSUBJ 65|68|COP 66|68|CASE 67|68|DET 68|60|ADVCL 69|70|NSUBJ 70|68|ACL-RELCL 71|72|NUMMOD 72|73|OBL-UNMARKED 73|70|ADVMOD 74|14|PUNCT
+*S1:	so every week I'll tell you what chapter we're (.) doing a lab on or what chapter we'll be talking about (.) and we'll try to stick to the schedule for the lecture as much as possible (.) I've got on my website a list of the tentative schedule for what we'll be doing (.) and what chapter you should have read before discussion . 1487245_1502844
+%mor:	adv|so det|every-Def-Tot noun|week pron|I-Prs-Nom-S1~aux|will-Fin-S verb|tell-Inf-S pron|you-Prs-Acc-S2 det|what-Def-Int noun|chapter-Acc pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|do-Part-Pres-S det|a-Ind-Art noun|lab-Acc adp|on cconj|or det|what-Def-Int noun|chapter pron|we-Prs-Nom-P1~aux|will-Fin-S aux|be-Inf-S verb|talk-Part-Pres-S adp|about cconj|and pron|we-Prs-Nom-P1~aux|will-Fin-S verb|try-Inf-S part|to verb|stick-Inf-S adp|to det|the-Def-Art noun|schedule adp|for det|the-Def-Art noun|lecture adv|as adj|much-S1 sconj|as adj|possible-S1 pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|get-Part-Past-S-irr adp|on pron|my-Prs-Gen-S1 noun|website det|a-Ind-Art noun|list-Acc adp|of det|the-Def-Art adj|tentative-S1 noun|schedule adp|for pron|what-Rel-S1 pron|we-Prs-Nom-P1~aux|will-Fin-S aux|be-Inf-S verb|do-Part-Pres-S cconj|and det|what-Def-Int noun|chapter pron|you-Prs-Nom-S2 aux|should-Fin-S aux|have-Inf-S verb|read-Part-Past-S-irr adp|before noun|discussion .
+%gra:	1|6|ADVMOD 2|3|DET 3|6|OBL-UNMARKED 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|6|IOBJ 8|9|DET 9|6|OBJ 10|12|NSUBJ 11|12|AUX 12|9|ACL-RELCL 13|14|DET 14|12|OBJ 15|12|OBL 16|18|CC 17|18|DET 18|9|CONJ 19|22|NSUBJ 20|22|AUX 21|22|AUX 22|18|ACL-RELCL 23|22|OBL 24|27|CC 25|27|NSUBJ 26|27|AUX 27|6|CONJ 28|29|MARK 29|27|XCOMP 30|32|CASE 31|32|DET 32|29|OBL 33|35|CASE 34|35|DET 35|29|OBL 36|37|ADVMOD 37|29|ADVMOD 38|39|MARK 39|37|ADVCL 40|42|NSUBJ 41|42|AUX 42|37|ADVCL 43|45|CASE 44|45|NMOD-POSS 45|42|OBL 46|47|DET 47|42|OBJ 48|51|CASE 49|51|DET 50|51|AMOD 51|47|NMOD 52|53|CASE 53|51|NMOD 54|57|NSUBJ 55|57|AUX 56|57|AUX 57|53|ACL-RELCL 58|60|CC 59|60|DET 60|53|CONJ 61|64|NSUBJ 62|64|AUX 63|64|AUX 64|60|ACL-RELCL 65|66|CASE 66|64|OBL 67|6|PUNCT
+*S1:	so our approach will be that every week I'll give you a little packet that has a mini lab and we'll spend about half the time (.) completing a lab exercise in groups and then half the time talking about it (.) or talking about any other questions that you have about (.) the lecture (.) or about (.) homeworks or anything like that . 1503945_1522364
+%mor:	adv|so pron|our-Prs-Gen-P1 noun|approach aux|will-Fin-S aux|be-Inf-S sconj|that det|every-Def-Tot noun|week pron|I-Prs-Nom-S1~aux|will-Fin-S verb|give-Inf-S pron|you-Prs-Acc-S2 det|a-Ind-Art adj|little-S1 noun|packet-Acc pron|that-Rel verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art noun|mini noun|lab-Acc cconj|and pron|we-Prs-Nom-P1~aux|will-Fin-S verb|spend-Inf-S adv|about det|half-Def-Ind det|the-Def-Art noun|time-Acc verb|complete-Part-Pres-S det|a-Ind-Art noun|lab noun|exercise-Acc adp|in noun|group-Plur cconj|and adv|then det|half-Def-Ind det|the-Def-Art noun|time verb|talk-Part-Pres-S adp|about pron|it-Prs-Acc-S3 cconj|or verb|talk-Part-Pres-S adp|about det|any-Def-Ind adj|other-S1 noun|question-Plur pron|that-Rel pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 adp|about det|the-Def-Art noun|lecture cconj|or adp|about noun|homework-Plur cconj|or pron|anything-Ind-S1 adp|like pron|that-Dem .
+%gra:	1|11|ADVMOD 2|3|NMOD-POSS 3|11|NSUBJ-OUTER 4|11|AUX 5|11|COP 6|11|MARK 7|8|DET 8|11|OBL-UNMARKED 9|11|NSUBJ 10|11|AUX 11|0|ROOT 12|11|IOBJ 13|15|DET 14|15|AMOD 15|11|OBJ 16|17|NSUBJ 17|15|ACL-RELCL 18|20|DET 19|20|COMPOUND 20|17|OBJ 21|24|CC 22|24|NSUBJ 23|24|AUX 24|11|CONJ 25|26|ADVMOD 26|28|DET-PREDET 27|28|DET 28|24|OBJ 29|24|ADVCL 30|32|DET 31|32|COMPOUND 32|29|OBJ 33|34|CASE 34|29|OBL 35|39|CC 36|39|ADVMOD 37|39|DET-PREDET 38|39|DET 39|28|CONJ 40|39|ACL 41|42|CASE 42|40|OBL 43|44|CC 44|40|CONJ 45|48|CASE 46|48|DET 47|48|AMOD 48|44|OBL 49|51|OBJ 50|51|NSUBJ 51|48|ACL-RELCL 52|54|CASE 53|54|DET 54|51|OBL 55|57|CC 56|57|CASE 57|54|CONJ 58|59|CC 59|57|CONJ 60|61|CASE 61|59|NMOD 62|11|PUNCT
+*S1:	if you look at the upper left hand corner I have my website written down (.) and you will come to know and love my website . 1523565_1531604
+%mor:	sconj|if pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adp|at det|the-Def-Art adj|upper-S1 adj|left-S1 noun|hand noun|corner pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 pron|my-Prs-Gen-S1 noun|website-Acc verb|write-Part-Past-S-irr adp|down cconj|and pron|you-Prs-Nom-S2 aux|will-Fin-S verb|come-Inf-S part|to verb|know-Inf-S cconj|and verb|love-Inf-S pron|my-Prs-Gen-S1 noun|website-Acc .
+%gra:	1|3|MARK 2|3|NSUBJ 3|11|ADVCL 4|9|CASE 5|9|DET 6|9|AMOD 7|8|AMOD 8|9|COMPOUND 9|3|OBL 10|11|NSUBJ 11|0|ROOT 12|13|NMOD-POSS 13|11|OBJ 14|11|XCOMP 15|14|COMPOUND-PRT 16|19|CC 17|19|NSUBJ 18|19|AUX 19|11|CONJ 20|21|MARK 21|19|XCOMP 22|23|CC 23|21|CONJ 24|25|NMOD-POSS 25|23|OBJ 26|11|PUNCT
+*S1:	because it will have all sorts of important information it'll have (.) the homeworks so if you miss a class you can print it out from the website (.) it'll have copies of the lab exercise so if you miss a class or lose it (.) you can print it out from there . 1532015_1544444
+%mor:	sconj|because pron|it-Prs-Nom-S3 aux|will-Fin-S verb|have-Inf-S det|all-Def-Tot noun|sort-Plur-Acc adp|of adj|important-S1 noun|information pron|it-Prs-Nom-S3~aux|will-Fin-S verb|have-Inf-S det|the-Def-Art noun|homework-Plur-Acc sconj|so sconj|if pron|you-Prs-Nom-S2 verb|miss-Fin-Ind-Pres-S2 det|a-Ind-Art noun|class-Acc pron|you-Prs-Nom-S2 aux|can-Fin-S verb|print-Inf-S pron|it-Prs-Acc-S3 adp|out adp|from det|the-Def-Art noun|website pron|it-Prs-Nom-S3~aux|will-Fin-S verb|have-Inf-S noun|copy-Plur-Acc adp|of det|the-Def-Art noun|lab noun|exercise sconj|so sconj|if pron|you-Prs-Nom-S2 verb|miss-Fin-Ind-Pres-S2 det|a-Ind-Art noun|class-Acc cconj|or verb|lose-Fin-Imp-S pron|it-Prs-Acc-S3 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|print-Inf-S pron|it-Prs-Acc-S3 adp|out adp|from adv|there .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|AMOD 9|6|NMOD 10|12|NSUBJ 11|12|AUX 12|9|ACL-RELCL 13|14|DET 14|12|OBJ 15|23|MARK 16|18|MARK 17|18|NSUBJ 18|23|ADVCL 19|20|DET 20|18|OBJ 21|23|NSUBJ 22|23|AUX 23|12|ADVCL 24|23|OBJ 25|23|COMPOUND-PRT 26|28|CASE 27|28|DET 28|23|OBL 29|31|NSUBJ 30|31|AUX 31|23|CONJ 32|31|OBJ 33|36|CASE 34|36|DET 35|36|COMPOUND 36|32|NMOD 37|48|MARK 38|40|MARK 39|40|NSUBJ 40|48|ADVCL 41|42|DET 42|40|OBJ 43|44|CC 44|40|CONJ 45|44|OBJ 46|48|NSUBJ 47|48|AUX 48|31|CONJ 49|48|OBJ 50|48|COMPOUND-PRT 51|52|CASE 52|48|OBL 53|4|PUNCT
+*S1:	and perhaps most importantly I have a long list of astronomy links . 1544665_1549114
+%mor:	cconj|and adv|perhaps adv|most adv|importantly pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 det|a-Ind-Art adj|long-S1 noun|list-Acc adp|of noun|astronomy noun|link-Plur .
+%gra:	1|6|CC 2|4|ADVMOD 3|4|ADVMOD 4|6|ADVMOD 5|6|NSUBJ 6|0|ROOT 7|9|DET 8|9|AMOD 9|6|OBJ 10|12|CASE 11|12|COMPOUND 12|9|NMOD 13|6|PUNCT
+*S1:	so if you want to know something about black holes I've got five sites on black holes . 1549696_1553524
+%mor:	adv|so sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|know-Inf-S pron|something-Ind-S1 adp|about adj|black-S1 noun|hole-Plur pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|get-Part-Past-S-irr num|five noun|site-Plur-Acc adp|on adj|black-S1 noun|hole-Plur .
+%gra:	1|13|ADVMOD 2|4|MARK 3|4|NSUBJ 4|13|ADVCL 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|10|CASE 9|10|AMOD 10|7|NMOD 11|13|NSUBJ 12|13|AUX 13|0|ROOT 14|15|NUMMOD 15|13|OBJ 16|18|CASE 17|18|AMOD 18|15|NMOD 19|13|PUNCT
+*S1:	if you want to know about observing (.) photo journalism (.) photo astronomy &-uh telescope basics history of astronomy you name it I probably have a website that has a link or two or five . 1553885_1565044
+%mor:	sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|know-Inf-S sconj|about verb|observe-Part-Pres-S noun|photo noun|journalism noun|photo noun|astronomy noun|telescope noun|basic-Plur noun|history-Acc adp|of noun|astronomy pron|you-Prs-Nom-S2 verb|name-Fin-Ind-Pres-S2 pron|it-Prs-Acc-S3 pron|I-Prs-Nom-S1 adv|probably verb|have-Fin-Ind-Pres-S1 det|a-Ind-Art noun|website-Acc pron|that-Rel verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art noun|link-Acc cconj|or num|two cconj|or num|five .
+%gra:	1|3|MARK 2|3|NSUBJ 3|18|ADVCL 4|5|MARK 5|3|XCOMP 6|7|MARK 7|5|ADVCL 8|9|COMPOUND 9|10|COMPOUND 10|12|COMPOUND 11|14|COMPOUND 12|14|COMPOUND 13|14|COMPOUND 14|7|OBJ 15|16|CASE 16|14|NMOD 17|18|NSUBJ 18|0|ROOT 19|18|OBJ 20|22|NSUBJ 21|22|ADVMOD 22|18|CCOMP 23|24|DET 24|22|OBJ 25|26|NSUBJ 26|24|ACL-RELCL 27|28|DET 28|26|OBJ 29|30|CC 30|28|CONJ 31|32|CC 32|30|CONJ 33|18|PUNCT
+*S1:	so that's a good place (.) if you have questions on your homework or questions (.) about anything in astronomy to check out . 1565725_1572074
+%mor:	adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|good-S1 noun|place sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 noun|question-Plur-Acc adp|on pron|your-Prs-Gen-S2 noun|homework cconj|or noun|question-Plur adp|about pron|anything-Ind-S1 adp|in noun|astronomy part|to verb|check-Inf-S adp|out .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|COP 4|6|DET 5|6|AMOD 6|0|ROOT 7|9|MARK 8|9|NSUBJ 9|6|ADVCL 10|9|OBJ 11|13|CASE 12|13|NMOD-POSS 13|10|NMOD 14|15|CC 15|13|CONJ 16|17|CASE 17|15|NMOD 18|19|CASE 19|17|NMOD 20|21|MARK 21|17|ACL 22|21|COMPOUND-PRT 23|6|PUNCT
+*S1:	okay continuing down the list then homework is the second point . 1574519_1578324
+%mor:	intj|okay verb|continue-Ger-S adp|down det|the-Def-Art noun|list adv|then noun|homework aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|second-S1 noun|point .
+%gra:	1|11|DISCOURSE 2|11|CSUBJ 3|5|CASE 4|5|DET 5|2|OBL 6|2|ADVMOD 7|11|NSUBJ 8|11|COP 9|11|DET 10|11|AMOD 11|0|ROOT 12|11|PUNCT
+*S1:	and I'll give out a homework just about every week (.) so by the end of the term we'll probably have nine or ten homeworks that we've done . 1579005_1585773
+%mor:	cconj|and pron|I-Prs-Nom-S1~aux|will-Fin-S verb|give-Inf-S adp|out det|a-Ind-Art noun|homework-Acc adv|just adv|about det|every-Def-Tot noun|week adv|so adp|by det|the-Def-Art noun|end adp|of det|the-Def-Art noun|term pron|we-Prs-Nom-P1~aux|will-Fin-S adv|probably verb|have-Inf-S num|nine cconj|or num|ten noun|homework-Plur-Acc pron|that-Rel pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|do-Part-Past-S-irr .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|COMPOUND-PRT 6|7|DET 7|4|OBJ 8|11|ADVMOD 9|11|ADVMOD 10|11|DET 11|4|OBL-UNMARKED 12|22|ADVMOD 13|15|CASE 14|15|DET 15|22|OBL 16|18|CASE 17|18|DET 18|15|NMOD 19|22|NSUBJ 20|22|AUX 21|22|ADVMOD 22|4|PARATAXIS 23|26|NUMMOD 24|25|CC 25|23|CONJ 26|22|OBJ 27|30|OBJ 28|30|NSUBJ 29|30|AUX 30|26|ACL-RELCL 31|4|PUNCT
+*S1:	and I'll try to keep them as nonmathematical as possible but there are times where we need math . 1586135_1592723
+%mor:	cconj|and pron|I-Prs-Nom-S1~aux|will-Fin-S verb|try-Inf-S part|to verb|keep-Inf-S pron|they-Prs-Acc-P3 adv|as adj|nonmathematical-S1 sconj|as adj|possible-S1 cconj|but pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 noun|time-Plur adv|where pron|we-Prs-Nom-P1 verb|need-Fin-Ind-Pres-P1 noun|math-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|9|ADVMOD 9|6|XCOMP 10|11|MARK 11|9|ADVCL 12|14|CC 13|14|EXPL 14|4|CONJ 15|14|NSUBJ 16|18|ADVMOD 17|18|NSUBJ 18|15|ACL-RELCL 19|18|OBJ 20|4|PUNCT
+*S1:	so +//. 1593084_1593584
+%mor:	adv|so +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	but if I ask a math question I'll always ask for an explanation as well . 1593445_1597269
+%mor:	cconj|but sconj|if pron|I-Prs-Nom-S1 verb|ask-Fin-Ind-Pres-S1 det|a-Ind-Art noun|math noun|question-Acc pron|I-Prs-Nom-S1~aux|will-Fin-S adv|always verb|ask-Inf-S adp|for det|a-Ind-Art noun|explanation adv|as adv|well .
+%gra:	1|11|CC 2|4|MARK 3|4|NSUBJ 4|11|ADVCL 5|7|DET 6|7|COMPOUND 7|4|OBJ 8|11|NSUBJ 9|11|AUX 10|11|ADVMOD 11|0|ROOT 12|14|CASE 13|14|DET 14|11|OBL 15|11|ADVMOD 16|15|FIXED 17|11|PUNCT
+*S1:	so we won't do math just for the sake of doing math we'll try to do math in a way that explains a concept (.) the only exception to that rule is this week (.) homework number one is a math review . 1597591_1607724
+%mor:	adv|so pron|we-Prs-Nom-P1 aux|will-Fin-S~part|not verb|do-Inf-S noun|math-Acc adv|just adp|for det|the-Def-Art noun|sake sconj|of verb|do-Ger-S noun|math-Acc pron|we-Prs-Nom-P1~aux|will-Fin-S verb|try-Inf-S part|to verb|do-Inf-S noun|math-Acc adp|in det|a-Ind-Art noun|way pron|that-Rel verb|explain-Fin-Ind-Pres-S3 det|a-Ind-Art noun|concept-Acc det|the-Def-Art adj|only-S1 noun|exception adp|to det|that-Def-Dem-Sing noun|rule aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|week noun|homework noun|number noun|one aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|math noun|review .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|10|ADVMOD 8|10|CASE 9|10|DET 10|5|OBL 11|12|MARK 12|10|ACL 13|12|OBJ 14|16|NSUBJ 15|16|AUX 16|5|PARATAXIS 17|18|MARK 18|16|XCOMP 19|18|OBJ 20|22|CASE 21|22|DET 22|18|OBL 23|24|NSUBJ 24|22|ACL-RELCL 25|26|DET 26|24|OBJ 27|29|DET 28|29|AMOD 29|42|NSUBJ 30|32|CASE 31|32|DET 32|29|NMOD 33|42|COP 34|35|DET 35|42|OBL-UNMARKED 36|37|COMPOUND 37|42|NSUBJ 38|42|NSUBJ 39|42|COP 40|42|DET 41|42|COMPOUND 42|24|CCOMP 43|5|PUNCT
+*S1:	so it's nothing too complicated but you need to know how to add (.) you need to know how to work with powers of ten (.) and convert units so if you got an inch and you want a centimeter how do you get from one to the other . 1607945_1617844
+%mor:	adv|so pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|nothing-Neg-S1 adv|too adj|complicated-S1 cconj|but pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Pres-S2 part|to verb|know-Inf-S adv|how part|to verb|add-Inf-S pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Pres-S2 part|to verb|know-Inf-S adv|how part|to verb|work-Inf-S adp|with noun|power-Plur adp|of num|ten cconj|and verb|convert-Inf-S noun|unit-Plur sconj|so sconj|if pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Past-S2-irr det|a-Ind-Art noun|inch-Acc cconj|and pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 det|a-Ind-Art noun|centimeter-Acc adv|how aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|get-Inf-S adp|from num|one adp|to det|the-Def-Art adj|other-S1 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|6|ADVMOD 6|4|AMOD 7|9|CC 8|9|NSUBJ 9|4|CONJ 10|11|MARK 11|9|XCOMP 12|11|OBJ 13|14|MARK 14|11|CCOMP 15|14|OBJ 16|14|XCOMP 17|18|MARK 18|16|XCOMP 19|18|OBJ 20|21|MARK 21|18|CCOMP 22|23|CASE 23|21|OBL 24|28|CASE 25|28|NUMMOD 26|27|CC 27|25|CONJ 28|23|NMOD 29|43|MARK 30|32|MARK 31|32|NSUBJ 32|43|ADVCL 33|34|DET 34|32|OBJ 35|37|CC 36|37|NSUBJ 37|43|CONJ 38|39|DET 39|37|OBJ 40|43|ADVMOD 41|43|AUX 42|43|NSUBJ 43|9|PARATAXIS 44|45|CASE 45|43|OBL 46|48|CASE 47|48|DET 48|43|OBL 49|4|PUNCT
+*S1:	so basic math most of you this will be a review the homework will take ten minutes and you'll be done (.) but if you have questions about that chapter one is a good reference I have office hours on Monday and I have email and I'm very good about answering email . 1618165_1630344
+%mor:	adv|so adj|basic-S1 noun|math adj|most-Sup-S1 adp|of pron|you-Prs-Acc-S2 pron|this-Dem-S1 aux|will-Fin-S aux|be-Inf-S det|a-Ind-Art noun|review det|the-Def-Art noun|homework aux|will-Fin-S verb|take-Inf-S num|ten noun|minute-Plur cconj|and pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S verb|do-Part-Past-S-irr cconj|but sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 noun|question-Plur-Acc adp|about det|that-Def-Dem-Sing noun|chapter num|one aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|good-S1 noun|reference pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 noun|office noun|hour-Plur-Acc adp|on propn|Monday cconj|and pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 noun|email-Acc cconj|and pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adv|very adj|good-S1 sconj|about verb|answer-Part-Pres-S noun|email-Acc .
+%gra:	1|11|ADVMOD 2|3|AMOD 3|11|NSUBJ 4|11|NSUBJ 5|6|CASE 6|4|OBL 7|11|NSUBJ 8|11|AUX 9|11|COP 10|11|DET 11|0|ROOT 12|13|DET 13|15|NSUBJ 14|15|AUX 15|11|ACL-RELCL 16|17|NUMMOD 17|15|OBL-UNMARKED 18|22|CC 19|22|NSUBJ-PASS 20|22|AUX 21|22|AUX-PASS 22|11|CONJ 23|35|CC 24|26|MARK 25|26|NSUBJ 26|35|ADVCL 27|26|OBJ 28|30|CASE 29|30|DET 30|27|NMOD 31|35|NSUBJ 32|35|COP 33|35|DET 34|35|AMOD 35|11|CONJ 36|37|NSUBJ 37|35|ACL-RELCL 38|39|COMPOUND 39|37|OBJ 40|41|CASE 41|37|OBL 42|44|CC 43|44|NSUBJ 44|35|CONJ 45|44|OBJ 46|50|CC 47|50|NSUBJ 48|50|COP 49|50|ADVMOD 50|44|CONJ 51|52|MARK 52|50|ADVCL 53|52|OBJ 54|11|PUNCT
+*S1:	so (.) if you're intimidated by that don't be (.) we just wanna make sure we all start out understanding the difference between a meter and a centimeter . 1630765_1636644
+%mor:	adv|so sconj|if pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|intimidate-Part-Past-S adp|by pron|that-Dem aux|do-Fin-Imp-S~part|not aux|be-Fin-Imp-S pron|we-Prs-Nom-P1 adv|just verb|want-Fin-Ind-Pres-S1~part|to verb|make-Inf-S adj|sure-S1 pron|we-Prs-Nom-P1 det|all-Def-Tot verb|start-Fin-Ind-Pres-P1 adp|out verb|understand-Ger-S det|the-Def-Art noun|difference-Acc adp|between det|a-Ind-Art noun|meter cconj|and det|a-Ind-Art noun|centimeter .
+%gra:	1|13|ADVMOD 2|5|MARK 3|5|NSUBJ-PASS 4|5|AUX-PASS 5|13|ADVCL 6|7|CASE 7|5|OBL 8|13|AUX 9|13|ADVMOD 10|13|COP 11|13|NSUBJ 12|13|ADVMOD 13|0|ROOT 14|15|MARK 15|13|XCOMP 16|15|XCOMP 17|19|NSUBJ 18|17|DET 19|16|CCOMP 20|19|COMPOUND-PRT 21|19|XCOMP 22|23|DET 23|21|OBJ 24|26|CASE 25|26|DET 26|23|NMOD 27|29|CC 28|29|DET 29|26|CONJ 30|13|PUNCT
+*S1:	one of the homeworks I'll let you drop the score on (.) so (.) either if you have a bad week and you get a low score or if you miss a week (.) then you can drop that assignment . 1638225_1646284
+%mor:	num|one adp|of det|the-Def-Art noun|homework-Plur pron|I-Prs-Nom-S1~aux|will-Fin-S verb|let-Inf-S pron|you-Prs-Acc-S2 verb|drop-Inf-S det|the-Def-Art noun|score-Acc adp|on adv|so cconj|either sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art adj|bad-S1 noun|week-Acc cconj|and pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Pres-S2 det|a-Ind-Art adj|low-S1 noun|score-Acc cconj|or sconj|if pron|you-Prs-Nom-S2 verb|miss-Fin-Ind-Pres-S2 det|a-Ind-Art noun|week adv|then pron|you-Prs-Nom-S2 aux|can-Fin-S verb|drop-Inf-S det|that-Def-Dem-Sing noun|assignment-Acc .
+%gra:	1|7|NSUBJ 2|4|CASE 3|4|DET 4|1|NMOD 5|7|NSUBJ 6|7|AUX 7|0|ROOT 8|7|OBJ 9|7|XCOMP 10|11|DET 11|9|OBJ 12|9|COMPOUND-PRT 13|36|ADVMOD 14|17|CC-PRECONJ 15|17|MARK 16|17|NSUBJ 17|36|ADVCL 18|20|DET 19|20|AMOD 20|17|OBJ 21|23|CC 22|23|NSUBJ 23|7|CONJ 24|26|DET 25|26|AMOD 26|23|OBJ 27|36|CC 28|30|MARK 29|30|NSUBJ 30|36|ADVCL 31|32|DET 32|30|OBL-UNMARKED 33|36|ADVMOD 34|36|NSUBJ 35|36|AUX 36|7|CONJ 37|38|DET 38|36|OBJ 39|7|PUNCT
+*S1:	the key to that then is to make sure that for the most part you get your assignments done on time (.) I won't accept late homeworks unless you're near death (.) or (.) &=laughs have a valid excuse that's of equal magnitude . 1647465_1658364
+%mor:	det|the-Def-Art noun|key adp|to pron|that-Dem adv|then aux|be-Fin-Ind-Pres-S3 part|to verb|make-Inf-S adj|sure-S1 sconj|that adp|for det|the-Def-Art adj|most-Sup-S1 noun|part pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Pres-S2 pron|your-Prs-Gen-S2 noun|assignment-Plur-Acc verb|do-Part-Past-S-irr adp|on noun|time pron|I-Prs-Nom-S1 aux|will-Fin-S~part|not verb|accept-Inf-S adj|late-S1 noun|homework-Plur-Acc sconj|unless pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adp|near noun|death cconj|or verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art adj|valid-S1 noun|excuse-Acc pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adp|of adj|equal-S1 noun|magnitude .
+%gra:	1|2|DET 2|8|NSUBJ-OUTER 3|4|CASE 4|2|NMOD 5|2|ADVMOD 6|8|COP 7|8|MARK 8|0|ROOT 9|8|XCOMP 10|25|MARK 11|14|CASE 12|14|DET 13|14|AMOD 14|25|OBL 15|16|NSUBJ 16|9|CCOMP 17|18|NMOD-POSS 18|16|OBJ 19|16|XCOMP 20|21|CASE 21|19|OBL 22|25|NSUBJ 23|25|AUX 24|25|ADVMOD 25|9|CCOMP 26|27|AMOD 27|25|OBJ 28|32|MARK 29|32|NSUBJ 30|32|COP 31|32|CASE 32|25|ADVCL 33|34|CC 34|25|CONJ 35|37|DET 36|37|AMOD 37|34|OBJ 38|42|NSUBJ 39|42|COP 40|42|CASE 41|42|AMOD 42|37|ACL-RELCL 43|8|PUNCT
+*S1:	so (.) you'll want to be here (.) or turn it into my mailbox early (.) my mailbox is in Dennison on the (.) eighth floor (.) in the same hall as the elevators so (.) if you need to turn something in early &-uh email me and I'll tell you where to drop it off (.) questions about homework and how that's gonna work ? 1659005_1676584
+%mor:	adv|so pron|you-Prs-Nom-S2~aux|will-Fin-S verb|want-Inf-S part|to aux|be-Inf-S adv|here cconj|or verb|turn-Inf-S pron|it-Prs-Acc-S3 adp|into pron|my-Prs-Gen-S1 noun|mailbox adv|early pron|my-Prs-Gen-S1 noun|mailbox aux|be-Fin-Ind-Pres-S3 adp|in propn|Dennison adp|on det|the-Def-Art adj|eighth-S1 noun|floor adp|in det|the-Def-Art adj|same-S1 noun|hall adp|as det|the-Def-Art noun|elevator-Plur sconj|so sconj|if pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Pres-S2 part|to verb|turn-Inf-S pron|something-Ind-S1 adp|in adj|early-S1 noun|email pron|I-Prs-Acc-S1 cconj|and pron|I-Prs-Nom-S1~aux|will-Fin-S verb|tell-Inf-S pron|you-Prs-Acc-S2 adv|where part|to verb|drop-Inf-S pron|it-Prs-Acc-S3 adp|off noun|question-Plur-Acc adp|about noun|homework cconj|and adv|how pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S~part|to verb|work-Inf-S ?
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|MARK 6|7|COP 7|4|XCOMP 8|9|CC 9|7|CONJ 10|9|OBJ 11|13|CASE 12|13|NMOD-POSS 13|9|OBL 14|9|ADVMOD 15|16|NMOD-POSS 16|19|NSUBJ 17|19|COP 18|19|CASE 19|4|PARATAXIS 20|23|CASE 21|23|DET 22|23|AMOD 23|19|NMOD 24|27|CASE 25|27|DET 26|27|AMOD 27|23|NMOD 28|30|CASE 29|30|DET 30|27|NMOD 31|34|MARK 32|34|MARK 33|34|NSUBJ 34|45|ADVCL 35|36|MARK 36|34|XCOMP 37|36|OBJ 38|40|CASE 39|40|AMOD 40|36|OBL 41|36|OBL 42|45|CC 43|45|NSUBJ 44|45|AUX 45|4|CONJ 46|45|IOBJ 47|45|OBJ 48|49|MARK 49|45|CCOMP 50|49|OBJ 51|49|COMPOUND-PRT 52|49|OBJ 53|54|CASE 54|52|NMOD 55|59|CC 56|59|ADVMOD 57|59|NSUBJ 58|59|AUX 59|49|CONJ 60|61|MARK 61|59|XCOMP 62|4|PUNCT
+*S1:	no (.) okay &-uh third point on the syllabus planetarium quiz . 1680127_1685516
+%mor:	det|no-Def-Neg intj|okay adj|third-S1 noun|point adp|on det|the-Def-Art noun|syllabus noun|planetarium noun|quiz .
+%gra:	1|4|DET 2|4|DISCOURSE 3|4|AMOD 4|0|ROOT 5|9|CASE 6|9|DET 7|9|COMPOUND 8|9|COMPOUND 9|4|NMOD 10|4|PUNCT
+*S1:	part of what is fun about this course is that we get to learn all about the stars and the constellations . 1685997_1690244
+%mor:	noun|part adp|of pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 adj|fun-S1 adp|about det|this-Def-Dem-Sing noun|course aux|be-Fin-Ind-Pres-S3 sconj|that pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Pres-P1 part|to verb|learn-Inf-S det|all-Def-Tot adp|about det|the-Def-Art noun|star-Plur cconj|and det|the-Def-Art noun|constellation-Plur .
+%gra:	1|12|NSUBJ-OUTER 2|3|CASE 3|1|NMOD 4|5|COP 5|3|ACL-RELCL 6|8|CASE 7|8|DET 8|5|OBL 9|12|COP 10|12|MARK 11|12|NSUBJ 12|0|ROOT 13|14|MARK 14|12|XCOMP 15|14|OBJ 16|18|CASE 17|18|DET 18|15|NMOD 19|21|CC 20|21|DET 21|18|CONJ 22|12|PUNCT
+*S1:	so we'll start out for the last half of today (.) going down to the planetarium and seeing (.) what we could see if it was clear tonight . 1690625_1696953
+%mor:	adv|so pron|we-Prs-Nom-P1~aux|will-Fin-S verb|start-Inf-S adp|out adp|for det|the-Def-Art adj|last-S1 noun|half adp|of noun|today verb|go-Ger-S adv|down adp|to det|the-Def-Art noun|planetarium cconj|and verb|see-Part-Pres-S pron|what-Rel-S1 pron|we-Prs-Nom-P1 aux|could-Fin-S verb|see-Inf-S sconj|if pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|clear-S1 noun|tonight .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|COMPOUND-PRT 6|9|CASE 7|9|DET 8|9|AMOD 9|4|OBL 10|11|CASE 11|9|NMOD 12|4|ADVCL 13|12|ADVMOD 14|16|CASE 15|16|DET 16|12|OBL 17|18|CC 18|12|CONJ 19|18|OBJ 20|22|NSUBJ 21|22|AUX 22|19|ACL-RELCL 23|26|MARK 24|26|NSUBJ 25|26|COP 26|22|ADVCL 27|26|OBL-UNMARKED 28|4|PUNCT
+*S1:	and in Ann Arbor (.) that's &=laughs not a likely event (.) but once in every (.) two or three weeks it will be clear and you'll be able to see what's out there . 1697034_1704604
+%mor:	cconj|and adp|in propn|Ann propn|Arbor pron|that-Dem~aux|be-Fin-Ind-Pres-S3 part|not det|a-Ind-Art adj|likely-S1 noun|event cconj|but adv|once adp|in det|every-Def-Tot num|two cconj|or num|three noun|week-Plur pron|it-Prs-Nom-S3 aux|will-Fin-S aux|be-Inf-S adj|clear-S1 cconj|and pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S adj|able-S1 part|to verb|see-Inf-S pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 adv|out adv|there .
+%gra:	1|10|CC 2|3|CASE 3|10|OBL 4|3|FLAT 5|10|NSUBJ 6|10|COP 7|10|ADVMOD 8|10|DET 9|10|AMOD 10|0|ROOT 11|22|CC 12|22|ADVMOD 13|18|CASE 14|18|DET 15|18|NUMMOD 16|17|CC 17|15|CONJ 18|22|OBL 19|22|NSUBJ 20|22|AUX 21|22|COP 22|10|CONJ 23|27|CC 24|27|NSUBJ 25|27|AUX 26|27|COP 27|22|CONJ 28|29|MARK 29|27|XCOMP 30|29|OBJ 31|33|COP 32|33|ADVMOD 33|29|CCOMP 34|10|PUNCT
+*S1:	so you'll be able to figure out (.) what you can see (.) and by the end of the term you'll know about thirty constellations and about twenty [/] twenty five stars . 1704545_1712284
+%mor:	adv|so pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S adj|able-S1 part|to verb|figure-Inf-S adp|out pron|what-Rel-S1 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|see-Inf-S cconj|and adp|by det|the-Def-Art noun|end adp|of det|the-Def-Art noun|term pron|you-Prs-Nom-S2~aux|will-Fin-S verb|know-Inf-S adp|about num|thirty noun|constellation-Plur cconj|and adv|about num|twenty num|five noun|star-Plur .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|AUX 4|5|COP 5|0|ROOT 6|7|MARK 7|5|XCOMP 8|7|COMPOUND-PRT 9|7|OBJ 10|12|NSUBJ 11|12|AUX 12|9|ACL-RELCL 13|22|CC 14|16|CASE 15|16|DET 16|22|OBL 17|19|CASE 18|19|DET 19|16|NMOD 20|22|NSUBJ 21|22|AUX 22|5|CONJ 23|25|CASE 24|25|NUMMOD 25|22|OBL 26|30|CC 27|28|ADVMOD 28|30|NUMMOD 29|30|NUMMOD 30|25|CONJ 31|5|PUNCT
+*S1:	so I think most people enjoy that part of the course (.) most &-um it's something that you'll remember ten years from now (.) you know in five (.) well five months you probably not five years won't remember the mass of Jupiter (.) but you might very well be able to recognize where Jupiter is in the sky . 1713205_1729764
+%mor:	adv|so pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 adj|most-Sup-S1 noun|person-Plur verb|enjoy-Fin-Ind-Pres-P3 det|that-Def-Dem-Sing noun|part-Acc adp|of det|the-Def-Art noun|course adj|most-Sup-S1 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|something-Ind-S1 pron|that-Rel pron|you-Prs-Nom-S2~aux|will-Fin-S verb|remember-Inf-S num|ten noun|year-Plur adp|from adv|now pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adp|in num|five adv|well num|five noun|month-Plur pron|you-Prs-Nom-S2 adv|probably part|not num|five noun|year-Plur aux|will-Fin-S~part|not verb|remember-Inf-S det|the-Def-Art noun|mass-Acc adp|of propn|Jupiter cconj|but pron|you-Prs-Nom-S2 aux|might-Fin-S adv|very adv|well aux|be-Inf-S adj|able-S1 part|to verb|recognize-Inf-S adv|where propn|Jupiter aux|be-Fin-Ind-Pres-S3 adp|in det|the-Def-Art noun|sky .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|AMOD 5|6|NSUBJ 6|3|CCOMP 7|8|DET 8|6|OBJ 9|11|CASE 10|11|DET 11|8|NMOD 12|15|ADVMOD 13|15|NSUBJ 14|15|COP 15|3|PARATAXIS 16|19|OBJ 17|19|NSUBJ 18|19|AUX 19|15|ACL-RELCL 20|21|NUMMOD 21|19|OBL-UNMARKED 22|23|CASE 23|19|OBL 24|25|NSUBJ 25|15|PARATAXIS 26|30|CASE 27|30|NUMMOD 28|29|ADVMOD 29|30|NUMMOD 30|25|OBL 31|38|NSUBJ 32|38|ADVMOD 33|35|ADVMOD 34|35|NUMMOD 35|38|OBL-UNMARKED 36|38|AUX 37|38|ADVMOD 38|3|PARATAXIS 39|40|DET 40|38|OBJ 41|42|CASE 42|40|NMOD 43|49|CC 44|49|NSUBJ 45|49|AUX 46|47|ADVMOD 47|49|ADVMOD 48|49|COP 49|38|CONJ 50|51|MARK 51|49|XCOMP 52|51|OBJ 53|57|NSUBJ 54|52|COP 55|57|CASE 56|57|DET 57|51|CCOMP 58|3|PUNCT
+*S1:	or you might not remember (.) that Alcor and Mizar are a binary star system (.) but you'll remember where they are . 1730106_1735644
+%mor:	cconj|or pron|you-Prs-Nom-S2 aux|might-Fin-S part|not verb|remember-Inf-S sconj|that propn|Alcor cconj|and propn|Mizar aux|be-Fin-Ind-Pres-P3 det|a-Ind-Art adj|binary-S1 noun|star noun|system cconj|but pron|you-Prs-Nom-S2~aux|will-Fin-S verb|remember-Inf-S adv|where pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|14|MARK 7|14|NSUBJ 8|9|CC 9|7|CONJ 10|14|COP 11|14|DET 12|14|AMOD 13|14|COMPOUND 14|5|CCOMP 15|18|CC 16|18|NSUBJ 17|18|AUX 18|5|CONJ 19|18|CCOMP 20|21|NSUBJ 21|19|COP 22|5|PUNCT
+*S1:	so (.) we'll (.) those will start to sound familiar to you (.) and I think you'll enjoy that (.) grades &-uh point number four your discussion grade will be thirty percent of your total grade for the course (.) so generally (.) you'll want to not waste your time here &=laughs thirty percent is a pretty big chunk (.) but generally it'll pull people's grades up . 1735865_1758005
+%mor:	adv|so pron|we-Prs-Nom-P1~aux|will-Fin-S pron|that-Dem-P1 aux|will-Fin-S verb|start-Inf-S part|to verb|sound-Inf-S adj|familiar-S1 adp|to pron|you-Prs-Acc-S2 cconj|and pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|you-Prs-Nom-S2~aux|will-Fin-S verb|enjoy-Inf-S det|that-Def-Dem-Sing noun|grade-Plur noun|point-Acc noun|number-Acc num|four pron|your-Prs-Gen-S2 noun|discussion noun|grade aux|will-Fin-S aux|be-Inf-S num|thirty noun|percent adp|of pron|your-Prs-Gen-S2 adj|total-S1 noun|grade adp|for det|the-Def-Art noun|course adv|so adv|generally pron|you-Prs-Nom-S2~aux|will-Fin-S verb|want-Inf-S part|to part|not verb|waste-Inf-S pron|your-Prs-Gen-S2 noun|time-Acc adv|here num|thirty noun|percent aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adv|pretty adj|big-S1 noun|chunk cconj|but adv|generally pron|it-Prs-Nom-S3~aux|will-Fin-S verb|pull-Inf-S noun|person-Plur~part|s noun|grade-Plur-Acc adp|up .
+%gra:	1|6|ADVMOD 2|6|NSUBJ 3|6|AUX 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|8|MARK 8|6|XCOMP 9|8|XCOMP 10|11|CASE 11|9|OBL 12|14|CC 13|14|NSUBJ 14|6|CONJ 15|17|NSUBJ 16|17|AUX 17|14|CCOMP 18|20|DET 19|20|COMPOUND 20|17|OBJ 21|17|OBJ 22|21|NUMMOD 23|25|NMOD-POSS 24|25|COMPOUND 25|29|NSUBJ 26|29|AUX 27|29|COP 28|29|NUMMOD 29|17|PARATAXIS 30|33|CASE 31|33|NMOD-POSS 32|33|AMOD 33|29|NMOD 34|36|CASE 35|36|DET 36|29|NMOD 37|41|ADVMOD 38|41|ADVMOD 39|41|NSUBJ 40|41|AUX 41|29|PARATAXIS 42|44|MARK 43|44|ADVMOD 44|41|XCOMP 45|46|NMOD-POSS 46|44|OBJ 47|44|ADVMOD 48|49|NUMMOD 49|54|OBL-UNMARKED 50|54|COP 51|54|DET 52|53|ADVMOD 53|54|AMOD 54|41|PARATAXIS 55|59|CC 56|59|ADVMOD 57|59|NSUBJ 58|59|AUX 59|54|CONJ 60|62|NMOD-POSS 61|60|CASE 62|59|OBJ 63|59|COMPOUND-PRT 64|6|PUNCT
+*S1:	homeworks are generally easier than exams so this is a good place to bring up your grade for the course (.) plagiarism is one way that you can bring down your grade for this course (.) and plagiarism is when you write something and it's not your own ideas or your own words . 1758605_1773324
+%mor:	noun|homework-Plur aux|be-Fin-Ind-Pres-P3 adv|generally adj|easy-Cmp-S1 adp|than noun|exam-Plur adv|so pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|good-S1 noun|place part|to verb|bring-Inf-S adp|up pron|your-Prs-Gen-S2 noun|grade-Acc adp|for det|the-Def-Art noun|course noun|plagiarism aux|be-Fin-Ind-Pres-S3 num|one noun|way pron|that-Rel pron|you-Prs-Nom-S2 aux|can-Fin-S verb|bring-Inf-S adp|down pron|your-Prs-Gen-S2 noun|grade-Acc adp|for det|this-Def-Dem-Sing noun|course cconj|and noun|plagiarism aux|be-Fin-Ind-Pres-S3 adv|when pron|you-Prs-Nom-S2 verb|write-Fin-Ind-Pres-S2 pron|something-Ind-S1 cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not pron|your-Prs-Gen-S2 adj|own-S1 noun|idea-Plur cconj|or pron|your-Prs-Gen-S2 adj|own-S1 noun|word-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|6|CASE 6|4|OBL 7|12|ADVMOD 8|12|NSUBJ 9|12|COP 10|12|DET 11|12|AMOD 12|24|PARATAXIS 13|14|MARK 14|12|ACL 15|14|COMPOUND-PRT 16|17|NMOD-POSS 17|14|OBJ 18|21|CASE 19|21|DET 20|21|COMPOUND 21|14|OBL 22|24|COP 23|24|NUMMOD 24|4|PARATAXIS 25|28|OBJ 26|28|NSUBJ 27|28|AUX 28|24|ACL-RELCL 29|28|COMPOUND-PRT 30|31|NMOD-POSS 31|28|OBJ 32|34|CASE 33|34|DET 34|28|OBL 35|36|CC 36|34|CONJ 37|40|COP 38|40|ADVMOD 39|40|NSUBJ 40|24|ADVCL 41|40|OBJ 42|48|CC 43|48|NSUBJ 44|48|COP 45|48|ADVMOD 46|48|NMOD-POSS 47|48|AMOD 48|40|CONJ 49|52|CC 50|52|NMOD-POSS 51|52|AMOD 52|48|CONJ 53|4|PUNCT
+*S1:	so we'll do a_lot_of group work in here &-uh starting next week we'll work on celestial spheres together in groups of two or three (.) you'll talk with each_other you'll ask questions and that's good that's why we're here . 1773765_1784184
+%mor:	adv|so pron|we-Prs-Nom-P1~aux|will-Fin-S verb|do-Inf-S propn|alotof noun|group noun|work-Acc adp|in adv|here verb|start-Part-Pres-S adj|next-S1 noun|week pron|we-Prs-Nom-P1~aux|will-Fin-S verb|work-Inf-S adp|on adj|celestial-S1 noun|sphere-Plur adv|together adp|in noun|group-Plur adp|of num|two cconj|or num|three pron|you-Prs-Nom-S2~aux|will-Fin-S verb|talk-Inf-S adp|with noun|eachother pron|you-Prs-Nom-S2~aux|will-Fin-S verb|ask-Inf-S noun|question-Plur-Acc cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|good-S1 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|why pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 adv|here .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|COMPOUND 6|7|COMPOUND 7|4|OBJ 8|9|CASE 9|4|OBL 10|4|ADVCL 11|12|AMOD 12|10|OBL-UNMARKED 13|15|NSUBJ 14|15|AUX 15|4|PARATAXIS 16|18|CASE 17|18|AMOD 18|15|OBL 19|15|ADVMOD 20|21|CASE 21|15|OBL 22|23|CASE 23|21|NMOD 24|25|CC 25|23|CONJ 26|28|NSUBJ 27|28|AUX 28|15|PARATAXIS 29|30|CASE 30|28|OBL 31|33|NSUBJ 32|33|AUX 33|28|PARATAXIS 34|33|OBJ 35|38|CC 36|38|NSUBJ 37|38|COP 38|28|CONJ 39|41|NSUBJ 40|41|COP 41|38|CCOMP 42|44|NSUBJ 43|44|COP 44|41|ADVCL-RELCL 45|4|PUNCT
+*S1:	the problem though is when you (.) write down word for word the same answer to a homework as somebody else (.) or you have the same diagram (.) and I can't tell if you copied it or if you (.) actually came up with it yourself . 1784645_1797384
+%mor:	det|the-Def-Art noun|problem adv|though aux|be-Fin-Ind-Pres-S3 adv|when pron|you-Prs-Nom-S2 verb|write-Fin-Ind-Pres-S2 adp|down noun|word-Acc adp|for noun|word det|the-Def-Art adj|same-S1 noun|answer-Acc adp|to det|a-Ind-Art noun|homework adp|as pron|somebody-Ind-S1 adj|else-S1 cconj|or pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|the-Def-Art adj|same-S1 noun|diagram-Acc cconj|and pron|I-Prs-Nom-S1 aux|can-Fin-S~part|not verb|tell-Inf-S sconj|if pron|you-Prs-Nom-S2 verb|copy-Fin-Ind-Past-S2 pron|it-Prs-Acc-S3 cconj|or sconj|if pron|you-Prs-Nom-S2 adv|actually verb|come-Fin-Ind-Past-S2-irr adp|up adp|with pron|it-Prs-Acc-S3 pron|yourself-Prs-Acc-reflx-S2 .
+%gra:	1|2|DET 2|7|NSUBJ-OUTER 3|2|ADVMOD 4|7|COP 5|7|ADVMOD 6|7|NSUBJ 7|0|ROOT 8|7|COMPOUND-PRT 9|7|OBJ 10|11|CASE 11|7|OBL 12|14|DET 13|14|AMOD 14|7|OBJ 15|17|CASE 16|17|DET 17|14|NMOD 18|19|CASE 19|14|NMOD 20|19|AMOD 21|23|CC 22|23|NSUBJ 23|7|CONJ 24|26|DET 25|26|AMOD 26|23|OBJ 27|31|CC 28|31|NSUBJ 29|31|AUX 30|31|ADVMOD 31|7|CONJ 32|34|MARK 33|34|NSUBJ 34|31|CCOMP 35|34|OBJ 36|40|CC 37|40|MARK 38|40|NSUBJ 39|40|ADVMOD 40|34|CONJ 41|40|COMPOUND-PRT 42|43|CASE 43|40|OBL 44|40|OBL-UNMARKED 45|7|PUNCT
+*S1:	so to discourage (.) people copying from one another &-um I'll give a zero to anybody who copies a homework (.) so if you have questions about what it means to write in your own words talk with me about it now (.) or this coming week (.) or sometime before it becomes an issue . 1797805_1813444
+%mor:	adv|so part|to verb|discourage-Inf-S noun|person-Plur-Acc verb|copy-Ger-S adp|from num|one det|another-Def-Ind pron|I-Prs-Nom-S1~aux|will-Fin-S verb|give-Inf-S det|a-Ind-Art num|zero adp|to pron|anybody-Ind-S1 pron|who-Rel verb|copy-Fin-Ind-Pres-S3 det|a-Ind-Art noun|homework-Acc sconj|so sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 noun|question-Plur-Acc adp|about pron|what-Int-S1 pron|it-Prs-Nom-S3 verb|mean-Fin-Ind-Pres-S3 part|to verb|write-Inf-S adp|in pron|your-Prs-Gen-S2 adj|own-S1 noun|word-Plur verb|talk-Inf-S adp|with pron|I-Prs-Acc-S1 adp|about pron|it-Prs-Acc-S3 adv|now cconj|or det|this-Def-Dem-Sing verb|come-Ger-S noun|week cconj|or adv|sometime sconj|before pron|it-Prs-Nom-S3 verb|become-Fin-Ind-Pres-S3 det|a-Ind-Art noun|issue .
+%gra:	1|11|ADVMOD 2|3|MARK 3|11|ADVCL 4|3|OBJ 5|4|ACL 6|7|CASE 7|5|OBL 8|7|FIXED 9|11|NSUBJ 10|11|AUX 11|0|ROOT 12|13|DET 13|11|OBJ 14|15|CASE 15|11|OBL 16|17|NSUBJ 17|15|ACL-RELCL 18|19|DET 19|17|OBJ 20|35|MARK 21|23|MARK 22|23|NSUBJ 23|35|ADVCL 24|23|OBJ 25|26|CASE 26|24|NMOD 27|28|NSUBJ 28|26|ACL-RELCL 29|30|MARK 30|28|XCOMP 31|34|CASE 32|34|NMOD-POSS 33|34|AMOD 34|30|OBL 35|11|CONJ 36|37|CASE 37|35|OBL 38|39|CASE 39|35|OBL 40|35|ADVMOD 41|44|CC 42|44|DET 43|44|AMOD 44|35|OBL-UNMARKED 45|46|CC 46|44|CONJ 47|49|MARK 48|49|NSUBJ 49|35|CONJ 50|51|DET 51|49|XCOMP 52|11|PUNCT
+*S1:	&-um so that's point five (.) and then the last two points are office hours and meeting times (.) I have office hours on Monday right after the lecture (.) how many people have class then +... 1814085_1826441
+%mor:	adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 noun|point num|five cconj|and adv|then det|the-Def-Art adj|last-S1 num|two noun|point-Plur aux|be-Fin-Ind-Pres-P3 noun|office noun|hour-Plur cconj|and noun|meeting-Ger noun|time-Plur pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 noun|office noun|hour-Plur-Acc adp|on propn|Monday adv|right adp|after det|the-Def-Art noun|lecture adv|how adj|many-S1 noun|person-Plur verb|have-Fin-Ind-Pres-P3 noun|class-Acc adv|then +...
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|NUMMOD 6|14|CC 7|14|ADVMOD 8|11|DET 9|11|AMOD 10|11|NUMMOD 11|14|NSUBJ 12|14|COP 13|14|COMPOUND 14|4|CONJ 15|17|CC 16|17|COMPOUND 17|14|CONJ 18|19|NSUBJ 19|14|CONJ 20|21|COMPOUND 21|19|OBJ 22|23|CASE 23|19|OBL 24|27|ADVMOD 25|27|CASE 26|27|DET 27|19|OBL 28|29|ADVMOD 29|30|AMOD 30|31|NSUBJ 31|27|ACL-RELCL 32|31|OBJ 33|31|ADVMOD 34|4|PUNCT
+*S1:	okay about half of you . 1827963_1829244
+%mor:	intj|okay adv|about noun|half adp|of pron|you-Prs-Acc-S2 .
+%gra:	1|3|DISCOURSE 2|3|ADVMOD 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*S1:	so for half of you that's not a convenient time (.) for the other half (.) it's just take the elevator up to the ninth floor and visit (.) for those of you who can't meet during that time (.) just email me and I'll set up another time to meet with you . 1829385_1840764
+%mor:	adv|so adp|for noun|half adp|of pron|you-Prs-Acc-S2 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 part|not det|a-Ind-Art adj|convenient-S1 noun|time adp|for det|the-Def-Art adj|other-S1 noun|half pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|just verb|take-Inf-S det|the-Def-Art noun|elevator-Acc adv|up adp|to det|the-Def-Art adj|ninth-S1 noun|floor cconj|and verb|visit-Inf-S adp|for pron|that-Dem-P1 adp|of pron|you-Prs-Acc-S2 pron|who-Rel aux|can-Fin-S~part|not verb|meet-Inf-S adp|during det|that-Def-Dem-Sing noun|time adv|just verb|email-Inf-S pron|I-Prs-Acc-S1 cconj|and pron|I-Prs-Nom-S1~aux|will-Fin-S verb|set-Inf-S adp|up det|another-Def-Ind noun|time-Acc part|to verb|meet-Inf-S adp|with pron|you-Prs-Acc-S2 .
+%gra:	1|11|ADVMOD 2|3|CASE 3|11|OBL 4|5|CASE 5|3|NMOD 6|11|NSUBJ 7|11|COP 8|11|ADVMOD 9|11|DET 10|11|AMOD 11|0|ROOT 12|15|CASE 13|15|DET 14|15|AMOD 15|11|NMOD 16|19|NSUBJ 17|19|AUX 18|19|ADVMOD 19|11|PARATAXIS 20|21|DET 21|19|OBJ 22|19|ADVMOD 23|26|CASE 24|26|DET 25|26|AMOD 26|19|OBL 27|28|CC 28|19|CONJ 29|30|CASE 30|28|OBL 31|32|CASE 32|30|NMOD 33|36|NSUBJ 34|36|AUX 35|36|ADVMOD 36|30|ACL-RELCL 37|39|CASE 38|39|DET 39|36|OBL 40|41|ADVMOD 41|28|PARATAXIS 42|41|OBJ 43|46|CC 44|46|NSUBJ 45|46|AUX 46|41|CONJ 47|46|COMPOUND-PRT 48|49|DET 49|46|OBJ 50|51|MARK 51|49|ACL 52|53|CASE 53|51|OBL 54|11|PUNCT
+*S1:	so we'll just find a half hour that you don't have class and I don't have class . 1840945_1844904
+%mor:	adv|so pron|we-Prs-Nom-P1~aux|will-Fin-S adv|just verb|find-Inf-S det|a-Ind-Art noun|half noun|hour-Acc pron|that-Rel pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|have-Inf-S noun|class-Acc cconj|and pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|have-Inf-S noun|class-Acc .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|8|DET 7|8|COMPOUND 8|5|OBJ 9|13|OBJ 10|13|NSUBJ 11|13|AUX 12|13|ADVMOD 13|8|ACL-RELCL 14|13|OBJ 15|19|CC 16|19|NSUBJ 17|19|AUX 18|19|ADVMOD 19|5|CONJ 20|19|OBJ 21|5|PUNCT
+*S1:	so not a problem (.) also if you have a question that you don't really need to set up an office hour for just like &-uh you had a typo on that question (.) or (.) &~ha is this a good start to an answer for number three ? 1845185_1856620
+%mor:	adv|so part|not det|a-Ind-Art noun|problem adv|also sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art noun|question-Acc pron|that-Rel pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not adv|really verb|need-Inf-S part|to verb|set-Inf-S adp|up det|a-Ind-Art noun|office noun|hour-Acc sconj|for adv|just sconj|like pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Past-S2-irr det|a-Ind-Art noun|typo-Acc adp|on det|that-Def-Dem-Sing noun|question cconj|or aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 det|a-Ind-Art adj|good-S1 noun|start adp|to det|a-Ind-Art noun|answer adp|for noun|number num|three ?
+%gra:	1|4|DISCOURSE 2|4|ADVMOD 3|4|DET 4|0|ROOT 5|4|ADVMOD 6|8|MARK 7|8|NSUBJ 8|4|ADVCL 9|10|DET 10|8|OBJ 11|16|OBJ 12|16|NSUBJ 13|16|AUX 14|16|ADVMOD 15|16|ADVMOD 16|10|ACL-RELCL 17|18|MARK 18|16|XCOMP 19|18|COMPOUND-PRT 20|22|DET 21|22|COMPOUND 22|18|OBJ 23|27|MARK 24|27|ADVMOD 25|27|MARK 26|27|NSUBJ 27|18|ADVCL 28|29|DET 29|27|OBJ 30|32|CASE 31|32|DET 32|29|NMOD 33|38|CC 34|38|COP 35|38|NSUBJ 36|38|DET 37|38|AMOD 38|27|CONJ 39|41|CASE 40|41|DET 41|38|NMOD 42|43|CASE 43|41|NMOD 44|43|NUMMOD 45|4|PUNCT
+*S1:	just email (.) to me and I'll try to get back to you within a day . 1856640_1859884
+%mor:	adv|just noun|email adp|to pron|I-Prs-Acc-S1 cconj|and pron|I-Prs-Nom-S1~aux|will-Fin-S verb|try-Inf-S part|to verb|get-Inf-S adv|back adp|to pron|you-Prs-Acc-S2 adp|within det|a-Ind-Art noun|day .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|CASE 4|2|NMOD 5|8|CC 6|8|NSUBJ 7|8|AUX 8|2|CONJ 9|10|MARK 10|8|XCOMP 11|10|ADVMOD 12|13|CASE 13|10|OBL 14|16|CASE 15|16|DET 16|10|OBL 17|2|PUNCT
+*S1:	so if there are less complicated things that's an easier way to ask questions . 1860445_1864890
+%mor:	adv|so sconj|if pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 adv|less adj|complicated-S1 noun|thing-Plur pron|that-Rel~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|easy-Cmp-S1 noun|way part|to verb|ask-Inf-S noun|question-Plur-Acc .
+%gra:	1|4|ADVMOD 2|4|MARK 3|4|EXPL 4|0|ROOT 5|6|ADVMOD 6|7|AMOD 7|4|NSUBJ 8|12|NSUBJ 9|12|COP 10|12|DET 11|12|AMOD 12|7|ACL-RELCL 13|14|MARK 14|12|ACL 15|14|OBJ 16|4|PUNCT
+*S1:	and then meeting times (.) you're scheduled for +//. 1865712_1868776
+%mor:	cconj|and adv|then noun|meeting-Ger noun|time-Plur pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|schedule-Part-Past-S adp|for +//.
+%gra:	1|7|CC 2|7|ADVMOD 3|4|COMPOUND 4|7|OBL-UNMARKED 5|7|NSUBJ-PASS 6|7|AUX-PASS 7|0|ROOT 8|7|OBL 9|7|PUNCT
+*S1:	I teach four discussions (.) during the week Monday (.) at one and two and Wednesday at one and two and you're the last one . 1869157_1875144
+%mor:	pron|I-Prs-Nom-S1 verb|teach-Fin-Ind-Pres-S1 num|four noun|discussion-Plur-Acc adp|during det|the-Def-Art noun|week propn|Monday adp|at num|one cconj|and num|two cconj|and propn|Wednesday adp|at num|one cconj|and num|two cconj|and pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 det|the-Def-Art adj|last-S1 noun|one .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NUMMOD 4|2|OBJ 5|7|CASE 6|7|DET 7|2|OBL 8|2|OBL-UNMARKED 9|10|CASE 10|2|OBL 11|12|CC 12|10|CONJ 13|14|CC 14|10|CONJ 15|16|CASE 16|2|OBL 17|18|CC 18|16|CONJ 19|24|CC 20|24|NSUBJ 21|24|COP 22|24|DET 23|24|AMOD 24|2|CONJ 25|2|PUNCT
+*S1:	so you're at a bit of a disadvantage in that if you miss this class you don't have any make ups to go to . 1875185_1879912
+%mor:	adv|so pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adp|at det|a-Ind-Art noun|bit adp|of det|a-Ind-Art noun|disadvantage adp|in sconj|that sconj|if pron|you-Prs-Nom-S2 verb|miss-Fin-Ind-Pres-S2 det|this-Def-Dem-Sing noun|class-Acc pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|have-Inf-S det|any-Def-Ind noun|make noun|up-Plur-Acc part|to verb|go-Inf-S adp|to .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|COP 4|6|CASE 5|6|DET 6|0|ROOT 7|9|CASE 8|9|DET 9|6|NMOD 10|20|MARK 11|20|MARK 12|14|MARK 13|14|NSUBJ 14|20|ADVCL 15|16|DET 16|14|OBJ 17|20|NSUBJ 18|20|AUX 19|20|ADVMOD 20|6|PARATAXIS 21|23|DET 22|23|COMPOUND 23|20|OBJ 24|25|MARK 25|23|ACL 26|20|PUNCT 27|6|PUNCT
+*S1:	but what that means is that if for some reason you can't come to a Wednesday class (.) if you write to me ahead of time you can come on Monday . 1880554_1887484
+%mor:	cconj|but pron|what-Int-S1 pron|that-Dem verb|mean-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Pres-S3 sconj|that sconj|if adp|for det|some-Def-Ind noun|reason pron|you-Prs-Nom-S2 aux|can-Fin-S~part|not verb|come-Inf-S adp|to det|a-Ind-Art propn|Wednesday noun|class sconj|if pron|you-Prs-Nom-S2 verb|write-Fin-Ind-Pres-S2 adp|to pron|I-Prs-Acc-S1 adv|ahead adp|of noun|time pron|you-Prs-Nom-S2 aux|can-Fin-S verb|come-Inf-S adp|on propn|Monday .
+%gra:	1|29|CC 2|29|NSUBJ-OUTER 3|4|NSUBJ 4|2|ACL-RELCL 5|29|COP 6|29|MARK 7|14|MARK 8|10|CASE 9|10|DET 10|14|OBL 11|14|NSUBJ 12|14|AUX 13|14|ADVMOD 14|29|ADVCL 15|18|CASE 16|18|DET 17|18|COMPOUND 18|14|OBL 19|21|MARK 20|21|NSUBJ 21|14|ADVCL 22|23|CASE 23|21|OBL 24|21|ADVMOD 25|26|CASE 26|24|OBL 27|29|NSUBJ 28|29|AUX 29|0|ROOT 30|31|CASE 31|29|OBL 32|29|PUNCT
+*S1:	so I really don't care which class you show up to just come to one of the four (.) and let me know ahead of time so we don't have forty people show up to one class . 1887925_1894073
+%mor:	adv|so pron|I-Prs-Nom-S1 adv|really aux|do-Fin-Ind-Pres-S1~part|not verb|care-Inf-S det|which-Def-Int noun|class-Acc pron|you-Prs-Nom-S2 verb|show-Fin-Ind-Pres-S2 adp|up part|to adv|just verb|come-Inf-S adp|to num|one adp|of det|the-Def-Art num|four cconj|and verb|let-Inf-S pron|I-Prs-Acc-S1 verb|know-Inf-S adv|ahead adp|of noun|time adv|so pron|we-Prs-Nom-P1 aux|do-Fin-Ind-Pres-P1~part|not verb|have-Inf-S num|forty noun|person-Plur-Acc verb|show-Inf-S adp|up adp|to num|one noun|class .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|ADVMOD 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|8|DET 8|6|OBJ 9|10|NSUBJ 10|8|ACL-RELCL 11|10|COMPOUND-PRT 12|14|MARK 13|14|ADVMOD 14|10|ADVCL 15|16|CASE 16|14|OBL 17|19|CASE 18|19|DET 19|16|NMOD 20|21|CC 21|6|CONJ 22|21|OBJ 23|21|XCOMP 24|23|ADVMOD 25|26|CASE 26|24|OBL 27|31|ADVMOD 28|31|NSUBJ 29|31|AUX 30|31|ADVMOD 31|6|PARATAXIS 32|33|NUMMOD 33|31|OBJ 34|31|XCOMP 35|34|COMPOUND-PRT 36|38|CASE 37|38|NUMMOD 38|34|OBL 39|6|PUNCT
+*S1:	questions about (.) how this is going to work ? 1895536_1898659
+%mor:	noun|question-Plur adp|about adv|how pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|work-Inf-S ?
+%gra:	1|0|ROOT 2|3|CASE 3|1|NMOD 4|6|NSUBJ 5|6|AUX 6|3|ADVCL-RELCL 7|8|MARK 8|6|XCOMP 9|1|PUNCT
+*S1:	no ? 1901424_1901924
+%mor:	intj|no ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	okay let me hand out the first homework (.) there are three (.) math questions and then the fourth question (.) I'll ask you to look at my website (.) and critique it and tell me what site to get rid of . 1902995_1914903
+%mor:	intj|okay verb|let-Fin-Imp-S pron|I-Prs-Acc-S1 verb|hand-Inf-S adp|out det|the-Def-Art adj|first-S1 noun|homework-Acc pron|there-Int-S1 aux|be-Fin-Ind-Pres-P3 num|three noun|math noun|question-Plur cconj|and adv|then det|the-Def-Art adj|fourth-S1 noun|question pron|I-Prs-Nom-S1~aux|will-Fin-S verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|look-Inf-S adp|at pron|my-Prs-Gen-S1 noun|website cconj|and verb|critique-Inf-S pron|it-Prs-Acc-S3 cconj|and verb|tell-Inf-S pron|I-Prs-Acc-S1 det|what-Def-Int noun|site-Acc part|to verb|get-Inf-S adj|rid-S1 adp|of .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|4|COMPOUND-PRT 6|8|DET 7|8|AMOD 8|4|OBJ 9|10|EXPL 10|13|COP 11|13|NUMMOD 12|13|COMPOUND 13|4|CCOMP 14|21|CC 15|21|ADVMOD 16|18|DET 17|18|AMOD 18|21|OBL-UNMARKED 19|21|NSUBJ 20|21|AUX 21|2|CONJ 22|21|IOBJ 23|24|MARK 24|21|XCOMP 25|27|CASE 26|27|NMOD-POSS 27|24|OBL 28|29|CC 29|24|CONJ 30|29|OBJ 31|32|CC 32|29|CONJ 33|32|IOBJ 34|35|DET 35|37|OBJ 36|37|MARK 37|32|ADVCL 38|37|XCOMP 39|37|OBL 40|2|PUNCT
+*S1:	and what site to add . 1915304_1916604
+%mor:	cconj|and det|what-Def-Int noun|site part|to verb|add-Inf-S .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|5|MARK 5|3|ACL 6|3|PUNCT
+*S1:	so (.) previous students have designed (.) the links on that site and you'll be continuing that +... 1916745_1921763
+%mor:	adv|so adj|previous-S1 noun|student-Plur aux|have-Fin-Ind-Pres-P3 verb|design-Part-Past-S det|the-Def-Art noun|link-Plur-Acc adp|on det|that-Def-Dem-Sing noun|site cconj|and pron|you-Prs-Nom-S2~aux|will-Fin-S aux|be-Inf-S verb|continue-Part-Pres-S pron|that-Dem +...
+%gra:	1|5|ADVMOD 2|3|AMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|DET 7|5|OBJ 8|10|CASE 9|10|DET 10|5|OBL 11|15|CC 12|15|NSUBJ 13|15|AUX 14|15|AUX 15|5|CONJ 16|15|OBJ 17|5|PUNCT
+*S1:	&-uh check to make sure you've got two sides (.) to that too (0.4) we will not be meeting next week . 1925865_1937984
+%mor:	verb|check-Fin-Imp-S part|to verb|make-Inf-S adj|sure-S1 pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|get-Part-Past-S-irr num|two noun|side-Plur-Acc adp|to pron|that-Dem adv|too pron|we-Prs-Nom-P1 aux|will-Fin-S part|not aux|be-Inf-S verb|meet-Part-Pres-S adj|next-S1 noun|week .
+%gra:	1|0|ROOT 2|3|MARK 3|1|ADVCL 4|3|XCOMP 5|7|NSUBJ 6|7|AUX 7|4|CCOMP 8|9|NUMMOD 9|7|OBJ 10|11|CASE 11|7|OBL 12|7|ADVMOD 13|17|NSUBJ 14|17|AUX 15|17|ADVMOD 16|17|AUX 17|1|PARATAXIS 18|19|AMOD 19|17|OBL-UNMARKED 20|1|PUNCT
+*S1:	&-um for discussion you will have lecture on Wednesday (.) but because there are no discussions meeting on Monday (.) because of Martin Luther King Day (.) we'll also not meet . 1938465_1947297
+%mor:	adp|for noun|discussion pron|you-Prs-Nom-S2 aux|will-Fin-S verb|have-Inf-S noun|lecture-Acc adp|on propn|Wednesday cconj|but sconj|because pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 det|no-Def-Neg noun|discussion-Plur noun|meeting-Ger adp|on propn|Monday adp|because adp|of propn|Martin propn|Luther propn|King-Ger propn|Day pron|we-Prs-Nom-P1~aux|will-Fin-S adv|also part|not verb|meet-Inf-S .
+%gra:	1|2|CASE 2|5|OBL 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|OBJ 7|8|CASE 8|5|OBL 9|28|CC 10|12|MARK 11|12|EXPL 12|5|ADVCL 13|15|DET 14|15|COMPOUND 15|12|NSUBJ 16|17|CASE 17|15|NMOD 18|23|CASE 19|18|FIXED 20|23|COMPOUND 21|20|FLAT 22|20|FLAT 23|12|OBL 24|28|NSUBJ 25|28|AUX 26|28|ADVMOD 27|28|ADVMOD 28|5|PARATAXIS 29|5|PUNCT
+*S1:	so this homework is going to be due in two weeks . 1947317_1950281
+%mor:	adv|so det|this-Def-Dem-Sing noun|homework aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to aux|be-Inf-S adj|due-S1 adp|in num|two noun|week-Plur .
+%gra:	1|5|ADVMOD 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|8|MARK 7|8|COP 8|5|XCOMP 9|11|CASE 10|11|NUMMOD 11|8|OBL 12|5|PUNCT
+*S1:	on the +//. 1950462_1951202
+%mor:	adp|on det|the-Def-Art +//.
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*S1:	&-uh for those of you who are more inspired than others (.) I already have homework two posted to my website . 1952605_1957736
+%mor:	adp|for pron|that-Dem-P1 adp|of pron|you-Prs-Acc-S2 pron|who-Rel aux|be-Fin-Ind-Pres-P3 adv|more verb|inspire-Part-Past-S adp|than noun|other-Plur pron|I-Prs-Nom-S1 adv|already verb|have-Fin-Ind-Pres-S1 noun|homework-Acc num|two verb|post-Part-Past-S adp|to pron|my-Prs-Gen-S1 noun|website .
+%gra:	1|2|CASE 2|13|OBL 3|4|CASE 4|2|NMOD 5|8|NSUBJ-PASS 6|8|AUX-PASS 7|8|ADVMOD 8|2|ACL-RELCL 9|10|CASE 10|8|OBL 11|13|NSUBJ 12|13|ADVMOD 13|0|ROOT 14|13|OBJ 15|14|NUMMOD 16|13|XCOMP 17|19|CASE 18|19|NMOD-POSS 19|16|OBL 20|13|PUNCT
+*S1:	that's not due for three weeks . 1958058_1959520
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 part|not adj|due-S1 adp|for num|three noun|week-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|7|CASE 6|7|NUMMOD 7|4|OBL 8|4|PUNCT
+*S1:	you don't need to worry about it . 1959762_1961284
+%mor:	pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|need-Inf-S part|to verb|worry-Inf-S adp|about pron|it-Prs-Acc-S3 .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|8|CASE 8|6|OBL 9|4|PUNCT
+*S1:	but (.) part of (.) homework two will be working with a computer program that's available (.) in like the Fishbowl (.) or the other (.) ITD sites (.) and that'll take you about an hour (.) to figure out . 1961325_1972604
+%mor:	cconj|but noun|part adp|of noun|homework num|two aux|will-Fin-S aux|be-Inf-S verb|work-Part-Pres-S adp|with det|a-Ind-Art noun|computer noun|program pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adj|available-S1 adp|in adp|like det|the-Def-Art propn|Fishbowl cconj|or det|the-Def-Art adj|other-S1 propn|ITD noun|site-Plur cconj|and pron|that-Dem~aux|will-Fin-S verb|take-Inf-S pron|you-Prs-Acc-S2 adv|about det|a-Ind-Art noun|hour-Acc part|to verb|figure-Inf-S adp|out .
+%gra:	1|8|CC 2|8|NSUBJ 3|4|CASE 4|2|NMOD 5|2|NMOD 6|8|AUX 7|8|AUX 8|0|ROOT 9|12|CASE 10|12|DET 11|12|COMPOUND 12|8|OBL 13|15|NSUBJ 14|15|COP 15|12|ACL-RELCL 16|19|CASE 17|19|CASE 18|19|DET 19|15|OBL 20|24|CC 21|24|DET 22|24|AMOD 23|24|COMPOUND 24|19|CONJ 25|28|CC 26|28|NSUBJ 27|28|AUX 28|8|CONJ 29|28|IOBJ 30|32|ADVMOD 31|32|DET 32|28|OBJ 33|34|MARK 34|28|ADVCL 35|34|COMPOUND-PRT 36|8|PUNCT
+*S2:	so if perchance this Saturday evening you're sitting at home and you're really bored (.) and you want to work with a computer program &-uh you already have the opportunity to do that . 1972705_1982440
+%mor:	adv|so sconj|if noun|perchance det|this-Def-Dem-Sing propn|Saturday noun|evening-Ger pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|sit-Part-Pres-S adp|at noun|home cconj|and pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|really adj|bored-S1 cconj|and pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|work-Inf-S adp|with det|a-Ind-Art noun|computer noun|program pron|you-Prs-Nom-S2 adv|already verb|have-Fin-Ind-Pres-S2 det|the-Def-Art noun|opportunity-Acc part|to verb|do-Inf-S pron|that-Dem .
+%gra:	1|9|ADVMOD 2|9|MARK 3|9|ADVCL 4|6|DET 5|6|COMPOUND 6|9|OBL-UNMARKED 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|11|CASE 11|9|OBL 12|16|CC 13|16|NSUBJ 14|16|COP 15|16|ADVMOD 16|9|CONJ 17|19|CC 18|19|NSUBJ 19|16|CONJ 20|21|MARK 21|19|XCOMP 22|25|CASE 23|25|DET 24|25|COMPOUND 25|21|OBL 26|28|NSUBJ 27|28|ADVMOD 28|25|ACL-RELCL 29|30|DET 30|28|OBJ 31|32|MARK 32|30|ACL 33|32|OBJ 34|9|PUNCT
+*S2:	but most of you I don't expect to think about it for two weeks and that's okay . 1982140_1985164
+%mor:	cconj|but adj|most-Sup-S1 adp|of pron|you-Prs-Acc-S2 pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|expect-Inf-S part|to verb|think-Inf-S adp|about pron|it-Prs-Acc-S3 adp|for num|two noun|week-Plur cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|okay-S1 .
+%gra:	1|8|CC 2|8|OBL-UNMARKED 3|4|CASE 4|2|NMOD 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|0|ROOT 9|10|MARK 10|8|XCOMP 11|12|CASE 12|10|OBL 13|15|CASE 14|15|NUMMOD 15|10|OBL 16|19|CC 17|19|NSUBJ 18|19|COP 19|8|CONJ 20|8|PUNCT
+*S1:	so don't panic when you see the homework two (.) on the website when you look at it and say (.) &=gasps maybe there are two homeworks due &-uh no homework one is due in two weeks . 1985685_1993704
+%mor:	adv|so aux|do-Fin-Imp-S~part|not verb|panic-Fin-Imp-S adv|when pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 det|the-Def-Art noun|homework-Acc num|two adp|on det|the-Def-Art noun|website adv|when pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adp|at pron|it-Prs-Acc-S3 cconj|and verb|say-Fin-Ind-Pres-S1 adv|maybe pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 num|two noun|homework-Plur adj|due-S1 det|no-Def-Neg noun|homework noun|one aux|be-Fin-Ind-Pres-S3 adj|due-S1 adp|in num|two noun|week-Plur .
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|7|ADVMOD 6|7|NSUBJ 7|4|ADVCL 8|9|DET 9|7|OBJ 10|9|NUMMOD 11|13|CASE 12|13|DET 13|7|OBL 14|16|ADVMOD 15|16|NSUBJ 16|7|ADVCL 17|18|CASE 18|16|OBL 19|20|CC 20|4|CONJ 21|23|ADVMOD 22|23|EXPL 23|20|CCOMP 24|25|NUMMOD 25|23|NSUBJ 26|29|CASE 27|29|DET 28|29|COMPOUND 29|31|NSUBJ 30|31|COP 31|23|PARATAXIS 32|34|CASE 33|34|NUMMOD 34|31|OBL 35|4|PUNCT
+*S1:	and (.) I think that pretty much covers everything we need for an introduction are there questions about (.) anything we've talked about so far +..? 1994645_2002117
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 sconj|that adv|pretty adv|much verb|cover-Fin-Ind-Pres-S3 pron|everything-Tot-S1 pron|we-Prs-Nom-P1 verb|need-Fin-Ind-Pres-P1 adp|for det|a-Ind-Art noun|introduction aux|be-Fin-Ind-Pres-P3 pron|there-Prs-Gen-P3 noun|question-Plur adp|about pron|anything-Ind-S1 pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|talk-Part-Past-S adp|about adv|so adv|far +..?
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|7|MARK 5|6|ADVMOD 6|7|ADVMOD 7|16|CSUBJ 8|7|OBJ 9|10|NSUBJ 10|8|ACL-RELCL 11|13|CASE 12|13|DET 13|10|OBL 14|16|COP 15|16|NMOD-POSS 16|3|CCOMP 17|18|CASE 18|16|NMOD 19|21|NSUBJ 20|21|AUX 21|18|ACL-RELCL 22|21|OBL 23|24|ADVMOD 24|21|ADVMOD 25|3|PUNCT
+*S1:	no ? 2005384_2005884
+%mor:	intj|no ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	okay what we're going to do then for the rest of the class is move down to the third floor to the planetarium (.) and talk about what we see in the sky . 2006255_2014140
+%mor:	intj|okay pron|what-Rel-S1 pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S part|to verb|do-Inf-S adv|then adp|for det|the-Def-Art noun|rest adp|of det|the-Def-Art noun|class aux|be-Fin-Ind-Pres-S3 verb|move-Inf-S adv|down adp|to det|the-Def-Art adj|third-S1 noun|floor adp|to det|the-Def-Art noun|planetarium cconj|and verb|talk-Inf-S adp|about pron|what-Rel-S1 pron|we-Prs-Nom-P1 verb|see-Fin-Ind-Pres-P1 adp|in det|the-Def-Art noun|sky .
+%gra:	1|16|DISCOURSE 2|16|NSUBJ-OUTER 3|5|NSUBJ 4|5|AUX 5|2|ACL-RELCL 6|7|MARK 7|5|XCOMP 8|7|ADVMOD 9|11|CASE 10|11|DET 11|7|OBL 12|14|CASE 13|14|DET 14|11|NMOD 15|16|COP 16|0|ROOT 17|16|ADVMOD 18|21|CASE 19|21|DET 20|21|AMOD 21|16|OBL 22|24|CASE 23|24|DET 24|16|OBL 25|26|CC 26|16|CONJ 27|28|CASE 28|26|OBL 29|30|NSUBJ 30|28|ACL-RELCL 31|33|CASE 32|33|DET 33|30|OBL 34|16|PUNCT
+*S1:	you can bring your stuff with you (.) we'll leave from there (.) you can leave it here if you want to and we'll just lock the door . 2014201_2019244
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|bring-Inf-S pron|your-Prs-Gen-S2 noun|stuff-Acc adp|with pron|you-Prs-Acc-S2 pron|we-Prs-Nom-P1~aux|will-Fin-S verb|leave-Inf-S adp|from adv|there pron|you-Prs-Nom-S2 aux|can-Fin-S verb|leave-Inf-S pron|it-Prs-Acc-S3 adv|here sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to cconj|and pron|we-Prs-Nom-P1~aux|will-Fin-S adv|just verb|lock-Inf-S det|the-Def-Art noun|door-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|7|CASE 7|3|OBL 8|10|NSUBJ 9|10|AUX 10|3|PARATAXIS 11|12|CASE 12|10|OBL 13|15|NSUBJ 14|15|AUX 15|3|PARATAXIS 16|15|OBJ 17|15|ADVMOD 18|20|MARK 19|20|NSUBJ 20|15|ADVCL 21|20|XCOMP 22|26|CC 23|26|NSUBJ 24|26|AUX 25|26|ADVMOD 26|15|CONJ 27|28|DET 28|26|OBJ 29|3|PUNCT
+*S1:	&=unintelligible_conversation .
+@End
