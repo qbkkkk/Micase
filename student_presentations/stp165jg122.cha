@@ -1,0 +1,977 @@
+@UTF8
+@PID:	11312/a-00065702-1
+@Begin
+@Languages:	eng
+@Participants:	S1 Teacher, S2 Student, S3 Student, S4 Student, S5 Student
+@Options:	CA
+@ID:	eng|MICASE|S1|36;|female|NS||Teacher|JF||
+@ID:	eng|MICASE|S2|27;|female|NS||Student|JG||
+@ID:	eng|MICASE|S3|27;|male|NS||Student|SG||
+@ID:	eng|MICASE|S4|20;|female|NS||Student|JG||
+@ID:	eng|MICASE|S5|20;|female|NS||Student|JG||
+@Media:	stp165jg122, audio
+@Date:	02-NOV-2000
+@Situation:	Classroom, Environmental and Water Resources Engineering Building
+*S1:	okay Rebecca . 5225_5925
+%mor:	intj|okay propn|Rebecca .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S1:	(0.4) did I get the right xxx . 9471_10351
+%mor:	aux|do-Fin-Ind-Past-S1-irr pron|I-Prs-Nom-S1 verb|get-Inf-S det|the-Def-Art noun|right-Acc .
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*S2:	yes . 10472_10972
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	(0.4) when I wanna go to the next slide do I just hit enter ? 16255_18799
+%mor:	adv|when pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1~part|to verb|go-Inf-S adp|to det|the-Def-Art adj|next-S1 noun|slide aux|do-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 adv|just verb|hit-Inf-S verb|enter-Inf-S ?
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|13|ADVCL 4|5|MARK 5|3|XCOMP 6|9|CASE 7|9|DET 8|9|AMOD 9|5|OBL 10|13|AUX 11|13|NSUBJ 12|13|ADVMOD 13|0|ROOT 14|13|XCOMP 15|13|PUNCT
+*S1:	&-um enter or space bar or +/. 18460_20623
+%mor:	verb|enter-Fin-Imp-S cconj|or noun|space noun|bar-Acc cconj|or +/.
+%gra:	1|0|ROOT 2|4|CC 3|4|COMPOUND 4|1|OBJ 5|1|CONJ 6|1|PUNCT
+*S2:	okay +/. 20304_20804
+%mor:	intj|okay +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, right click . 22007_22728
+%mor:	adj|right-S1 noun|click .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	+, okay +/.
+%mor:	intj|okay +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, or right +/. 22408_22968
+%mor:	cconj|or adj|right-S1 +/.
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*S3:	+, arrow down or +/. 22669_23770
+%mor:	verb|arrow-Inf-S adp|down cconj|or +/.
+%gra:	1|0|ROOT 2|1|COMPOUND-PRT 3|1|CONJ 4|1|PUNCT
+*S1:	+, arrow . 23391_23891
+%mor:	noun|arrow .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	<that's okay> [?] +/.
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|okay-S1 +/.
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*S4:	N too +/.
+%mor:	propn|N adv|too +/.
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*S2:	+, that's a lot o(f) &=laughs .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|lot adp|of .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT 6|4|PUNCT
+*S1:	M too ?
+%mor:	intj|M adv|too ?
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*S4:	N +/.
+%mor:	propn|N +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, N .
+%mor:	propn|N .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	yeah N for next .
+%mor:	intj|yeah propn|N adp|for adj|next-S1 .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|4|CASE 4|2|NMOD 5|2|PUNCT
+*S1:	P for previous if you want to back up . 33538_36362
+%mor:	noun|P adp|for adj|previous-S1 sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|back-Inf-S adp|up .
+%gra:	1|0|ROOT 2|3|CASE 3|1|NMOD 4|6|MARK 5|6|NSUBJ 6|1|ADVCL 7|8|MARK 8|6|XCOMP 9|8|COMPOUND-PRT 10|1|PUNCT
+*S2:	oh okay . 35902_36523
+%mor:	intj|oh intj|okay .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S4:	or plus or minus .
+%mor:	cconj|or cconj|plus cconj|or cconj|minus .
+%gra:	1|0|ROOT 2|3|CC 3|1|CONJ 4|1|CONJ 5|1|PUNCT
+*S4:	+, or page up page down .
+%mor:	cconj|or verb|page-Fin-Imp-S adp|up noun|page-Acc adp|down .
+%gra:	1|2|CC 2|0|ROOT 3|2|COMPOUND-PRT 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*S4:	&=laughs .
+*S3:	page up page down that's a good one that's what I . 36143_39008
+%mor:	verb|page-Fin-Imp-S adp|up noun|page-Acc adp|down pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|good-S1 noun|one pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|I-Prs-Nom-S1 .
+%gra:	1|0|ROOT 2|1|COMPOUND-PRT 3|1|OBJ 4|1|COMPOUND-PRT 5|9|NSUBJ 6|9|COP 7|9|DET 8|9|AMOD 9|1|PARATAXIS 10|12|NSUBJ 11|12|COP 12|9|PARATAXIS 13|12|NSUBJ 14|1|PUNCT
+*S2:	I think that's like too many choices for me . 38548_42014
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 intj|like adv|too adj|many-S1 noun|choice-Plur adp|for pron|I-Prs-Acc-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|8|NSUBJ 4|8|COP 5|8|DISCOURSE 6|7|ADVMOD 7|8|AMOD 8|2|CCOMP 9|10|CASE 10|8|NMOD 11|2|PUNCT
+*S2:	+, okay I'll pick one of (th)em .
+%mor:	intj|okay pron|I-Prs-Nom-S1~aux|will-Fin-S verb|pick-Inf-S num|one adp|of pron|they-Prs-Acc-P3 .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|7|CASE 7|5|NMOD 8|4|PUNCT
+*S2:	okay my topic survey was on augmentative and alternative communication systems . 44145_48932
+%mor:	intj|okay pron|my-Prs-Gen-S1 noun|topic noun|survey aux|be-Fin-Ind-Past-S3-irr adp|on adj|augmentative-S1 cconj|and adj|alternative-S1 noun|communication noun|system-Plur .
+%gra:	1|11|DISCOURSE 2|4|NMOD-POSS 3|4|COMPOUND 4|11|NSUBJ 5|11|COP 6|11|CASE 7|11|AMOD 8|9|CC 9|7|CONJ 10|11|COMPOUND 11|0|ROOT 12|11|PUNCT
+*S2:	okay and the [/] the first slide is what are augmentative and alternative communication systems or AAC devices . 49253_56424
+%mor:	intj|okay cconj|and det|the-Def-Art adj|first-S1 noun|slide aux|be-Fin-Ind-Pres-S3 pron|what-Int-S1 aux|be-Fin-Ind-Pres-P3 adj|augmentative-S1 cconj|and adj|alternative-S1 noun|communication noun|system-Plur cconj|or noun|aac noun|device-Plur .
+%gra:	1|7|DISCOURSE 2|7|CC 3|5|DET 4|5|AMOD 5|7|NSUBJ 6|7|COP 7|0|ROOT 8|13|COP 9|13|AMOD 10|11|CC 11|9|CONJ 12|13|COMPOUND 13|7|CONJ 14|16|CC 15|16|COMPOUND 16|13|CONJ 17|7|PUNCT
+*S2:	and &-um they're designed for people who can't (.) speak or write or (.) have maybe a [/] a problem with speaking or writing (.) maybe they can't speak or write fully (.) due to neuromuscular disease or injury . 57265_69004
+%mor:	cconj|and pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|design-Part-Past-S adp|for noun|person-Plur pron|who-Rel aux|can-Fin-S~part|not verb|speak-Inf-S cconj|or verb|write-Inf-S cconj|or verb|have-Fin-Ind-Pres-P3 adv|maybe det|a-Ind-Art noun|problem-Acc sconj|with verb|speak-Ger-S cconj|or verb|write-Ger-S adv|maybe pron|they-Prs-Nom-P3 aux|can-Fin-S~part|not verb|speak-Inf-S cconj|or verb|write-Inf-S adv|fully adj|due-S1 adp|to adj|neuromuscular-S1 noun|disease cconj|or noun|injury .
+%gra:	1|4|CC 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|6|CASE 6|4|OBL 7|10|NSUBJ 8|10|AUX 9|10|ADVMOD 10|6|ACL-RELCL 11|12|CC 12|10|CONJ 13|14|CC 14|10|CONJ 15|14|ADVMOD 16|17|DET 17|14|OBJ 18|19|MARK 19|17|ACL 20|21|CC 21|19|CONJ 22|26|ADVMOD 23|26|NSUBJ 24|26|AUX 25|26|ADVMOD 26|4|PARATAXIS 27|28|CC 28|26|CONJ 29|28|ADVMOD 30|33|CASE 31|30|FIXED 32|33|AMOD 33|28|OBL 34|35|CC 35|33|CONJ 36|4|PUNCT
+*S2:	an AAC user in communicating with other people (.) and telling them what their wants and needs are . 69245_74584
+%mor:	det|a-Ind-Art propn|AAC noun|user sconj|in verb|communicate-Ger-S adp|with adj|other-S1 noun|person-Plur cconj|and verb|tell-Ger-S pron|they-Prs-Acc-P3 pron|what-Int-S1 pron|their-Prs-Gen-P3 verb|want-Fin-Ind-Pres-S3 cconj|and verb|need-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Pres-P3 .
+%gra:	1|3|DET 2|3|COMPOUND 3|0|ROOT 4|5|MARK 5|3|ACL 6|8|CASE 7|8|AMOD 8|5|OBL 9|10|CC 10|5|CONJ 11|10|IOBJ 12|10|OBJ 13|14|NSUBJ 14|12|ACL-RELCL 15|16|CC 16|14|CONJ 17|16|OBJ 18|3|PUNCT
+*S2:	and I also see this as (.) an important safety measure in case of emergencies if someone can't communicate (.) a situation or how they're feeling if an emergency comes up (.) an AAC system can be a good source of safety . 75185_87404
+%mor:	cconj|and pron|I-Prs-Nom-S1 adv|also verb|see-Fin-Ind-Pres-S1 pron|this-Dem-S1 adp|as det|a-Ind-Art adj|important-S1 noun|safety noun|measure adp|in noun|case adp|of noun|emergency-Plur sconj|if pron|someone-Ind-S1 aux|can-Fin-S~part|not verb|communicate-Inf-S det|a-Ind-Art noun|situation-Acc cconj|or adv|how pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|feel-Part-Pres-S sconj|if det|a-Ind-Art noun|emergency verb|come-Fin-Ind-Pres-S3 adp|up det|a-Ind-Art noun|aac noun|system-Acc aux|can-Fin-S aux|be-Inf-S det|a-Ind-Art adj|good-S1 noun|source adp|of noun|safety .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|10|CASE 7|10|DET 8|10|AMOD 9|10|COMPOUND 10|4|OBL 11|14|CASE 12|11|FIXED 13|11|FIXED 14|4|OBL 15|19|MARK 16|19|NSUBJ 17|19|AUX 18|19|ADVMOD 19|4|ADVCL 20|21|DET 21|19|OBJ 22|26|CC 23|39|ADVMOD 24|26|NSUBJ 25|26|AUX 26|23|ADVCL-RELCL 27|30|MARK 28|29|DET 29|30|NSUBJ 30|39|ADVCL 31|30|COMPOUND-PRT 32|34|DET 33|34|COMPOUND 34|30|OBJ 35|39|AUX 36|39|COP 37|39|DET 38|39|AMOD 39|4|CONJ 40|41|CASE 41|39|NMOD 42|4|PUNCT
+*S2:	there are two basic types of AAC systems . 89335_91483
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 num|two adj|basic-S1 noun|type-Plur adp|of noun|aac noun|system-Plur .
+%gra:	1|2|EXPL 2|0|ROOT 3|5|NUMMOD 4|5|AMOD 5|2|NSUBJ 6|8|CASE 7|8|COMPOUND 8|5|NMOD 9|2|PUNCT
+*S2:	&-um one is for conversational or speech needs (.) and &-um some examples are if you wanna talk to friends and family or if you wanna talk on the telephone &-um if you're in a classroom or at work and (.) just to specify what your wants and needs are . 92245_105824
+%mor:	num|one aux|be-Fin-Ind-Pres-S3 adp|for adj|conversational-S1 cconj|or noun|speech noun|need-Plur cconj|and det|some-Def-Ind noun|example-Plur aux|be-Fin-Ind-Pres-P3 sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|talk-Inf-S adp|to noun|friend-Plur cconj|and noun|family cconj|or sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|talk-Inf-S adp|on det|the-Def-Art noun|telephone sconj|if pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adp|in det|a-Ind-Art noun|classroom cconj|or adp|at noun|work cconj|and adv|just part|to verb|specify-Inf-S pron|what-Rel-S1 pron|your-Prs-Gen-S2 verb|want-Fin-Ind-Pres-S3 cconj|and verb|need-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Pres-P3 .
+%gra:	1|7|NSUBJ 2|7|COP 3|7|CASE 4|7|AMOD 5|6|CC 6|4|CONJ 7|0|ROOT 8|14|CC 9|10|DET 10|14|NSUBJ-OUTER 11|14|COP 12|14|MARK 13|14|NSUBJ 14|7|CONJ 15|16|MARK 16|14|XCOMP 17|18|CASE 18|16|OBL 19|20|CC 20|18|CONJ 21|24|CC 22|24|MARK 23|24|NSUBJ 24|14|ADVCL 25|26|MARK 26|24|XCOMP 27|29|CASE 28|29|DET 29|26|OBL 30|35|MARK 31|35|NSUBJ 32|35|COP 33|35|CASE 34|35|DET 35|26|ADVCL 36|38|CC 37|38|CASE 38|35|CONJ 39|42|CC 40|42|ADVMOD 41|42|MARK 42|26|CONJ 43|42|OBJ 44|45|NSUBJ 45|43|ACL-RELCL 46|47|CC 47|45|CONJ 48|47|OBJ 49|7|PUNCT
+*S2:	and then there's also graphical or written needs (.) that people have . 105925_109712
+%mor:	cconj|and adv|then pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 adv|also adj|graphical-S1 cconj|or verb|write-Part-Past-S-irr noun|need-Plur pron|that-Rel noun|person-Plur verb|have-Fin-Ind-Pres-P3 .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|EXPL 4|0|ROOT 5|4|ADVMOD 6|9|AMOD 7|8|CC 8|6|CONJ 9|4|NSUBJ 10|12|OBJ 11|12|NSUBJ 12|9|ACL-RELCL 13|4|PUNCT
+*S2:	and that's if you wanna write letters (.) or you have assignments (.) or you would like to draw or do some sort of artistic work . 109633_115604
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|write-Inf-S noun|letter-Plur-Acc cconj|or pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 noun|assignment-Plur-Acc cconj|or pron|you-Prs-Nom-S2 aux|would-Fin-S verb|like-Inf-S part|to verb|draw-Inf-S cconj|or verb|do-Inf-S det|some-Def-Ind noun|sort-Acc adp|of adj|artistic-S1 noun|work .
+%gra:	1|6|CC 2|6|NSUBJ-OUTER 3|6|COP 4|6|MARK 5|6|NSUBJ 6|0|ROOT 7|8|MARK 8|6|XCOMP 9|8|OBJ 10|12|CC 11|12|NSUBJ 12|6|CONJ 13|12|OBJ 14|17|CC 15|17|NSUBJ 16|17|AUX 17|6|CONJ 18|19|MARK 19|17|XCOMP 20|21|CC 21|19|CONJ 22|23|DET 23|19|OBJ 24|26|CASE 25|26|AMOD 26|23|NMOD 27|6|PUNCT
+*S2:	&-um people who can benefit from AAC devices (.) are people with a damaged larynx (.) or cerebral palsy (.) ALS (.) traumatic brain injury (.) stroke (.) and if you have &-um a spinal cord &~in injury and you can't use your hands then you can benefit from this . 116945_132724
+%mor:	noun|person-Plur pron|who-Rel aux|can-Fin-S verb|benefit-Inf-S adp|from noun|aac noun|device-Plur aux|be-Fin-Ind-Pres-P3 noun|person-Plur adp|with det|a-Ind-Art verb|damage-Part-Past-S noun|larynx cconj|or adj|cerebral-S1 noun|palsy noun|als adj|traumatic-S1 noun|brain noun|injury noun|stroke cconj|and sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art adj|spinal-S1 noun|cord noun|injury-Acc cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S~part|not verb|use-Inf-S pron|your-Prs-Gen-S2 noun|hand-Plur-Acc adv|then pron|you-Prs-Nom-S2 aux|can-Fin-S verb|benefit-Inf-S adp|from pron|this-Dem-S1 .
+%gra:	1|9|NSUBJ 2|4|NSUBJ 3|4|AUX 4|1|ACL-RELCL 5|7|CASE 6|7|COMPOUND 7|4|OBL 8|9|COP 9|0|ROOT 10|13|CASE 11|13|DET 12|21|AMOD 13|9|NMOD 14|16|CC 15|16|AMOD 16|13|CONJ 17|21|COMPOUND 18|21|AMOD 19|20|COMPOUND 20|21|COMPOUND 21|13|CONJ 22|40|CC 23|25|MARK 24|25|NSUBJ 25|40|ADVCL 26|29|DET 27|28|AMOD 28|29|COMPOUND 29|25|OBJ 30|34|CC 31|34|NSUBJ 32|34|AUX 33|34|ADVMOD 34|25|CONJ 35|36|NMOD-POSS 36|34|OBJ 37|40|ADVMOD 38|40|NSUBJ 39|40|AUX 40|9|CONJ 41|42|CASE 42|40|OBL 43|9|PUNCT
+*S2:	the first device I'm gonna go over (.) is &-um talking picture cards . 134515_138382
+%mor:	det|the-Def-Art adj|first-S1 noun|device pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|go-Inf-S adp|over aux|be-Fin-Ind-Pres-S3 verb|talk-Part-Pres-S noun|picture noun|card-Plur .
+%gra:	1|3|DET 2|3|AMOD 3|13|NSUBJ 4|6|NSUBJ 5|6|AUX 6|3|ACL-RELCL 7|8|MARK 8|6|XCOMP 9|8|OBL 10|13|COP 11|13|AMOD 12|13|COMPOUND 13|0|ROOT 14|13|PUNCT
+*S2:	and the company that developed these specific cards are Crestwood Company . 138864_143954
+%mor:	cconj|and det|the-Def-Art noun|company pron|that-Rel verb|develop-Fin-Ind-Past-S3 det|this-Def-Dem-Plur adj|specific-S1 noun|card-Plur-Acc aux|be-Fin-Ind-Pres-P3 propn|Crestwood propn|Company .
+%gra:	1|11|CC 2|3|DET 3|11|NSUBJ 4|5|NSUBJ 5|3|ACL-RELCL 6|8|DET 7|8|AMOD 8|5|OBJ 9|11|COP 10|11|COMPOUND 11|0|ROOT 12|11|PUNCT
+*S2:	and basically it's a way for someone to communicate with other people by pointing to the actual card that expresses their need . 144945_151194
+%mor:	cconj|and adv|basically pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|way sconj|for pron|someone-Ind-S1 part|to verb|communicate-Inf-S adp|with adj|other-S1 noun|person-Plur sconj|by verb|point-Part-Pres-S adp|to det|the-Def-Art adj|actual-S1 noun|card pron|that-Rel verb|express-Fin-Ind-Pres-S3 pron|their-Prs-Gen-P3 noun|need-Acc .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|EXPL 4|6|COP 5|6|DET 6|0|ROOT 7|10|MARK 8|10|NSUBJ 9|10|MARK 10|6|ACL 11|13|CASE 12|13|AMOD 13|10|OBL 14|15|MARK 15|10|ADVCL 16|19|CASE 17|19|DET 18|19|AMOD 19|15|OBL 20|21|NSUBJ 21|19|ACL-RELCL 22|23|NMOD-POSS 23|21|OBJ 24|6|PUNCT
+*S2:	&-um when you get a package of cards there's a hundred and fifteen functional cards in that package (.) and there's eight different classifications that you have . 153095_160324
+%mor:	adv|when pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Pres-S2 det|a-Ind-Art noun|package-Acc adp|of noun|card-Plur pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art num|hundred cconj|and num|fifteen adj|functional-S1 noun|card-Plur adp|in det|that-Def-Dem-Sing noun|package cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 num|eight adj|different-S1 noun|classification-Plur pron|that-Rel pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|9|ADVCL 4|5|DET 5|3|OBJ 6|7|CASE 7|5|NMOD 8|9|EXPL 9|0|ROOT 10|15|DET 11|15|NUMMOD 12|13|CC 13|11|CONJ 14|15|AMOD 15|9|NSUBJ 16|18|CASE 17|18|DET 18|15|NMOD 19|21|CC 20|21|EXPL 21|9|CONJ 22|24|NUMMOD 23|24|AMOD 24|21|NSUBJ 25|27|OBJ 26|27|NSUBJ 27|24|ACL-RELCL 28|9|PUNCT
+*S2:	&-um they specify (.) things about your room bathroom health (.) any aids that you need food clothes people miscellaneous . 160365_167754
+%mor:	pron|they-Prs-Nom-P3 verb|specify-Fin-Ind-Pres-P3 noun|thing-Plur-Acc adp|about pron|your-Prs-Gen-S2 noun|room noun|bathroom noun|health det|any-Def-Ind noun|aid-Plur-Acc pron|that-Rel pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Pres-S2 noun|food noun|clothes-Ptan-Acc noun|person-Plur noun|miscellaneous-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|8|CASE 5|8|NMOD-POSS 6|8|COMPOUND 7|8|COMPOUND 8|3|NMOD 9|10|DET 10|2|OBJ 11|13|OBJ 12|13|NSUBJ 13|10|ACL-RELCL 14|15|COMPOUND 15|13|OBJ 16|17|COMPOUND 17|13|OBJ 18|2|PUNCT
+*S2:	and there are five languages on the reverse side of the card or you can get sign language if you want (.) and the cost is thirty one ninety five . 168635_174879
+%mor:	cconj|and pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 num|five noun|language-Plur adp|on det|the-Def-Art adj|reverse-S1 noun|side adp|of det|the-Def-Art noun|card cconj|or pron|you-Prs-Nom-S2 aux|can-Fin-S verb|get-Inf-S noun|sign noun|language-Acc sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 cconj|and det|the-Def-Art noun|cost aux|be-Fin-Ind-Pres-S3 num|thirty num|one num|ninety num|five .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|5|NUMMOD 5|3|NSUBJ 6|9|CASE 7|9|DET 8|9|AMOD 9|5|NMOD 10|12|CASE 11|12|DET 12|9|NMOD 13|16|CC 14|16|NSUBJ 15|16|AUX 16|3|CONJ 17|18|COMPOUND 18|16|OBJ 19|21|MARK 20|21|NSUBJ 21|16|ADVCL 22|29|CC 23|24|DET 24|29|NSUBJ 25|29|COP 26|29|NUMMOD 27|29|NUMMOD 28|29|NUMMOD 29|3|CONJ 30|3|PUNCT
+*S2:	the pros about the picture cards (.) is that they're easy to use and transport (.) and you don't need fine motor control in_order_to use them . 176360_183204
+%mor:	det|the-Def-Art noun|pro-Plur adp|about det|the-Def-Art noun|picture noun|card-Plur aux|be-Fin-Ind-Pres-S3 sconj|that pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|easy-S1 part|to verb|use-Inf-S cconj|and verb|transport-Inf-S cconj|and pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|need-Inf-S adj|fine-S1 noun|motor noun|control noun|inorderto-Acc verb|use-Inf-S pron|they-Prs-Acc-P3 .
+%gra:	1|2|DET 2|11|NSUBJ-OUTER 3|6|CASE 4|6|DET 5|6|COMPOUND 6|2|NMOD 7|11|COP 8|11|MARK 9|11|NSUBJ 10|11|COP 11|0|ROOT 12|13|MARK 13|11|XCOMP 14|15|CC 15|13|CONJ 16|20|CC 17|20|NSUBJ 18|20|AUX 19|20|ADVMOD 20|11|CONJ 21|24|AMOD 22|23|COMPOUND 23|24|COMPOUND 24|20|OBJ 25|20|XCOMP 26|25|OBJ 27|11|PUNCT
+*S2:	&-um they're fairly inexpensive . 183645_185056
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|fairly adj|inexpensive-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*S2:	but (.) with the picture cards you have a fairly limited vocabulary and you can only use these pictures so (.) the picture may not show the exact need that the person needs or (.) if the other person is looking at the picture they might not understand what the person wants from just looking at a specific picture . 185885_201644
+%mor:	cconj|but adp|with det|the-Def-Art noun|picture noun|card-Plur pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art adv|fairly adj|limited-S1 noun|vocabulary-Acc cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S adv|only verb|use-Inf-S det|this-Def-Dem-Plur noun|picture-Plur-Acc sconj|so det|the-Def-Art noun|picture aux|may-Fin-S part|not verb|show-Inf-S det|the-Def-Art adj|exact-S1 noun|need-Acc pron|that-Rel det|the-Def-Art noun|person verb|need-Fin-Ind-Pres-S3 cconj|or sconj|if det|the-Def-Art adj|other-S1 noun|person aux|be-Fin-Ind-Pres-S3 verb|look-Part-Pres-S adp|at det|the-Def-Art noun|picture pron|they-Prs-Nom-P3 aux|might-Fin-S part|not verb|understand-Inf-S pron|what-Int-S1 det|the-Def-Art noun|person verb|want-Fin-Ind-Pres-S3 sconj|from adv|just verb|look-Part-Pres-S adp|at det|a-Ind-Art adj|specific-S1 noun|picture .
+%gra:	1|7|CC 2|5|CASE 3|5|DET 4|5|COMPOUND 5|7|OBL 6|7|NSUBJ 7|0|ROOT 8|11|DET 9|10|ADVMOD 10|11|AMOD 11|7|OBJ 12|16|CC 13|16|NSUBJ 14|16|AUX 15|16|ADVMOD 16|7|CONJ 17|18|DET 18|16|OBJ 19|24|MARK 20|21|DET 21|24|NSUBJ 22|24|AUX 23|24|ADVMOD 24|7|ADVCL 25|27|DET 26|27|AMOD 27|24|OBJ 28|31|OBJ 29|30|DET 30|31|NSUBJ 31|27|ACL-RELCL 32|45|CC 33|38|MARK 34|36|DET 35|36|AMOD 36|38|NSUBJ 37|38|AUX 38|45|ADVCL 39|41|CASE 40|41|DET 41|38|OBL 42|45|NSUBJ 43|45|AUX 44|45|ADVMOD 45|7|CONJ 46|45|OBJ 47|48|DET 48|49|NSUBJ 49|46|ACL-RELCL 50|52|MARK 51|52|ADVMOD 52|49|ADVCL 53|56|CASE 54|56|DET 55|56|AMOD 56|52|OBL 57|7|PUNCT
+*S2:	or you may be communicating with someone that is vision impaired and can't see the picture very clearly and so then you're not communicating very effectively . 202225_208554
+%mor:	cconj|or pron|you-Prs-Nom-S2 aux|may-Fin-S aux|be-Inf-S verb|communicate-Part-Pres-S adp|with pron|someone-Ind-S1 pron|that-Rel aux|be-Fin-Ind-Pres-S3 noun|vision verb|impair-Part-Past-S cconj|and aux|can-Fin-S~part|not verb|see-Inf-S det|the-Def-Art noun|picture-Acc adv|very adv|clearly cconj|and adv|so adv|then pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 part|not verb|communicate-Part-Pres-S adv|very adv|effectively .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|AUX 5|0|ROOT 6|7|CASE 7|5|OBL 8|11|NSUBJ-PASS 9|11|AUX-PASS 10|11|OBL-UNMARKED 11|7|ACL-RELCL 12|15|CC 13|15|AUX 14|15|ADVMOD 15|5|CONJ 16|17|DET 17|15|OBJ 18|19|ADVMOD 19|15|ADVMOD 20|26|CC 21|26|ADVMOD 22|26|ADVMOD 23|26|NSUBJ 24|26|AUX 25|26|ADVMOD 26|5|CONJ 27|28|ADVMOD 28|26|ADVMOD 29|5|PUNCT
+*S2:	and also I thought (.) with a hundred and fifteen cards you need to sort through (.) a_lot in_order_to communicate . 209316_214544
+%mor:	cconj|and adv|also pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Past-S1-irr adp|with det|a-Ind-Art num|hundred cconj|and num|fifteen noun|card-Plur pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Pres-S2 part|to verb|sort-Inf-S adp|through noun|alot propn|inorderto verb|communicate-Inf-S .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|10|CASE 6|10|DET 7|10|NUMMOD 8|9|CC 9|7|CONJ 10|4|OBL 11|12|NSUBJ 12|10|ACL-RELCL 13|14|MARK 14|12|XCOMP 15|17|CASE 16|17|COMPOUND 17|14|OBL 18|14|ADVCL 19|4|PUNCT
+*S2:	so you're constantly like sorting through all these cards to get from (.) one communication to the other . 214985_219832
+%mor:	adv|so pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|constantly sconj|like verb|sort-Part-Pres-S adp|through det|all-Def-Tot det|this-Def-Dem-Plur noun|card-Plur part|to verb|get-Inf-S adp|from num|one noun|communication adp|to det|the-Def-Art adj|other-S1 .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|COP 4|6|ADVMOD 5|6|DISCOURSE 6|0|ROOT 7|10|CASE 8|10|DET-PREDET 9|10|DET 10|6|OBL 11|12|MARK 12|6|ADVCL 13|15|CASE 14|15|NUMMOD 15|12|OBL 16|18|CASE 17|18|DET 18|12|OBL 19|6|PUNCT
+*S2:	so that can be difficult . 220033_221074
+%mor:	adv|so pron|that-Dem aux|can-Fin-S aux|be-Inf-S adj|difficult-S1 .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|AUX 4|5|COP 5|0|ROOT 6|5|PUNCT
+*S2:	&-um Crestwood also has (.) what they call Crestwood Passports and these are more specific to the talking picture cards . 222016_227984
+%mor:	propn|Crestwood adv|also verb|have-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|they-Prs-Nom-P3 verb|call-Fin-Ind-Pres-P3 propn|Crestwood noun|passport-Plur-Acc cconj|and pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 adv|more adj|specific-S1 adp|to det|the-Def-Art noun|talking-Ger noun|picture noun|card-Plur .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|6|NSUBJ 6|4|ACL-RELCL 7|8|COMPOUND 8|6|OBJ 9|13|CC 10|13|NSUBJ 11|13|COP 12|13|ADVMOD 13|3|CONJ 14|18|CASE 15|18|DET 16|17|COMPOUND 17|18|COMPOUND 18|13|OBL 19|3|PUNCT
+*S2:	but &-um they include items such as fast food supermarket shopping school (.) recreation &-um casual dining personal needs drugstore shopping center and health . 228385_238624
+%mor:	cconj|but pron|they-Prs-Nom-P3 verb|include-Fin-Ind-Pres-P3 noun|item-Plur-Acc adj|such-S1 adp|as adj|fast-S1 noun|food noun|supermarket noun|shopping-Ger noun|school noun|recreation adj|casual-S1 noun|dining-Ger adj|personal-S1 noun|need-Plur noun|drugstore noun|shopping-Ger noun|center cconj|and noun|health .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|12|CASE 6|5|FIXED 7|8|AMOD 8|12|COMPOUND 9|12|COMPOUND 10|12|COMPOUND 11|12|COMPOUND 12|4|NMOD 13|16|AMOD 14|16|COMPOUND 15|16|AMOD 16|19|COMPOUND 17|19|COMPOUND 18|19|COMPOUND 19|12|CONJ 20|21|CC 21|19|CONJ 22|3|PUNCT
+*S2:	and what these are is just it's a packet of portable book with specific &-uh pictures in there so you can go and do a specific activity and (.) the one I have is (.) an example of fast food items . 238965_250212
+%mor:	cconj|and pron|what-Rel-S1 pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 aux|be-Fin-Ind-Pres-S3 adv|just pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|packet adp|of adj|portable-S1 noun|book adp|with adj|specific-S1 noun|picture-Plur adp|in adv|there sconj|so pron|you-Prs-Nom-S2 aux|can-Fin-S verb|go-Inf-S cconj|and verb|do-Inf-S det|a-Ind-Art adj|specific-S1 noun|activity-Acc cconj|and det|the-Def-Art noun|one pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|example adp|of adj|fast-S1 noun|food noun|item-Plur .
+%gra:	1|10|CC 2|10|NSUBJ-OUTER 3|2|NSUBJ 4|2|ACL-RELCL 5|10|COP 6|10|ADVMOD 7|10|NSUBJ 8|10|COP 9|10|DET 10|0|ROOT 11|13|CASE 12|13|AMOD 13|10|NMOD 14|16|CASE 15|16|AMOD 16|10|NMOD 17|18|CASE 18|16|NMOD 19|22|ADVMOD 20|22|NSUBJ 21|22|AUX 22|10|PARATAXIS 23|24|CC 24|22|CONJ 25|27|DET 26|27|AMOD 27|24|OBJ 28|35|CC 29|30|DET 30|35|NSUBJ 31|32|NSUBJ 32|30|ACL-RELCL 33|35|COP 34|35|DET 35|22|CONJ 36|39|CASE 37|39|AMOD 38|39|COMPOUND 39|35|NMOD 40|10|PUNCT
+*S2:	and I found this on their website . 251674_253134
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|find-Fin-Ind-Past-S1-irr pron|this-Dem-S1 adp|on pron|their-Prs-Gen-P3 noun|website .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|7|CASE 6|7|NMOD-POSS 7|3|OBL 8|3|PUNCT
+*S2:	this is a lady named Mary and &-um she has a limited vocabulary and people have difficulty understanding her and she has the fast food passport . 253745_261411
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|lady verb|name-Part-Past-S propn|Mary cconj|and pron|she-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art adj|limited-S1 noun|vocabulary-Acc cconj|and noun|person-Plur verb|have-Fin-Ind-Pres-P3 noun|difficulty-Acc verb|understand-Ger-S pron|her-Prs-Acc-S3 cconj|and pron|she-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 det|the-Def-Art adj|fast-S1 noun|food noun|passport-Acc .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|ACL 6|5|XCOMP 7|9|CC 8|9|NSUBJ 9|4|CONJ 10|12|DET 11|12|AMOD 12|9|OBJ 13|15|CC 14|15|NSUBJ 15|9|CONJ 16|15|OBJ 17|16|ACL 18|17|OBJ 19|21|CC 20|21|NSUBJ 21|15|CONJ 22|25|DET 23|25|AMOD 24|25|COMPOUND 25|21|OBJ 26|4|PUNCT
+*S2:	and here it shows her going to Wendy's for the first time and ordering her meal by herself . 262072_265814
+%mor:	cconj|and adv|here pron|it-Prs-Nom-S3 verb|show-Fin-Ind-Pres-S3 pron|her-Prs-Acc-S3 verb|go-Ger-S adp|to propn|Wendy~part|s adp|for det|the-Def-Art adj|first-S1 noun|time cconj|and verb|order-Part-Pres-S pron|her-Prs-Gen-S3 noun|meal-Acc adp|by pron|herself-Prs-Acc-S3 .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|XCOMP 7|8|CASE 8|6|OBL 9|8|CASE 10|13|CASE 11|13|DET 12|13|AMOD 13|6|OBL 14|15|CC 15|6|CONJ 16|17|NMOD-POSS 17|15|OBJ 18|19|CASE 19|15|OBL 20|4|PUNCT
+*S2:	&-um the passports have about forty four picture cards each (.) and they come in a portable book and it's twenty three ninety five per passport . 268395_275393
+%mor:	det|the-Def-Art noun|passport-Plur verb|have-Fin-Ind-Pres-P3 adp|about num|forty num|four noun|picture noun|card-Plur det|each-Def-Tot cconj|and pron|they-Prs-Nom-P3 verb|come-Fin-Ind-Pres-P3 adp|in det|a-Ind-Art adj|portable-S1 noun|book cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 num|twenty num|three num|ninety num|five adp|per noun|passport .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|8|CASE 5|8|NUMMOD 6|8|NUMMOD 7|8|COMPOUND 8|3|OBL 9|12|OBL-UNMARKED 10|12|CC 11|12|NSUBJ 12|3|CONJ 13|16|CASE 14|16|DET 15|16|AMOD 16|12|OBL 17|23|CC 18|23|NSUBJ 19|23|COP 20|21|COMPOUND 21|23|NUMMOD 22|23|NUMMOD 23|12|CONJ 24|25|CASE 25|23|NMOD 26|3|PUNCT
+*S2:	&-um the pros I see are that cards are specialized for a certain activity and they're inexpensive (.) but &-um you know once you leave Wendy's or McDonald's or whatever you can't &~u really use your fast food passport anymore so it's very specific and you hafta have a_lot_of these passports . 276655_290494
+%mor:	det|the-Def-Art noun|pro-Plur pron|I-Prs-Nom-S1 verb|see-Fin-Ind-Pres-S1 aux|be-Fin-Ind-Pres-P3 det|that-Def-Dem-Sing noun|card-Plur aux|be-Fin-Ind-Pres-P3 verb|specialize-Part-Past-S adp|for det|a-Ind-Art adj|certain-S1 noun|activity cconj|and pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|inexpensive-S1 cconj|but pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 sconj|once pron|you-Prs-Nom-S2 verb|leave-Fin-Ind-Pres-S2 propn|Wendy-Acc~part|s cconj|or propn|McDonald~part|s cconj|or pron|whatever-Rel-S1 pron|you-Prs-Nom-S2 aux|can-Fin-S~part|not adv|really verb|use-Inf-S pron|your-Prs-Gen-S2 adj|fast-S1 noun|food noun|passport-Acc adv|anymore adv|so pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|very adj|specific-S1 cconj|and pron|you-Prs-Nom-S2 aux|hafta-Fin-Ind-Pres-S2 verb|have-Fin-Ind-Pres-S2 propn|alotof-Acc det|this-Def-Dem-Plur noun|passport-Plur-Acc .
+%gra:	1|2|DET 2|9|NSUBJ-OUTER 3|4|NSUBJ 4|2|ACL-RELCL 5|9|COP 6|7|DET 7|9|NSUBJ-PASS 8|9|AUX-PASS 9|0|ROOT 10|13|CASE 11|13|DET 12|13|AMOD 13|9|OBL 14|17|CC 15|17|NSUBJ 16|17|COP 17|9|CONJ 18|20|CC 19|20|NSUBJ 20|9|CONJ 21|23|MARK 22|23|NSUBJ 23|20|ADVCL 24|23|OBJ 25|24|CASE 26|27|CC 27|24|CONJ 28|24|CASE 29|30|CC 30|24|CONJ 31|35|NSUBJ 32|35|AUX 33|35|ADVMOD 34|35|ADVMOD 35|30|ACL-RELCL 36|39|NMOD-POSS 37|39|AMOD 38|39|COMPOUND 39|35|OBJ 40|35|ADVMOD 41|45|ADVMOD 42|45|NSUBJ 43|45|COP 44|45|ADVMOD 45|9|PARATAXIS 46|49|CC 47|49|NSUBJ 48|49|AUX 49|45|CONJ 50|49|OBJ 51|52|DET 52|49|OBJ 53|9|PUNCT
+*S2:	and Crestwood Company also has what they call Crespeaker . 291815_294217
+%mor:	cconj|and propn|Crestwood propn|Company adv|also verb|have-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|they-Prs-Nom-P3 verb|call-Fin-Ind-Pres-P3 propn|Crespeaker-Acc .
+%gra:	1|5|CC 2|3|COMPOUND 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|8|NSUBJ 8|6|ACL-RELCL 9|8|OBJ 10|5|PUNCT
+*S2:	it's a handheld device and you can type in words phrases and sentences (.) and it will speak them for you . 295039_301628
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|handheld noun|device cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|type-Inf-S adp|in noun|word-Plur noun|phrase-Plur-Acc cconj|and noun|sentence-Plur cconj|and pron|it-Prs-Nom-S3 aux|will-Fin-S verb|speak-Inf-S pron|they-Prs-Acc-P3 adp|for pron|you-Prs-Acc-S2 .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|COMPOUND 5|0|ROOT 6|9|CC 7|9|NSUBJ 8|9|AUX 9|5|CONJ 10|11|CASE 11|9|OBL 12|9|OBJ 13|14|CC 14|12|CONJ 15|18|CC 16|18|NSUBJ 17|18|AUX 18|5|CONJ 19|18|OBJ 20|21|CASE 21|18|OBL 22|5|PUNCT
+*S2:	it also translates from English to Spanish and Spanish to English . 301910_305534
+%mor:	pron|it-Prs-Nom-S3 adv|also verb|translate-Fin-Ind-Pres-S3 adp|from propn|English adp|to adj|Spanish-S1 cconj|and propn|Spanish adp|to propn|English .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|CASE 5|3|OBL 6|7|CASE 7|3|OBL 8|9|CC 9|7|CONJ 10|11|CASE 11|3|OBL 12|3|PUNCT
+*S2:	and they show people using this (.) on the telephone . 306095_308881
+%mor:	cconj|and pron|they-Prs-Nom-P3 verb|show-Fin-Ind-Pres-P3 noun|person-Plur-Acc verb|use-Ger-S pron|this-Dem-S1 adp|on det|the-Def-Art noun|telephone .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|XCOMP 6|5|OBJ 7|9|CASE 8|9|DET 9|5|OBL 10|3|PUNCT
+*S2:	so they'll hold the (.) device up to the phone receiver and actually talk with the device . 309163_313794
+%mor:	adv|so pron|they-Prs-Nom-P3~aux|will-Fin-S verb|hold-Inf-S det|the-Def-Art noun|device-Acc adp|up adp|to det|the-Def-Art noun|phone noun|receiver cconj|and adv|actually verb|talk-Inf-S adp|with det|the-Def-Art noun|device .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|COMPOUND-PRT 8|11|CASE 9|11|DET 10|11|COMPOUND 11|4|OBL 12|14|CC 13|14|ADVMOD 14|4|CONJ 15|17|CASE 16|17|DET 17|14|OBL 18|4|PUNCT
+*S2:	&-um it's also very small and easy to operate (.) you can enter up a hundred characters which is about eighteen words (.) and there are also built+in phrases about four hundred and two built+in phrases . 314575_325474
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|also adv|very adj|small-S1 cconj|and adj|easy-S1 part|to verb|operate-Inf-S pron|you-Prs-Nom-S2 aux|can-Fin-S verb|enter-Inf-S adp|up det|a-Ind-Art num|hundred noun|character-Plur-Acc pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 adp|about num|eighteen noun|word-Plur cconj|and pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 adv|also adj|builtin-S1 noun|phrase-Plur adv|about num|four num|hundred cconj|and num|two adj|builtin-S1 noun|phrase-Plur .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|ADVMOD 4|5|ADVMOD 5|0|ROOT 6|7|CC 7|5|CONJ 8|9|MARK 9|7|XCOMP 10|12|NSUBJ 11|12|AUX 12|5|PARATAXIS 13|12|COMPOUND-PRT 14|16|DET 15|16|NUMMOD 16|12|OBJ 17|21|NSUBJ 18|21|COP 19|21|CASE 20|21|NUMMOD 21|16|ACL-RELCL 22|24|CC 23|24|EXPL 24|12|CONJ 25|24|ADVMOD 26|27|AMOD 27|24|NSUBJ 28|29|ADVMOD 29|30|NUMMOD 30|27|NUMMOD 31|34|CC 32|34|NUMMOD 33|34|AMOD 34|27|CONJ 35|5|PUNCT
+*S2:	they (.) basically advertise this device not only for people with communication difficulties (.) but if you're traveling or you're learning English or Spanish as a second language (.) they also &-um +... 326775_337324
+%mor:	pron|they-Prs-Nom-P3 adv|basically verb|advertise-Fin-Ind-Pres-P3 det|this-Def-Dem-Sing noun|device-Acc part|not adv|only adp|for noun|person-Plur adp|with noun|communication noun|difficulty-Plur cconj|but sconj|if pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|travel-Part-Pres-S cconj|or pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|learn-Part-Pres-S propn|English-Acc cconj|or propn|Spanish adp|as det|a-Ind-Art adj|second-S1 noun|language pron|they-Prs-Nom-P3 adv|also +...
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|OBJ 6|9|ADVMOD 7|9|ADVMOD 8|9|CASE 9|3|OBL 10|12|CASE 11|12|COMPOUND 12|9|NMOD 13|21|CC 14|17|MARK 15|17|NSUBJ 16|17|AUX 17|3|ADVCL 18|21|CC 19|21|NSUBJ 20|21|AUX 21|17|CONJ 22|21|OBJ 23|24|CC 24|22|CONJ 25|28|CASE 26|28|DET 27|28|AMOD 28|21|OBL 29|3|PARATAXIS 30|3|ADVMOD 31|3|PUNCT
+*S2:	they also &~s you know promote this device for that . 340425_342947
+%mor:	pron|they-Prs-Nom-P3 adv|also pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 verb|promote-Inf-S det|this-Def-Dem-Sing noun|device-Acc adp|for pron|that-Dem .
+%gra:	1|4|NSUBJ 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|XCOMP 6|7|DET 7|5|OBJ 8|9|CASE 9|5|OBL 10|4|PUNCT
+*S2:	&-um and it has a male voice and it's three hundred and seventy nine dollars and ninety five cents . 343148_348092
+%mor:	cconj|and pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art adj|male-S1 noun|voice-Acc cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 num|three num|hundred cconj|and num|seventy num|nine noun|dollar-Plur cconj|and num|ninety num|five noun|cent-Plur .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|DET 5|6|AMOD 6|3|OBJ 7|15|CC 8|15|NSUBJ 9|15|COP 10|11|NUMMOD 11|15|NUMMOD 12|15|CC 13|14|COMPOUND 14|15|NUMMOD 15|3|CONJ 16|19|CC 17|19|NUMMOD 18|19|NUMMOD 19|15|CONJ 20|3|PUNCT
+*S2:	so it's +//. 349034_349654
+%mor:	adv|so pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 +//.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*S2:	good thing about it is it's compact and has large number of built+in phrases for the user (.) and you can also type and enter in phrases (.) so you don't hafta use all the preprogrammed phrases that they have . 349745_359104
+%mor:	adj|good-S1 noun|thing-Ger adp|about pron|it-Prs-Acc-S3 aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|compact-S1 cconj|and verb|have-Fin-Ind-Pres-S3 adj|large-S1 noun|number-Acc adp|of noun|builtin noun|phrase-Plur adp|for det|the-Def-Art noun|user cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|type-Inf-S cconj|and verb|enter-Inf-S adp|in noun|phrase-Plur sconj|so pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not adv|hafta verb|use-Inf-S det|all-Def-Tot det|the-Def-Art verb|preprograme-Part-Past-S noun|phrase-Plur-Acc pron|that-Rel pron|they-Prs-Nom-P3 verb|have-Fin-Ind-Pres-P3 .
+%gra:	1|2|AMOD 2|8|NSUBJ-OUTER 3|4|CASE 4|2|NMOD 5|8|COP 6|8|NSUBJ 7|8|COP 8|0|ROOT 9|10|CC 10|8|CONJ 11|12|AMOD 12|10|OBJ 13|15|CASE 14|15|COMPOUND 15|12|NMOD 16|18|CASE 17|18|DET 18|15|NMOD 19|23|CC 20|23|NSUBJ 21|23|AUX 22|23|ADVMOD 23|8|CONJ 24|25|CC 25|23|CONJ 26|27|CASE 27|25|OBL 28|33|MARK 29|33|NSUBJ 30|33|AUX 31|33|ADVMOD 32|33|ADVMOD 33|23|PARATAXIS 34|37|DET-PREDET 35|37|DET 36|37|AMOD 37|33|OBJ 38|40|OBJ 39|40|NSUBJ 40|37|ACL-RELCL 41|8|PUNCT
+*S2:	but &-um it is a compact design so you'd need some fine motor control in_order_to use it . 360035_365241
+%mor:	cconj|but pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|compact-S1 noun|design sconj|so pron|you-Prs-Nom-S2~aux|would-Fin-S verb|need-Inf-S det|some-Def-Ind adj|fine-S1 noun|motor noun|control noun|inorderto-Acc verb|use-Inf-S pron|it-Prs-Acc-S3 .
+%gra:	1|6|CC 2|6|NSUBJ 3|6|COP 4|6|DET 5|6|AMOD 6|0|ROOT 7|10|MARK 8|10|NSUBJ 9|10|AUX 10|6|PARATAXIS 11|15|DET 12|15|AMOD 13|14|COMPOUND 14|15|COMPOUND 15|10|OBJ 16|10|XCOMP 17|16|OBJ 18|6|PUNCT
+*S2:	if you couldn't target very well you might not be able to (.) press all the buttons and type in what you wanted . 365302_370088
+%mor:	sconj|if pron|you-Prs-Nom-S2 aux|could-Fin-S~part|not verb|target-Inf-S adv|very adv|well pron|you-Prs-Nom-S2 aux|might-Fin-S part|not aux|be-Inf-S adj|able-S1 part|to verb|press-Inf-S det|all-Def-Tot det|the-Def-Art noun|button-Plur-Acc cconj|and noun|type adp|in pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Past-S2 .
+%gra:	1|5|MARK 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|12|ADVCL 6|7|ADVMOD 7|5|ADVMOD 8|12|NSUBJ 9|12|AUX 10|12|ADVMOD 11|12|COP 12|0|ROOT 13|14|MARK 14|12|XCOMP 15|17|DET-PREDET 16|17|DET 17|14|OBJ 18|19|CC 19|17|CONJ 20|21|CASE 21|17|NMOD 22|23|NSUBJ 23|21|ACL-RELCL 24|12|PUNCT
+*S2:	and it only has a male voice so (.) that's bad if you're a [/] &~s a child or female . 370389_374254
+%mor:	cconj|and pron|it-Prs-Nom-S3 adv|only verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art adj|male-S1 noun|voice-Acc adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|bad-S1 sconj|if pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 det|a-Ind-Art noun|child cconj|or noun|female .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|11|ADVMOD 9|11|NSUBJ 10|11|COP 11|4|PARATAXIS 12|16|MARK 13|16|NSUBJ 14|16|COP 15|16|DET 16|11|ADVCL 17|18|CC 18|16|CONJ 19|4|PUNCT
+*S2:	you might not wanna talk with a male (.) voice . 374875_376756
+%mor:	pron|you-Prs-Nom-S2 aux|might-Fin-S part|not verb|want-Inf-S~part|to verb|talk-Inf-S adp|with det|a-Ind-Art adj|male-S1 noun|voice .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|10|CASE 8|10|DET 9|10|AMOD 10|6|OBL 11|4|PUNCT
+*S2:	&-um Enabling Devices has (.) a device called a portable talking ID (.) which you can wear around your neck (.) and record a twenty second message on your name (.) address phone any special needs . 377336_388864
+%mor:	verb|enabl-Ger-S noun|device-Plur verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art noun|device-Acc verb|call-Part-Past-S det|a-Ind-Art adj|portable-S1 noun|talking-Ger noun|id pron|which-Rel-S1 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|wear-Inf-S adp|around pron|your-Prs-Gen-S2 noun|neck cconj|and verb|record-Inf-S det|a-Ind-Art num|twenty adj|second-S1 noun|message-Acc adp|on pron|your-Prs-Gen-S2 noun|name noun|address noun|phone det|any-Def-Ind adj|special-S1 noun|need-Plur-Acc .
+%gra:	1|2|AMOD 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|5|ACL 7|10|DET 8|10|AMOD 9|10|COMPOUND 10|6|XCOMP 11|14|OBJ 12|14|NSUBJ 13|14|AUX 14|10|ACL-RELCL 15|17|CASE 16|17|NMOD-POSS 17|14|OBL 18|19|CC 19|3|CONJ 20|23|DET 21|23|NUMMOD 22|23|AMOD 23|19|OBJ 24|28|CASE 25|28|NMOD-POSS 26|27|COMPOUND 27|28|COMPOUND 28|19|OBL 29|31|DET 30|31|AMOD 31|19|OBJ 32|3|PUNCT
+*S2:	and &-um this is basically used (.) in case there's an emergency then somebody can press the device and (.) you know find out who you are and if you have any special needs and what they need to do in that emergency . 389805_400183
+%mor:	cconj|and pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 adv|basically verb|use-Part-Past-S adp|in noun|case pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|emergency adv|then pron|somebody-Ind-S1 aux|can-Fin-S verb|press-Inf-S det|the-Def-Art noun|device-Acc cconj|and pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 verb|find-Inf-S adp|out pron|who-Int pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Pres-S2 cconj|and sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|any-Def-Ind adj|special-S1 noun|need-Plur-Acc cconj|and pron|what-Rel-S1 pron|they-Prs-Nom-P3 verb|need-Fin-Ind-Pres-P3 part|to verb|do-Inf-S adp|in det|that-Def-Dem-Sing noun|emergency .
+%gra:	1|5|CC 2|5|NSUBJ-PASS 3|5|AUX-PASS 4|5|ADVMOD 5|0|ROOT 6|9|MARK 7|6|FIXED 8|9|EXPL 9|5|ADVCL 10|11|DET 11|9|NSUBJ 12|15|ADVMOD 13|15|NSUBJ 14|15|AUX 15|5|PARATAXIS 16|17|DET 17|15|OBJ 18|20|CC 19|20|NSUBJ 20|15|CONJ 21|20|XCOMP 22|21|COMPOUND-PRT 23|21|OBJ 24|25|NSUBJ 25|23|COP 26|29|CC 27|29|MARK 28|29|NSUBJ 29|21|ADVCL 30|32|DET 31|32|AMOD 32|29|OBJ 33|34|CC 34|32|CONJ 35|36|NSUBJ 36|34|ACL-RELCL 37|38|MARK 38|36|XCOMP 39|41|CASE 40|41|DET 41|38|OBL 42|5|PUNCT
+*S2:	&-um it's very simple and effective easy to activate (.) it's also very visible . 401185_405651
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|very adj|simple-S1 cconj|and adj|effective-S1 adj|easy-S1 part|to verb|activate-Inf-S pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|also adv|very adj|visible-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|6|CC 6|4|CONJ 7|4|CONJ 8|9|MARK 9|7|XCOMP 10|14|NSUBJ 11|14|COP 12|14|ADVMOD 13|14|ADVMOD 14|4|PARATAXIS 15|4|PUNCT
+*S2:	so people can see it (.) if there is an emergency . 405952_408676
+%mor:	adv|so noun|person-Plur aux|can-Fin-S verb|see-Inf-S pron|it-Prs-Acc-S3 sconj|if pron|there-Int-S1 verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|emergency .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|8|MARK 7|8|EXPL 8|4|ADVCL 9|10|DET 10|8|NSUBJ 11|4|PUNCT
+*S2:	but it could be a nuisance wearing this &-um big device around your neck around your clothing . 409278_413524
+%mor:	cconj|but pron|it-Prs-Nom-S3 aux|could-Fin-S aux|be-Inf-S det|a-Ind-Art noun|nuisance verb|wear-Ger-S det|this-Def-Dem-Sing adj|big-S1 noun|device-Acc adp|around pron|your-Prs-Gen-S2 noun|neck adp|around pron|your-Prs-Gen-S2 noun|clothing-Ger .
+%gra:	1|6|CC 2|6|EXPL 3|6|AUX 4|6|COP 5|6|DET 6|0|ROOT 7|6|ACL 8|10|DET 9|10|AMOD 10|7|OBJ 11|13|CASE 12|13|NMOD-POSS 13|7|OBL 14|16|CASE 15|16|NMOD-POSS 16|13|NMOD 17|6|PUNCT
+*S2:	and also (.) if (.) you don't use it every day or check it every now and then (.) you may forget you need to replace the batteries . 414165_420816
+%mor:	cconj|and adv|also sconj|if pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|use-Inf-S pron|it-Prs-Acc-S3 det|every-Def-Tot noun|day cconj|or verb|check-Fin-Imp-S pron|it-Prs-Acc-S3 det|every-Def-Tot adv|now cconj|and adv|then pron|you-Prs-Nom-S2 aux|may-Fin-S verb|forget-Inf-S pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Pres-S2 part|to verb|replace-Inf-S det|the-Def-Art noun|battery-Plur-Acc .
+%gra:	1|20|CC 2|20|ADVMOD 3|7|MARK 4|7|NSUBJ 5|7|AUX 6|7|ADVMOD 7|20|ADVCL 8|7|OBJ 9|10|DET 10|7|OBL-UNMARKED 11|12|CC 12|7|CONJ 13|12|OBJ 14|15|DET 15|12|ADVMOD 16|20|CC 17|20|ADVMOD 18|20|NSUBJ 19|20|AUX 20|0|ROOT 21|22|NSUBJ 22|20|CCOMP 23|24|MARK 24|22|XCOMP 25|26|DET 26|24|OBJ 27|20|PUNCT
+*S2:	and then (.) you're wearing this thing . 420857_422379
+%mor:	cconj|and adv|then pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|wear-Part-Pres-S det|this-Def-Dem-Sing noun|thing-Acc-Ger .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*S2:	and it doesn't work (.) anyway when the emergency comes up . 422019_425064
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3~part|not verb|work-Inf-S adv|anyway adv|when det|the-Def-Art noun|emergency verb|come-Fin-Ind-Pres-S3 adp|up .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|ADVMOD 7|10|ADVMOD 8|9|DET 9|10|NSUBJ 10|5|ADVCL 11|10|COMPOUND-PRT 12|5|PUNCT
+*S2:	another device made by Enabling Devices is a Step Talk . 427005_430049
+%mor:	det|another-Def-Ind noun|device verb|make-Part-Past-S-irr adp|by noun|enabling-Ger noun|device-Plur aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|step noun|talk .
+%gra:	1|2|DET 2|10|NSUBJ 3|2|ACL 4|6|CASE 5|6|COMPOUND 6|3|OBL-AGENT 7|10|COP 8|10|DET 9|10|COMPOUND 10|0|ROOT 11|10|PUNCT
+*S2:	and here it has a series of prerecorded messages (.) that are +//. 430970_434555
+%mor:	cconj|and adv|here pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art noun|series-Acc adp|of adj|prerecorded-S1 noun|message-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 +//.
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|AMOD 9|6|NMOD 10|11|NSUBJ 11|9|ACL-RELCL 12|4|PUNCT
+*S2:	have a seven (.) seventy five second limit . 434175_436457
+%mor:	verb|have-Fin-Imp-S det|a-Ind-Art num|seven num|seventy num|five adj|second-S1 noun|limit-Acc .
+%gra:	1|0|ROOT 2|7|DET 3|7|NUMMOD 4|7|NUMMOD 5|7|NUMMOD 6|7|AMOD 7|1|OBJ 8|1|PUNCT
+*S2:	so (.) allows people to carry on a conversation with these prerecorded messages . 437039_441004
+%mor:	adv|so verb|allow-Fin-Ind-Pres-S3 noun|person-Plur-Acc part|to verb|carry-Inf-S adp|on det|a-Ind-Art noun|conversation adp|with det|this-Def-Dem-Plur adj|prerecorded-S1 noun|message-Plur .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|OBJ 4|5|MARK 5|2|XCOMP 6|8|CASE 7|8|DET 8|5|OBL 9|12|CASE 10|12|DET 11|12|AMOD 12|8|NMOD 13|2|PUNCT
+*S2:	and that's ninety dollars . 441365_442606
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 num|ninety noun|dollar-Plur .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|NUMMOD 5|0|ROOT 6|5|PUNCT
+*S2:	&-um it's inexpensive and easy to use (.) but with the prerecorded messages (.) you don't have a_lot_of flexibility in communicating you have to basically use (.) what the device already offers . 443689_452984
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|inexpensive-S1 cconj|and adj|easy-S1 part|to verb|use-Inf-S cconj|but adp|with det|the-Def-Art adj|prerecorded-S1 noun|message-Plur pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|have-Inf-S noun|alotof noun|flexibility-Acc sconj|in verb|communicate-Ger-S pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 part|to adv|basically verb|use-Inf-S pron|what-Rel-S1 det|the-Def-Art noun|device adv|already verb|offer-Fin-Ind-Pres-S3 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|CC 5|3|CONJ 6|7|MARK 7|3|CSUBJ 8|16|CC 9|12|CASE 10|12|DET 11|12|AMOD 12|16|OBL 13|16|NSUBJ 14|16|AUX 15|16|ADVMOD 16|3|CONJ 17|18|COMPOUND 18|16|OBJ 19|20|MARK 20|16|ADVCL 21|22|NSUBJ 22|16|CONJ 23|25|MARK 24|25|ADVMOD 25|22|XCOMP 26|25|OBJ 27|28|DET 28|30|NSUBJ 29|30|ADVMOD 30|26|ACL-RELCL 31|3|PUNCT
+*S2:	and here's a device by Frame Technologies it's (.) called a Book Talker it looks like a book (.) and there're six different levels (.) of messages that you can go (.) to and from with &-um the manual switch (.) on the right hand side . 454435_468094
+%mor:	cconj|and adv|here~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|device adp|by propn|Frame propn|Technology-Plur pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|call-Part-Past-S det|a-Ind-Art propn|Book noun|talker pron|it-Prs-Nom-S3 verb|look-Fin-Ind-Pres-S3 adp|like det|a-Ind-Art noun|book cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 num|six adj|different-S1 noun|level-Plur adp|of noun|message-Plur pron|that-Rel pron|you-Prs-Nom-S2 aux|can-Fin-S verb|go-Inf-S adp|to cconj|and adp|from adp|with det|the-Def-Art adj|manual-S1 noun|switch adp|on det|the-Def-Art adj|right-S1 noun|hand noun|side .
+%gra:	1|2|CC 2|0|ROOT 3|2|COP 4|5|DET 5|2|NSUBJ 6|8|CASE 7|8|COMPOUND 8|5|NMOD 9|11|NSUBJ-PASS 10|11|AUX-PASS 11|2|PARATAXIS 12|14|DET 13|14|COMPOUND 14|11|XCOMP 15|16|NSUBJ 16|11|CONJ 17|19|CASE 18|19|DET 19|16|OBL 20|22|CC 21|22|EXPL 22|11|CONJ 23|25|NUMMOD 24|25|AMOD 25|22|NSUBJ 26|27|CASE 27|25|NMOD 28|31|OBJ 29|31|NSUBJ 30|31|AUX 31|27|ACL-RELCL 32|28|CASE 33|38|CC 34|38|CASE 35|38|CASE 36|38|DET 37|38|AMOD 38|31|OBL 39|43|CASE 40|43|DET 41|43|AMOD 42|43|COMPOUND 43|38|NMOD 44|2|PUNCT
+*S2:	okay it also has (.) optical level changing in addition to that (.) or I guess instead of the manual switch (.) I don't have a picture of that . 470705_478674
+%mor:	intj|okay pron|it-Prs-Nom-S3 adv|also verb|have-Fin-Ind-Pres-S3 adj|optical-S1 noun|level noun|changing-Acc-Ger adp|in noun|addition adp|to pron|that-Dem cconj|or pron|I-Prs-Nom-S1 verb|guess-Fin-Ind-Pres-S1 adv|instead adp|of det|the-Def-Art adj|manual-S1 noun|switch pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|have-Inf-S det|a-Ind-Art noun|picture-Acc adp|of pron|that-Dem .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|7|AMOD 6|7|COMPOUND 7|4|OBJ 8|9|CASE 9|4|OBL 10|11|CASE 11|9|NMOD 12|14|CC 13|14|NSUBJ 14|4|CONJ 15|19|CASE 16|15|FIXED 17|19|DET 18|19|AMOD 19|23|OBL 20|23|NSUBJ 21|23|AUX 22|23|ADVMOD 23|14|CCOMP 24|25|DET 25|23|OBJ 26|27|CASE 27|25|NMOD 28|4|PUNCT
+*S2:	and &-um when the page is turned (.) the Book Talker knows which level it's on (.) and (.) there are six levels (.) with twenty four messages each level . 479075_489262
+%mor:	cconj|and adv|when det|the-Def-Art noun|page aux|be-Fin-Ind-Pres-S3 verb|turn-Part-Past-S det|the-Def-Art propn|Book propn|Talker verb|know-Fin-Ind-Pres-S3 det|which-Def-Int noun|level pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adp|on cconj|and pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 num|six noun|level-Plur adp|with num|twenty num|four noun|message-Plur det|each-Def-Tot noun|level .
+%gra:	1|10|CC 2|6|ADVMOD 3|4|DET 4|6|NSUBJ-PASS 5|6|AUX-PASS 6|10|ADVCL 7|8|DET 8|10|NSUBJ 9|8|FLAT 10|0|ROOT 11|12|DET 12|15|NSUBJ 13|15|NSUBJ 14|15|COP 15|10|CCOMP 16|18|CC 17|18|EXPL 18|10|CONJ 19|20|NUMMOD 20|18|NSUBJ 21|24|CASE 22|24|NUMMOD 23|24|NUMMOD 24|20|NMOD 25|26|DET 26|24|NMOD-UNMARKED 27|10|PUNCT
+*S2:	so two hundred and eighty eight messages total . 489502_491363
+%mor:	adv|so num|two num|hundred cconj|and num|eighty num|eight noun|message-Plur adj|total-S1 .
+%gra:	1|7|DISCOURSE 2|3|NUMMOD 3|7|NUMMOD 4|7|CC 5|6|COMPOUND 6|7|NUMMOD 7|0|ROOT 8|7|AMOD 9|7|PUNCT
+*S2:	and this device is five hundred dollars . 491424_492924
+%mor:	cconj|and det|this-Def-Dem-Sing noun|device aux|be-Fin-Ind-Pres-S3 num|five num|hundred noun|dollar-Plur .
+%gra:	1|7|CC 2|3|DET 3|7|NSUBJ 4|7|COP 5|6|COMPOUND 6|7|NUMMOD 7|0|ROOT 8|7|PUNCT
+*S2:	one of the good things about this is that you have organized levels of messages so when you get used to the Book Talker (.) you're probably really good at switching from different levels and using those levels . 495605_504024
+%mor:	num|one adp|of det|the-Def-Art adj|good-S1 noun|thing-Plur adp|about pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 sconj|that pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 verb|organize-Part-Past-S noun|level-Plur-Acc adp|of noun|message-Plur adv|so adv|when pron|you-Prs-Nom-S2 aux|get-Fin-Ind-Pres-S2 verb|use-Part-Past-S adp|to det|the-Def-Art propn|Book propn|Talker pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|probably adv|really adj|good-S1 sconj|at verb|switch-Part-Pres-S adp|from adj|different-S1 noun|level-Plur cconj|and verb|use-Part-Pres-S det|that-Def-Dem-Plur noun|level-Plur-Acc .
+%gra:	1|11|NSUBJ-OUTER 2|5|CASE 3|5|DET 4|5|AMOD 5|1|NMOD 6|7|CASE 7|5|NMOD 8|11|COP 9|11|MARK 10|11|NSUBJ 11|0|ROOT 12|13|AMOD 13|11|OBJ 14|15|CASE 15|13|NMOD 16|29|ADVMOD 17|20|ADVMOD 18|20|NSUBJ-PASS 19|20|AUX-PASS 20|29|ADVCL 21|24|CASE 22|24|DET 23|24|COMPOUND 24|20|OBL 25|29|NSUBJ 26|29|COP 27|29|ADVMOD 28|29|ADVMOD 29|11|PARATAXIS 30|31|MARK 31|29|ADVCL 32|34|CASE 33|34|AMOD 34|31|OBL 35|36|CC 36|31|CONJ 37|38|DET 38|36|OBJ 39|11|PUNCT
+*S2:	and also the fact that it has optical level changing (.) you don't need accurate motor control or if you don't have any &-um control of your arms or hands then this would be a very good device . 504845_513544
+%mor:	cconj|and adv|also det|the-Def-Art noun|fact sconj|that pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 adj|optical-S1 noun|level-Acc verb|change-Ger-S pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|need-Inf-S adj|accurate-S1 noun|motor noun|control-Acc cconj|or sconj|if pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|have-Inf-S det|any-Def-Ind noun|control-Acc adp|of pron|your-Prs-Gen-S2 noun|arm-Plur cconj|or noun|hand-Plur adv|then pron|this-Dem-S1 aux|would-Fin-S aux|be-Inf-S det|a-Ind-Art adv|very adj|good-S1 noun|device .
+%gra:	1|14|CC 2|14|ADVMOD 3|4|DET 4|14|NSUBJ-OUTER 5|7|MARK 6|7|NSUBJ 7|4|ACL 8|9|AMOD 9|7|OBJ 10|7|XCOMP 11|14|NSUBJ 12|14|AUX 13|14|ADVMOD 14|0|ROOT 15|17|AMOD 16|17|COMPOUND 17|14|OBJ 18|38|CC 19|23|MARK 20|23|NSUBJ 21|23|AUX 22|23|ADVMOD 23|38|ADVCL 24|25|DET 25|23|OBJ 26|28|CASE 27|28|NMOD-POSS 28|25|NMOD 29|30|CC 30|28|CONJ 31|38|ADVMOD 32|38|NSUBJ 33|38|AUX 34|38|COP 35|38|DET 36|37|ADVMOD 37|38|AMOD 38|14|CONJ 39|14|PUNCT
+*S2:	&-um but it is fairly expensive and (.) again it has all prerecorded messages so there aren't messages (.) that you can come up with yourself . 514445_521771
+%mor:	cconj|but pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adv|fairly adj|expensive-S1 cconj|and adv|again pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 det|all-Def-Tot verb|prerecord-Part-Pres-S noun|message-Plur-Acc sconj|so pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3~part|not noun|message-Plur pron|that-Rel pron|you-Prs-Nom-S2 aux|can-Fin-S verb|come-Inf-S adp|up adp|with pron|yourself-Prs-Acc-reflx-S2 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|9|CC 7|9|ADVMOD 8|9|NSUBJ 9|5|CONJ 10|12|DET 11|12|AMOD 12|9|OBJ 13|15|MARK 14|15|EXPL 15|5|PARATAXIS 16|15|ADVMOD 17|15|NSUBJ 18|21|OBJ 19|21|NSUBJ 20|21|AUX 21|17|ACL-RELCL 22|21|COMPOUND-PRT 23|24|CASE 24|21|OBL 25|5|PUNCT
+*S2:	&-um Frame Technologies also has voice in a box . 521992_525374
+%mor:	propn|Frame propn|Technology-Plur adv|also verb|have-Fin-Ind-Pres-S3 noun|voice-Acc adp|in det|a-Ind-Art noun|box .
+%gra:	1|2|COMPOUND 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|8|CASE 7|8|DET 8|4|OBL 9|4|PUNCT
+*S2:	this is almost a simpler design (.) there are only sixteen messages on the screen and three point seven five seconds each message which is actually (.) fairly short . 525645_534236
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 adv|almost det|a-Ind-Art adj|simple-Cmp-S1 noun|design pron|there-Int-S1 aux|be-Fin-Ind-Pres-P3 adv|only num|sixteen noun|message-Plur adp|on det|the-Def-Art noun|screen cconj|and num|three noun|point num|seven num|five noun|second-Plur det|each-Def-Tot noun|message pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 adv|actually adv|fairly adj|short-S1 .
+%gra:	1|6|NSUBJ 2|6|COP 3|6|ADVMOD 4|6|DET 5|6|AMOD 6|0|ROOT 7|8|EXPL 8|6|COP 9|10|ADVMOD 10|11|NUMMOD 11|6|PARATAXIS 12|14|CASE 13|14|DET 14|11|NMOD 15|20|CC 16|17|NUMMOD 17|20|COMPOUND 18|20|NUMMOD 19|20|NUMMOD 20|22|NMOD-UNMARKED 21|22|DET 22|11|CONJ 23|27|NSUBJ 24|27|COP 25|27|ADVMOD 26|27|ADVMOD 27|22|ACL-RELCL 28|6|PUNCT
+*S2:	&-um but it is easy to use and record and it has a light so you know when you're recording the messages . 534717_540064
+%mor:	cconj|but pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adj|easy-S1 part|to verb|use-Inf-S cconj|and verb|record-Inf-S cconj|and pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art noun|light-Acc sconj|so pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adv|when pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|record-Part-Pres-S det|the-Def-Art noun|message-Plur-Acc .
+%gra:	1|4|CC 2|4|EXPL 3|4|COP 4|0|ROOT 5|6|MARK 6|4|CSUBJ 7|8|CC 8|6|CONJ 9|11|CC 10|11|NSUBJ 11|4|CONJ 12|13|DET 13|11|OBJ 14|16|MARK 15|16|NSUBJ 16|11|ADVCL 17|20|ADVMOD 18|20|NSUBJ 19|20|AUX 20|16|ADVCL 21|22|DET 22|20|OBJ 23|4|PUNCT
+*S2:	&-um it's a hundred and ninety five dollars and (.) I see this as a good device for someone that doesn't have fine motor control (.) and can't target very easily because there are large and easy to use buttons on this device . 540965_553904
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art num|hundred cconj|and num|ninety num|five noun|dollar-Plur cconj|and pron|I-Prs-Nom-S1 verb|see-Fin-Ind-Pres-S1 pron|this-Dem-S1 adp|as det|a-Ind-Art adj|good-S1 noun|device adp|for pron|someone-Ind-S1 pron|that-Rel aux|do-Fin-Ind-Pres-S3~part|not verb|have-Inf-S adj|fine-S1 noun|motor noun|control-Acc cconj|and aux|can-Fin-S~part|not verb|target-Inf-S adv|very adv|easily sconj|because pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 adj|large-S1 cconj|and adj|easy-S1 part|to verb|use-Inf-S noun|button-Plur-Acc adp|on det|this-Def-Dem-Sing noun|device .
+%gra:	1|8|NSUBJ 2|8|COP 3|4|DET 4|8|NUMMOD 5|7|CC 6|7|COMPOUND 7|4|CONJ 8|0|ROOT 9|11|CC 10|11|NSUBJ 11|8|CONJ 12|11|OBJ 13|16|CASE 14|16|DET 15|16|AMOD 16|11|OBL 17|18|CASE 18|16|NMOD 19|22|NSUBJ 20|22|AUX 21|22|ADVMOD 22|18|ACL-RELCL 23|25|AMOD 24|25|COMPOUND 25|22|OBJ 26|29|CC 27|29|AUX 28|29|ADVMOD 29|11|CONJ 30|31|ADVMOD 31|29|ADVMOD 32|34|MARK 33|34|EXPL 34|29|ADVCL 35|34|NSUBJ 36|37|CC 37|35|CONJ 38|39|MARK 39|35|ACL 40|39|OBJ 41|43|CASE 42|43|DET 43|39|OBL 44|8|PUNCT
+*S2:	but it does have minimal message capabilities . 554305_556268
+%mor:	cconj|but pron|it-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3 verb|have-Inf-S adj|minimal-S1 noun|message noun|capability-Plur-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|AMOD 6|7|COMPOUND 7|4|OBJ 8|4|PUNCT
+*S2:	&-um there's a device called Say_It_All by Innocomp . 558374_561040
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|device verb|call-Part-Past-S propn|SayItAll adp|by propn|Innocomp .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|4|ACL 6|5|XCOMP 7|8|CASE 8|5|OBL-AGENT 9|2|PUNCT
+*S2:	this is actually a little more advanced . 561101_562704
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 adv|actually det|a-Ind-Art adj|little-S1 adv|more adj|advanced-S1 .
+%gra:	1|7|NSUBJ 2|7|COP 3|7|ADVMOD 4|5|DET 5|6|OBL-UNMARKED 6|7|ADVMOD 7|0|ROOT 8|7|PUNCT
+*S2:	it has what they call a speech synthesizer (.) where you can choose different voices (.) and you can also choose the pitch of the voice (.) and different sounds and so you can really customize what voice you want it to have . 563225_574679
+%mor:	pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|they-Prs-Nom-P3 verb|call-Fin-Ind-Pres-P3 det|a-Ind-Art noun|speech noun|synthesizer-Acc adv|where pron|you-Prs-Nom-S2 aux|can-Fin-S verb|choose-Inf-S adj|different-S1 noun|voice-Plur-Acc cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|choose-Inf-S det|the-Def-Art noun|pitch-Acc adp|of det|the-Def-Art noun|voice cconj|and adj|different-S1 noun|sound-Plur cconj|and sconj|so pron|you-Prs-Nom-S2 aux|can-Fin-S adv|really verb|customize-Inf-S det|what-Def-Int noun|voice-Acc pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 pron|it-Prs-Acc-S3 part|to verb|have-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|5|NSUBJ 5|3|ACL-RELCL 6|8|DET 7|8|COMPOUND 8|5|OBJ 9|12|ADVMOD 10|12|NSUBJ 11|12|AUX 12|8|ACL-RELCL 13|14|AMOD 14|12|OBJ 15|19|CC 16|19|NSUBJ 17|19|AUX 18|19|ADVMOD 19|2|CONJ 20|21|DET 21|19|OBJ 22|24|CASE 23|24|DET 24|21|NMOD 25|27|CC 26|27|AMOD 27|24|CONJ 28|33|CC 29|33|MARK 30|33|NSUBJ 31|33|AUX 32|33|ADVMOD 33|19|CONJ 34|35|DET 35|33|OBJ 36|37|NSUBJ 37|35|ACL-RELCL 38|37|OBJ 39|40|MARK 40|37|XCOMP 41|2|PUNCT
+*S2:	there's a lookup table of over sixteen thousand nouns . 575862_578444
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|lookup noun|table adp|of adv|over num|sixteen num|thousand noun|noun-Plur .
+%gra:	1|2|EXPL 2|0|ROOT 3|5|DET 4|5|COMPOUND 5|2|NSUBJ 6|10|CASE 7|8|ADVMOD 8|9|COMPOUND 9|10|NUMMOD 10|5|NMOD 11|2|PUNCT
+*S2:	&-um they have new technology that allows (.) the user to type in any name city state country (.) and have it spoken correctly without resorting to phonetic spellings . 579485_588330
+%mor:	pron|they-Prs-Nom-P3 verb|have-Fin-Ind-Pres-P3 adj|new-S1 noun|technology-Acc pron|that-Rel verb|allow-Fin-Ind-Pres-S3 det|the-Def-Art noun|user part|to verb|type-Inf-S adp|in det|any-Def-Ind noun|name noun|city noun|state noun|country cconj|and aux|have-Fin-Ind-Pres-P3 pron|it-Prs-Nom-S3 verb|speak-Part-Past-S-irr adv|correctly sconj|without verb|resort-Part-Pres-S adp|to adj|phonetic-S1 noun|spelling-Plur .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|AMOD 4|2|OBJ 5|6|NSUBJ 6|4|ACL-RELCL 7|8|DET 8|6|IOBJ 9|10|MARK 10|6|XCOMP 11|16|CASE 12|16|DET 13|16|COMPOUND 14|16|COMPOUND 15|16|COMPOUND 16|10|OBL 17|20|CC 18|20|AUX 19|20|NSUBJ-PASS 20|2|CONJ 21|20|ADVMOD 22|23|MARK 23|20|ADVCL 24|26|CASE 25|26|AMOD 26|23|OBL 27|2|PUNCT
+*S2:	they also have clarity speech (.) which gives a human sounding text to speech . 589652_594054
+%mor:	pron|they-Prs-Nom-P3 adv|also verb|have-Fin-Ind-Pres-P3 noun|clarity noun|speech-Acc pron|which-Rel-S1 verb|give-Fin-Ind-Pres-S3 det|a-Ind-Art adj|human-S1 noun|sound-Ger noun|text-Acc adp|to noun|speech .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|COMPOUND 5|3|OBJ 6|7|NSUBJ 7|5|ACL-RELCL 8|11|DET 9|11|AMOD 10|11|COMPOUND 11|7|OBJ 12|13|CASE 13|7|OBL 14|3|PUNCT
+*S2:	and (.) as I said before it's available in male or female [/] female voice and you can alter the pitch voice volume . 595215_600902
+%mor:	cconj|and sconj|as pron|I-Prs-Nom-S1 verb|say-Fin-Ind-Past-S1-irr sconj|before pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|available-S1 adp|in adj|male-S1 cconj|or adj|female-S1 noun|voice cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|alter-Inf-S det|the-Def-Art noun|pitch noun|voice noun|volume-Acc .
+%gra:	1|17|CC 2|4|MARK 3|4|NSUBJ 4|17|ADVCL 5|8|MARK 6|8|NSUBJ 7|8|COP 8|4|ADVCL 9|13|CASE 10|13|AMOD 11|12|CC 12|10|CONJ 13|8|OBL 14|17|CC 15|17|NSUBJ 16|17|AUX 17|0|ROOT 18|21|DET 19|21|COMPOUND 20|21|COMPOUND 21|17|OBJ 22|17|PUNCT
+*S2:	and it has ability to have an &~unlim unlimited vocabulary (be)cause you can use text [/] text to speech or you can use their stored phrases . 600803_608854
+%mor:	cconj|and pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 noun|ability-Acc part|to verb|have-Inf-S det|a-Ind-Art adj|unlimited-S1 noun|vocabulary-Acc sconj|because pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S noun|text-Acc adp|to noun|speech cconj|or pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S pron|their-Prs-Gen-P3 verb|store-Part-Past-S noun|phrase-Plur-Acc .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|MARK 6|4|ACL 7|9|DET 8|9|AMOD 9|6|OBJ 10|13|MARK 11|13|NSUBJ 12|13|AUX 13|6|ADVCL 14|13|OBJ 15|16|CASE 16|13|OBL 17|20|CC 18|20|NSUBJ 19|20|AUX 20|3|CONJ 21|23|NMOD-POSS 22|23|AMOD 23|20|OBJ 24|3|PUNCT
+*S2:	&-um something they promote this device for is that (.) it's ideal if you have changing communication needs if (.) your communication needs change through time then this device can adapt to that . 610525_622194
+%mor:	pron|something-Ind-S1 pron|they-Prs-Nom-P3 verb|promote-Fin-Ind-Pres-P3 det|this-Def-Dem-Sing noun|device-Acc adp|for aux|be-Fin-Ind-Pres-S3 sconj|that pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|ideal-S1 sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 verb|change-Ger-S noun|communication noun|need-Plur-Acc sconj|if pron|your-Prs-Gen-S2 noun|communication verb|need-Fin-Ind-Pres-S3 noun|change-Acc adp|through noun|time adv|then det|this-Def-Dem-Sing noun|device aux|can-Fin-S verb|adapt-Inf-S adp|to pron|that-Dem .
+%gra:	1|11|NSUBJ-OUTER 2|3|NSUBJ 3|1|ACL-RELCL 4|5|DET 5|3|OBJ 6|3|OBL 7|11|COP 8|11|MARK 9|11|EXPL 10|11|COP 11|0|ROOT 12|14|MARK 13|14|NSUBJ 14|11|ADVCL 15|17|AMOD 16|17|COMPOUND 17|14|OBJ 18|21|MARK 19|20|NMOD-POSS 20|21|NSUBJ 21|29|ADVCL 22|21|OBJ 23|24|CASE 24|21|OBL 25|29|ADVMOD 26|27|DET 27|29|NSUBJ 28|29|AUX 29|11|PARATAXIS 30|31|CASE 31|29|OBL 32|11|PUNCT
+*S2:	and also (.) allows some flexibility if you have multiple users +... 622815_626359
+%mor:	cconj|and adv|also verb|allow-Fin-Ind-Pres-S3 det|some-Def-Ind noun|flexibility-Acc sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 adj|multiple-S1 noun|user-Plur-Acc +...
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|OBJ 6|8|MARK 7|8|NSUBJ 8|3|ADVCL 9|10|AMOD 10|8|OBJ 11|3|PUNCT
+*S2:	it's lightweight two and (.) a quarter pounds it's very [/] &~s very lightweight . 629264_633509
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|lightweight-S1 num|two cconj|and det|a-Ind-Art noun|quarter noun|pound-Plur pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|very adj|lightweight-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|8|NUMMOD 5|8|CC 6|7|DET 7|8|COMPOUND 8|3|CONJ 9|12|NSUBJ 10|12|COP 11|12|ADVMOD 12|8|ACL-RELCL 13|3|PUNCT
+*S2:	and has eight hundred and forty six (.) definable phrases . 633991_636654
+%mor:	cconj|and verb|have-Fin-Ind-Pres-S3 num|eight num|hundred cconj|and num|forty num|six adj|definable-S1 noun|phrase-Plur-Acc .
+%gra:	1|2|CC 2|0|ROOT 3|4|NUMMOD 4|9|NUMMOD 5|6|CC 6|4|CONJ 7|4|CONJ 8|9|AMOD 9|2|OBJ 10|2|PUNCT
+*S2:	the (.) device costs about two thousand dollars and if you want the speech synthesizer so that you can customize your own voice then it's (.) thirty five hundred . 637485_646116
+%mor:	det|the-Def-Art noun|device verb|cost-Fin-Ind-Pres-S3 adv|about num|two num|thousand noun|dollar-Plur-Acc cconj|and sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 det|the-Def-Art noun|speech noun|synthesizer-Acc sconj|so sconj|that pron|you-Prs-Nom-S2 aux|can-Fin-S verb|customize-Inf-S pron|your-Prs-Gen-S2 adj|own-S1 noun|voice-Acc adv|then pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 num|thirty num|five num|hundred .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|ADVMOD 5|6|COMPOUND 6|7|NUMMOD 7|3|OBJ 8|28|CC 9|11|MARK 10|11|NSUBJ 11|28|ADVCL 12|14|DET 13|14|COMPOUND 14|11|OBJ 15|19|MARK 16|15|FIXED 17|19|NSUBJ 18|19|AUX 19|11|ADVCL 20|22|NMOD-POSS 21|22|AMOD 22|19|OBJ 23|28|ADVMOD 24|28|NSUBJ 25|28|COP 26|28|NUMMOD 27|28|NUMMOD 28|3|PARATAXIS 29|3|PUNCT
+*S2:	so the pros are that it offers a great deal of flexibility and speech capacity but it's extremely expensive . 646618_651444
+%mor:	adv|so det|the-Def-Art noun|pro-Plur aux|be-Fin-Ind-Pres-P3 sconj|that pron|it-Prs-Nom-S3 verb|offer-Fin-Ind-Pres-S3 det|a-Ind-Art adj|great-S1 noun|deal-Acc adp|of noun|flexibility cconj|and noun|speech noun|capacity cconj|but pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|extremely adj|expensive-S1 .
+%gra:	1|7|ADVMOD 2|3|DET 3|7|NSUBJ-OUTER 4|7|COP 5|7|MARK 6|7|NSUBJ 7|0|ROOT 8|10|DET 9|10|AMOD 10|7|OBJ 11|12|CASE 12|10|NMOD 13|15|CC 14|15|COMPOUND 15|12|CONJ 16|20|CC 17|20|NSUBJ 18|20|COP 19|20|ADVMOD 20|7|CONJ 21|7|PUNCT
+*S2:	and the last device I had was the Pathfinder . 653475_655577
+%mor:	cconj|and det|the-Def-Art adj|last-S1 noun|device pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr aux|be-Fin-Ind-Past-S3-irr det|the-Def-Art propn|Pathfinder .
+%gra:	1|9|CC 2|4|DET 3|4|AMOD 4|9|NSUBJ 5|6|NSUBJ 6|4|ACL-RELCL 7|9|COP 8|9|DET 9|0|ROOT 10|9|PUNCT
+*S2:	&-um this has a color display and also has touch screen technology . 655998_660183
+%mor:	pron|this-Dem-S1 verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art noun|color noun|display-Acc cconj|and adv|also verb|have-Fin-Ind-Pres-S3 noun|touch noun|screen noun|technology-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|COMPOUND 5|2|OBJ 6|8|CC 7|8|ADVMOD 8|2|CONJ 9|10|COMPOUND 10|11|COMPOUND 11|8|OBJ 12|2|PUNCT
+*S2:	and you can use an infrared head pointing access for the &~key keyboard . 661285_664770
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S det|a-Ind-Art adj|infrared-S1 noun|head noun|point-Ger noun|access-Acc adp|for det|the-Def-Art noun|keyboard .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|9|DET 6|7|AMOD 7|9|COMPOUND 8|9|AMOD 9|4|OBJ 10|12|CASE 11|12|DET 12|9|NMOD 13|4|PUNCT
+*S2:	and this also has this &~thyn synthesized speech . 665812_668094
+%mor:	cconj|and pron|this-Dem-S1 adv|also verb|have-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing verb|synthesize-Part-Past-S noun|speech-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|4|PUNCT
+*S2:	that comes with it . 668705_669906
+%mor:	pron|that-Dem verb|come-Fin-Ind-Pres-S3 adp|with pron|it-Prs-Acc-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*S2:	&-um users can upload and download information from computer disks onto this device . 671089_675075
+%mor:	noun|user-Plur aux|can-Fin-S verb|upload-Inf-S cconj|and verb|download-Inf-S noun|information-Acc adp|from noun|computer noun|disk-Plur adp|onto det|this-Def-Dem-Sing noun|device .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CC 5|3|CONJ 6|3|OBJ 7|9|CASE 8|9|COMPOUND 9|6|NMOD 10|12|CASE 11|12|DET 12|3|OBL 13|3|PUNCT
+*S2:	and it also has notebook and journal function for writing letters or papers (.) and a text editor . 675617_680624
+%mor:	cconj|and pron|it-Prs-Nom-S3 adv|also verb|have-Fin-Ind-Pres-S3 noun|notebook cconj|and noun|journal noun|function-Acc sconj|for noun|writing-Ger noun|letter-Plur-Acc cconj|or noun|paper-Plur cconj|and det|a-Ind-Art noun|text noun|editor .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|8|COMPOUND 6|7|CC 7|5|CONJ 8|4|OBJ 9|10|MARK 10|4|ADVCL 11|10|OBJ 12|13|CC 13|11|CONJ 14|17|CC 15|17|DET 16|17|COMPOUND 17|11|CONJ 18|4|PUNCT
+*S2:	it also has calculator clock and word prediction . 680895_683379
+%mor:	pron|it-Prs-Nom-S3 adv|also verb|have-Fin-Ind-Pres-S3 noun|calculator noun|clock-Acc cconj|and noun|word noun|prediction .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|COMPOUND 5|3|OBJ 6|8|CC 7|8|COMPOUND 8|5|CONJ 9|3|PUNCT
+*S2:	and it's about four and a half pounds +... 683861_685364
+%mor:	cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|about num|four cconj|and det|a-Ind-Art noun|half noun|pound-Plur +...
+%gra:	1|9|CC 2|9|NSUBJ 3|9|COP 4|5|ADVMOD 5|9|NUMMOD 6|8|CC 7|8|DET 8|5|CONJ 9|0|ROOT 10|9|PUNCT
+*S2:	&-um it also incorporates a couple different things language activity monitoring (.) which basically records language events so that (.) you can see the progress the person is making with their communication tool through time . 689045_701804
+%mor:	pron|it-Prs-Nom-S3 adv|also verb|incorporate-Fin-Ind-Pres-S3 det|a-Ind-Art noun|couple adj|different-S1 noun|thing-Plur-Acc noun|language noun|activity noun|monitoring-Ger pron|which-Rel-S1 adv|basically verb|record-Fin-Ind-Pres-S3 noun|language noun|event-Plur-Acc sconj|so sconj|that pron|you-Prs-Nom-S2 aux|can-Fin-S verb|see-Inf-S det|the-Def-Art noun|progress-Acc det|the-Def-Art noun|person aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S adp|with pron|their-Prs-Gen-P3 noun|communication noun|tool adp|through noun|time .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|6|OBL-UNMARKED 6|7|AMOD 7|3|OBJ 8|10|COMPOUND 9|10|COMPOUND 10|7|CONJ 11|13|NSUBJ 12|13|ADVMOD 13|10|ACL-RELCL 14|15|COMPOUND 15|13|OBJ 16|20|MARK 17|16|FIXED 18|20|NSUBJ 19|20|AUX 20|3|ADVCL 21|22|DET 22|20|OBJ 23|24|DET 24|26|NSUBJ 25|26|AUX 26|22|ACL-RELCL 27|30|CASE 28|30|NMOD-POSS 29|30|COMPOUND 30|26|OBL 31|32|CASE 32|26|OBL 33|3|PUNCT
+*S2:	and (.) again it has a infrared head pointing device that you can use (.) but this device is (.) eight thousand dollars . 702915_709882
+%mor:	cconj|and adv|again pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art adj|infrared-S1 noun|head noun|point-Ger noun|device-Acc pron|that-Rel pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S cconj|but det|this-Def-Dem-Sing noun|device aux|be-Fin-Ind-Pres-S3 num|eight num|thousand noun|dollar-Plur .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|9|DET 6|9|AMOD 7|9|COMPOUND 8|9|COMPOUND 9|4|OBJ 10|13|OBJ 11|13|NSUBJ 12|13|AUX 13|9|ACL-RELCL 14|20|CC 15|16|DET 16|20|NSUBJ 17|20|COP 18|19|COMPOUND 19|20|NUMMOD 20|4|CONJ 21|4|PUNCT
+*S2:	which is (.) very pricy . 710163_711624
+%mor:	pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 adv|very adj|pricy-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*S2:	&=laughs so &-um the pros are that you do have head pointing access and unlimited capabilities with this device (.) but it's really comes &~a at an outrageous price . 712505_720884
+%mor:	adv|so det|the-Def-Art noun|pro-Plur aux|be-Fin-Ind-Pres-P3 sconj|that pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2 verb|have-Inf-S noun|head noun|point-Ger noun|access-Acc cconj|and adj|unlimited-S1 noun|capability-Plur adp|with det|this-Def-Dem-Sing noun|device cconj|but pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|really verb|come-Fin-Ind-Pres-S3 adp|at det|a-Ind-Art adj|outrageous-S1 noun|price .
+%gra:	1|8|DISCOURSE 2|3|DET 3|8|NSUBJ-OUTER 4|8|COP 5|8|MARK 6|8|NSUBJ 7|8|AUX 8|0|ROOT 9|11|COMPOUND 10|11|COMPOUND 11|8|OBJ 12|14|CC 13|14|AMOD 14|11|CONJ 15|17|CASE 16|17|DET 17|14|NMOD 18|22|CC 19|22|NSUBJ 20|22|AUX 21|22|ADVMOD 22|8|CONJ 23|26|CASE 24|26|DET 25|26|AMOD 26|22|OBL 27|8|PUNCT
+*S2:	okay (.) there're some areas of research that I saw with AAC systems (.) the first one is dynamic display . 722305_728554
+%mor:	intj|okay pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 det|some-Def-Ind noun|area-Plur adp|of noun|research pron|that-Rel pron|I-Prs-Nom-S1 verb|see-Fin-Ind-Past-S1-irr adp|with propn|AAC noun|system-Plur det|the-Def-Art adj|first-S1 noun|one aux|be-Fin-Ind-Pres-S3 adj|dynamic-S1 noun|display .
+%gra:	1|3|DISCOURSE 2|3|EXPL 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|CASE 7|5|NMOD 8|10|OBJ 9|10|NSUBJ 10|7|ACL-RELCL 11|13|CASE 12|13|COMPOUND 13|10|OBL 14|16|DET 15|16|AMOD 16|19|NSUBJ 17|19|COP 18|19|AMOD 19|3|PARATAXIS 20|3|PUNCT
+*S2:	so instead of having just &-um a static picture on a sheet of paper or (.) <on the> [/] on the display of the AAC device (.) the they will have a dynamic display where the pictures change depending on your selection . 728755_740594
+%mor:	adv|so adv|instead adp|of verb|have-Part-Pres-S adv|just det|a-Ind-Art adj|static-S1 noun|picture-Acc adp|on det|a-Ind-Art noun|sheet adp|of noun|paper cconj|or adp|on det|the-Def-Art noun|display adp|of det|the-Def-Art noun|aac noun|device det|the-Def-Art pron|they-Prs-Nom-P3 aux|will-Fin-S verb|have-Inf-S det|a-Ind-Art adj|dynamic-S1 noun|display-Acc adv|where det|the-Def-Art noun|picture-Plur verb|change-Fin-Ind-Pres-P3 verb|depend-Part-Pres-S adp|on pron|your-Prs-Gen-S2 noun|selection .
+%gra:	1|25|ADVMOD 2|4|MARK 3|2|FIXED 4|25|ADVCL 5|8|ADVMOD 6|8|DET 7|8|AMOD 8|4|OBJ 9|11|CASE 10|11|DET 11|8|NMOD 12|13|CASE 13|11|NMOD 14|17|CC 15|17|CASE 16|17|DET 17|11|CONJ 18|21|CASE 19|21|DET 20|21|COMPOUND 21|17|NMOD 22|23|DET 23|25|NSUBJ 24|25|AUX 25|0|ROOT 26|28|DET 27|28|AMOD 28|25|OBJ 29|32|ADVMOD 30|31|DET 31|32|NSUBJ 32|28|ACL-RELCL 33|36|CASE 34|33|FIXED 35|36|NMOD-POSS 36|32|OBL 37|25|PUNCT
+*S2:	and there are also (.) there's a_lot_of work being done on optical control or different &-um types of control for the &~di device rather than just using your hands . 741695_749465
+%mor:	cconj|and pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 adv|also pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|alotof noun|work aux|be-Part-Pres-S verb|do-Part-Past-S-irr adp|on adj|optical-S1 noun|control cconj|or adj|different-S1 noun|type-Plur adp|of noun|control adp|for det|the-Def-Art noun|device adv|rather adp|than adv|just verb|use-Part-Pres-S pron|your-Prs-Gen-S2 noun|hand-Plur-Acc .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|3|ADVMOD 5|6|EXPL 6|3|PARATAXIS 7|8|COMPOUND 8|6|NSUBJ 9|10|AUX-PASS 10|8|ACL 11|13|CASE 12|13|AMOD 13|10|OBL 14|16|CC 15|16|AMOD 16|13|CONJ 17|18|CASE 18|16|NMOD 19|21|CASE 20|21|DET 21|18|NMOD 22|25|CC 23|22|FIXED 24|25|ADVMOD 25|10|CONJ 26|27|NMOD-POSS 27|25|OBJ 28|3|PUNCT
+*S2:	and also there's a_lot_of &-uh research being done on increasing the performance and efficiency of the devices . 750147_755294
+%mor:	cconj|and adv|also pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|alotof noun|research aux|be-Part-Pres-S verb|do-Part-Past-S-irr sconj|on verb|increase-Part-Pres-S det|the-Def-Art noun|performance-Acc cconj|and noun|efficiency adp|of det|the-Def-Art noun|device-Plur .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|EXPL 4|0|ROOT 5|6|COMPOUND 6|4|NSUBJ 7|8|AUX-PASS 8|6|ACL 9|10|MARK 10|8|ADVCL 11|12|DET 12|10|OBJ 13|14|CC 14|12|CONJ 15|17|CASE 16|17|DET 17|12|NMOD 18|4|PUNCT
+*S2:	so that they can incorporate more words into the device and be more effective communication tools . 755975_760701
+%mor:	sconj|so sconj|that pron|they-Prs-Nom-P3 aux|can-Fin-S verb|incorporate-Inf-S adj|more-Cmp-S1 noun|word-Plur-Acc adp|into det|the-Def-Art noun|device cconj|and aux|be-Inf-S adv|more adj|effective-S1 noun|communication noun|tool-Plur .
+%gra:	1|5|MARK 2|1|FIXED 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|AMOD 7|5|OBJ 8|10|CASE 9|10|DET 10|5|OBL 11|16|CC 12|16|COP 13|14|ADVMOD 14|16|AMOD 15|16|COMPOUND 16|5|CONJ 17|5|PUNCT
+*S2:	&-um one (.) research area I saw by InvoTek is (.) a laser that will point &~as at a laser sensing surface and acts as the keyboard . 760842_769354
+%mor:	num|one noun|research noun|area pron|I-Prs-Nom-S1 verb|see-Fin-Ind-Past-S1-irr adp|by propn|InvoTek aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|laser pron|that-Rel aux|will-Fin-S verb|point-Inf-S adp|at det|a-Ind-Art noun|laser noun|sensing-Ger noun|surface cconj|and verb|act-Fin-Ind-Pres-S3 adp|as det|the-Def-Art noun|keyboard .
+%gra:	1|3|NUMMOD 2|3|COMPOUND 3|10|NSUBJ 4|5|NSUBJ 5|3|ACL-RELCL 6|7|CASE 7|5|OBL 8|10|COP 9|10|DET 10|0|ROOT 11|13|NSUBJ 12|13|AUX 13|10|ACL-RELCL 14|18|CASE 15|18|DET 16|18|COMPOUND 17|18|COMPOUND 18|13|OBL 19|20|CC 20|13|CONJ 21|23|CASE 22|23|DET 23|20|OBL 24|10|PUNCT
+*S2:	and the last thing that I found by InvoTek at Michigan State University this one's actually pretty slick it's &-um what the device does is it listens to a conversation between the AAC user and the person they're talking to (.) and actually tries to predict what the AAC user will say next . 770115_788564
+%mor:	cconj|and det|the-Def-Art adj|last-S1 noun|thing-Ger pron|that-Rel pron|I-Prs-Nom-S1 verb|find-Fin-Ind-Past-S1-irr adp|by propn|InvoTek adp|at propn|Michigan propn|State propn|University det|this-Def-Dem-Sing noun|one~aux|be-Fin-Ind-Pres-S3 adv|actually adv|pretty adj|slick-S1 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 det|the-Def-Art noun|device verb|do-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 verb|listen-Fin-Ind-Pres-S3 adp|to det|a-Ind-Art noun|conversation adp|between det|the-Def-Art noun|aac noun|user cconj|and det|the-Def-Art noun|person pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|talk-Part-Pres-S adp|to cconj|and adv|actually verb|try-Fin-Ind-Pres-S3 part|to verb|predict-Inf-S pron|what-Rel-S1 det|the-Def-Art propn|AAC noun|user aux|will-Fin-S verb|say-Inf-S adv|next .
+%gra:	1|19|CC 2|4|DET 3|4|AMOD 4|19|NSUBJ-OUTER 5|7|OBJ 6|7|NSUBJ 7|4|ACL-RELCL 8|9|CASE 9|7|OBL 10|13|CASE 11|13|COMPOUND 12|13|COMPOUND 13|7|OBL 14|15|DET 15|19|NSUBJ 16|19|COP 17|19|ADVMOD 18|19|ADVMOD 19|0|ROOT 20|22|NSUBJ 21|22|COP 22|19|PARATAXIS 23|24|DET 24|25|NSUBJ 25|22|ACL-RELCL 26|28|COP 27|28|NSUBJ 28|19|PARATAXIS 29|31|CASE 30|31|DET 31|28|OBL 32|35|CASE 33|35|DET 34|35|COMPOUND 35|31|NMOD 36|38|CC 37|38|DET 38|35|CONJ 39|41|NSUBJ 40|41|AUX 41|38|ACL-RELCL 42|41|OBL 43|45|CC 44|45|ADVMOD 45|28|CONJ 46|47|MARK 47|45|XCOMP 48|47|OBJ 49|51|DET 50|51|COMPOUND 51|53|NSUBJ 52|53|AUX 53|48|ACL-RELCL 54|53|ADVMOD 55|19|PUNCT
+*S2:	and so it helps them formulate sentences so they don't hafta use as many key strokes (.) when they communicate with another person . 788885_795291
+%mor:	cconj|and adv|so pron|it-Prs-Nom-S3 verb|help-Fin-Ind-Pres-S3 pron|they-Prs-Acc-P3 verb|formulate-Inf-S noun|sentence-Plur-Acc sconj|so pron|they-Prs-Nom-P3 aux|do-Fin-Ind-Pres-P3~part|not adv|hafta verb|use-Inf-S adp|as adj|many-S1 adj|key-S1 noun|stroke-Plur adv|when pron|they-Prs-Nom-P3 verb|communicate-Fin-Ind-Pres-P3 adp|with det|another-Def-Ind noun|person .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|XCOMP 7|6|OBJ 8|13|MARK 9|13|NSUBJ 10|13|AUX 11|13|ADVMOD 12|13|ADVMOD 13|4|ADVCL 14|17|CASE 15|17|AMOD 16|17|AMOD 17|13|OBL 18|20|ADVMOD 19|20|NSUBJ 20|13|ADVCL 21|23|CASE 22|23|DET 23|20|OBL 24|4|PUNCT
+*S2:	so that's [/] that's kinda interesting . 795451_797453
+%mor:	adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|kinda adj|interesting-S1 .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*S2:	and then &-um and my references . 798174_799034
+%mor:	cconj|and adv|then cconj|and pron|my-Prs-Gen-S1 noun|reference-Plur .
+%gra:	1|2|CC 2|0|ROOT 3|5|CC 4|5|NMOD-POSS 5|2|CONJ 6|2|PUNCT
+*S2:	are there any questions ?
+%mor:	verb|be-Fin-Ind-Pres-P3 pron|there-Int-S1 det|any-Def-Ind noun|question-Plur ?
+%gra:	1|0|ROOT 2|1|EXPL 3|4|DET 4|1|NSUBJ 5|1|PUNCT
+*S2:	(0.5) .
+*S3:	just one comment that &-uh the Pathfinder from what I understand is pretty cool &-uh +/. 807545_812309
+%mor:	adv|just num|one noun|comment sconj|that det|the-Def-Art propn|Pathfinder adp|from pron|what-Rel-S1 pron|I-Prs-Nom-S1 verb|understand-Fin-Ind-Pres-S1 aux|be-Fin-Ind-Pres-S3 adv|pretty adj|cool-S1 +/.
+%gra:	1|3|ADVMOD 2|3|NUMMOD 3|0|ROOT 4|13|MARK 5|6|DET 6|13|NSUBJ 7|8|CASE 8|6|NMOD 9|10|NSUBJ 10|8|ACL-RELCL 11|13|COP 12|13|ADVMOD 13|3|ACL 14|3|PUNCT
+*S2:	yeah and it's really slick .
+%mor:	intj|yeah cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|really adj|slick-S1 .
+%gra:	1|6|DISCOURSE 2|6|CC 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*S3:	+, there's like a six month waiting list to get (th)em &-uh they're (.) all the rage . 812310_817054
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 intj|like det|a-Ind-Art num|six noun|month noun|waiting-Ger noun|list part|to verb|get-Inf-S pron|they-Prs-Acc-P3 pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 det|all-Def-Tot det|the-Def-Art noun|rage .
+%gra:	1|2|EXPL 2|0|ROOT 3|8|DISCOURSE 4|8|DET 5|6|NUMMOD 6|8|COMPOUND 7|8|COMPOUND 8|2|NSUBJ 9|10|MARK 10|2|ADVCL 11|10|OBJ 12|16|NSUBJ 13|16|COP 14|16|DET-PREDET 15|16|DET 16|10|CCOMP 17|2|PUNCT
+*S2:	yeah I mean I think if [/] if &-um you needed that device (.) eight thousand dollars (.) I mean in a way it's like (.) what's money ? 817625_826030
+%mor:	intj|yeah pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 sconj|if pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Past-S2 det|that-Def-Dem-Sing noun|device num|eight num|thousand noun|dollar-Plur pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 adp|in det|a-Ind-Art noun|way pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adp|like pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 noun|money ?
+%gra:	1|5|DISCOURSE 2|3|NSUBJ 3|5|PARATAXIS 4|5|NSUBJ 5|0|ROOT 6|8|MARK 7|8|NSUBJ 8|15|ADVCL 9|10|DET 10|8|IOBJ 11|12|COMPOUND 12|13|NUMMOD 13|8|OBL-UNMARKED 14|15|NSUBJ 15|5|PARATAXIS 16|18|CASE 17|18|DET 18|22|OBL 19|22|NSUBJ 20|22|COP 21|22|CASE 22|15|CCOMP 23|24|COP 24|22|ACL-RELCL 25|5|PUNCT
+*S2:	but (.) you know if you really +/. 826151_827992
+%mor:	cconj|but pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 sconj|if pron|you-Prs-Nom-S2 adv|really +/.
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|MARK 5|6|NSUBJ 6|3|ADVCL 7|3|PUNCT
+*S1:	you don't have it +/.
+%mor:	pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|have-Inf-S pron|it-Prs-Acc-S3 +/.
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*S2:	+, need it and it's (.) but yeah but if you don't have it then you can't really say that . 827812_832014
+%mor:	verb|need-Fin-Imp-S pron|it-Prs-Acc-S3 cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 cconj|but intj|yeah cconj|but sconj|if pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|have-Inf-S pron|it-Prs-Acc-S3 adv|then pron|you-Prs-Nom-S2 aux|can-Fin-S~part|not adv|really verb|say-Inf-S pron|that-Dem .
+%gra:	1|0|ROOT 2|1|OBJ 3|20|CC 4|5|NSUBJ 5|20|REPARANDUM 6|20|CC 7|20|DISCOURSE 8|20|CC 9|13|MARK 10|13|NSUBJ 11|13|AUX 12|13|ADVMOD 13|20|ADVCL 14|13|OBJ 15|20|ADVMOD 16|20|NSUBJ 17|20|AUX 18|20|ADVMOD 19|20|ADVMOD 20|1|CONJ 21|20|OBJ 22|1|PUNCT
+*S2:	&=laughs yeah <it looks> [/] it looks like this is the best device I've seen out there . 832585_835430
+%mor:	intj|yeah pron|it-Prs-Nom-S3 verb|look-Fin-Ind-Pres-S3 sconj|like pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|good-Sup-S1 noun|device pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|see-Part-Past-S-irr adp|out adv|there .
+%gra:	1|3|DISCOURSE 2|3|EXPL 3|0|ROOT 4|9|MARK 5|9|NSUBJ 6|9|COP 7|9|DET 8|9|AMOD 9|3|ADVCL 10|12|NSUBJ 11|12|AUX 12|9|ACL-RELCL 13|12|COMPOUND-PRT 14|12|ADVMOD 15|3|PUNCT
+*S3:	+, mm +/.
+%mor:	intj|mm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, yeah +... 835070_835570
+%mor:	intj|yeah +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	is that it ? 835250_836071
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|that-Dem pron|it-Prs-Nom-S3 ?
+%gra:	1|3|COP 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*S2:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	anybody else ? 835691_841041
+%mor:	pron|anybody-Ind-S1 adj|else-S1 ?
+%gra:	1|0|ROOT 2|1|AMOD 3|1|PUNCT
+*S1:	&=applause:multiple .
+*S3:	yay .
+%mor:	intj|yay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	gee I don't remember too many other people getting applause . 852636_854571
+%mor:	intj|gee pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|remember-Inf-S adv|too adj|many-S1 adj|other-S1 noun|person-Plur-Acc verb|get-Ger-S noun|applause-Acc .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|7|ADVMOD 7|9|AMOD 8|9|AMOD 9|5|OBJ 10|9|ACL 11|10|OBJ 12|5|PUNCT
+*S3:	you're just extra special .
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|just adj|extra-S1 adj|special-S1 .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|ADVMOD 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*S3:	xxx .
+*S2:	oh okay .
+%mor:	intj|oh intj|okay .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	&=laughs you want me to just leave my disk in here ?
+%mor:	pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 pron|I-Prs-Acc-S1 part|to adv|just verb|leave-Inf-S pron|my-Prs-Gen-S1 noun|disk-Acc adp|in adv|here ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|6|MARK 5|6|ADVMOD 6|2|XCOMP 7|8|NMOD-POSS 8|6|OBJ 9|10|CASE 10|6|OBL 11|2|PUNCT
+*S2:	or (0.7) okay . 872785_873368
+%mor:	cconj|or intj|okay .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*S2:	(0.11) .
+*S1:	let's see (.) so &=break_in_recording and we will pick this up (.) next time . 884105_896304
+%mor:	verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|see-Inf-S adv|so cconj|and pron|we-Prs-Nom-P1 aux|will-Fin-S verb|pick-Inf-S pron|this-Dem-S1 adp|up adj|next-S1 noun|time .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|3|ADVMOD 5|8|CC 6|8|NSUBJ 7|8|AUX 8|1|CONJ 9|8|OBJ 10|8|COMPOUND-PRT 11|12|AMOD 12|8|OBL-UNMARKED 13|1|PUNCT
+*S1:	(0.7) so Marissa (.) you're up . 903775_904810
+%mor:	adv|so propn|Marissa pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|up .
+%gra:	1|5|DISCOURSE 2|5|VOCATIVE 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*S5:	alright .
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	(0.13) I had &-um the distinct pleasure of playing with (.) the Alpha Talker . 921575_926413
+%mor:	pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr det|the-Def-Art adj|distinct-S1 noun|pleasure-Acc sconj|of verb|play-Ger-S adp|with det|the-Def-Art propn|Alpha propn|Talker .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|OBJ 6|7|MARK 7|5|ACL 8|11|CASE 9|11|DET 10|11|COMPOUND 11|7|OBL 12|2|PUNCT
+*S5:	&-um the Alpha Talker is &-uh a basically it's an introductory augmentative &-um communication aid and it uses Minspeak which I'll describe in a minute &-um to store and retrieve messages . 927555_940994
+%mor:	det|the-Def-Art propn|Alpha propn|Talker aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adv|basically pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|introductory-S1 adj|augmentative-S1 noun|communication noun|aid cconj|and pron|it-Prs-Nom-S3 verb|use-Fin-Ind-Pres-S3 propn|Minspeak-Acc pron|which-Rel-S1 pron|I-Prs-Nom-S1~aux|will-Fin-S verb|describe-Inf-S adp|in det|a-Ind-Art noun|minute part|to verb|store-Inf-S cconj|and verb|retrieve-Inf-S noun|message-Plur-Acc .
+%gra:	1|3|DET 2|3|COMPOUND 3|13|NSUBJ 4|13|COP 5|13|DET 6|13|ADVMOD 7|13|NSUBJ 8|13|COP 9|13|DET 10|13|AMOD 11|13|AMOD 12|13|COMPOUND 13|0|ROOT 14|16|CC 15|16|NSUBJ 16|13|CONJ 17|16|OBJ 18|21|OBJ 19|21|NSUBJ 20|21|AUX 21|17|ACL-RELCL 22|24|CASE 23|24|DET 24|21|OBL 25|26|MARK 26|21|ADVCL 27|28|CC 28|26|CONJ 29|28|OBJ 30|13|PUNCT
+*S5:	&-um really it's meant &-uh the users are kind of beginners (.) this is probably their first &-uh communication system that's you know (.) computer based . 942995_951609
+%mor:	adv|really pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|mean-Part-Past-S-irr det|the-Def-Art noun|user-Plur aux|be-Fin-Ind-Pres-P3 noun|kind adp|of noun|beginner-Plur pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 adv|probably pron|their-Prs-Gen-P3 adj|first-S1 noun|communication noun|system pron|that-Rel~aux|be-Fin-Ind-Pres-S3 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 noun|computer-Acc verb|base-Part-Past-S .
+%gra:	1|4|ADVMOD 2|4|EXPL 3|4|AUX-PASS 4|0|ROOT 5|6|DET 6|10|NSUBJ 7|10|COP 8|10|ADVMOD 9|8|FIXED 10|4|CCOMP 11|17|NSUBJ 12|17|COP 13|17|ADVMOD 14|17|NMOD-POSS 15|17|AMOD 16|17|COMPOUND 17|10|PARATAXIS 18|21|NSUBJ 19|21|COP 20|21|NSUBJ 21|17|ACL-RELCL 22|21|OBJ 23|21|XCOMP 24|4|PUNCT
+*S5:	&-um and it really allows you to learn at your own pace . 951730_954874
+%mor:	cconj|and pron|it-Prs-Nom-S3 adv|really verb|allow-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 part|to verb|learn-Inf-S adp|at pron|your-Prs-Gen-S2 adj|own-S1 noun|pace .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|IOBJ 6|7|MARK 7|4|XCOMP 8|11|CASE 9|11|NMOD-POSS 10|11|AMOD 11|7|OBL 12|4|PUNCT
+*S5:	xxx &=laughs alright the basic package &-um basically &-uh comes with you know it's this (.) which is a key guard (.) your actual computer base &-um overlay (.) which is this is a sample overlay they also give you (.) several blank ones so you can kinda make up your own stuff . 958745_976844
+%mor:	intj|alright det|the-Def-Art adj|basic-S1 noun|package adv|basically verb|come-Fin-Ind-Pres-S3 adp|with pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|key-S1 noun|guard pron|your-Prs-Gen-S2 adj|actual-S1 noun|computer noun|base noun|overlay pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|sample noun|overlay pron|they-Prs-Nom-P3 adv|also verb|give-Fin-Ind-Pres-P3 pron|you-Prs-Acc-S2 adj|several-S1 adj|blank-S1 noun|one-Plur-Acc sconj|so pron|you-Prs-Nom-S2 aux|can-Fin-S adv|kinda verb|make-Inf-S adp|up pron|your-Prs-Gen-S2 adj|own-S1 noun|stuff-Acc .
+%gra:	1|6|DISCOURSE 2|4|DET 3|4|AMOD 4|6|NSUBJ 5|6|ADVMOD 6|0|ROOT 7|9|MARK 8|9|NSUBJ 9|6|ADVCL 10|12|NSUBJ 11|12|COP 12|9|CCOMP 13|17|NSUBJ 14|17|COP 15|17|DET 16|17|AMOD 17|12|ACL-RELCL 18|22|NMOD-POSS 19|22|AMOD 20|21|COMPOUND 21|22|COMPOUND 22|17|ACL-RELCL 23|29|NSUBJ 24|29|COP 25|29|NSUBJ 26|29|COP 27|29|DET 28|29|COMPOUND 29|22|ACL-RELCL 30|32|NSUBJ 31|32|ADVMOD 32|29|ACL-RELCL 33|32|IOBJ 34|36|AMOD 35|36|AMOD 36|32|OBJ 37|41|MARK 38|41|NSUBJ 39|41|AUX 40|41|ADVMOD 41|32|ADVCL 42|41|COMPOUND-PRT 43|45|NMOD-POSS 44|45|AMOD 45|41|OBJ 46|6|PUNCT
+*S5:	&-um if you +//. 977465_979166
+%mor:	sconj|if pron|you-Prs-Nom-S2 +//.
+%gra:	1|2|MARK 2|0|ROOT 3|2|PUNCT
+*S5:	the memory (.) basically can store about three and a half minutes of speech (.) at &-uh high quality and five and a quarter (.) minutes of speech for &-um lower quality or standard quality . 978987_991004
+%mor:	det|the-Def-Art noun|memory adv|basically aux|can-Fin-S verb|store-Inf-S adv|about num|three cconj|and det|a-Ind-Art noun|half noun|minute-Plur-Acc adp|of noun|speech adp|at adj|high-S1 noun|quality cconj|and num|five cconj|and det|a-Ind-Art noun|quarter noun|minute-Plur adp|of noun|speech adp|for adj|low-Cmp-S1 noun|quality cconj|or adj|standard-S1 noun|quality .
+%gra:	1|2|DET 2|5|NSUBJ 3|5|ADVMOD 4|5|AUX 5|0|ROOT 6|7|ADVMOD 7|11|NUMMOD 8|10|CC 9|10|DET 10|7|CONJ 11|5|OBJ 12|13|CASE 13|11|NMOD 14|16|CASE 15|16|AMOD 16|5|OBL 17|22|CC 18|22|NUMMOD 19|21|CC 20|21|DET 21|18|CONJ 22|11|CONJ 23|24|CASE 24|22|NMOD 25|27|CASE 26|27|AMOD 27|22|NMOD 28|30|CC 29|30|AMOD 30|27|CONJ 31|5|PUNCT
+*S5:	&-uh it comes with &-uh thirty two (.) keys you can also get it in four (.) which is this one here or eight which they didn't have &-um there but you can also get it in eight . 991445_1000804
+%mor:	pron|it-Prs-Nom-S3 verb|come-Fin-Ind-Pres-S3 adp|with num|thirty num|two noun|key-Plur pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|get-Inf-S pron|it-Prs-Acc-S3 adp|in num|four pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|one adv|here cconj|or num|eight pron|which-Rel-S1 pron|they-Prs-Nom-P3 aux|do-Fin-Ind-Past-P3-irr~part|not verb|have-Inf-S adv|there cconj|but pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|get-Inf-S pron|it-Prs-Acc-S3 adp|in num|eight .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|CASE 4|6|NUMMOD 5|6|NUMMOD 6|2|OBL 7|10|NSUBJ 8|10|AUX 9|10|ADVMOD 10|6|ACL-RELCL 11|10|OBJ 12|13|CASE 13|10|OBL 14|17|NSUBJ 15|17|COP 16|17|DET 17|13|ACL-RELCL 18|17|ADVMOD 19|20|CC 20|17|CONJ 21|25|OBJ 22|25|NSUBJ 23|25|AUX 24|25|ADVMOD 25|17|ACL-RELCL 26|25|ADVMOD 27|31|CC 28|31|NSUBJ 29|31|AUX 30|31|ADVMOD 31|2|CONJ 32|31|OBJ 33|34|CASE 34|31|OBL 35|2|PUNCT
+*S5:	and you can get optional memory packages that are (.) you know give you fourteen and half minutes of standard speech . 1001265_1007316
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|get-Inf-S adj|optional-S1 noun|memory noun|package-Plur-Acc pron|that-Rel aux|be-Fin-Ind-Pres-P3 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 verb|give-Inf-S pron|you-Prs-Acc-S2 num|fourteen cconj|and noun|half noun|minute-Plur-Acc adp|of adj|standard-S1 noun|speech .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|AMOD 6|7|COMPOUND 7|4|OBJ 8|11|NSUBJ 9|11|COP 10|11|NSUBJ 11|7|ACL-RELCL 12|11|CCOMP 13|12|IOBJ 14|17|NUMMOD 15|16|CC 16|14|CONJ 17|12|OBJ 18|20|CASE 19|20|AMOD 20|17|NMOD 21|4|PUNCT
+*S5:	&-um but the memory package is about nine hundred dollars more &-uh at least . 1007377_1011524
+%mor:	cconj|but det|the-Def-Art noun|memory noun|package aux|be-Fin-Ind-Pres-S3 adv|about num|nine num|hundred noun|dollar-Plur adj|more-Cmp-S1 adp|at adj|least-Sup-S1 .
+%gra:	1|10|CC 2|4|DET 3|4|COMPOUND 4|10|NSUBJ 5|10|COP 6|7|ADVMOD 7|8|COMPOUND 8|9|NUMMOD 9|10|OBL-UNMARKED 10|0|ROOT 11|12|CASE 12|10|OBL 13|10|PUNCT
+*S5:	&=laughs:S3 that's what it's (.) was on the website and the website actually had all the information on the Alpha Two (.) and this is the Alpha One . 1011725_1017533
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Past-S3-irr adp|on det|the-Def-Art noun|website cconj|and det|the-Def-Art noun|website adv|actually verb|have-Fin-Ind-Past-S3-irr det|all-Def-Tot det|the-Def-Art noun|information-Acc adp|on det|the-Def-Art propn|Alpha num|two cconj|and pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art propn|Alpha noun|one .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|NSUBJ 5|6|AUX 6|3|ACL-RELCL 7|9|CASE 8|9|DET 9|3|ACL-RELCL 10|14|CC 11|12|DET 12|14|NSUBJ 13|14|ADVMOD 14|3|CONJ 15|17|DET-PREDET 16|17|DET 17|14|OBJ 18|20|CASE 19|20|DET 20|17|NMOD 21|20|NUMMOD 22|27|CC 23|27|NSUBJ 24|27|COP 25|27|DET 26|27|COMPOUND 27|14|CONJ 28|3|PUNCT
+*S5:	the Alpha Two is about two grand for a base (.) and then you add a whole bunch of options if you want the extra memory it it's [/] it's a pretty expensive little toy . 1017614_1025124
+%mor:	det|the-Def-Art propn|Alpha num|two aux|be-Fin-Ind-Pres-S3 adv|about num|two adj|grand-S1 adp|for det|a-Ind-Art noun|base cconj|and adv|then pron|you-Prs-Nom-S2 verb|add-Fin-Ind-Pres-S2 det|a-Ind-Art adj|whole-S1 noun|bunch-Acc adp|of noun|option-Plur sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 det|the-Def-Art adj|extra-S1 noun|memory-Acc pron|it-Prs-Nom-S3 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adv|pretty adj|expensive-S1 adj|little-S1 noun|toy .
+%gra:	1|3|DET 2|3|COMPOUND 3|7|NSUBJ 4|7|COP 5|6|ADVMOD 6|7|NUMMOD 7|0|ROOT 8|10|CASE 9|10|DET 10|7|OBL 11|14|CC 12|14|ADVMOD 13|14|NSUBJ 14|7|CONJ 15|17|DET 16|17|AMOD 17|14|OBJ 18|19|CASE 19|17|NMOD 20|22|MARK 21|22|NSUBJ 22|14|ADVCL 23|25|DET 24|25|AMOD 25|22|OBJ 26|33|NSUBJ 27|33|NSUBJ 28|33|COP 29|33|DET 30|31|ADVMOD 31|33|AMOD 32|33|AMOD 33|25|ACL-RELCL 34|7|PUNCT
+*S5:	&-um on the front of the Alpha Talker (.) we have a couple things I wanna point out one of which is the control panel which is this little guy right here . 1025835_1032466
+%mor:	adp|on det|the-Def-Art noun|front adp|of det|the-Def-Art propn|Alpha propn|Talker pron|we-Prs-Nom-P1 verb|have-Fin-Ind-Pres-P1 det|a-Ind-Art noun|couple noun|thing-Plur-Acc pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1~part|to verb|point-Inf-S adp|out num|one adp|of pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|control noun|panel pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing adj|little-S1 noun|guy adv|right adv|here .
+%gra:	1|3|CASE 2|3|DET 3|9|OBL 4|7|CASE 5|7|DET 6|7|COMPOUND 7|3|NMOD 8|9|NSUBJ 9|0|ROOT 10|12|DET 11|12|COMPOUND 12|9|OBJ 13|14|NSUBJ 14|12|ACL-RELCL 15|16|MARK 16|14|XCOMP 17|16|COMPOUND-PRT 18|24|NSUBJ 19|20|CASE 20|18|NMOD 21|24|COP 22|24|DET 23|24|COMPOUND 24|12|ACL-RELCL 25|29|NSUBJ 26|29|COP 27|29|DET 28|29|AMOD 29|24|ACL-RELCL 30|31|ADVMOD 31|29|ADVMOD 32|9|PUNCT
+*S5:	&-uh this control panel lets you do just about everything that's on here &-um that it can do . 1032567_1037214
+%mor:	det|this-Def-Dem-Sing noun|control noun|panel verb|let-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 verb|do-Inf-S adv|just adp|about pron|everything-Tot-S1 pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adp|on adv|here sconj|that pron|it-Prs-Nom-S3 aux|can-Fin-S verb|do-Inf-S .
+%gra:	1|3|DET 2|3|COMPOUND 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|XCOMP 7|9|ADVMOD 8|9|CASE 9|6|OBL 10|13|NSUBJ 11|13|COP 12|13|CASE 13|9|ACL-RELCL 14|17|MARK 15|17|NSUBJ 16|17|AUX 17|13|ADVCL 18|4|PUNCT
+*S5:	it lets you select &-um if you're using a thirty two xxx four location keyboard (.) it lets you &-uh switch between your input devices . 1037355_1045309
+%mor:	pron|it-Prs-Nom-S3 verb|let-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 verb|select-Inf-S sconj|if pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|use-Part-Pres-S det|a-Ind-Art num|thirty num|two num|four noun|location noun|keyboard-Acc pron|it-Prs-Nom-S3 verb|let-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 verb|switch-Inf-S adp|between pron|your-Prs-Gen-S2 noun|input noun|device-Plur .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|8|MARK 6|8|NSUBJ 7|8|AUX 8|4|CCOMP 9|14|DET 10|14|NUMMOD 11|14|NUMMOD 12|14|NUMMOD 13|14|COMPOUND 14|8|OBJ 15|16|NSUBJ 16|14|ACL-RELCL 17|16|OBJ 18|16|XCOMP 19|22|CASE 20|22|NMOD-POSS 21|22|COMPOUND 22|18|OBL 23|2|PUNCT
+*S5:	you can use switches keyboards head pointing . 1045470_1048134
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S noun|switch-Plur-Acc noun|keyboard-Plur noun|head noun|point-Acc-Ger .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|7|COMPOUND 6|7|COMPOUND 7|3|OBJ 8|3|PUNCT
+*S5:	&-um it also lets you store and record (.) all of your messages review your messages (.) and erase &-uh whatever messages you want to erase off of here . 1048735_1058134
+%mor:	pron|it-Prs-Nom-S3 adv|also verb|let-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 verb|store-Inf-S cconj|and verb|record-Inf-S det|all-Def-Tot adp|of pron|your-Prs-Gen-S2 noun|message-Plur verb|review-Fin-Imp-S pron|your-Prs-Gen-S2 noun|message-Plur-Acc cconj|and verb|erase-Inf-S det|whatever-Def-Int noun|message-Plur-Acc pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|erase-Inf-S adp|off adp|of adv|here .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|XCOMP 6|7|CC 7|5|CONJ 8|12|OBJ 9|11|CASE 10|11|NMOD-POSS 11|8|NMOD 12|7|XCOMP 13|14|NMOD-POSS 14|12|OBJ 15|16|CC 16|12|CONJ 17|18|DET 18|16|OBJ 19|20|NSUBJ 20|18|ACL-RELCL 21|22|MARK 22|20|XCOMP 23|22|COMPOUND-PRT 24|25|CASE 25|22|OBL 26|3|PUNCT
+*S5:	on the back of it (.) you can see that it's got a bunch of little things here (.) this you know you've got your battery charger (.) you've got a dual &-um control which you can plug in &-um either a dual switch or a head pointer (.) we've got a microphone so +//. 1059685_1073264
+%mor:	adp|on det|the-Def-Art noun|back adp|of pron|it-Prs-Acc-S3 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|see-Inf-S sconj|that pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-irr det|a-Ind-Art noun|bunch-Acc adp|of adj|little-S1 noun|thing-Plur adv|here pron|this-Dem-S1 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|get-Part-Past-S-irr pron|your-Prs-Gen-S2 noun|battery noun|charge-Acc pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|get-Part-Past-S-irr det|a-Ind-Art adj|dual-S1 noun|control-Acc pron|which-Rel-S1 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|plug-Inf-S adp|in cconj|either det|a-Ind-Art adj|dual-S1 noun|switch-Acc cconj|or det|a-Ind-Art noun|head noun|pointer pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-irr det|a-Ind-Art noun|microphone-Acc adv|so +//.
+%gra:	1|3|CASE 2|3|DET 3|8|OBL 4|5|CASE 5|3|NMOD 6|8|NSUBJ 7|8|AUX 8|0|ROOT 9|12|MARK 10|12|NSUBJ 11|12|AUX 12|8|CCOMP 13|14|DET 14|12|OBJ 15|17|CASE 16|17|AMOD 17|14|NMOD 18|17|ADVMOD 19|21|OBJ 20|21|NSUBJ 21|17|ACL-RELCL 22|24|NSUBJ 23|24|AUX 24|21|CCOMP 25|27|NMOD-POSS 26|27|COMPOUND 27|24|OBJ 28|30|NSUBJ 29|30|AUX 30|27|ACL-RELCL 31|33|DET 32|33|AMOD 33|30|OBJ 34|37|OBJ 35|37|NSUBJ 36|37|AUX 37|33|ACL-RELCL 38|34|CASE 39|42|CC-PRECONJ 40|42|DET 41|42|AMOD 42|37|OBJ 43|46|CC 44|46|DET 45|46|COMPOUND 46|42|CONJ 47|49|NSUBJ 48|49|AUX 49|46|ACL-RELCL 50|51|DET 51|49|OBJ 52|8|DISCOURSE 53|8|PUNCT
+*S5:	there is a microphone in the control panel this little black thing here is a microphone but if you want an external mic for better recording &-uh you can plug that in here . 1073025_1081238
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|microphone adp|in det|the-Def-Art noun|control noun|panel det|this-Def-Dem-Sing adj|little-S1 adj|black-S1 noun|thing-Ger adv|here aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|microphone cconj|but sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 det|a-Ind-Art adj|external-S1 noun|mic-Acc adp|for adj|good-Cmp-S1 noun|recording-Ger pron|you-Prs-Nom-S2 aux|can-Fin-S verb|plug-Inf-S pron|that-Dem adp|in adv|here .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|8|CASE 6|8|DET 7|8|COMPOUND 8|4|NMOD 9|12|DET 10|12|AMOD 11|12|AMOD 12|16|NSUBJ 13|12|ADVMOD 14|16|COP 15|16|DET 16|2|PARATAXIS 17|29|CC 18|20|MARK 19|20|NSUBJ 20|29|ADVCL 21|23|DET 22|23|AMOD 23|20|OBJ 24|26|CASE 25|26|AMOD 26|20|OBL 27|29|NSUBJ 28|29|AUX 29|2|CONJ 30|29|OBJ 31|32|CASE 32|29|OBL 33|2|PUNCT
+*S5:	&-um there is a switch here that allows you . 1081399_1084684
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|switch adv|here pron|that-Rel verb|allow-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|4|ADVMOD 6|7|NSUBJ 7|4|ACL-RELCL 8|7|IOBJ 9|2|PUNCT
+*S5:	it's &-um allows you to connect up to a computer (.) so you can end up storing &-um things you have in memory . 1084465_1091417
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|allow-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 part|to verb|connect-Inf-S adp|up adp|to det|a-Ind-Art noun|computer sconj|so pron|you-Prs-Nom-S2 aux|can-Fin-S verb|end-Inf-S adp|up verb|store-Ger-S noun|thing-Plur-Acc pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 adp|in noun|memory .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|MARK 6|3|XCOMP 7|6|COMPOUND-PRT 8|10|CASE 9|10|DET 10|6|OBL 11|14|MARK 12|14|NSUBJ 13|14|AUX 14|3|ADVCL 15|14|COMPOUND-PRT 16|14|XCOMP 17|16|OBJ 18|19|NSUBJ 19|17|ACL-RELCL 20|21|CASE 21|19|OBL 22|3|PUNCT
+*S5:	&-uh you can (.) the memory on here you can actually store onto a disk . 1091679_1095044
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S det|the-Def-Art noun|memory-Acc adp|on adv|here pron|you-Prs-Nom-S2 aux|can-Fin-S adv|actually verb|store-Inf-S adp|onto det|a-Ind-Art noun|disk .
+%gra:	1|2|NSUBJ 2|10|AUX 3|4|DET 4|2|OBJ 5|6|CASE 6|2|OBL 7|10|NSUBJ 8|10|AUX 9|10|ADVMOD 10|0|ROOT 11|13|CASE 12|13|DET 13|10|OBL 14|10|PUNCT
+*S5:	is you [?] can have three or four different types of &-um &~i three or four different overlays . 1095225_1099910
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|have-Inf-S num|three cconj|or num|four adj|different-S1 noun|type-Plur-Acc adp|of num|three cconj|or num|four adj|different-S1 noun|overlay-Plur .
+%gra:	1|4|AUX 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|9|NUMMOD 6|7|CC 7|5|CONJ 8|9|AMOD 9|4|OBJ 10|15|CASE 11|15|NUMMOD 12|13|CC 13|11|CONJ 14|15|AMOD 15|9|NMOD 16|4|PUNCT
+*S5:	you can have the memory associated with each overlay in a computer . 1099811_1102494
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|have-Inf-S det|the-Def-Art noun|memory-Acc verb|associate-Part-Past-S adp|with det|each-Def-Tot noun|overlay adp|in det|a-Ind-Art noun|computer .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|5|ACL 7|9|CASE 8|9|DET 9|6|OBL 10|12|CASE 11|12|DET 12|6|OBL 13|3|PUNCT
+*S5:	&-um you also have another &~sw this is a mono (.) button . 1102615_1106259
+%mor:	pron|you-Prs-Nom-S2 adv|also verb|have-Fin-Ind-Pres-S2 det|another-Def-Ind pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|mono noun|button .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|9|NSUBJ 6|9|COP 7|9|DET 8|9|COMPOUND 9|3|CCOMP 10|3|PUNCT
+*S5:	for the &~s for a single switch you have external speakers you can put in here . 1106140_1109904
+%mor:	adp|for det|the-Def-Art adp|for det|a-Ind-Art adj|single-S1 noun|switch pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 adj|external-S1 noun|speaker-Plur-Acc pron|you-Prs-Nom-S2 aux|can-Fin-S verb|put-Inf-S adp|in adv|here .
+%gra:	1|2|CASE 2|8|OBL 3|6|CASE 4|6|DET 5|6|AMOD 6|8|OBL 7|8|NSUBJ 8|0|ROOT 9|10|AMOD 10|8|OBJ 11|13|NSUBJ 12|13|AUX 13|10|ACL-RELCL 14|15|CASE 15|13|OBL 16|8|PUNCT
+*S5:	you have a jack for headphones . 1110025_1111127
+%mor:	pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art noun|jack-Acc adp|for noun|headphone-Plur .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|6|CASE 6|4|NMOD 7|2|PUNCT
+*S5:	you have a speaker volume &-um adjustability so that's the &~sp you know the volume that it'll speak to someone else . 1111710_1116744
+%mor:	pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art noun|speaker noun|volume noun|adjustability-Acc adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 det|the-Def-Art noun|volume-Acc pron|that-Rel pron|it-Prs-Nom-S3~aux|will-Fin-S verb|speak-Inf-S adp|to pron|someone-Ind-S1 adj|else-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|DET 4|5|COMPOUND 5|6|COMPOUND 6|2|OBJ 7|12|ADVMOD 8|10|NSUBJ 9|10|COP 10|12|REPARANDUM 11|12|NSUBJ 12|2|PARATAXIS 13|14|DET 14|12|OBJ 15|18|OBJ 16|18|NSUBJ 17|18|AUX 18|14|ACL-RELCL 19|20|CASE 20|18|OBL 21|20|AMOD 22|2|PUNCT
+*S5:	but then you also have an ear volume (.) so in case you know if you have a headphone or something like that [/] that you're listening with and you use some of their auditory prompts &-um you can hear it at &-uh specialized volumes +... 1116485_1127152
+%mor:	cconj|but adv|then pron|you-Prs-Nom-S2 adv|also verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art noun|ear noun|volume-Acc sconj|so sconj|in noun|case pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art noun|headphone-Acc cconj|or pron|something-Ind-S1 adp|like pron|that-Dem pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|listen-Part-Pres-S adp|with cconj|and pron|you-Prs-Nom-S2 verb|use-Fin-Ind-Pres-S2 det|some-Def-Ind adp|of pron|their-Prs-Gen-P3 adj|auditory-S1 noun|prompt-Plur pron|you-Prs-Nom-S2 aux|can-Fin-S verb|hear-Inf-S pron|it-Prs-Acc-S3 adp|at verb|specialize-Part-Past-S noun|volume-Plur +...
+%gra:	1|5|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|8|DET 7|8|COMPOUND 8|5|OBJ 9|37|MARK 10|13|MARK 11|10|FIXED 12|13|NSUBJ 13|37|ADVCL 14|16|MARK 15|16|NSUBJ 16|13|CCOMP 17|18|DET 18|16|OBJ 19|20|CC 20|18|CONJ 21|22|CASE 22|20|NMOD 23|25|NSUBJ 24|25|AUX 25|22|ACL-RELCL 26|25|OBL 27|29|CC 28|29|NSUBJ 29|16|CONJ 30|29|OBJ 31|34|CASE 32|34|NMOD-POSS 33|34|AMOD 34|30|NMOD 35|37|NSUBJ 36|37|AUX 37|5|CONJ 38|37|OBJ 39|41|CASE 40|41|AMOD 41|37|OBL 42|5|PUNCT
+*S5:	alright . 1129514_1130014
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	do [/] do [/] do . 1132625_1133526
+%mor:	verb|do-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	&-um as I said before you can plug it in &-um the battery does charge and it does hold a charge so I'll be able to kinda hold it up for you guys . 1133146_1141664
+%mor:	sconj|as pron|I-Prs-Nom-S1 verb|say-Fin-Ind-Past-S1-irr sconj|before pron|you-Prs-Nom-S2 aux|can-Fin-S verb|plug-Inf-S pron|it-Prs-Acc-S3 adp|in det|the-Def-Art noun|battery aux|do-Fin-Ind-Pres-S3 verb|charge-Inf-S cconj|and pron|it-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3 verb|hold-Inf-S det|a-Ind-Art noun|charge-Acc sconj|so pron|I-Prs-Nom-S1~aux|will-Fin-S aux|be-Inf-S adj|able-S1 part|to adv|kinda verb|hold-Inf-S pron|it-Prs-Acc-S3 adp|up adp|for pron|you-Prs-Acc-S2 noun|guy-Plur .
+%gra:	1|3|MARK 2|3|NSUBJ 3|13|ADVCL 4|7|MARK 5|7|NSUBJ 6|7|AUX 7|3|ADVCL 8|7|OBJ 9|11|CASE 10|11|DET 11|7|OBL 12|13|AUX 13|0|ROOT 14|17|CC 15|17|NSUBJ 16|17|AUX 17|13|CONJ 18|19|DET 19|17|OBJ 20|24|MARK 21|24|NSUBJ 22|24|AUX 23|24|COP 24|13|PARATAXIS 25|27|MARK 26|27|ADVMOD 27|24|XCOMP 28|27|OBJ 29|27|COMPOUND-PRT 30|32|CASE 31|27|OBL 32|27|OBL 33|13|PUNCT
+*S5:	&-um turning it on and off is pretty simple (.) it's right here in the control panel &-um &=device_beeps gives a little beep . 1142005_1150362
+%mor:	verb|turn-Part-Pres-S pron|it-Prs-Acc-S3 adp|on cconj|and adp|off aux|be-Fin-Ind-Pres-S3 adv|pretty adj|simple-S1 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|right adv|here adp|in det|the-Def-Art noun|control noun|panel verb|give-Fin-Ind-Pres-S3 det|a-Ind-Art adj|little-S1 noun|beep-Acc .
+%gra:	1|8|CSUBJ 2|1|OBJ 3|1|COMPOUND-PRT 4|5|CC 5|1|CONJ 6|8|COP 7|8|ADVMOD 8|0|ROOT 9|12|NSUBJ 10|12|COP 11|12|ADVMOD 12|8|ADVCL 13|16|CASE 14|16|DET 15|16|COMPOUND 16|12|OBL 17|8|PARATAXIS 18|20|DET 19|20|AMOD 20|17|OBJ 21|8|PUNCT
+*S5:	&-uh now this is +//. 1150543_1151444
+%mor:	adv|now pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 +//.
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*S5:	these buttons up here (.) are really kind_of hard [/] &~t hard even for me to press down so I wouldn't (.) really imagine that someone who's actually gonna be using this device unless they have (.) very good motor control &-um is actually gonna be using the control panel this kinda stuff (.) is going to be left for the caregiver . 1151245_1166204
+%mor:	det|this-Def-Dem-Plur noun|button-Plur adp|up adv|here aux|be-Fin-Ind-Pres-P3 adv|really adj|kindof-S1 adj|hard-S1 adv|even sconj|for pron|I-Prs-Acc-S1 part|to verb|press-Inf-S adp|down adv|so pron|I-Prs-Nom-S1 aux|would-Fin-S~part|not adv|really verb|imagine-Inf-S sconj|that pron|someone-Ind-S1 pron|who-Rel~aux|be-Fin-Ind-Pres-S3 adv|actually verb|go-Part-Pres-S~part|to aux|be-Inf-S verb|use-Part-Pres-S det|this-Def-Dem-Sing noun|device-Acc sconj|unless pron|they-Prs-Nom-P3 verb|have-Fin-Ind-Pres-P3 adv|very adj|good-S1 noun|motor noun|control-Acc aux|be-Fin-Ind-Pres-S3 adv|actually verb|go-Part-Pres-S~part|to aux|be-Inf-S verb|use-Part-Pres-S det|the-Def-Art noun|control noun|panel-Acc det|this-Def-Dem-Sing adv|kinda noun|stuff aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to aux|be-Inf-S verb|leave-Part-Past-S-irr adp|for det|the-Def-Art noun|caregiver .
+%gra:	1|2|DET 2|8|NSUBJ 3|8|ADVMOD 4|2|ADVMOD 5|8|COP 6|8|ADVMOD 7|8|AMOD 8|0|ROOT 9|13|ADVMOD 10|13|MARK 11|13|NSUBJ 12|13|MARK 13|8|ADVCL 14|13|COMPOUND-PRT 15|20|ADVMOD 16|20|NSUBJ 17|20|AUX 18|20|ADVMOD 19|20|ADVMOD 20|8|PARATAXIS 21|52|MARK 22|52|NSUBJ 23|26|NSUBJ 24|26|AUX 25|26|ADVMOD 26|22|ACL-RELCL 27|29|MARK 28|29|AUX 29|26|XCOMP 30|31|DET 31|29|OBJ 32|34|MARK 33|34|NSUBJ 34|41|ADVCL 35|36|ADVMOD 36|38|AMOD 37|38|COMPOUND 38|34|OBJ 39|41|AUX 40|41|ADVMOD 41|26|CONJ 42|44|MARK 43|44|AUX 44|41|XCOMP 45|47|DET 46|47|COMPOUND 47|44|OBJ 48|50|DET 49|50|ADVMOD 50|52|NSUBJ 51|52|AUX 52|20|CCOMP 53|55|MARK 54|55|AUX-PASS 55|52|XCOMP 56|58|CASE 57|58|DET 58|55|OBL 59|8|PUNCT
+*S5:	&-um and it automatically powers down after two minutes that's the [/] the setting that it's on &-um you can change that however by going into the toolbox . 1167245_1174674
+%mor:	cconj|and pron|it-Prs-Nom-S3 adv|automatically verb|power-Fin-Ind-Pres-S3 adp|down adp|after num|two noun|minute-Plur pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|setting-Ger pron|that-Rel pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adp|on pron|you-Prs-Nom-S2 aux|can-Fin-S verb|change-Inf-S pron|that-Dem adv|however sconj|by verb|go-Part-Pres-S adp|into det|the-Def-Art noun|toolbox .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|COMPOUND-PRT 6|8|CASE 7|8|NUMMOD 8|4|OBL 9|12|NSUBJ 10|12|COP 11|12|DET 12|4|PARATAXIS 13|19|OBJ 14|16|NSUBJ 15|16|COP 16|12|ACL-RELCL 17|19|NSUBJ 18|19|AUX 19|12|ACL-RELCL 20|19|OBJ 21|19|ADVMOD 22|23|MARK 23|19|ADVCL 24|26|CASE 25|26|DET 26|23|OBL 27|4|PUNCT
+*S5:	alright (.) let's talk a little bit about Minspeak . 1175917_1178139
+%mor:	intj|alright verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|talk-Inf-S det|a-Ind-Art adj|little-S1 noun|bit adp|about propn|Minspeak .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|7|DET 6|7|AMOD 7|4|OBL-UNMARKED 8|9|CASE 9|4|OBL 10|2|PUNCT
+*S5:	you see all these little icons on [/] on the keyboard here . 1178500_1181984
+%mor:	pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 det|all-Def-Tot det|this-Def-Dem-Plur adj|little-S1 noun|icon-Plur-Acc adp|on det|the-Def-Art noun|keyboard adv|here .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|DET-PREDET 4|6|DET 5|6|AMOD 6|2|OBJ 7|9|CASE 8|9|DET 9|2|OBL 10|2|ADVMOD 11|2|PUNCT
+*S5:	well they don't necessarily mean anything until you put meaning to them . 1181855_1185837
+%mor:	intj|well pron|they-Prs-Nom-P3 aux|do-Fin-Ind-Pres-P3~part|not adv|necessarily verb|mean-Inf-S pron|anything-Ind-S1 sconj|until pron|you-Prs-Nom-S2 verb|put-Fin-Ind-Past-S2-irr noun|meaning-Acc-Ger adp|to pron|they-Prs-Acc-P3 .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|AUX 4|6|ADVMOD 5|6|ADVMOD 6|0|ROOT 7|6|OBJ 8|10|MARK 9|10|NSUBJ 10|6|ADVCL 11|10|OBJ 12|13|CASE 13|10|OBL 14|6|PUNCT
+*S5:	so basically what Minspeak does is you can take a combination of one (.) two (.) or three different (.) icons and make a phrase . 1185978_1195044
+%mor:	adv|so adv|basically pron|what-Rel-S1 propn|Minspeak verb|do-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Pres-S3 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|take-Inf-S det|a-Ind-Art noun|combination-Acc adp|of num|one num|two cconj|or num|three adj|different-S1 noun|icon-Plur cconj|and verb|make-Inf-S det|a-Ind-Art noun|phrase-Acc .
+%gra:	1|9|ADVMOD 2|9|ADVMOD 3|9|NSUBJ-OUTER 4|5|NSUBJ 5|3|ACL-RELCL 6|9|COP 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|11|DET 11|9|OBJ 12|18|CASE 13|18|NUMMOD 14|18|NUMMOD 15|16|CC 16|14|CONJ 17|18|AMOD 18|11|NMOD 19|20|CC 20|9|CONJ 21|22|DET 22|20|OBJ 23|9|PUNCT
+*S5:	and &-um so basically (.) you can store a large number of messages with only a few keystrokes . 1196175_1201826
+%mor:	cconj|and adv|so adv|basically pron|you-Prs-Nom-S2 aux|can-Fin-S verb|store-Inf-S det|a-Ind-Art adj|large-S1 noun|number-Acc adp|of noun|message-Plur adp|with adv|only det|a-Ind-Art adj|few-S1 noun|keystroke-Plur .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|ADVMOD 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|9|DET 8|9|AMOD 9|6|OBJ 10|11|CASE 11|9|NMOD 12|16|CASE 13|16|ADVMOD 14|16|DET 15|16|AMOD 16|6|OBL 17|6|PUNCT
+*S5:	so &-um let's see if we can demo something here . 1202548_1205834
+%mor:	adv|so verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|see-Inf-S sconj|if pron|we-Prs-Nom-P1 aux|can-Fin-S verb|demo-Inf-S pron|something-Ind-S1 adv|here .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|8|MARK 6|8|NSUBJ 7|8|AUX 8|4|CCOMP 9|8|OBJ 10|8|ADVMOD 11|2|PUNCT
+*S5:	&-um &=pressing_buttons I (.) &{l=DEVICE_SPEAKING I want to play with Sammy . 1208277_1213224
+%mor:	pron|I-Prs-Nom-S1 pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 part|to verb|play-Inf-S adp|with propn|Sammy .
+%gra:	1|3|NSUBJ 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|7|CASE 7|5|OBL 8|3|PUNCT
+*S5:	&}l=DEVICE_SPEAKING and that was this +//. 1213825_1214726
+%mor:	cconj|and pron|that-Dem aux|be-Fin-Ind-Past-S3-irr pron|this-Dem-S1 +//.
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*S5:	that was three key strokes so you have &=pressing_buttons I want to (.) play (.) with (.) a person &{l=DEVICE_SPEAKING I want to play with Sammy . 1214526_1220774
+%mor:	pron|that-Dem aux|be-Fin-Ind-Past-S3-irr num|three adj|key-S1 noun|stroke-Plur sconj|so pron|you-Prs-Nom-S2 aux|have-Fin-Ind-Pres-S2 pron|I-Prs-Nom-S1 verb|want-Inf-Pres-S part|to verb|play-Inf-S adp|with det|a-Ind-Art noun|person pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 part|to verb|play-Inf-S adp|with propn|Sammy .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|NUMMOD 4|5|AMOD 5|0|ROOT 6|10|ADVMOD 7|10|NSUBJ 8|10|AUX 9|10|NSUBJ 10|5|PARATAXIS 11|12|MARK 12|10|XCOMP 13|15|CASE 14|15|DET 15|12|OBL 16|17|NSUBJ 17|15|ACL-RELCL 18|19|MARK 19|17|XCOMP 20|21|CASE 21|19|OBL 22|5|PUNCT
+*S5:	&}l=DEVICE_SPEAKING and you can see that &-um the [/] the messages that are they're recorded in a nonsynthesized speech they're actually someone's voice that's actually me . 1221295_1228446
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|see-Inf-S sconj|that det|the-Def-Art noun|message-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|record-Part-Past-S adp|in det|a-Ind-Art adj|nonsynthesized-S1 noun|speech pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|actually pron|someone-Ind-S1~part|s noun|voice pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adv|actually pron|I-Prs-Acc-S1 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|22|MARK 6|7|DET 7|22|NSUBJ-OUTER 8|12|NSUBJ-PASS 9|12|AUX-PASS 10|12|NSUBJ-PASS 11|12|AUX-PASS 12|7|ACL-RELCL 13|16|CASE 14|16|DET 15|16|AMOD 16|12|OBL 17|22|NSUBJ 18|22|COP 19|22|ADVMOD 20|22|NMOD-POSS 21|20|CASE 22|4|CCOMP 23|26|NSUBJ 24|26|COP 25|26|ADVMOD 26|22|ACL-RELCL 27|4|PUNCT
+*S5:	&-um but there's other ones here too . 1228126_1231030
+%mor:	cconj|but pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 adj|other-S1 noun|one-Plur adv|here adv|too .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|5|AMOD 5|3|NSUBJ 6|3|ADVMOD 7|3|ADVMOD 8|3|PUNCT
+*S5:	&=pressing_buttons &{l=DEVICE_SPEAKING I do not want to go to bed . 1232053_1233574
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1 part|not verb|want-Inf-S part|to verb|go-Inf-S adp|to noun|bed .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|8|CASE 8|6|OBL 9|4|PUNCT
+*S5:	&}l=DEVICE_SPEAKING so you can actually have you know if you wanna record a child's voice or you wanna record a [/] a man's voice you kinda have your option as to what voice you wanna put into it . 1234295_1242534
+%mor:	adv|so pron|you-Prs-Nom-S2 aux|can-Fin-S adv|actually verb|have-Inf-S pron|you-Prs-Nom-S2 verb|know-Inf-S sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|record-Inf-S det|a-Ind-Art noun|child~part|s noun|voice-Acc cconj|or pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|record-Inf-S det|a-Ind-Art noun|man~part|s noun|voice-Acc pron|you-Prs-Nom-S2 adv|kinda verb|have-Fin-Ind-Pres-S2 pron|your-Prs-Gen-S2 noun|option-Acc adp|as adp|to det|what-Def-Int noun|voice pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|put-Inf-S adp|into pron|it-Prs-Acc-S3 .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|5|XCOMP 8|10|MARK 9|10|NSUBJ 10|7|CCOMP 11|12|MARK 12|10|XCOMP 13|14|DET 14|16|NMOD-POSS 15|14|CASE 16|12|OBJ 17|19|CC 18|19|NSUBJ 19|5|CONJ 20|21|MARK 21|19|XCOMP 22|23|DET 23|25|NMOD-POSS 24|23|CASE 25|21|OBJ 26|28|NSUBJ 27|28|ADVMOD 28|19|PARATAXIS 29|30|NMOD-POSS 30|28|OBJ 31|34|CASE 32|31|FIXED 33|34|DET 34|28|OBL 35|36|NSUBJ 36|34|ACL-RELCL 37|38|MARK 38|36|XCOMP 39|40|CASE 40|38|OBL 41|5|PUNCT
+*S5:	and you can &~exchan or you're you can change the expression (.) and some of the intonation with different things so it gives you a little bit more flexibility so if you wanna have like an exclamation point cowabunga or something like that you can kind_of (.) have that inflection in your voice . 1242575_1255504
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S cconj|or pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|change-Inf-S det|the-Def-Art noun|expression-Acc cconj|and det|some-Def-Ind adp|of det|the-Def-Art noun|intonation adp|with adj|different-S1 noun|thing-Plur adv|so pron|it-Prs-Nom-S3 verb|give-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 det|a-Ind-Art adj|little-S1 noun|bit adj|more-Cmp-S1 noun|flexibility-Acc sconj|so sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|have-Inf-S adp|like det|a-Ind-Art noun|exclamation noun|point noun|cowabunga cconj|or pron|something-Ind-S1 adp|like pron|that-Dem pron|you-Prs-Nom-S2 aux|can-Fin-S verb|kindof-Inf-S verb|have-Inf-S det|that-Def-Dem-Sing noun|inflection-Acc adp|in pron|your-Prs-Gen-S2 noun|voice .
+%gra:	1|9|CC 2|3|NSUBJ 3|9|REPARANDUM 4|9|CC 5|9|NSUBJ 6|9|REPARANDUM 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|11|DET 11|9|OBJ 12|13|CC 13|11|CONJ 14|16|CASE 15|16|DET 16|13|NMOD 17|19|CASE 18|19|AMOD 19|16|NMOD 20|22|ADVMOD 21|22|NSUBJ 22|9|PARATAXIS 23|22|IOBJ 24|28|DET 25|26|AMOD 26|27|OBL-UNMARKED 27|28|AMOD 28|22|OBJ 29|46|MARK 30|32|MARK 31|32|NSUBJ 32|46|ADVCL 33|34|MARK 34|32|XCOMP 35|39|CASE 36|38|DET 37|38|COMPOUND 38|39|COMPOUND 39|34|OBL 40|41|CC 41|39|CONJ 42|43|CASE 43|41|NMOD 44|46|NSUBJ 45|46|AUX 46|22|CONJ 47|46|XCOMP 48|49|DET 49|47|OBJ 50|52|CASE 51|52|NMOD-POSS 52|47|OBL 53|9|PUNCT
+*S5:	&-um and then you know if you wanna just have a single key (.) &{l=DEVICE_SPEAKING I like money . 1256735_1260425
+%mor:	cconj|and adv|then pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to adv|just verb|have-Inf-S det|a-Ind-Art adj|single-S1 noun|key-Acc pron|I-Prs-Nom-S1 verb|like-Fin-Ind-Pres-S1 noun|money-Acc .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|7|MARK 6|7|NSUBJ 7|4|CCOMP 8|10|MARK 9|10|ADVMOD 10|7|XCOMP 11|13|DET 12|13|AMOD 13|10|OBJ 14|15|NSUBJ 15|4|PARATAXIS 16|15|OBJ 17|4|PUNCT
+*S5:	&}l=DEVICE_SPEAKING &=laughs so (.) you can have a single key too . 1260366_1263454
+%mor:	adv|so pron|you-Prs-Nom-S2 aux|can-Fin-S verb|have-Inf-S det|a-Ind-Art adj|single-S1 noun|key-Acc adv|too .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|4|ADVMOD 9|4|PUNCT
+*S5:	&-um now (.) with Minspeak however (.) <if you> [/] &-um if you have a three key sequence (.) but you also have (.) you have maybe two keys like (.) you know &=pressing_buttons I like to play with Sammy . 1264055_1275591
+%mor:	adv|now adp|with propn|Minspeak adv|however sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art num|three adj|key-S1 noun|sequence-Acc cconj|but pron|you-Prs-Nom-S2 adv|also verb|have-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 adv|maybe num|two noun|key-Plur-Acc sconj|like pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|I-Prs-Nom-S1 verb|like-Fin-Ind-Pres-S1 part|to verb|play-Inf-S adp|with propn|Sammy .
+%gra:	1|3|ADVMOD 2|3|CASE 3|0|ROOT 4|3|ADVMOD 5|7|MARK 6|7|NSUBJ 7|3|ADVCL 8|11|DET 9|11|NUMMOD 10|11|AMOD 11|7|OBJ 12|15|CC 13|15|NSUBJ 14|15|ADVMOD 15|3|CONJ 16|17|NSUBJ 17|15|CCOMP 18|19|ADVMOD 19|20|NUMMOD 20|17|OBJ 21|23|MARK 22|23|NSUBJ 23|20|ACL 24|25|NSUBJ 25|23|CCOMP 26|27|MARK 27|25|XCOMP 28|29|CASE 29|27|OBL 30|3|PUNCT
+*S5:	&{l=DEVICE_SPEAKING I want to play with Sammy . 1275973_1277274
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 part|to verb|play-Inf-S adp|with propn|Sammy .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|6|CASE 6|4|OBL 7|2|PUNCT
+*S5:	&}l=DEVICE_SPEAKING okay (.) but you also wanna say let's play (.) and maybe you don't wanna say with Sammy or with another friend . 1277645_1282809
+%mor:	intj|okay cconj|but pron|you-Prs-Nom-S2 adv|also verb|want-Fin-Ind-Pres-S2~part|to verb|say-Inf-S verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|play-Inf-S cconj|and adv|maybe pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|want-Inf-S~part|to verb|say-Inf-S adp|with propn|Sammy cconj|or adp|with det|another-Def-Ind noun|friend .
+%gra:	1|5|DISCOURSE 2|5|CC 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|7|MARK 7|5|XCOMP 8|7|XCOMP 9|8|OBJ 10|8|XCOMP 11|16|CC 12|16|ADVMOD 13|16|NSUBJ 14|16|AUX 15|16|ADVMOD 16|5|CONJ 17|18|MARK 18|16|XCOMP 19|20|CASE 20|18|OBL 21|24|CC 22|24|CASE 23|24|DET 24|20|CONJ 25|5|PUNCT
+*S5:	&=pressing_buttons &{l=DEVICE_SPEAKING let's play . 1285051_1286032
+%mor:	verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|play-Inf-S .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|1|PUNCT
+*S5:	&}l=DEVICE_SPEAKING you actually have to press the last button twice . 1286512_1289034
+%mor:	pron|you-Prs-Nom-S2 adv|actually verb|have-Fin-Ind-Pres-S2 part|to verb|press-Inf-S det|the-Def-Art adj|last-S1 noun|button-Acc adv|twice .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|8|DET 7|8|AMOD 8|5|OBJ 9|5|ADVMOD 10|3|PUNCT
+*S5:	so you know the more complex you get with these sequences (.) the more cognitive ability your user needs to have . 1289695_1296087
+%mor:	adv|so pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 det|the-Def-Art adv|more adj|complex-S1 pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Pres-S2 adp|with det|this-Def-Dem-Plur noun|sequence-Plur det|the-Def-Art adv|more adj|cognitive-S1 noun|ability-Acc pron|your-Prs-Gen-S2 noun|user verb|need-Fin-Ind-Pres-S3 part|to verb|have-Inf-S .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|6|DET 5|6|ADVMOD 6|3|OBJ 7|8|NSUBJ 8|6|ADVCL-RELCL 9|11|CASE 10|11|DET 11|8|OBL 12|15|DET 13|14|ADVMOD 14|15|AMOD 15|3|OBJ 16|17|NMOD-POSS 17|18|NSUBJ 18|15|ACL-RELCL 19|20|MARK 20|18|XCOMP 21|3|PUNCT
+*S5:	and &-um that gets into the toolbox a little bit . 1296408_1299854
+%mor:	cconj|and pron|that-Dem verb|get-Fin-Ind-Pres-S3 adp|into det|the-Def-Art noun|toolbox det|a-Ind-Art adj|little-S1 noun|bit .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|9|DET 8|9|AMOD 9|3|OBL-UNMARKED 10|3|PUNCT
+*S5:	we can change (.) how much we need &-um how much cognitive ability we need to be able to use this . 1299956_1306314
+%mor:	pron|we-Prs-Nom-P1 aux|can-Fin-S verb|change-Inf-S adv|how adj|much-S1 pron|we-Prs-Nom-P1 verb|need-Fin-Ind-Pres-P1 adv|how adj|much-S1 adj|cognitive-S1 noun|ability-Acc pron|we-Prs-Nom-P1 verb|need-Fin-Ind-Pres-P1 part|to aux|be-Inf-S adj|able-S1 part|to verb|use-Inf-S pron|this-Dem-S1 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|ADVMOD 5|7|OBJ 6|7|NSUBJ 7|3|CCOMP 8|9|ADVMOD 9|11|AMOD 10|11|AMOD 11|7|OBJ 12|13|NSUBJ 13|11|ACL-RELCL 14|16|MARK 15|16|COP 16|13|XCOMP 17|18|MARK 18|16|XCOMP 19|18|OBJ 20|3|PUNCT
+*S5:	&-um what you actually do is you go into your little control panel here and you want to press this option select until you get to the tools (.) &=pressing_buttons and now we're in the toolbox . 1306615_1315570
+%mor:	pron|what-Int-S1 pron|you-Prs-Nom-S2 adv|actually verb|do-Fin-Ind-Pres-S2 aux|be-Fin-Ind-Pres-S3 pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Pres-S2 adp|into pron|your-Prs-Gen-S2 adj|little-S1 noun|control noun|panel adv|here cconj|and pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|press-Inf-S det|this-Def-Dem-Sing noun|option-Acc verb|select-Inf-S sconj|until pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Pres-S2 adp|to det|the-Def-Art noun|tool-Plur cconj|and adv|now pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 adp|in det|the-Def-Art noun|toolbox .
+%gra:	1|7|NSUBJ-OUTER 2|4|NSUBJ 3|4|ADVMOD 4|1|ACL-RELCL 5|7|COP 6|7|NSUBJ 7|0|ROOT 8|12|CASE 9|12|NMOD-POSS 10|12|AMOD 11|12|COMPOUND 12|7|OBL 13|7|ADVMOD 14|16|CC 15|16|NSUBJ 16|7|CONJ 17|18|MARK 18|16|XCOMP 19|20|DET 20|18|OBJ 21|18|XCOMP 22|24|MARK 23|24|NSUBJ 24|18|ADVCL 25|27|CASE 26|27|DET 27|24|OBL 28|34|CC 29|34|ADVMOD 30|34|NSUBJ 31|34|COP 32|34|CASE 33|34|DET 34|7|CONJ 35|7|PUNCT
+*S5:	so what I'm gonna do (.) is open it up +... 1315651_1318314
+%mor:	adv|so pron|what-Rel-S1 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 verb|open-Inf-S pron|it-Prs-Acc-S3 adp|up +...
+%gra:	1|9|ADVMOD 2|9|NSUBJ-OUTER 3|5|NSUBJ 4|5|AUX 5|2|ACL-RELCL 6|7|MARK 7|5|XCOMP 8|9|COP 9|0|ROOT 10|9|OBJ 11|9|COMPOUND-PRT 12|9|PUNCT
+*S5:	&=pressing_buttons and (.) right now as you can see there are some buttons lit up . 1323377_1326000
+%mor:	cconj|and adv|right adv|now sconj|as pron|you-Prs-Nom-S2 aux|can-Fin-S verb|see-Inf-S pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 det|some-Def-Ind noun|button-Plur verb|light-Part-Past-S adp|up .
+%gra:	1|9|CC 2|3|ADVMOD 3|9|ADVMOD 4|7|MARK 5|7|NSUBJ 6|7|AUX 7|3|ADVCL 8|9|EXPL 9|0|ROOT 10|11|DET 11|9|NSUBJ 12|11|ACL 13|12|COMPOUND-PRT 14|9|PUNCT
+*S5:	and each of these &-uh things has like a name on it . 1325781_1329066
+%mor:	cconj|and det|each-Def-Tot adp|of det|this-Def-Dem-Plur noun|thing-Plur verb|have-Fin-Ind-Pres-S3 intj|like det|a-Ind-Art noun|name-Acc adp|on pron|it-Prs-Acc-S3 .
+%gra:	1|6|CC 2|6|NSUBJ 3|5|CASE 4|5|DET 5|2|NMOD 6|0|ROOT 7|9|DISCOURSE 8|9|DET 9|6|OBJ 10|11|CASE 11|6|OBL 12|6|PUNCT
+*S5:	and &-um there's &-uh like this one here is the setting the scanning speed . 1329127_1333974
+%mor:	cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 adp|like det|this-Def-Dem-Sing noun|one adv|here aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|setting-Ger det|the-Def-Art noun|scanning-Ger noun|speed .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|ADVMOD 8|3|COP 9|10|DET 10|3|NSUBJ 11|13|DET 12|13|COMPOUND 13|10|APPOS 14|3|PUNCT
+*S5:	you can also scan with this &-um setting the acceptance time that's actually (.) how long you can hold down a button before it actually activates . 1333795_1342013
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|scan-Inf-S adp|with det|this-Def-Dem-Sing noun|setting-Ger det|the-Def-Art noun|acceptance noun|time pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|actually adv|how adv|long pron|you-Prs-Nom-S2 aux|can-Fin-S verb|hold-Inf-S adp|down det|a-Ind-Art noun|button-Acc sconj|before pron|it-Prs-Nom-S3 adv|actually verb|activate-Fin-Ind-Pres-S3 .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|10|DET 9|10|COMPOUND 10|4|OBL-UNMARKED 11|15|NSUBJ 12|15|COP 13|15|ADVMOD 14|15|ADVMOD 15|10|ACL-RELCL 16|18|NSUBJ 17|18|AUX 18|15|ADVCL-RELCL 19|18|COMPOUND-PRT 20|21|DET 21|18|OBJ 22|25|MARK 23|25|NSUBJ 24|25|ADVMOD 25|18|ADVCL 26|4|PUNCT
+*S5:	and let's say we wanna set that acceptance time (.) &=pressing_buttons to something a little bit slower (.) so let's make it (.) to point oh [: zero] five . 1342655_1350328
+%mor:	cconj|and verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|say-Inf-S pron|we-Prs-Nom-P1 verb|want-Fin-Ind-Pres-P1~part|to verb|set-Inf-S det|that-Def-Dem-Sing noun|acceptance noun|time-Acc adp|to pron|something-Ind-S1 det|a-Ind-Art adj|little-S1 noun|bit adj|slow-Cmp-S1 adv|so verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|make-Inf-S pron|it-Prs-Acc-S3 adp|to noun|point num|zero num|five .
+%gra:	1|2|CC 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|6|NSUBJ 6|4|CCOMP 7|8|MARK 8|6|XCOMP 9|11|DET 10|11|COMPOUND 11|8|OBJ 12|13|CASE 13|8|OBL 14|16|DET 15|16|AMOD 16|17|OBL-UNMARKED 17|13|AMOD 18|19|ADVMOD 19|2|PARATAXIS 20|19|OBJ 21|19|XCOMP 22|21|OBJ 23|24|CASE 24|21|OBL 25|26|NUMMOD 26|24|NUMMOD 27|2|PUNCT
+*S5:	the standard's point oh [: zero] one so it's basically a press and a release . 1350970_1353854
+%mor:	det|the-Def-Art noun|standard~part|s noun|point num|zero noun|one adv|so pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|basically det|a-Ind-Art noun|press cconj|and det|a-Ind-Art noun|release .
+%gra:	1|2|DET 2|4|NMOD-POSS 3|2|CASE 4|6|COMPOUND 5|6|NUMMOD 6|0|ROOT 7|12|ADVMOD 8|12|NSUBJ 9|12|COP 10|12|ADVMOD 11|12|DET 12|6|PARATAXIS 13|15|CC 14|15|DET 15|12|CONJ 16|6|PUNCT
+*S5:	&-um you can also set &-um different types of scanning you can if you want to do a row column scan you do need to have an external &~s you need to have a switch for that (.) and &-uh there's no switch here to really demonstrate it . 1354595_1366854
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|set-Inf-S adj|different-S1 noun|type-Plur-Acc adp|of noun|scanning-Ger pron|you-Prs-Nom-S2 aux|can-Fin-S sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|do-Inf-S det|a-Ind-Art noun|row noun|column noun|scan-Acc pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2 verb|need-Inf-S part|to verb|have-Inf-S det|a-Ind-Art adj|external-S1 pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Pres-S2 part|to verb|have-Inf-S det|a-Ind-Art noun|switch-Acc adp|for pron|that-Dem cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|no-Def-Neg noun|switch adv|here part|to adv|really verb|demonstrate-Inf-S pron|it-Prs-Acc-S3 .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|AMOD 6|4|OBJ 7|8|CASE 8|6|NMOD 9|10|NSUBJ 10|6|ACL-RELCL 11|13|MARK 12|13|NSUBJ 13|22|ADVCL 14|15|MARK 15|13|XCOMP 16|19|DET 17|18|COMPOUND 18|19|COMPOUND 19|15|OBJ 20|22|NSUBJ 21|22|AUX 22|4|PARATAXIS 23|24|MARK 24|22|XCOMP 25|26|DET 26|24|OBJ 27|28|NSUBJ 28|26|ACL-RELCL 29|30|MARK 30|28|XCOMP 31|32|DET 32|30|OBJ 33|34|CASE 34|32|NMOD 35|37|CC 36|37|EXPL 37|22|CONJ 38|39|DET 39|37|NSUBJ 40|39|ADVMOD 41|43|MARK 42|43|ADVMOD 43|37|ADVCL 44|43|OBJ 45|4|PUNCT
+*S5:	but &-um basically it would you know it just scans across the rows (.) and then you select the row with your switch and then it would scan across the columns . 1366695_1374074
+%mor:	cconj|but adv|basically pron|it-Prs-Nom-S3 aux|would-Fin-S pron|you-Prs-Nom-S2 verb|know-Inf-S pron|it-Prs-Acc-S3 adv|just verb|scan-Fin-Ind-Pres-S3 adp|across det|the-Def-Art noun|row-Plur cconj|and adv|then pron|you-Prs-Nom-S2 verb|select-Fin-Ind-Pres-S2 det|the-Def-Art noun|row-Acc adp|with pron|your-Prs-Gen-S2 noun|switch cconj|and adv|then pron|it-Prs-Nom-S3 aux|would-Fin-S verb|scan-Inf-S adp|across det|the-Def-Art noun|column-Plur .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|NSUBJ 4|6|AUX 5|6|NSUBJ 6|0|ROOT 7|9|NSUBJ 8|9|ADVMOD 9|6|CCOMP 10|12|CASE 11|12|DET 12|9|OBL 13|16|CC 14|16|ADVMOD 15|16|NSUBJ 16|6|CONJ 17|18|DET 18|16|OBJ 19|21|CASE 20|21|NMOD-POSS 21|16|OBL 22|26|CC 23|26|ADVMOD 24|26|NSUBJ 25|26|AUX 26|6|CONJ 27|29|CASE 28|29|DET 29|26|OBL 30|6|PUNCT
+*S5:	&-um but you can also make it do a circular or linear (.) motion so if you had maybe four (.) instead of thirty two buttons you might have four or eight it might make more sense to just make it go in a circle and just scan each one . 1374535_1385854
+%mor:	cconj|but pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|make-Inf-S pron|it-Prs-Acc-S3 verb|do-Inf-S det|a-Ind-Art adj|circular-S1 cconj|or adj|linear-S1 noun|motion-Acc sconj|so sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Past-S2-irr adv|maybe num|four adv|instead adp|of num|thirty num|two noun|button-Plur pron|you-Prs-Nom-S2 aux|might-Fin-S verb|have-Inf-S num|four cconj|or num|eight pron|it-Prs-Nom-S3 aux|might-Fin-S verb|make-Inf-S adj|more-Cmp-S1 noun|sense-Acc part|to adv|just verb|make-Inf-S pron|it-Prs-Acc-S3 verb|go-Inf-S adp|in det|a-Ind-Art noun|circle cconj|and adv|just verb|scan-Inf-S det|each-Def-Tot noun|one-Acc .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|5|XCOMP 8|12|DET 9|12|AMOD 10|11|CC 11|9|CONJ 12|7|OBJ 13|26|MARK 14|16|MARK 15|16|NSUBJ 16|26|ADVCL 17|18|ADVMOD 18|16|OBJ 19|23|CASE 20|19|FIXED 21|23|NUMMOD 22|23|NUMMOD 23|16|OBL 24|26|NSUBJ 25|26|AUX 26|5|PARATAXIS 27|26|OBJ 28|29|CC 29|27|CONJ 30|32|EXPL 31|32|AUX 32|26|CONJ 33|34|AMOD 34|32|OBJ 35|37|MARK 36|37|ADVMOD 37|32|CSUBJ 38|37|OBJ 39|37|XCOMP 40|42|CASE 41|42|DET 42|39|OBL 43|45|CC 44|45|ADVMOD 45|37|CONJ 46|47|DET 47|45|OBJ 48|5|PUNCT
+*S5:	&-um the lights you can either put on with auto or you can put it on hold &-um auto means that it'll come on (.) when &-uh they'll come on when selected and hold it'll stay on &-um let's see here &-uh +//. 1386335_1402674
+%mor:	det|the-Def-Art noun|light-Plur pron|you-Prs-Nom-S2 aux|can-Fin-S cconj|either verb|put-Inf-S adp|on adp|with noun|auto cconj|or pron|you-Prs-Nom-S2 aux|can-Fin-S verb|put-Inf-S pron|it-Prs-Acc-S3 adp|on noun|hold noun|auto verb|mean-Fin-Ind-Pres-S3 sconj|that pron|it-Prs-Nom-S3~aux|will-Fin-S verb|come-Inf-S adp|on adv|when pron|they-Prs-Nom-P3~aux|will-Fin-S verb|come-Inf-S adp|on adv|when verb|select-Part-Past-S cconj|and verb|hold-Inf-S pron|it-Prs-Nom-S3~aux|will-Fin-S verb|stay-Inf-S adp|on verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|see-Inf-S adv|here +//.
+%gra:	1|2|DET 2|18|NSUBJ 3|6|NSUBJ 4|6|AUX 5|6|CC-PRECONJ 6|2|ACL-RELCL 7|6|COMPOUND-PRT 8|9|CASE 9|6|OBL 10|13|CC 11|13|NSUBJ 12|13|AUX 13|6|CONJ 14|13|OBJ 15|17|CASE 16|17|COMPOUND 17|13|OBL 18|0|ROOT 19|22|MARK 20|22|NSUBJ 21|22|AUX 22|18|CCOMP 23|22|ADVMOD 24|27|ADVMOD 25|27|NSUBJ 26|27|AUX 27|22|ADVCL 28|27|ADVMOD 29|30|ADVMOD 30|27|ADVCL 31|32|CC 32|30|CONJ 33|35|NSUBJ 34|35|AUX 35|18|CONJ 36|37|MARK 37|35|ADVCL 38|37|OBJ 39|37|XCOMP 40|39|ADVMOD 41|18|PUNCT
+*S5:	what there was one thing I wanted to +//. 1403245_1405567
+%mor:	pron|what-Int-S1 pron|there-Int-S1 verb|be-Fin-Ind-Past-S3-irr num|one noun|thing-Ger pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Past-S1 part|to +//.
+%gra:	1|3|NSUBJ 2|3|EXPL 3|0|ROOT 4|5|NUMMOD 5|3|NSUBJ 6|7|NSUBJ 7|5|ACL-RELCL 8|3|PUNCT 9|3|PUNCT
+*S5:	okay . 1405408_1405908
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	the biggest (.) the +... 1405868_1410354
+%mor:	det|the-Def-Art adj|big-Sup-S1 det|the-Def-Art +...
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*S5:	&-um the icon &~sel prediction and selection we wanna make sure these two things are on . 1409954_1414200
+%mor:	det|the-Def-Art noun|icon noun|prediction cconj|and noun|selection pron|we-Prs-Nom-P1 verb|want-Fin-Ind-Pres-P1~part|to verb|make-Inf-S adj|sure-S1 det|this-Def-Dem-Plur num|two noun|thing-Plur aux|be-Fin-Ind-Pres-P3 adp|on .
+%gra:	1|3|DET 2|3|COMPOUND 3|7|NSUBJ 4|5|CC 5|3|CONJ 6|7|NSUBJ 7|0|ROOT 8|9|MARK 9|7|XCOMP 10|9|XCOMP 11|13|DET 12|13|NUMMOD 13|15|NSUBJ 14|15|COP 15|10|CCOMP 16|7|PUNCT
+*S5:	&-uh what this does is actually it'll only light up +//. 1414100_1417424
+%mor:	pron|what-Int-S1 pron|this-Dem-S1 aux|do-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Pres-S3 adv|actually pron|it-Prs-Nom-S3~aux|will-Fin-S adv|only verb|light-Inf-S adp|up +//.
+%gra:	1|9|NSUBJ-OUTER 2|4|NSUBJ 3|1|ACL-RELCL 4|1|COP 5|9|ADVMOD 6|9|NSUBJ 7|9|AUX 8|9|ADVMOD 9|0|ROOT 10|9|COMPOUND-PRT 11|9|PUNCT
+*S5:	the icon prediction will only light up things that are active so things that you've stored messages in . 1417305_1422211
+%mor:	det|the-Def-Art noun|icon noun|prediction aux|will-Fin-S adv|only verb|light-Inf-S adp|up noun|thing-Plur-Acc pron|that-Rel aux|be-Fin-Ind-Pres-P3 adj|active-S1 adv|so noun|thing-Plur pron|that-Rel pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|store-Part-Past-S noun|message-Plur-Acc adp|in .
+%gra:	1|3|DET 2|3|COMPOUND 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|6|COMPOUND-PRT 8|6|OBJ 9|11|NSUBJ 10|11|COP 11|8|ACL-RELCL 12|13|ADVMOD 13|8|APPOS 14|17|OBJ 15|17|NSUBJ 16|17|AUX 17|13|ACL-RELCL 18|17|OBJ 19|14|CASE 20|6|PUNCT
+*S5:	so if I stored a message in +... 1422853_1425436
+%mor:	adv|so sconj|if pron|I-Prs-Nom-S1 verb|store-Fin-Ind-Past-S1 det|a-Ind-Art noun|message-Acc adp|in +...
+%gra:	1|4|ADVMOD 2|4|MARK 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|ADVMOD 8|4|PUNCT
+*S5:	in this little guy here (.) his light would be on . 1428201_1430864
+%mor:	adp|in det|this-Def-Dem-Sing adj|little-S1 noun|guy adv|here pron|his-Prs-Gen-S3 noun|light aux|would-Fin-S aux|be-Inf-S adp|on .
+%gra:	1|4|CASE 2|4|DET 3|4|AMOD 4|10|OBL 5|4|ADVMOD 6|7|NMOD-POSS 7|10|NSUBJ 8|10|AUX 9|10|COP 10|0|ROOT 11|10|PUNCT
+*S5:	but let's say we don't have any messages stored under this one here (.) as the first key (.) then that light wouldn't be on okay ? 1430725_1436993
+%mor:	cconj|but verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|say-Inf-S pron|we-Prs-Nom-P1 aux|do-Fin-Ind-Pres-P1~part|not verb|have-Inf-S det|any-Def-Ind noun|message-Plur-Acc verb|store-Part-Past-S adp|under det|this-Def-Dem-Sing noun|one adv|here adp|as det|the-Def-Art adj|first-S1 noun|key adv|then det|that-Def-Dem-Sing noun|light aux|would-Fin-S~part|not aux|be-Inf-S adp|on adj|okay-S1 ?
+%gra:	1|2|CC 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|4|CCOMP 9|10|DET 10|8|OBJ 11|10|ACL 12|14|CASE 13|14|DET 14|11|OBL 15|11|ADVMOD 16|19|CASE 17|19|DET 18|19|AMOD 19|11|OBL 20|27|ADVMOD 21|22|DET 22|27|NSUBJ 23|27|AUX 24|27|ADVMOD 25|27|COP 26|27|CASE 27|2|PARATAXIS 28|2|PUNCT
+*S5:	and then as soon as I press him (.) anything that (.) is [/] is a second button after him in that sequence will light up . 1437394_1445104
+%mor:	cconj|and adv|then adv|as adv|soon sconj|as pron|I-Prs-Nom-S1 verb|press-Fin-Ind-Pres-S1 pron|he-Prs-Acc-S3 pron|anything-Ind-S1 pron|that-Rel aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|second-S1 noun|button adp|after pron|he-Prs-Acc-S3 adp|in det|that-Def-Dem-Sing noun|sequence aux|will-Fin-S verb|light-Inf-S adp|up .
+%gra:	1|21|CC 2|21|ADVMOD 3|4|ADVMOD 4|21|ADVMOD 5|7|MARK 6|7|NSUBJ 7|4|ADVCL 8|7|IOBJ 9|7|OBJ 10|14|NSUBJ 11|14|COP 12|14|DET 13|14|AMOD 14|9|ACL-RELCL 15|16|CASE 16|14|NMOD 17|19|CASE 18|19|DET 19|14|NMOD 20|21|AUX 21|0|ROOT 22|21|COMPOUND-PRT 23|21|PUNCT
+*S5:	so you'll kinda see well (.) after him I can press maybe there's four buttons and I'll show you that in a minute . 1445165_1449928
+%mor:	adv|so pron|you-Prs-Nom-S2~aux|will-Fin-S adv|kinda verb|see-Inf-S adv|well adp|after pron|he-Prs-Acc-S3 pron|I-Prs-Nom-S1 aux|can-Fin-S verb|press-Inf-S adv|maybe pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 num|four noun|button-Plur cconj|and pron|I-Prs-Nom-S1~aux|will-Fin-S verb|show-Inf-S pron|you-Prs-Acc-S2 sconj|that adp|in det|a-Ind-Art noun|minute .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|ADVMOD 7|8|CASE 8|5|OBL 9|11|NSUBJ 10|11|AUX 11|5|PARATAXIS 12|14|ADVMOD 13|14|EXPL 14|11|PARATAXIS 15|16|NUMMOD 16|14|NSUBJ 17|20|CC 18|20|NSUBJ 19|20|AUX 20|5|CONJ 21|20|IOBJ 22|25|MARK 23|25|CASE 24|25|DET 25|20|OBL 26|5|PUNCT
+*S5:	but then the predictive selection &-um turns on only those keys that have the light lit . 1450049_1457374
+%mor:	cconj|but adv|then det|the-Def-Art adj|predictive-S1 noun|selection verb|turn-Fin-Ind-Pres-S3 adp|on adv|only det|that-Def-Dem-Plur noun|key-Plur-Acc pron|that-Rel verb|have-Fin-Ind-Pres-P3 det|the-Def-Art noun|light noun|light-Acc .
+%gra:	1|6|CC 2|6|ADVMOD 3|5|DET 4|5|AMOD 5|6|NSUBJ 6|0|ROOT 7|6|COMPOUND-PRT 8|10|ADVMOD 9|10|DET 10|6|OBJ 11|12|NSUBJ 12|10|ACL-RELCL 13|15|DET 14|15|COMPOUND 15|12|OBJ 16|6|PUNCT
+*S5:	so if I press a button that doesn't have a light on (.) it won't even recognize that I've pressed that button . 1458335_1463522
+%mor:	adv|so sconj|if pron|I-Prs-Nom-S1 verb|press-Fin-Ind-Pres-S1 det|a-Ind-Art noun|button-Acc pron|that-Rel aux|do-Fin-Ind-Pres-S3~part|not verb|have-Inf-S det|a-Ind-Art noun|light-Acc adp|on pron|it-Prs-Acc-S3 aux|will-Fin-S~part|not adv|even verb|recognize-Inf-S sconj|that pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|press-Part-Past-S det|that-Def-Dem-Sing noun|button-Acc .
+%gra:	1|18|ADVMOD 2|4|MARK 3|4|NSUBJ 4|18|ADVCL 5|6|DET 6|4|OBJ 7|10|NSUBJ 8|10|AUX 9|10|ADVMOD 10|6|ACL-RELCL 11|12|DET 12|10|OBJ 13|14|CASE 14|10|OBL 15|18|AUX 16|18|ADVMOD 17|18|ADVMOD 18|0|ROOT 19|22|MARK 20|22|NSUBJ 21|22|AUX 22|18|CCOMP 23|24|DET 24|22|OBJ 25|18|PUNCT
+*S5:	so it kinda helps you if you're making mistakes or anything like that . 1463683_1466807
+%mor:	adv|so pron|it-Prs-Nom-S3 adv|kinda verb|help-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 sconj|if pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|make-Part-Pres-S noun|mistake-Plur-Acc cconj|or pron|anything-Ind-S1 adp|like pron|that-Dem .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|9|MARK 7|9|NSUBJ 8|9|AUX 9|4|ADVCL 10|9|OBJ 11|12|CC 12|10|CONJ 13|14|CASE 14|12|NMOD 15|4|PUNCT
+*S5:	and then you can also &-um &=pressing_buttons turn on or off the beep feedback which I'm going to turn off right now . 1467148_1471534
+%mor:	cconj|and adv|then pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|turn-Inf-S adp|on cconj|or adp|off det|the-Def-Art noun|beep noun|feedback pron|which-Rel-S1 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to verb|turn-Inf-S adp|off adv|right adv|now .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|6|COMPOUND-PRT 8|12|CC 9|12|CASE 10|12|DET 11|12|COMPOUND 12|6|OBL 13|18|OBJ 14|16|NSUBJ 15|16|AUX 16|12|ACL-RELCL 17|18|MARK 18|16|XCOMP 19|18|COMPOUND-PRT 20|21|ADVMOD 21|18|ADVMOD 22|6|PUNCT
+*S5:	so then we put this guy back on +... 1473915_1475537
+%mor:	adv|so adv|then pron|we-Prs-Nom-P1 verb|put-Fin-Ind-Past-P1-irr det|this-Def-Dem-Sing noun|guy-Acc adv|back adp|on +...
+%gra:	1|4|ADVMOD 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|ADVMOD 8|4|COMPOUND-PRT 9|4|PUNCT
+*S5:	and he's upside+down +...
+%mor:	cconj|and pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|upsidedown-S1 +...
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*S5:	alright .
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	then we need to get outta the toolbox . 1475498_1484333
+%mor:	adv|then pron|we-Prs-Nom-P1 verb|need-Fin-Ind-Pres-P1 part|to verb|get-Inf-S adp|outta det|the-Def-Art noun|toolbox .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|8|CASE 7|8|DET 8|5|OBL 9|3|PUNCT
+*S5:	(0.8) alright .
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	and then you have to press a key to activate (.) now I'm gonna put (.) I'm gonna put the head pointer in just so I can show you a little bit how that works . 1492535_1499480
+%mor:	cconj|and adv|then pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 part|to verb|press-Inf-S det|a-Ind-Art noun|key-Acc part|to verb|activate-Inf-S adv|now pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|put-Inf-S pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|put-Inf-S det|the-Def-Art noun|head noun|pointer-Acc adp|in adv|just sconj|so pron|I-Prs-Nom-S1 aux|can-Fin-S verb|show-Inf-S pron|you-Prs-Acc-S2 det|a-Ind-Art adj|little-S1 noun|bit adv|how pron|that-Dem verb|work-Fin-Ind-Pres-S3 .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|8|DET 8|6|OBJ 9|10|MARK 10|8|ACL 11|10|ADVMOD 12|14|NSUBJ 13|14|AUX 14|4|PARATAXIS 15|16|MARK 16|14|XCOMP 17|19|NSUBJ 18|19|AUX 19|14|PARATAXIS 20|21|MARK 21|19|XCOMP 22|24|DET 23|24|COMPOUND 24|21|OBJ 25|21|COMPOUND-PRT 26|30|ADVMOD 27|30|MARK 28|30|NSUBJ 29|30|AUX 30|19|ADVCL 31|30|IOBJ 32|34|DET 33|34|AMOD 34|35|OBL-UNMARKED 35|30|OBJ 36|37|NSUBJ 37|35|ADVCL-RELCL 38|4|PUNCT
+*S5:	and we have [/] have to turn the head pointing on which it is actually (.) already . 1499560_1505804
+%mor:	cconj|and pron|we-Prs-Nom-P1 verb|have-Fin-Ind-Pres-P1 part|to verb|turn-Inf-S det|the-Def-Art noun|head noun|point-Acc-Ger adp|on pron|which-Rel-S1 pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adv|actually adv|already .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|8|DET 7|8|COMPOUND 8|5|OBJ 9|10|CASE 10|5|OBL 11|14|NSUBJ 12|10|COP 13|14|ADVMOD 14|5|ADVMOD 15|3|PUNCT
+*S5:	and normally this would be attached to some sort of like &-um headband or something to kinda control it with your head (.) but since it's you know that'd be kind of difficult for you to see I'm actually just gonna (.) use my hand . 1508975_1520234
+%mor:	cconj|and adv|normally pron|this-Dem-S1 aux|would-Fin-S aux|be-Inf-S verb|attach-Part-Past-S adp|to det|some-Def-Ind noun|sort adp|of adj|like-S1 noun|headband cconj|or pron|something-Ind-S1 part|to adv|kinda verb|control-Inf-S pron|it-Prs-Acc-S3 adp|with pron|your-Prs-Gen-S2 noun|head cconj|but sconj|since pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|that-Dem~aux|would-Fin-S aux|be-Inf-S noun|kind adp|of adj|difficult-S1 sconj|for pron|you-Prs-Acc-S2 part|to verb|see-Inf-S pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adv|actually adv|just verb|go-Part-Pres-S~part|to verb|use-Inf-S pron|my-Prs-Gen-S1 noun|hand-Acc .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|NSUBJ-PASS 4|6|AUX 5|6|AUX-PASS 6|0|ROOT 7|9|CASE 8|9|DET 9|6|OBL 10|12|CASE 11|12|AMOD 12|9|NMOD 13|14|CC 14|12|CONJ 15|17|MARK 16|17|ADVMOD 17|14|ACL 18|17|OBJ 19|21|CASE 20|21|NMOD-POSS 21|17|OBL 22|33|CC 23|27|MARK 24|27|NSUBJ 25|27|COP 26|27|NSUBJ 27|33|ADVCL 28|33|NSUBJ 29|33|AUX 30|33|COP 31|33|ADVMOD 32|31|FIXED 33|6|CONJ 34|37|MARK 35|37|NSUBJ 36|37|MARK 37|33|CSUBJ 38|42|NSUBJ 39|42|AUX 40|42|ADVMOD 41|42|ADVMOD 42|37|CCOMP 43|44|MARK 44|42|XCOMP 45|46|NMOD-POSS 46|44|OBJ 47|6|PUNCT
+*S5:	and it is actually very difficult I tried it and I had a very difficult time targeting and holding it there and everything like that . 1520415_1526794
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adv|actually adv|very adj|difficult-S1 pron|I-Prs-Nom-S1 verb|try-Fin-Ind-Past-S1 pron|it-Prs-Acc-S3 cconj|and pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr det|a-Ind-Art adv|very adj|difficult-S1 noun|time-Acc verb|target-Ger-S cconj|and verb|hold-Part-Pres-S pron|it-Prs-Acc-S3 adv|there cconj|and pron|everything-Tot-S1 adp|like pron|that-Dem .
+%gra:	1|6|CC 2|6|EXPL 3|6|COP 4|6|ADVMOD 5|6|ADVMOD 6|0|ROOT 7|8|NSUBJ 8|6|ADVCL-RELCL 9|8|OBJ 10|12|CC 11|12|NSUBJ 12|6|CONJ 13|16|DET 14|15|ADVMOD 15|16|AMOD 16|12|OBJ 17|16|ACL 18|19|CC 19|17|CONJ 20|19|OBJ 21|19|ADVMOD 22|23|CC 23|16|CONJ 24|25|CASE 25|23|NMOD 26|6|PUNCT
+*S5:	so let's say we wanna say &-um (0.8) &{l=DEVICE_SPEAKING who's that ? 1527015_1532299
+%mor:	adv|so verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|say-Inf-S pron|we-Prs-Nom-P1 verb|want-Fin-Ind-Pres-P1~part|to verb|say-Inf-S pron|who-Int~aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|6|NSUBJ 6|4|CCOMP 7|8|MARK 8|6|XCOMP 9|11|NSUBJ 10|11|COP 11|8|CCOMP 12|2|PUNCT
+*S5:	&}l=DEVICE_SPEAKING who's that so we have the question mark (.) we hadta find it hold it (.) find it hold it (.) &{l=DEVICE_SPEAKING who's that ? 1539655_1545441
+%mor:	pron|who-Int~aux|be-Fin-Ind-Pres-S3 pron|that-Dem adv|so pron|we-Prs-Nom-P1 verb|have-Fin-Ind-Pres-P1 det|the-Def-Art noun|question noun|mark-Acc pron|we-Prs-Nom-P1 verb|have-Fin-Ind-Past-P1-irr~part|to verb|find-Inf-S pron|it-Prs-Acc-S3 verb|hold-Inf-S pron|it-Prs-Acc-S3 verb|find-Inf-S pron|it-Prs-Acc-S3 verb|hold-Inf-S pron|it-Prs-Acc-S3 pron|who-Int~aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|6|NSUBJ-OUTER 2|3|COP 3|6|REPARANDUM 4|6|ADVMOD 5|6|NSUBJ 6|0|ROOT 7|9|DET 8|9|COMPOUND 9|6|OBJ 10|11|NSUBJ 11|9|ACL-RELCL 12|13|MARK 13|11|XCOMP 14|13|OBJ 15|13|XCOMP 16|15|OBJ 17|15|XCOMP 18|17|OBJ 19|17|XCOMP 20|19|OBJ 21|23|NSUBJ 22|23|COP 23|19|ADVCL-RELCL 24|6|PUNCT
+*S5:	&}l=DEVICE_SPEAKING and it would it'd tell you [/] &~wh you know ask who's that ? 1546002_1548804
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|would-Fin-S pron|it-Prs-Nom-S3~aux|would-Fin-S verb|tell-Inf-S pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 verb|ask-Inf-S pron|who-Int~aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|6|CC 2|6|NSUBJ-OUTER 3|6|AUX 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|8|NSUBJ 8|6|CCOMP 9|8|CCOMP 10|12|NSUBJ 11|12|COP 12|9|CCOMP 13|6|PUNCT
+*S5:	&-um so basically it's [/] it's very similar to pressing the button (.) and when the head pointer's on you can also press buttons . 1549265_1555288
+%mor:	adv|so adv|basically pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|very adj|similar-S1 sconj|to verb|press-Part-Pres-S det|the-Def-Art noun|button-Acc cconj|and adv|when det|the-Def-Art noun|head noun|pointer~aux|be-Fin-Ind-Pres-S3 adp|on pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|press-Inf-S noun|button-Plur-Acc .
+%gra:	1|6|ADVMOD 2|6|ADVMOD 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|8|MARK 8|6|ADVCL 9|10|DET 10|8|OBJ 11|21|CC 12|17|ADVMOD 13|15|DET 14|15|COMPOUND 15|17|NSUBJ 16|17|COP 17|21|ADVCL 18|21|NSUBJ 19|21|AUX 20|21|ADVMOD 21|6|CONJ 22|21|OBJ 23|6|PUNCT
+*S5:	so +... 1555189_1555689
+%mor:	adv|so +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	&=pressing_buttons &{l=DEVICE_SPEAKING I want to play with Ginny . 1559112_1560452
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 part|to verb|play-Inf-S adp|with propn|Ginny .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|6|CASE 6|4|OBL 7|2|PUNCT
+*S5:	&}l=DEVICE_SPEAKING so anyway that's how the head pointing works . 1561373_1563614
+%mor:	adv|so intj|anyway pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|how det|the-Def-Art noun|head noun|point-Ger verb|work-Fin-Ind-Pres-S3 .
+%gra:	1|5|ADVMOD 2|5|DISCOURSE 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|8|DET 7|8|COMPOUND 8|9|NSUBJ 9|5|ADVCL-RELCL 10|5|PUNCT
+*S5:	&-um but then you also need to be able to store and retrieve messages . 1564875_1569080
+%mor:	cconj|but adv|then pron|you-Prs-Nom-S2 adv|also verb|need-Fin-Ind-Pres-S2 part|to aux|be-Inf-S adj|able-S1 part|to verb|store-Inf-S cconj|and verb|retrieve-Inf-S noun|message-Plur-Acc .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|8|MARK 7|8|COP 8|5|XCOMP 9|10|MARK 10|8|XCOMP 11|12|CC 12|10|CONJ 13|10|OBJ 14|5|PUNCT
+*S5:	so (.) in_order_to store or retrieve we need to go back into our toolbox (.) and (.) let's say we wanna say (.) hm what do we wanna say ? 1569962_1579474
+%mor:	adv|so propn|inorderto noun|store cconj|or verb|retrieve-Fin-Imp-S pron|we-Prs-Nom-P1 verb|need-Fin-Ind-Pres-P1 part|to verb|go-Inf-S adv|back adp|into pron|our-Prs-Gen-P1 noun|toolbox cconj|and verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|say-Inf-S pron|we-Prs-Nom-P1 verb|want-Fin-Ind-Pres-P1~part|to verb|say-Inf-S intj|hm pron|what-Int-S1 aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|want-Inf-S~part|to verb|say-Inf-S ?
+%gra:	1|7|ADVMOD 2|3|COMPOUND 3|7|NSUBJ 4|5|CC 5|3|CONJ 6|7|NSUBJ 7|0|ROOT 8|9|MARK 9|7|XCOMP 10|9|ADVMOD 11|13|CASE 12|13|NMOD-POSS 13|9|OBL 14|15|CC 15|7|CONJ 16|15|OBJ 17|15|XCOMP 18|19|NSUBJ 19|17|CCOMP 20|21|MARK 21|19|XCOMP 22|26|DISCOURSE 23|28|OBJ 24|26|AUX 25|26|NSUBJ 26|17|CCOMP 27|28|MARK 28|26|XCOMP 29|7|PUNCT
+*S5:	let's just make a [/] a simple one . 1580765_1582807
+%mor:	verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 adv|just verb|make-Inf-S det|a-Ind-Art adj|simple-S1 noun|one-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|4|ADVMOD 4|1|XCOMP 5|7|DET 6|7|AMOD 7|4|OBJ 8|1|PUNCT
+*S5:	and we're just gonna do one button . 1582868_1584269
+%mor:	cconj|and pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 adv|just verb|go-Part-Pres-S~part|to verb|do-Inf-S num|one noun|button-Acc .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|7|MARK 7|5|XCOMP 8|9|NUMMOD 9|7|OBJ 10|5|PUNCT
+*S5:	so I'm gonna press store (.) that light comes on (.) and then all I do is I press (.) the key sequence I want (.) and then I press record . 1584190_1591600
+%mor:	adv|so pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|press-Inf-S noun|store-Acc det|that-Def-Dem-Sing noun|light verb|come-Fin-Ind-Pres-S3 adp|on cconj|and adv|then det|all-Def-Tot pron|I-Prs-Nom-S1 verb|do-Fin-Ind-Pres-S1 aux|be-Fin-Ind-Pres-S3 pron|I-Prs-Nom-S1 verb|press-Fin-Ind-Pres-S1 det|the-Def-Art adj|key-S1 noun|sequence-Acc pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 cconj|and adv|then pron|I-Prs-Nom-S1 verb|press-Fin-Ind-Pres-S1 noun|record-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|9|DET 9|10|NSUBJ 10|7|ACL-RELCL 11|10|COMPOUND-PRT 12|19|CC 13|19|ADVMOD 14|19|NSUBJ-OUTER 15|16|NSUBJ 16|14|ACL-RELCL 17|19|COP 18|19|NSUBJ 19|4|CONJ 20|22|DET 21|22|AMOD 22|19|OBJ 23|24|NSUBJ 24|22|ACL-RELCL 25|28|CC 26|28|ADVMOD 27|28|NSUBJ 28|19|CONJ 29|28|OBJ 30|4|PUNCT
+*S5:	&=pushing_button cool . 1592421_1592921
+%mor:	adj|cool-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	oop (.) my memory's full . 1592782_1594904
+%mor:	verb|oop-Fin-Imp-S pron|my-Prs-Gen-S1 noun|memory~part|s adj|full-S1 .
+%gra:	1|0|ROOT 2|3|NMOD-POSS 3|5|NMOD-POSS 4|3|CASE 5|1|OBJ 6|1|PUNCT
+*S5:	so I actually have to go through and erase something if I want to go and store that . 1595046_1599304
+%mor:	adv|so pron|I-Prs-Nom-S1 adv|actually verb|have-Fin-Ind-Pres-S1 part|to verb|go-Inf-S adp|through cconj|and verb|erase-Inf-S pron|something-Ind-S1 sconj|if pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 part|to verb|go-Inf-S cconj|and verb|store-Inf-S pron|that-Dem .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|9|CC 9|6|CONJ 10|9|OBJ 11|13|MARK 12|13|NSUBJ 13|9|ADVCL 14|15|MARK 15|13|XCOMP 16|17|CC 17|15|CONJ 18|15|OBJ 19|4|PUNCT
+*S5:	so what we're gonna do is we're gonna press a key here (0.4) &{l=DEVICE_SPEAKING I want to play with Sammy . 1599995_1610152
+%mor:	adv|so pron|what-Rel-S1 pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S~part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S~part|to verb|press-Inf-S det|a-Ind-Art noun|key-Acc adv|here pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 part|to verb|play-Inf-S adp|with propn|Sammy .
+%gra:	1|11|ADVMOD 2|11|NSUBJ-OUTER 3|5|NSUBJ 4|5|AUX 5|2|ACL-RELCL 6|7|MARK 7|5|XCOMP 8|11|COP 9|11|NSUBJ 10|11|AUX 11|0|ROOT 12|13|MARK 13|11|XCOMP 14|15|DET 15|13|OBJ 16|13|ADVMOD 17|18|NSUBJ 18|11|PARATAXIS 19|20|MARK 20|18|XCOMP 21|22|CASE 22|20|OBL 23|11|PUNCT
+*S5:	&}l=DEVICE_SPEAKING and we're gonna erase that . 1609812_1611574
+%mor:	cconj|and pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S~part|to verb|erase-Inf-S pron|that-Dem .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|4|PUNCT
+*S5:	so all I have to do is (.) press the key sequence press erase (.) it'll beep and then I press erase again (.) and then it goes through and erases . 1611615_1618534
+%mor:	adv|so det|all-Def-Tot pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 verb|press-Inf-S det|the-Def-Art adj|key-S1 noun|sequence noun|press noun|erase-Acc pron|it-Prs-Nom-S3~aux|will-Fin-S verb|beep-Inf-S cconj|and adv|then pron|I-Prs-Nom-S1 verb|press-Fin-Ind-Pres-S1 verb|erase-Inf-S adv|again cconj|and adv|then pron|it-Prs-Nom-S3 verb|go-Fin-Ind-Pres-S3 adp|through cconj|and verb|erase-Fin-Ind-Pres-S3 .
+%gra:	1|8|ADVMOD 2|8|NSUBJ-OUTER 3|4|NSUBJ 4|2|ACL-RELCL 5|6|MARK 6|4|XCOMP 7|8|COP 8|0|ROOT 9|13|DET 10|13|AMOD 11|13|COMPOUND 12|13|COMPOUND 13|8|OBJ 14|16|NSUBJ 15|16|AUX 16|8|PARATAXIS 17|20|CC 18|20|ADVMOD 19|20|NSUBJ 20|8|CONJ 21|20|XCOMP 22|21|ADVMOD 23|26|CC 24|26|ADVMOD 25|26|NSUBJ 26|20|CONJ 27|26|COMPOUND-PRT 28|29|CC 29|26|CONJ 30|8|PUNCT
+*S5:	now if you want to review every single one of the messages and you want to erase them one by one (.) it takes a very long time because you just press this review button (.) and you &~k and it basically will go through at this corner and go through every single combination that you have for this one button here . 1618975_1634494
+%mor:	adv|now sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|review-Inf-S det|every-Def-Tot adj|single-S1 noun|one-Acc adp|of det|the-Def-Art noun|message-Plur cconj|and pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 part|to verb|erase-Inf-S pron|they-Prs-Acc-P3 num|one adp|by noun|one pron|it-Prs-Nom-S3 verb|take-Fin-Ind-Pres-S3 det|a-Ind-Art adv|very adj|long-S1 noun|time-Acc sconj|because pron|you-Prs-Nom-S2 adv|just verb|press-Fin-Ind-Pres-S2 det|this-Def-Dem-Sing noun|review noun|button-Acc cconj|and pron|you-Prs-Acc-S2 cconj|and pron|it-Prs-Nom-S3 adv|basically aux|will-Fin-S verb|go-Inf-S adp|through adp|at det|this-Def-Dem-Sing noun|corner cconj|and verb|go-Inf-S adp|through det|every-Def-Tot adj|single-S1 noun|combination pron|that-Rel pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 adp|for det|this-Def-Dem-Sing num|one noun|button adv|here .
+%gra:	1|23|ADVMOD 2|4|MARK 3|4|NSUBJ 4|23|ADVCL 5|6|MARK 6|4|XCOMP 7|9|DET 8|9|AMOD 9|6|OBJ 10|12|CASE 11|12|DET 12|9|NMOD 13|15|CC 14|15|NSUBJ 15|23|CONJ 16|17|MARK 17|15|XCOMP 18|17|OBJ 19|17|OBJ 20|21|CASE 21|17|OBL 22|23|EXPL 23|0|ROOT 24|27|DET 25|26|ADVMOD 26|27|AMOD 27|23|OBJ 28|31|MARK 29|31|NSUBJ 30|31|ADVMOD 31|23|ADVCL 32|34|DET 33|34|COMPOUND 34|31|OBJ 35|41|CC 36|41|NSUBJ 37|41|CC 38|41|NSUBJ 39|41|ADVMOD 40|41|AUX 41|23|CONJ 42|41|ADVMOD 43|45|CASE 44|45|DET 45|41|OBL 46|47|CC 47|41|CONJ 48|51|CASE 49|51|DET 50|51|AMOD 51|47|OBL 52|54|OBJ 53|54|NSUBJ 54|51|ACL-RELCL 55|58|CASE 56|58|DET 57|58|NUMMOD 58|54|OBL 59|54|ADVMOD 60|23|PUNCT
+*S5:	so (.) it and it'll (.) if it stops erasing . 1634775_1638157
+%mor:	adv|so pron|it-Prs-Nom-S3 cconj|and pron|it-Prs-Nom-S3~aux|will-Fin-S sconj|if pron|it-Prs-Nom-S3 verb|stop-Fin-Ind-Pres-S3 verb|erase-Ger-S .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|CC 4|5|EXPL 5|0|ROOT 6|8|MARK 7|8|NSUBJ 8|5|ADVCL 9|8|XCOMP 10|5|PUNCT
+*S5:	it takes a while to actually erase the messages once that erase light goes out I can continue . 1638617_1642580
+%mor:	pron|it-Prs-Nom-S3 verb|take-Fin-Ind-Pres-S3 det|a-Ind-Art noun|while-Acc part|to adv|actually verb|erase-Inf-S det|the-Def-Art noun|message-Plur-Acc sconj|once det|that-Def-Dem-Sing noun|erase noun|light verb|go-Fin-Ind-Pres-S3 adp|out pron|I-Prs-Nom-S1 aux|can-Fin-S verb|continue-Inf-S .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|OBJ 5|7|MARK 6|7|ADVMOD 7|2|CSUBJ 8|9|DET 9|7|OBJ 10|14|MARK 11|13|DET 12|13|COMPOUND 13|14|NSUBJ 14|7|ADVCL 15|14|COMPOUND-PRT 16|18|NSUBJ 17|18|AUX 18|2|PARATAXIS 19|2|PUNCT
+*S5:	&-um but that's (.) how you erase and record . 1642560_1648524
+%mor:	cconj|but pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|how pron|you-Prs-Nom-S2 verb|erase-Fin-Ind-Pres-S2 cconj|and verb|record-Fin-Ind-Pres-S2 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|6|NSUBJ 6|4|ADVCL-RELCL 7|8|CC 8|6|CONJ 9|4|PUNCT
+*S5:	and (.) you can also &-uh as I was saying <you can use remote> [/] &~headsw you can use remote switches you can use &-um like if you have an eight keypad you can use eight different switches that all come in &~may maybe have one (.) you know relate to one position on that key pad . 1651366_1666864
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also sconj|as pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr verb|say-Part-Pres-S pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S adj|remote-S1 noun|switch-Plur-Acc pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S sconj|like sconj|if pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art num|eight noun|keypad-Acc pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S num|eight adj|different-S1 noun|switch-Plur-Acc pron|that-Rel det|all-Def-Tot verb|come-Fin-Ind-Pres-P3 adp|in adv|maybe verb|have-Fin-Ind-Pres-P3 num|one pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 verb|relate-Inf-S adp|to num|one noun|position adp|on det|that-Def-Dem-Sing adj|key-S1 noun|pad .
+%gra:	1|16|CC 2|3|NSUBJ 3|16|REPARANDUM 4|16|ADVMOD 5|8|MARK 6|8|NSUBJ 7|8|AUX 8|16|ADVCL 9|11|NSUBJ 10|11|AUX 11|8|CCOMP 12|13|AMOD 13|11|OBJ 14|16|NSUBJ 15|16|AUX 16|0|ROOT 17|26|MARK 18|20|MARK 19|20|NSUBJ 20|26|ADVCL 21|23|DET 22|23|NUMMOD 23|20|OBJ 24|26|NSUBJ 25|26|AUX 26|16|CCOMP 27|29|NUMMOD 28|29|AMOD 29|26|OBJ 30|32|NSUBJ 31|32|NSUBJ 32|29|ACL-RELCL 33|32|COMPOUND-PRT 34|35|ADVMOD 35|26|PARATAXIS 36|35|OBJ 37|38|NSUBJ 38|36|ACL-RELCL 39|36|ACL-RELCL 40|42|CASE 41|42|NUMMOD 42|39|OBL 43|46|CASE 44|46|DET 45|46|AMOD 46|42|NMOD 47|16|PUNCT
+*S5:	&-um you can also use this as a keyboard emulator (.) by &-um &~pu loading in a specific program into this and putting an (.) overlay with letters on it [/] it hooks into the computer and it also does that &-um you can also (.) alright yeah . 1668766_1684944
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|use-Inf-S pron|this-Dem-S1 adp|as det|a-Ind-Art noun|keyboard noun|emulator sconj|by verb|load-Part-Pres-S adp|in det|a-Ind-Art adj|specific-S1 noun|program-Acc adp|into pron|this-Dem-S1 cconj|and verb|put-Part-Pres-S det|a-Ind-Art noun|overlay-Acc adp|with noun|letter-Plur adp|on pron|it-Prs-Acc-S3 noun|hook-Plur adp|into det|the-Def-Art noun|computer cconj|and pron|it-Prs-Nom-S3 adv|also verb|do-Fin-Ind-Pres-S3 sconj|that pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also intj|alright intj|yeah .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|9|CASE 7|9|DET 8|9|COMPOUND 9|4|OBL 10|11|MARK 11|4|ADVCL 12|11|COMPOUND-PRT 13|15|DET 14|15|AMOD 15|11|OBJ 16|17|CASE 17|11|OBL 18|19|CC 19|11|CONJ 20|21|DET 21|19|OBJ 22|23|CASE 23|19|OBL 24|25|CASE 25|26|NMOD-POSS 26|19|OBL 27|29|CASE 28|29|DET 29|26|NMOD 30|33|CC 31|33|NSUBJ 32|33|ADVMOD 33|4|CONJ 34|36|MARK 35|36|NSUBJ 36|33|CCOMP 37|38|ADVMOD 38|33|CCOMP 39|4|DISCOURSE 40|4|PUNCT
+*S5:	here's a reviewing of the messages . 1685525_1686966
+%mor:	adv|here~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|review-Ger adp|of det|the-Def-Art noun|message-Plur .
+%gra:	1|0|ROOT 2|1|COP 3|4|DET 4|1|NSUBJ 5|7|CASE 6|7|DET 7|4|NMOD 8|1|PUNCT
+*S5:	&{l=DEVICE_SPEAKING a@l one . 1687248_1688169
+%mor:	l|a-Ind-Art noun|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S5:	g@l one . 1688911_1689671
+%mor:	l|gram num|one .
+%gra:	1|0|ROOT 2|1|DEP 3|1|PUNCT
+*S5:	do it again . 1690594_1691334
+%mor:	verb|do-Fin-Imp-S pron|it-Prs-Acc-S3 adv|again .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|ADVMOD 4|1|PUNCT
+*S5:	a@l one . 1692758_1693278
+%mor:	l|a-Ind-Art noun|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*S5:	h@l one . 1694020_1694760
+%mor:	l|h num|one .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S5:	I want it . 1696104_1696944
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 pron|it-Prs-Acc-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*S5:	&}l=DEVICE_SPEAKING now the a@l one h@l one all those things <those are> [/] &-um those are called auditory prompts (.) and you can actually change those you can personalize them to your specific &-um Alpha Talker (.) keyboard . 1697025_1707404
+%mor:	adv|now det|the-Def-Art l|a-Ind-Art num|one l|h noun|one det|all-Def-Tot det|that-Def-Dem-Plur noun|thing-Plur pron|that-Dem-P1 aux|be-Fin-Ind-Pres-P3 verb|call-Part-Past-S adj|auditory-S1 noun|prompt-Plur cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S adv|actually verb|change-Inf-S pron|that-Dem-P1 pron|you-Prs-Nom-S2 aux|can-Fin-S verb|personalize-Inf-S pron|they-Prs-Acc-P3 adp|to pron|your-Prs-Gen-S2 adj|specific-S1 propn|Alpha noun|talker noun|keyboard .
+%gra:	1|6|ADVMOD 2|6|DET 3|6|DET 4|5|NUMMOD 5|6|COMPOUND 6|0|ROOT 7|9|DET-PREDET 8|9|DET 9|6|NSUBJ 10|12|NSUBJ-PASS 11|12|AUX-PASS 12|9|ACL-RELCL 13|14|AMOD 14|12|XCOMP 15|19|CC 16|19|NSUBJ 17|19|AUX 18|19|ADVMOD 19|6|CONJ 20|19|OBJ 21|23|NSUBJ 22|23|AUX 23|20|ACL-RELCL 24|23|OBJ 25|30|CASE 26|30|NMOD-POSS 27|30|AMOD 28|30|COMPOUND 29|30|COMPOUND 30|23|OBL 31|6|PUNCT
+*S5:	so if you want this auditory prompt to be me (.) then you can change that simply by going into the toolbox (.) selecting your auditory prompts (.) and then going from there . 1707645_1717704
+%mor:	adv|so sconj|if pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 det|this-Def-Dem-Sing adj|auditory-S1 noun|prompt-Acc part|to aux|be-Inf-S pron|I-Prs-Acc-S1 adv|then pron|you-Prs-Nom-S2 aux|can-Fin-S verb|change-Inf-S pron|that-Dem adv|simply sconj|by verb|go-Part-Pres-S adp|into det|the-Def-Art noun|toolbox verb|select-Ger-S pron|your-Prs-Gen-S2 adj|auditory-S1 noun|prompt-Plur-Acc cconj|and adv|then verb|go-Part-Pres-S adp|from adv|there .
+%gra:	1|14|ADVMOD 2|4|MARK 3|4|NSUBJ 4|14|ADVCL 5|7|DET 6|7|AMOD 7|4|OBJ 8|10|MARK 9|10|COP 10|4|XCOMP 11|14|ADVMOD 12|14|NSUBJ 13|14|AUX 14|0|ROOT 15|14|OBJ 16|14|ADVMOD 17|18|MARK 18|14|ADVCL 19|21|CASE 20|21|DET 21|18|OBL 22|18|ADVCL 23|25|NMOD-POSS 24|25|AMOD 25|22|OBJ 26|28|CC 27|28|ADVMOD 28|22|CONJ 29|30|CASE 30|28|OBL 31|14|PUNCT
+*S5:	so those things like let's say you couldn't see very well or you couldn't focus on things you could actually have an earphone (.) and you can turn on auditory prompt so anytime you hit something it'll tell you what it is (.) and then you press it again to select it . 1717865_1729744
+%mor:	adv|so det|that-Def-Dem-Plur noun|thing-Plur adp|like verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|say-Inf-S pron|you-Prs-Nom-S2 aux|could-Fin-S~part|not verb|see-Inf-S adv|very adv|well cconj|or pron|you-Prs-Nom-S2 aux|could-Fin-S~part|not verb|focus-Inf-S adp|on noun|thing-Plur pron|you-Prs-Nom-S2 aux|could-Fin-S adv|actually verb|have-Inf-S det|a-Ind-Art noun|earphone-Acc cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|turn-Inf-S adp|on adj|auditory-S1 noun|prompt-Acc adv|so adv|anytime pron|you-Prs-Nom-S2 verb|hit-Fin-Ind-Pres-S2 pron|something-Ind-S1 pron|it-Prs-Nom-S3~aux|will-Fin-S verb|tell-Inf-S pron|you-Prs-Acc-S2 pron|what-Int-S1 pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 cconj|and adv|then pron|you-Prs-Nom-S2 verb|press-Fin-Ind-Pres-S2 pron|it-Prs-Acc-S3 adv|again part|to verb|select-Inf-S pron|it-Prs-Acc-S3 .
+%gra:	1|5|ADVMOD 2|3|DET 3|5|NSUBJ 4|5|MARK 5|0|ROOT 6|5|OBJ 7|5|XCOMP 8|11|NSUBJ 9|11|AUX 10|11|ADVMOD 11|7|CCOMP 12|13|ADVMOD 13|11|ADVMOD 14|18|CC 15|18|NSUBJ 16|18|AUX 17|18|ADVMOD 18|5|CONJ 19|20|CASE 20|18|OBL 21|24|NSUBJ 22|24|AUX 23|24|ADVMOD 24|20|ACL-RELCL 25|26|DET 26|24|OBJ 27|30|CC 28|30|NSUBJ 29|30|AUX 30|5|CONJ 31|30|COMPOUND-PRT 32|33|AMOD 33|30|OBJ 34|35|ADVMOD 35|30|ADVMOD 36|37|NSUBJ 37|35|ADVCL-RELCL 38|37|OBJ 39|41|NSUBJ 40|41|AUX 41|30|PARATAXIS 42|41|IOBJ 43|41|CCOMP 44|45|NSUBJ 45|43|COP 46|49|CC 47|49|ADVMOD 48|49|NSUBJ 49|41|CONJ 50|49|OBJ 51|49|ADVMOD 52|53|MARK 53|49|ADVCL 54|53|OBJ 55|5|PUNCT
+*S5:	and in (.) it's very useful when scanning (be)cause it'll go down and scan the rows (.) and it'll tell you the first icon in each row alright ? 1730185_1738917
+%mor:	cconj|and adp|in pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|very adj|useful-S1 adv|when verb|scan-Part-Pres-S sconj|because pron|it-Prs-Nom-S3~aux|will-Fin-S verb|go-Inf-S adp|down cconj|and verb|scan-Inf-S det|the-Def-Art noun|row-Plur-Acc cconj|and pron|it-Prs-Nom-S3~aux|will-Fin-S verb|tell-Inf-S pron|you-Prs-Acc-S2 det|the-Def-Art adj|first-S1 noun|icon-Acc adp|in det|each-Def-Tot noun|row intj|alright ?
+%gra:	1|6|CC 2|6|ADVMOD 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|8|ADVMOD 8|6|ADVCL 9|12|MARK 10|12|NSUBJ 11|12|AUX 12|8|ADVCL 13|12|COMPOUND-PRT 14|15|CC 15|12|CONJ 16|17|DET 17|15|OBJ 18|21|CC 19|21|NSUBJ 20|21|AUX 21|6|CONJ 22|21|IOBJ 23|25|DET 24|25|AMOD 25|21|OBJ 26|28|CASE 27|28|DET 28|25|NMOD 29|6|DISCOURSE 30|6|PUNCT
+*S5:	&-um one other thing you can also do themes (.) where you can actually set . 1739258_1743644
+%mor:	num|one adj|other-S1 noun|thing-Ger pron|you-Prs-Nom-S2 aux|can-Fin-S adv|also verb|do-Inf-S noun|theme-Plur-Acc adv|where pron|you-Prs-Nom-S2 aux|can-Fin-S adv|actually verb|set-Inf-S .
+%gra:	1|3|NUMMOD 2|3|AMOD 3|0|ROOT 4|7|NSUBJ 5|7|AUX 6|7|ADVMOD 7|3|ACL-RELCL 8|7|OBJ 9|13|ADVMOD 10|13|NSUBJ 11|13|AUX 12|13|ADVMOD 13|8|ACL-RELCL 14|3|PUNCT
+*S5:	say alright let's say I'm in the house theme . 1743705_1745787
+%mor:	verb|say-Fin-Imp-S intj|alright verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|say-Inf-S pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adp|in det|the-Def-Art noun|house noun|theme .
+%gra:	1|0|ROOT 2|3|DISCOURSE 3|1|CCOMP 4|3|OBJ 5|3|XCOMP 6|11|NSUBJ 7|11|COP 8|11|CASE 9|11|DET 10|11|COMPOUND 11|5|CCOMP 12|1|PUNCT
+*S5:	so that means that every button (.) that every first button hasta do with house . 1745908_1749974
+%mor:	adv|so pron|that-Dem verb|mean-Fin-Ind-Pres-S3 sconj|that det|every-Def-Tot noun|button-Acc pron|that-Rel det|every-Def-Tot adj|first-S1 noun|button noun|hasta verb|do-Fin-Ind-Pres-S adp|with noun|house .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|12|MARK 5|6|DET 6|3|OBJ 7|12|OBJ 8|11|DET 9|11|AMOD 10|11|COMPOUND 11|12|NSUBJ 12|6|ACL-RELCL 13|14|CASE 14|12|OBL 15|3|PUNCT
+*S5:	so then when you set the theme to be the house they don't ever have to press that as the first button . 1750195_1754181
+%mor:	adv|so adv|then adv|when pron|you-Prs-Nom-S2 verb|set-Fin-Ind-Pres-S2 det|the-Def-Art noun|theme-Acc part|to aux|be-Inf-S det|the-Def-Art noun|house pron|they-Prs-Nom-P3 aux|do-Fin-Ind-Pres-P3~part|not adv|ever verb|have-Inf-S part|to verb|press-Inf-S pron|that-Dem adp|as det|the-Def-Art adj|first-S1 noun|button .
+%gra:	1|16|ADVMOD 2|16|ADVMOD 3|5|ADVMOD 4|5|NSUBJ 5|16|ADVCL 6|7|DET 7|5|OBJ 8|11|MARK 9|11|COP 10|11|DET 11|5|XCOMP 12|16|NSUBJ 13|16|AUX 14|16|ADVMOD 15|16|ADVMOD 16|0|ROOT 17|18|MARK 18|16|XCOMP 19|18|OBJ 20|23|CASE 21|23|DET 22|23|AMOD 23|18|OBL 24|16|PUNCT
+*S5:	they just have to press the second and third buttons . 1753961_1755984
+%mor:	pron|they-Prs-Nom-P3 adv|just verb|have-Fin-Ind-Pres-P3 part|to verb|press-Inf-S det|the-Def-Art adj|second-S1 cconj|and adj|third-S1 noun|button-Plur-Acc .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|10|DET 7|10|AMOD 8|9|CC 9|7|CONJ 10|5|OBJ 11|3|PUNCT
+*S5:	&-um and that can be handy &-uh sometimes however the person can't switch outta that mode unless they can work the control panel . 1756725_1762764
+%mor:	cconj|and pron|that-Dem aux|can-Fin-S aux|be-Inf-S adj|handy-S1 adv|sometimes adv|however det|the-Def-Art noun|person aux|can-Fin-S~part|not verb|switch-Inf-S adp|outta det|that-Def-Dem-Sing noun|mode sconj|unless pron|they-Prs-Nom-P3 aux|can-Fin-S verb|work-Inf-S det|the-Def-Art noun|control noun|panel-Acc .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|COP 5|0|ROOT 6|5|ADVMOD 7|12|ADVMOD 8|9|DET 9|12|NSUBJ 10|12|AUX 11|12|ADVMOD 12|5|ADVCL 13|15|CASE 14|15|DET 15|12|OBL 16|19|MARK 17|19|NSUBJ 18|19|AUX 19|12|ADVCL 20|22|DET 21|22|COMPOUND 22|19|OBJ 23|5|PUNCT
+*S5:	so &-um a few of the pros and cons I saw it was a little bit difficult &-um to review the messages it was hard to &-um &~contr use the control panel without real good motor control and targeting . 1763805_1774804
+%mor:	adv|so det|a-Ind-Art adj|few-S1 adp|of det|the-Def-Art noun|pro-Plur cconj|and noun|con-Plur pron|I-Prs-Nom-S1 verb|see-Fin-Ind-Past-S1-irr pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr det|a-Ind-Art adj|little-S1 noun|bit adj|difficult-S1 part|to verb|review-Inf-S det|the-Def-Art noun|message-Plur-Acc pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|hard-S1 part|to verb|use-Inf-S det|the-Def-Art noun|control noun|panel-Acc adp|without adj|real-S1 adj|good-S1 noun|motor noun|control cconj|and noun|target-Ger .
+%gra:	1|16|ADVMOD 2|3|DET 3|16|NSUBJ 4|6|CASE 5|6|DET 6|3|NMOD 7|8|CC 8|6|CONJ 9|10|NSUBJ 10|6|ACL-RELCL 11|16|EXPL 12|16|COP 13|15|DET 14|15|AMOD 15|16|OBL-UNMARKED 16|0|ROOT 17|18|MARK 18|16|CSUBJ 19|20|DET 20|18|OBJ 21|23|EXPL 22|23|COP 23|20|ACL-RELCL 24|25|MARK 25|23|CSUBJ 26|28|DET 27|28|COMPOUND 28|25|OBJ 29|33|CASE 30|33|AMOD 31|33|AMOD 32|33|COMPOUND 33|25|OBL 34|35|CC 35|33|CONJ 36|16|PUNCT
+*S5:	&-um you really need to have a_lot_o(f) thought into stuff before you start recording just because of all the overlapping symbols and things like that you wanna know exactly what this person needs to say . 1775605_1784024
+%mor:	pron|you-Prs-Nom-S2 adv|really verb|need-Fin-Ind-Pres-S2 part|to verb|have-Inf-S noun|alotof noun|thought-Acc adp|into noun|stuff sconj|before pron|you-Prs-Nom-S2 verb|start-Fin-Ind-Pres-S2 verb|record-Ger-S adv|just adp|because adp|of det|all-Def-Tot det|the-Def-Art adj|overlapping-S1 noun|symbol-Plur cconj|and noun|thing-Plur adp|like pron|that-Dem pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|know-Inf-S adv|exactly pron|what-Int-S1 det|this-Def-Dem-Sing noun|person verb|need-Fin-Ind-Pres-S3 part|to verb|say-Inf-S .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|7|COMPOUND 7|5|OBJ 8|9|CASE 9|5|OBL 10|12|MARK 11|12|NSUBJ 12|5|ADVCL 13|12|XCOMP 14|20|ADVMOD 15|20|CASE 16|15|FIXED 17|20|DET-PREDET 18|20|DET 19|20|AMOD 20|13|OBL 21|22|CC 22|20|CONJ 23|24|CASE 24|22|NMOD 25|26|NSUBJ 26|20|ACL-RELCL 27|28|MARK 28|26|XCOMP 29|30|ADVMOD 30|28|OBJ 31|32|DET 32|33|NSUBJ 33|30|ACL-RELCL 34|35|MARK 35|33|XCOMP 36|3|PUNCT
+*S5:	&-um and then the clarity of the recording can be difficult the recordings you heard are all on the high quality (.) so that would only be (.) it'd only give you three and a half minutes of recording time . 1784725_1794358
+%mor:	cconj|and adv|then det|the-Def-Art noun|clarity adp|of det|the-Def-Art noun|recording-Ger aux|can-Fin-S aux|be-Inf-S adj|difficult-S1 det|the-Def-Art noun|recording-Plur pron|you-Prs-Nom-S2 verb|hear-Fin-Ind-Past-S2-irr aux|be-Fin-Ind-Pres-P3 det|all-Def-Tot adp|on det|the-Def-Art adj|high-S1 noun|quality sconj|so pron|that-Dem aux|would-Fin-S adv|only aux|be-Inf-S pron|it-Prs-Nom-S3~aux|would-Fin-S adv|only verb|give-Inf-S pron|you-Prs-Acc-S2 num|three cconj|and det|a-Ind-Art noun|half noun|minute-Plur-Acc sconj|of verb|record-Ger-S noun|time-Acc .
+%gra:	1|10|CC 2|10|ADVMOD 3|4|DET 4|10|NSUBJ 5|7|CASE 6|7|DET 7|4|NMOD 8|10|AUX 9|10|COP 10|0|ROOT 11|12|DET 12|20|NSUBJ 13|14|NSUBJ 14|12|ACL-RELCL 15|20|COP 16|10|ADVMOD 17|20|CASE 18|20|DET 19|20|AMOD 20|10|OBL 21|29|ADVMOD 22|29|NSUBJ-OUTER 23|29|AUX 24|29|ADVMOD 25|29|REPARANDUM 26|29|NSUBJ 27|29|AUX 28|29|ADVMOD 29|10|PARATAXIS 30|29|IOBJ 31|35|NUMMOD 32|34|CC 33|34|DET 34|31|CONJ 35|29|OBJ 36|37|MARK 37|35|ACL 38|37|OBJ 39|10|PUNCT
+*S5:	however (.) there're some of the pros are that it's it is real speech . 1794819_1797843
+%mor:	adv|however pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 det|some-Def-Ind adp|of det|the-Def-Art noun|pro-Plur aux|be-Fin-Ind-Pres-P3 sconj|that pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adj|real-S1 noun|speech .
+%gra:	1|3|ADVMOD 2|3|EXPL 3|0|ROOT 4|3|NSUBJ 5|7|CASE 6|7|DET 7|4|NMOD 8|15|COP 9|15|MARK 10|15|NSUBJ 11|15|COP 12|15|NSUBJ 13|15|COP 14|15|AMOD 15|3|PARATAXIS 16|3|PUNCT
+*S5:	it sounds more natural . 1797724_1798724
+%mor:	pron|it-Prs-Nom-S3 verb|sound-Fin-Ind-Pres-S3 adv|more adj|natural-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|2|XCOMP 5|2|PUNCT
+*S5:	you can put some inflection into your voice . 1798705_1800427
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|put-Inf-S det|some-Def-Ind noun|inflection-Acc adp|into pron|your-Prs-Gen-S2 noun|voice .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|8|CASE 7|8|NMOD-POSS 8|3|OBL 9|3|PUNCT
+*S5:	&-um the icons make you know &~mem remembering things somewhat easy . 1800468_1803672
+%mor:	det|the-Def-Art noun|icon-Plur verb|make-Fin-Ind-Pres-P3 pron|you-Prs-Acc-S2 verb|know-Inf-S verb|remember-Ger-S noun|thing-Plur-Acc adv|somewhat adj|easy-S1 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|XCOMP 6|5|XCOMP 7|6|OBJ 8|9|ADVMOD 9|6|XCOMP 10|3|PUNCT
+*S5:	and it's very customizeable . 1803793_1804774
+%mor:	cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|very adj|customizeable-S1 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*S5:	you can customize your scanning speed . 1805015_1806917
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|customize-Inf-S pron|your-Prs-Gen-S2 noun|scanning-Ger noun|speed-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|NMOD-POSS 5|6|COMPOUND 6|3|OBJ 7|3|PUNCT
+*S5:	you can customize your acceptance rates . 1806818_1808720
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|customize-Inf-S pron|your-Prs-Gen-S2 noun|acceptance noun|rate-Plur-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|NMOD-POSS 5|6|COMPOUND 6|3|OBJ 7|3|PUNCT
+*S5:	&-um you can put stickers on things . 1809082_1811024
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|put-Inf-S noun|sticker-Plur-Acc adp|on noun|thing-Plur .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*S5:	you can have <all sorts of> [/] &-um all sorts of things that you can change to the way you like them and what you need them for . 1811065_1817312
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|have-Inf-S det|all-Def-Tot noun|sort-Plur-Acc adp|of noun|thing-Plur pron|that-Rel pron|you-Prs-Nom-S2 aux|can-Fin-S verb|change-Inf-S adp|to det|the-Def-Art noun|way pron|you-Prs-Nom-S2 verb|like-Fin-Ind-Pres-S2 pron|they-Prs-Acc-P3 cconj|and pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|need-Fin-Ind-Pres-S2 pron|they-Prs-Acc-P3 adp|for .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|CASE 7|5|NMOD 8|11|OBJ 9|11|NSUBJ 10|11|AUX 11|7|ACL-RELCL 12|14|CASE 13|14|DET 14|11|OBL 15|16|NSUBJ 16|14|ACL-RELCL 17|16|OBJ 18|19|CC 19|14|CONJ 20|21|NSUBJ 21|19|ACL-RELCL 22|21|OBJ 23|3|PUNCT 24|3|PUNCT
+*S5:	alright &-um any questions ? 1817572_1819394
+%mor:	intj|alright det|any-Def-Ind noun|question-Plur ?
+%gra:	1|3|DISCOURSE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*S5:	(0.4) and there's a_lot more that I could have done with this guy [?] &=laughs there was so much stuff I was like . 1824145_1828608
+%mor:	cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|alot adj|more-Cmp-S1 pron|that-Rel pron|I-Prs-Nom-S1 aux|could-Fin-S aux|have-Inf-S verb|do-Part-Past-S-irr adp|with det|this-Def-Dem-Sing noun|guy pron|there-Int-S1 verb|be-Fin-Ind-Past-S3-irr adv|so adj|much-S1 noun|stuff pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adp|like .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|3|NSUBJ 5|3|NSUBJ 6|10|OBJ 7|10|NSUBJ 8|10|AUX 9|10|AUX 10|5|ACL-RELCL 11|13|CASE 12|13|DET 13|10|OBL 14|15|EXPL 15|3|PARATAXIS 16|17|ADVMOD 17|18|AMOD 18|15|NSUBJ 19|20|NSUBJ 20|18|ACL-RELCL 21|20|ADVMOD 22|3|PUNCT
+*S1:	okay I'm curious how do you connect eight different switches to that machine ? 1828228_1830690
+%mor:	intj|okay pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adj|curious-S1 adv|how aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|connect-Inf-S num|eight adj|different-S1 noun|switch-Plur-Acc adp|to det|that-Def-Dem-Sing noun|machine ?
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|8|ADVMOD 6|8|AUX 7|8|NSUBJ 8|4|CCOMP 9|11|NUMMOD 10|11|AMOD 11|8|OBJ 12|14|CASE 13|14|DET 14|8|OBL 15|4|PUNCT
+*S5:	you connect eight switches through either +//. 1830910_1833532
+%mor:	pron|you-Prs-Nom-S2 verb|connect-Fin-Ind-Pres-S2 num|eight noun|switch-Plur-Acc adp|through det|either-Def-Tot +//.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NUMMOD 4|2|OBJ 5|6|CASE 6|2|OBL 7|2|PUNCT
+*S5:	I think it's this one . 1834373_1835873
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|one .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|NSUBJ 4|6|COP 5|6|DET 6|2|CCOMP 7|2|PUNCT
+*S5:	y@l .
+%mor:	l|y .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	uhuh .
+%mor:	intj|uhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	yeah .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S5:	yeah it it's actually +//. 1835474_1836274
+%mor:	intj|yeah pron|it-Prs-Nom-S3 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|actually +//.
+%gra:	1|4|DISCOURSE 2|1|NSUBJ 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*S5:	they had &-um a price for (.) the eight different switch is a hundred and twenty five dollars for the extra large targets [?] . 1838756_1847782
+%mor:	pron|they-Prs-Nom-P3 verb|have-Fin-Ind-Past-P3-irr det|a-Ind-Art noun|price-Acc adp|for det|the-Def-Art num|eight adj|different-S1 noun|switch aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art num|hundred cconj|and num|twenty num|five noun|dollar-Plur adp|for det|the-Def-Art adj|extra-S1 adj|large-S1 noun|target-Plur .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|9|CASE 6|9|DET 7|9|NUMMOD 8|9|AMOD 9|4|NMOD 10|16|COP 11|16|DET 12|16|NUMMOD 13|16|CC 14|15|COMPOUND 15|16|NUMMOD 16|2|CONJ 17|21|CASE 18|21|DET 19|21|AMOD 20|21|AMOD 21|16|NMOD 22|2|PUNCT
+*S1:	I think that's why we don't have xxx . 1906415_1908520
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|why pron|we-Prs-Nom-P1 aux|do-Fin-Ind-Pres-P1~part|not verb|have-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|NSUBJ 4|5|COP 5|2|CCOMP 6|9|NSUBJ 7|9|AUX 8|9|ADVMOD 9|5|ADVCL-RELCL 10|2|PUNCT
+*S5:	yeah &=unintelligible_speech_until_end . 1922228_1922728
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+@End
