@@ -1,0 +1,1194 @@
+@UTF8
+@PID:	11312/a-00065607-1
+@Begin
+@Languages:	eng
+@Participants:	S1 Teacher, SUF Student, S2 Student, S3 Student, S4 Student, S5 Student, SUM Student, SS Student, S6 Student, S7 Student, S8 Student, S11 Student, SU1 Teacher, S9 Student, SU12 Student, S10 Student, SU9 Student
+@Options:	CA
+@ID:	eng|MICASE|S1|27;|male|NS||Teacher|SG||
+@ID:	eng|MICASE|SUF|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S2|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S3|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S4|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S5|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|SUM|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|SS|20;||NS||Student|SU||
+@ID:	eng|MICASE|S6|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S7|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S8|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S11|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|SU1|27;|male|NS||Teacher|SG||
+@ID:	eng|MICASE|S9|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|SU12|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S10|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|SU9|20;|female|NS||Student|SU||
+@Media:	lab500su089, audio
+@Date:	13-MAR-2000
+@Situation:	Classroom, East Hall
+*S1:	okay thanks &-um so this should be kinda cool &-um and to confound things I am really high on cough syrup (.) so &-um +/. 2085_10152
+*SUF:	neato +/.
+*S1:	+, you guys are all sort_of floating . 11293_12554
+*S1:	it's really cool . 12454_13234
+*S1:	&-um so the last few weeks we've been talking about &-um experimental design and (.) statistics (.) and we're just about wrapping up the teaching part of the semester and we're gonna move into the final project part . 13395_26354
+*S1:	so what I wanted to do today was to sort_of just go over some of the concepts that we've talked about (.) and &-uh focus on issues that're gonna be important for actually designing your study . 26255_35414
+*S1:	&-um probably the most important concept and some stuff we've talked about I just wanna (.) focus on it again (.) talk about it in a little more depth (.) are issues about validity and confounds . 35955_45273
+*S1:	and (.) as you'll remember the [/] the whole point of running an experiment as compared to a nonexperiment (.) is that we can make (.) causal inferences . 47555_56246
+*S1:	we can infer that &-um change in our independent variable results in change in the dependent variable . 56547_61554
+*S1:	that our independent variable causes (.) the change . 61845_64909
+*S1:	manipulate independent variable (.) you observe your dependent variable . 65330_68134
+*S1:	&-um and as we've talked about (.) if you don't do it right (.) a study that you design could (.) lead you to make a conclusion (.) that isn't actually valid . 68855_80894
+*S1:	and we're gonna just talk about some more (.) some subtle some not so subtle (.) confounds and problems (.) and just to make sure you guys feel (.) comfortable with these things because (.) starting next class you're gonna hafta start thinking about what your project is gonna be . 81935_94794
+*S1:	so (.) you should at least start thinking about ideas (.) topics that you're interested in (.) and next class we're gonna start talking about how you'd actually run a study to (.) get at those questions . 94895_103214
+*S1:	so (.) what I wanted to start with (.) just an example of a pretty famous psychological task (.) that was actually invented at Michigan . 104895_113128
+*S1:	actually no it wasn't invented at Michigan it was invented by (.) I guess it was . 113970_117054
+*S1:	it was a dissertation of a professor who's now at Michigan (.) who was a graduate student at Michigan (.) who published it when he was working at [/] at &-uh Bell Labs . 116755_124108
+*S1:	but anyway (.) it's called a lexical decision task . 124610_127114
+*S1:	and (.) you guys may have seen this in some of the studies you were run in Psych one eleven . 127955_132280
+*S1:	basically the job is you get two words (.) and &-um your job is to decide if they're both words or if one of (th)em &~is isn't a word . 132701_140351
+*S1:	so you get strings of letters (.) they may be words . 140472_142634
+*S1:	in this case (.) the word bread (.) the word butter are both (.) words . 142375_145619
+*S1:	and (.) what you're +//. 146942_149346
+*S1:	what they're actually interested in (.) is only in the times where the words are actually real words . 149146_154374
+*S1:	and what they do is sometimes you'll get a word like bread first (.) and then the next thing you'll get is a word like butter (.) which is semantically [/] &~rel semantically related . 155355_162954
+*S1:	so the idea is that if the way memory is structured is such that (.) like concepts are close together (.) then seeing bread will prime (.) the term butter and the word butter'll be responded to faster (.) than a nonrelated word . 163775_179174
+*S1:	so if you compare (.) response time of &-uh indicating that butter is a word to in the same situation indicating that the word nurse (.) is a word (.) if butter is faster than nurse then it indicates that there's semantic relations between words and that you're actually doing something called semantic priming . 179265_196004
+*S1:	so that the way your memory is structured (.) activating the word bread activates all related concepts including butter (.) whereas nurse isn't a related concept . 196625_203434
+*S1:	&-um &-um the bottom part is boring . 203555_210224
+*S1:	&-um and the whole point of lexical decision task is to demonstrate that congruent pairs are processed (.) faster than incongruent pairs . 210865_217593
+*S1:	and this is an experimental task that's been &~design it was designed in the late sixties and it's been run (.) a million times since then . 218595_225544
+*S1:	but (.) just because the task is a good task doesn't mean that an experiment using that task is gonna be (.) a valid experiment . 226665_232364
+*S1:	(0.4) and (.) when we're talking about the validity of an experiment (.) we're talking about how +... 237205_243883
+*S1:	&~th the extent to which one's findings can be shown to be (.) valid in the real world or correspond to the way the real world is . 246365_253755
+*S1:	and there's all [/] &~s all different types of validity and we talked about (.) a few of (th)em &-uh &~f about a month ago . 254697_259844
+*S1:	but (.) I just wanna go over them and talk about them in this context (.) and talk about some other (.) studies and some problems and (.) your job later is gonna be to figure out what's wrong with some studies . 260585_269644
+*S1:	so (.) if the independent variable really causes a change in the dependent variable (.) then we say that a study is internally valid . 271185_278744
+*S1:	so (.) if my manipulation of the word relatedness is actually what's causing (.) this difference in speed between nurse and butter (.) then I could say that it's an internally valid study my independent variable is (.) causing a change in my dependent variable . 280465_295344
+*S1:	however (.) if it's not internally valid there could be something else that's leading to the problem . 296635_302540
+*S1:	so a true internally valid study (.) you would control everything else . 302840_306123
+*S1:	you would control the frequency of the words . 306303_307984
+*S1:	so for example if butter (.) turns out to be twice as frequent in the English language as the word nurse (.) then the reason you respond quickly to butter might be because of [?] the frequency of the word as opposed to relatedness (.) of the concepts . 308125_321364
+*S1:	&-um if the length of the word makes a difference . 322265_324108
+*S1:	if it turns out that (.) because butter is [/] is a two syllable word and nurse is a one syllable word (.) if you +//. 324510_330484
+*S1:	it turns out that you respond quicker to two syllable words (.) then (.) maybe you're not actually showing this &~bu bread butter effect (.) but in fact you're showing (.) a two syllable one syllable word effect . 330465_342364
+*S1:	so (.) if these things are held constant you've got an internally valid study . 343865_347634
+*S1:	if they're not (.) if there's something else going on (.) then it's not internally valid . 347455_351144
+*S1:	another example is if you have a hundred people taking part in the study and (.) the first fifty people see pairs of related words (.) and then the second set of fifty subjects see (.) sets of unrelated words (.) and you compare performance and you still find a difference (.) you still &~c you [/] you can't be sure you've got internal validity because there's other things going on . 351945_358902
+*S1:	okay (.) and (.) how would we get around this problem (.) of having the first fifty people in one condition (.) and the first fifty in another condition ? 375235_381884
+*S1:	(0.8) okay you're running a study (.) and you've got a hundred subjects . 389715_393597
+*S1:	the first fifty come in and you just point them to the (.) condition A room . 394358_397640
+*S1:	and after they get in there then the next fifty you point them to the condition B room (.) and (.) you see a difference in their performance . 398041_403724
+*S1:	is it condition A and condition B that's causing the difference (.) can you be sure of that ? 404895_408161
+*S2:	you have to do randomization .
+*S1:	you have to do some type of randomization . 412391_413592
+*S1:	right . 413894_414394
+*S1:	so what might be making a difference is that (.) the two conditions are different for more than just (.) relatedness and unrelatedness . 414615_420182
+*S1:	it &~t might turn out that the first fifty people are more highly motivated . 421545_423988
+*S1:	or that the (.) first fifty people are better readers . 425151_428034
+*S1:	and that (.) you know there was a sign up there and they so they read it first so they signed up first or something . 428096_432273
+*S1:	if you don't (.) if you don't remove the systematicity (.) between the conditions that isn't (.) part of your independent variable (.) you can't be sure that it's your independent variable that's making a difference . 433655_444554
+*S1:	so the goal is that (.) you wanna try to remove the possibility of confounds (.) of other (.) variables affecting your independent variable in different ways . 446825_455677
+*S1:	you guys should remember stuff about confounds . 457060_458781
+*S1:	even though you've been quizzed on it you still have to know this stuff . 458682_460764
+*S1:	so (.) that's internal validity . 462465_464068
+*S1:	the next type of validity (.) is construct validity . 465916_468703
+*S1:	(0.9) and (.) basically (.) construct validity involves a_couple_of things . 477865_482174
+*S1:	first of all (.) it involves the operationalization of (.) your concepts . 482014_486624
+*S1:	so (.) if you're interested in intelligence (.) you have to operationalize what [/] what your variables are . 488325_496177
+*S1:	you have to come up with something that (.) you think reflects intelligence . 495817_498361
+*S1:	if you're interested in &-um +... 498402_500144
+*S1:	any other independent variable &-um height for example (.) you hafta have an operational variable . 503785_510734
+*S1:	so you would use &-um inches as opposed to people's perception of somebody's height . 510615_514780
+*S1:	you want something that (.) can be measured and compared . 514761_517184
+*S1:	in addition to operationalizing it (.) you also hafta be able to come up with a way to test it so that (.) you can be sure that (.) you're able to &~dif differentiate your theory from other theories . 518805_527539
+*S1:	and this is kind_of related to falsifiability . 528241_529883
+*S1:	if you run a study (.) and (.) your results can be interpreted as supporting your theory (.) or supporting an alternative theory (.) then your study isn't very (.) construct valid . 531605_542424
+*S1:	because (.) you're finding a result and you're saying look (.) it supports my theory . 543635_546917
+*S1:	but (.) the guy that you're trying to [/] to show (.) whose theory's wrong (.) he says the same thing (.) your theory didn't do anything . 547137_553041
+*S1:	it just wasted money (.) and wasted time and (.) gave some (.) Psych one eleven students some credit . 552861_557644
+*S1:	so (.) what you wanna be able to do is have (.) operationally defined (.) theories (.) and you wanna be able to discriminate your theory from alternative theories . 558305_566184
+*S1:	&-um in a particularly bizarre study (.) McGinnis &-um had people do something similar to a lexical decision task (.) where people saw (.) either vulgar words or nonvulgar words . 567865_580784
+*S1:	and this was run (.) I think like in the early seventies . 580465_583149
+*S1:	and (.) basically they would see a word on the screen (.) and they would have to say the word . 584813_590724
+*S1:	and sometimes the word would be a vulgar word (.) sometimes there would be a nonvulgar word . 591765_595793
+*S1:	and (.) McGinnis measured (.) how long it took before the person said the word . 596255_600584
+*S1:	and (.) his theory was that it takes longer to perceive vulgar words than nonvulgar words . 601945_607172
+*S1:	that (.) something in the perceptual apparatus of human cognition makes it more difficult to perceive vulgar words than nonvulgar words (.) for some reason . 608494_615864
+*S1:	well there're some problems with this study (.) even though it got published and everything else . 617495_620858
+*S1:	one is that (.) the word perceive (.) they're saying that it's +//. 621480_625404
+*S1:	that it hasta do with perceiving vulgar words (.) and by measuring the time it takes you to say something (.) what you're actually getting at is the time it takes you to perceive the word . 625415_633284
+*S1:	well (.) as you guys should know from (.) like the second week of Psych thirty forty (.) the subtractive method (.) you can't be sure (.) what else is going on . 634415_643183
+*S1:	there's perception (.) there's also production . 643023_644764
+*S1:	mkay ?
+*S1:	you're measuring how long it takes somebody to say the words (.) so it may turn out that (.) the problem isn't necessarily perceiving the word (.) that slows you down . 646245_655484
+*S1:	it may be that (.) you read the word just as quickly whether it's vulgar or nonvulgar but (.) you pause when you're about to say a vulgar word because maybe (.) you sort_of don't feel comfortable saying vulgar words . 655185_664404
+*S1:	so (.) rather than measuring (.) perception what he's actually measuring is something that includes perception and production and maybe something else going on . 665565_674624
+*S1:	the idea is that (.) he thought he had a theory (.) that he was trying to support (.) but in fact he was supporting a whole bunch of different theories and he &~w wasn't really ruling out many theories . 675285_684484
+*S1:	(0.5) so the goal (.) the whole point (.) is to be able to rule out other possible theories . 689885_697584
+*S1:	(0.8) so you can kind_of think of [/] of the scientific method as sort_of a competition . 705175_710118
+*S1:	like other people want their theories to be right and you want your theories to be right (.) and you wanna run studies that you could show that your theories are right and that theirs aren't . 710779_717844
+*S1:	so the whole point of construct validity is (.) to get rid of other explanations and show that you're right . 719185_724171
+*S1:	there's another problem with McGinnis' study . 723952_728357
+*S1:	and that is that it lacks external validity (.) or that it might lack external validity . 729520_732984
+*S1:	and external validity is (.) the extent to which (.) what you're finding can hold true in other (.) situations . 734885_742223
+*S1:	other times (.) other people (.) other locations (.) and (.) if we were (.) to try to make some type of public policy or something else based on a study like McGinnis' (.) we may run into some trouble . 743315_756704
+*S1:	because that was (.) done in the seventies (.) and now it's the (.) two thousands (.) the [/] the [/] the zeroes (.) the naughties (.) something &-um it might be that [/] that vulgar words in society are different . 757635_772744
+*S1:	I mean just the fact that the Fox (.) network exists has increased the number of vulgar words that people talk about in the shows like NYPD Blue and the whole &-uh Monica Lewinsky affair . 772645_781937
+*S1:	all sorts of vulgar concepts are talked about much more frequently now than they &~wer may have been in the seventies . 782238_786644
+*S1:	so (.) if you were to try to say that the results (.) assuming that all the other problems were fine (.) if you were trying to talk about the results of the McGinnis study and talk about how it applies today (.) you might run into some trouble because the world has changed . 788125_800344
+*S1:	so the goal of external validity is to rule out the possibility that your findings (.) are only specific to a person or an environment (.) or something very small . 802815_811966
+*S1:	you want +//. 811947_812587
+*S1:	external validity means you can apply your results and your findings to (.) a number of different areas . 812668_817874
+*S1:	(0.9) so (.) you run a study and you find out (.) that &-um the mean$n the score in one condition is different than the mean score in another condition . 828475_838628
+*S1:	so (.) I'll move back up to the top in just a moment . 840452_842754
+*S1:	but (.) you find out that you're doing a study of &-uh dyads in conversation (.) you count the number of times men touch women and the number of times women touch men . 842935_851914
+*S1:	and you find out that twenty five times (.) men touch women and only twenty two times women touch men and you say look there's a difference . 852995_858723
+*S1:	see twenty five is different than twenty two (.) so there's two different numbers so I found a difference . 858604_862589
+*S1:	but you're not actually gonna say that because why +..? 863612_865514
+*S1:	okay I'll give you a hint it says +/. 870625_873227
+*SUF:	it's not .
+*S1:	+, it right here +/. 872887_873607
+*SUF:	+, yeah +/. 873188_873688
+*S1:	+, the [/] &~f the fact is that we rely on statistical tests (.) to determine whether (.) just by chance we would've found this difference . 874389_881494
+*S1:	and (.) it'd be very hard to show these two being statistically significant because we're only talking about a small sample (.) and three isn't really big enough . 882355_891000
+*S1:	&-um so (.) this is an example of statistical validity . 891481_897224
+*S1:	and (.) this is (.) regardless of whether you have all these other (.) validity problems (.) regardless of whether you have internal validity (.) or &-uh external validity or construct validity . 899645_908944
+*S1:	the fact is you're gonna get some numbers (.) and you have to decide if the numbers are the same or different . 909425_914892
+*S1:	if (.) the two conditions or three conditions of your independent variable (.) are resulting in (.) similar results or different results (.) are they the same groups or different groups . 914853_923424
+*S1:	so first of all you have to choose the appropriate test . 924345_926247
+*S1:	and (.) hopefully you guys have at least a general idea that you're not supposed to look for (.) correlations when you're looking at differences and you're not supposed to use ANOVAs when you're looking at [/] &~r at how similar things are . 927770_937464
+*S1:	there're certain rules about using just the right test . 938005_939786
+*S1:	&-um then there's also issues that we're not gonna get into too much but (.) there are issues about the [/] the assumptions that you're making about your test . 940528_948118
+*S1:	&-um one example is that reaction time data is not normally distributed . 948759_952464
+*S1:	reaction time data (.) if you take how long it takes people to respond to some stimulus (.) are nearly always positively skewed . 953685_960695
+*S1:	there's a bunch of examples that happen really early on (.) and then there's a really long tail off to one way . 961337_966604
+*S1:	and if you're doing the study and you're using reaction time data (.) you can't run ANOVAs on pure reaction time data because they violate an assumption of the ANOVA which is that distributions are normal . 968145_978444
+*S1:	so if you guys decide to do reaction time data we hafta (.) change (th)em &-um there's a few different ways you can change (th)em &-um basically you're normalizing them and you end up talking about things like z@l scores (.) which allow you to [/] &-uh to compare reaction time data to other data . 978995_992554
+*S1:	(0.5) so (.) and then finally (.) your results &=laughs shouldn't be due to chance alone . 998475_1004565
+*S1:	and that was the whole point about the twenty two versus twenty five (.) instances of men and women touching each_other . 1005427_1009914
+*S1:	you wanna rely on something (.) that will allow you to talk about what the likelihood that your results were discovered by chance versus (.) whether you would find it again if you ran the study again . 1011495_1021494
+*S1:	(0.6) mkay &-um so there's a few more types of validity that (.) we'll just sort of (.) well there's one more that we'll buzz through really quickly . 1028205_1035457
+*S1:	which is ecological validity . 1037802_1039424
+*S1:	which is basically (.) very closely related to external validity (.) and we probably won't ask you to compare the two of (th)em together . 1040295_1046339
+*S1:	but (.) ecological validity is basically (.) how likely are these findings to occur in the real world if you ran (.) the laboratory study ? 1046680_1052924
+*S1:	so (.) is this phenomenon just something that exists in the lab or is it something that (.) exists in the real world ? 1053505_1058404
+*S1:	so (.) in a lab you try to control for all sorts of things &-um and if you're interested in [/] in how working memory works and how many words people can recall and you decide to give (th)em a study where they have these nonsense words that they have to recall (.) so you give (th)em a list of [/] of things like waf@q (.) buv@q (.) all sorts of words that don't have any real meaning . 1060605_1077424
+*S1:	and then you see after thirty seconds how many of ten words can they recall (.) and you find out it's six (.) can you say that this (.) six out_of ten is gonna hold for sentences and real words ? 1078285_1089424
+*S1:	(0.4) if you talk to people in marketing (.) a_lot_of times they'll (.) abuse psychological results . 1093105_1099223
+*S1:	they'll say that such and such study shows that people can recall sixty percent of presented information so therefore if you're (.) if you have a commercial you should present the important information three times because it'll be more likely to be recalled and all sorts of things like that (.) when in fact they're trying to extract (.) a real world use for something that might not necessarily be true . 1099085_1105323
+*S1:	it might turn out that people are much better at (.) recalling words if they're in a context or if they're real words . 1120745_1126193
+*S1:	which makes sense (.) because you already have a sort_of a mental structure for real words and not for [/] for false words . 1126995_1133384
+*S1:	&-um and you could think of (.) an example if I give you a list of [/] &-um of nine letters (.) and I ask you to recall them (.) and I just chose nine letters randomly (.) <you would> [/] you would get a few right . 1134325_1147524
+*S1:	but if those same nine letters (.) if I gave you (.) FBI (.) CIA (.) NBC (.) everybody would recall all nine of them . 1147545_1154755
+*S1:	because you have meaning related to the second set and you didn't really have any meaning related to (.) the random letters . 1155236_1160824
+*S1:	so if you tried to use random letters and extract meaning and how they'd be existing in the real world (.) you'd [/] you'd run into some troubles . 1162905_1169243
+*S1:	so (.) the goal of ecological validity is to make sure that (.) what you're measuring is something that is related to the real world and not just a laboratory phenomenon . 1169965_1178924
+*S1:	now may turn out that all you're really interested in is something in the lab (.) and that's fine but (.) you shouldn't then think that you can talk about the real world that way . 1180665_1188164
+*S1:	(0.6) so are there questions so far (.) about this stuff ? 1195085_1196907
+*S1:	the many flavors of validity ? 1198450_1199911
+*S1:	(0.4) mkay so let's talk about some studies and (.) sort_of tear (th)em apart if we can +... 1205020_1208624
+*S1:	you'll remember that the enemy of (.) validity is the confound . 1212245_1215208
+*S1:	and we hate confounds . 1216751_1217612
+*S1:	and a confound is when a change in the dependent variable can be caused by (.) something that isn't the independent variable . 1219916_1226264
+*S1:	because you haven't separated the independent variable and whatever this other variable is +... 1226655_1230604
+*S1:	so (.) Anne Treisman (.) another famous psychologist &-um developed a task called the visual search task . 1235045_1244278
+*S1:	and your job was to [/] to see a whole bunch of (.) letters . 1244920_1248444
+*S1:	there're t@ls and o@ls (.) a whole bunch of (th)em on a screen (.) and your job is to find the green T and there's a bunch of green o@ls and black t@ls (.) which are called distracters . 1248885_1257439
+*S1:	but there's one target (.) your green T +... 1258301_1260324
+*S1:	and so she ran a study (.) where her independent variable was the number of distracters . 1263445_1267150
+*S1:	so she either had four (.) distracters ten distracters or sixteen distracters (.) and half of the distracters were (.) green o@ls and half of the distracters were black t@ls . 1268352_1276924
+*S1:	and then &~the there was one green T in the middle . 1278005_1279948
+*S1:	and (.) her dependent variable was that she measured (.) how long it took people to detect whether the green T was there or not . 1281892_1289004
+*S1:	so in some cases there was no green T and they hadta &~r say no (.) other case there was a green T and they hadta say yes . 1288725_1293571
+*S1:	and you look at how long it takes (th)em to say yes . 1293391_1295574
+*S1:	and what she found (.) was that as the total number of distracters increases (.) the reaction time increases . 1297377_1302744
+*S1:	so (.) when there are (.) ten distracters it takes longer to find (.) the T than if there're only four distracters . 1304085_1309818
+*S1:	and if there's sixteen it takes longer than ten and four so +... 1309920_1312244
+*S1:	so you would conclude (.) that the number of distracters affects (.) the ability to find the target . 1315005_1320573
+*S1:	well it turns out (.) that (.) there're some issues of internal validity . 1323118_1327204
+*S1:	for example (.) and this is (.) this bottom thing is kind_of what the task looks like but (.) it's done really poorly but +... 1328465_1335015
+*S1:	the problem is there's some internal validity issues . 1334655_1340244
+*S1:	so (.) when there's four distracters there's two black t@ls and two green o@ls (.) and when there's ten there's five and five (.) and when there's sixteen there's eight and eight . 1341485_1347954
+*S1:	now there could be three things that're causing this increase (.) or [/] &~th or decrease in reaction time . 1349698_1354464
+*S1:	it could be that (.) your independent variable's having this effect . 1357345_1360749
+*S1:	that the sheer number of distracters will affect (.) the speed with which you can identify the target . 1360569_1367239
+*S1:	that's example number one . 1368020_1369802
+*S1:	your independent variable's making a difference . 1369463_1370984
+*S1:	but there's two other alternative hypotheses . 1371655_1373358
+*S1:	one is that it's just the number of green o@ls that increases (.) reaction time . 1374824_1378834
+*S1:	so that (.) the number of things that're the same color as the target are really what's making a difference (.) or it could be the number of black t@ls that're making the difference (.) so the number of things that're the same shape (.) makes a difference . 1380375_1390734
+*S1:	but because (.) the number of green o@ls and black t@ls and the number of distracters all varied in the same way (.) you have no way of separating them . 1391575_1400229
+*S1:	did you follow me on that part ? 1402333_1403534
+*S1:	mkay this is an important concept (.) the idea that (.) just because your [/] &~inde your independent variable moves (.) from four to ten to sixteen . 1405115_1411242
+*S1:	if something else increases at the same rate (.) then you can't be sure if it's your independent variable that's making a difference or one of those other things that's increasing at the same rate . 1412044_1420374
+*S1:	so what she should have done (.) is run the study at four and she should've had &-um one to three distracters of each type (.) and then she should've done it at ten and she should've had (.) one to nine or one &~t yeah one to nine distracters of each type (.) and she should've run it at sixteen with one to fifteen distracters of each type . 1421575_1438084
+*S1:	and then she could've found out that (.) it could be the number of distracters (.) or it could be the number of distracters of the same color or the number of distracters of the same shape . 1438245_1445920
+*S1:	and she would've been able to get at that problem . 1446201_1447904
+*S1:	but (.) because she didn't do that (.) she's unable to get around the confound (.) which is that the number of distracters total (.) is highly related with number of the distracters of each type . 1448705_1459264
+*S1:	(0.4) so (.) that is sort_of (.) a summary of some of the stuff that we talked about last time in a way to sort_of bring (.) some of the ideas we've talked about more recently (.) together . 1464145_1472384
+*S1:	&-um starting next week you guys are gonna have &-um basically I'm gonna stop talking to you about new stuff (.) and you guys are gonna start talking to me about ideas that you've had for your final projects . 1473185_1485014
+*S1:	&-um you can work in (.) groups of up to two (.) and you're gonna (.) design the study (.) run it on each_other . 1485955_1493334
+*S1:	write it up (.) and then you guys are each gonna (.) each group'll make fun of the other groups to (.) you know sort_of do what [/] what we call peer review (.) and &-um then I get to grade you &-um so what I'd like to do now (.) before we go on to talking about &-um the lab and doing some more look at +//. 1493965_1512094
+*S1:	work looking at confounds I wanna just do a quiz review (.) because on Wednesday (.) you guys have your fourth and final quiz . 1512115_1517502
+*S1:	so (.) if you could take out your lists of terms to know and (.) lemme know if you have any questions about things from (.) list number four . 1518524_1526054
+*S1:	(0.16) yep ? 1542835_1543335
+*S3:	what's the difference between repeated measures and +/. 1543135_1549925
+*S3:	+, and yeah (.) wait no within subjects ? 1549505_1550426
+*S1:	repeated measures and within subjects . 1550106_1551748
+*S1:	&-um it's really +//. 1552470_1554212
+*S1:	they're really referring to the same thing . 1554112_1555754
+*S1:	&-um repeated measures talks about the type of statistical test you do (.) and within subjects talks about the design you're doing . 1556035_1561423
+*S1:	so (.) a within subjects design means that each subject takes part in every condition (.) in all the different cells of your design . 1562104_1568734
+*S1:	so you compare each person with themselves . 1569395_1571157
+*S1:	and (.) when you're running a statistical test (.) you run a statistical test called a repeated measures ANOVA because each person is measured repeatedly . 1573162_1580294
+*S1:	and so the thing you should remember is that <when you> [/] when you've got a within subjects design (.) you use a repeated measures ANOVA . 1581255_1587264
+*S1:	because between subjects (.) people don't get measured repeatedly they only get measured once +... 1588247_1592854
+*S3:	wait can you say that again ? 1597886_1599067
+*S3:	I didn't get it .
+*S1:	in a between subjects design (.) people don't get measured repeatedly . 1598928_1602452
+*S1:	they only get measured (.) once . 1603114_1604995
+*S1:	so you wouldn't use a repeated measures ANOVA . 1605537_1607539
+*S3:	could you use a between subjects ANOVA then ? 1607159_1611384
+*S1:	you would use +//. 1611765_1612685
+*S1:	it's not called a between subjects ANOVA it's just sort of (.) it's just called an ANOVA (.) a one way or a two way or a thirty way ANOVA . 1612446_1617914
+*S1:	&-um and if you've got a mixed design you use a repeated measures ANOVA and you also include some between subjects variables . 1618535_1624364
+*S1:	you don't hafta know too much about it because fortunately we let SPSS do all the hard work . 1625205_1629693
+*S1:	but (.) the key is that within subjects there's repeated measures and between subjects there's not repeated measures +... 1630355_1635624
+*S4:	huh ?
+*S1:	yep ?
+*S4:	so what's a between subjects ANOVA ? 1640466_1642608
+*S1:	between subjects ANOVA is just (.) a regular ANOVA . 1642208_1643870
+*S1:	(0.5) .
+*S5:	what's a (.) crossover interaction ? 1643510_1644371
+*S1:	a crossover interaction (.) &=unrolls_screen . 1654205_1655246
+*SUF:	uhoh &=laughs .
+*S1:	that's right (.) we're doing the board . 1659873_1661095
+*S1:	okay (.) so you have a graph (.) and we're interested in &-uh SAT performance . 1661155_1667044
+*S1:	and we're interested in SAT performance (.) let's do something fun . 1668065_1670689
+*S1:	&-um of people who became psychology majors versus people who became engineering majors . 1670610_1676322
+*S1:	okay ? 1676443_1676943
+*S1:	so (.) we have our psych majors and we have our engineering majors (.) and we look at math and verbal scores . 1677705_1687742
+*S1:	and this is score . 1688004_1688724
+*S1:	and (.) say two hundred (.) eight hundred . 1691025_1694869
+*S1:	now (.) we could assume engineering majors because they tend to be (.) geeky . 1695851_1701298
+*S1:	do we have any engineering majors in here ? 1701199_1702780
+*SUM:	no .
+*S1:	no (.) okay . 1704122_1704963
+*S1:	well then we can make fun of them . 1704843_1706004
+*S1:	&-um engineering majors tend to be more math oriented than psych majors . 1706145_1709511
+*S1:	as a general rule (.) and of_course (.) you know there are exceptions (.) but we're gonna pretend that they tend to be more mathematically oriented . 1709853_1715324
+*S1:	&=writes:board so they'll do better than psych majors on (.) their (.) math part of their SATs . 1715485_1721861
+*S1:	well (.) psych majors aren't that bad +... 1721722_1723104
+*S1:	mkay ?
+*S1:	but it turns out that (.) engineering majors (.) even though they're much better than psych majors in math (.) they're really horrible with verbal . 1727065_1734373
+*S1:	right ? 1735194_1735694
+*S1:	and (.) part of it could be that there's a higher percentage of nonnative English speakers in &-um engineering so it's harder for them to do well on [/] on an English verbal test . 1735455_1743694
+*S1:	it might just be that (.) you know they their mathematical abilities so far surpass their verbal abilities that you know they've got like these little puny parts of their right brain or something . 1743775_1751634
+*S1:	but (.) whatever the reason (.) we'll say that &-um their verbal scores are about here (.) and psych people (.) although they're not (.) great at verbal (.) they're about as good as they are (.) maybe a little bit better than they are at the math . 1751715_1763654
+*S1:	so (.) our engineering students (.) look like that . 1764745_1767807
+*S1:	and our psych students look like that . 1768488_1770229
+*S1:	now (.) first we can look for main effects (.) for math versus verbal . 1772091_1776294
+*S1:	the average math score is about here (.) the average verbal score is about here (.) there's probably a significant difference between math and the verbal scores (.) regardless of major . 1777055_1785107
+*S1:	then we might say okay (.) what's the difference between psych (.) and engineering ? 1786390_1789154
+*S1:	well (.) the average psych score is about (.) here (.) and the average engineering score's about here (.) maybe the average (.) psych person has a higher score than the average engineering person . 1789105_1798110
+*S1:	&-um then we look at interactions . 1798411_1801993
+*S1:	now (.) are the lines parallel ? 1802434_1803534
+*SUF:	&~n no . 1805597_1806097
+*S1:	come on (.) with feeling . 1805637_1806537
+*SS:	no .
+*S1:	good . 1807841_1808341
+*S1:	and (.) what's going on ? 1809164_1810786
+*S1:	(0.4) .
+*SUF:	the lines cross .
+*S1:	what ? 1810366_1810866
+*S1:	(0.5) well (.) the relationship changes from math to verbal . 1819475_1823604
+*S1:	in one case engineering students are better (.) in the other case they're worse . 1824488_1827234
+*S1:	so (.) the [/] &~di the direction of the effect crosses over (.) when the two lines on a graph cross each_other (.) it's called a crossover interaction . 1828225_1835114
+*S1:	it means that the effect changes direction (.) in one condition of one independent variable (.) compared to another condition of that independent variable . 1835154_1842324
+*S3:	wait so (.) all the other interactions we've been doing (.) if it doesn't cross (.) it just is an interaction (.) but if it crosses it's specifically a crossover interaction . 1845545_1855914
+*S1:	right . 1855954_1856454
+*S1:	interactions mean the same thing in [/] &~s in the sense that they [/] &~alw they always mean that (.) the effects of one independent variable (.) affect another independent variable differently . 1856355_1865774
+*S1:	what the differently means (.) changes based on what the interaction looks like . 1866865_1871994
+*S1:	if it's a crossover interaction (.) it's sort_of (.) a special kind of interaction because not only is one independent variable affecting the other independent variable (.) but it's affecting it to the extent that it actually changes the direction of an effect . 1871995_1884151
+*S1:	now that's pretty impressive . 1885013_1885914
+*S1:	I mean most of the time you see that &~i you know if [/] if group A does well on a task &-uh does better than group B on a task (.) you know the second task (.) they both decrease . 1887275_1895409
+*S1:	group A will &~sor probably do a little bit better than group B . 1895370_1897774
+*S1:	in this case we're talking about the fact that one group actually does worse in one condition but better in the other condition . 1898135_1903301
+*S1:	it's a much more interesting finding than if the two lines were parallel . 1903983_1906746
+*S1:	does that make sense ? 1906626_1909570
+*S3:	mhm +/.
+*S1:	+, yeah ? 1909350_1909850
+*S5:	I don't know (.) did this +//. 1913296_1915822
+*S5:	what [/] &=laughs what confuses me though is that we have two lines that are parallel (.) and I totally understand that it's not interaction . 1915442_1919853
+*S5:	I just don't really (.) I don't necessarily see why because (.) if you like (.) change math and verbal then (.) the scores change . 1920435_1928310
+*S5:	it seems like one still affects the other . 1928211_1930134
+*S1:	right so (.) if we have (.) &=writes:board something that looks like this [/] this is the kind of situation you're talking about ? 1930015_1939914
+*S5:	yeah . 1939574_1940074
+*S1:	mkay (.) so there are three things that [/] that we look for in a two by two (.) design . 1941115_1945921
+*S1:	one thing you wanna look for is (.) and we'll call this (.) IV one (.) and this'll be (.) IV two . 1946302_1953071
+*S1:	so we look for three things . 1952631_1954854
+*S1:	first of all we wanna know (.) regardless of [/] of who's taking the SATs (.) we wanna know whether people do better on math or verbal . 1955075_1963283
+*S1:	right ? 1963764_1964264
+*S1:	we're (.) just running a study (.) we wanna make sure the people who are designing the math section are designing it at [/] at a similar difficulty to the verbal section (.) or if we want (th)em to be different (.) do you have a hypothesis that they're different ? 1964175_1973884
+*S1:	so (.) first we say (.) is does IV one have a main effect (.) regardless of anything else going on ? 1973965_1980509
+*S1:	and in this case it would (.) because you'd say that the math (.) the mean$n of the math scores is higher than the mean$n of the verbal scores . 1981150_1986493
+*S1:	so the marginal means are different . 1986234_1987654
+*S1:	then you wanna know (.) regardless of what part they're taking (.) overall on the SATs (.) do psych people do better than engineering people ? 1988985_1995189
+*S1:	and in this case you'd say (.) there's a main effect for independent variable two (.) right ? 1996210_2001413
+*S1:	because psych people do better than engineering people . 2001253_2003494
+*S1:	but (.) we could've run two separate studies and found those things and you know it would have been woo hoo big deal . 2004935_2009665
+*S1:	the big question is [/] <is there> [/] &~s is there something else going on ? 2010428_2013754
+*S1:	and what you're saying is (.) if there's two parallel lines (.) well they're both being affected (.) so isn't there shouldn't there be some type of interaction ? 2014595_2021073
+*S1:	and (.) what we do is we look to see (.) if we just ran the study only on engineering people (.) we'd see a study we'd say okay look see (.) verbal you do worse than on math . 2021855_2033894
+*S1:	and if we ran it just on (.) psych people (.) we get rid of the verbal &~peop the engineering people (.) we'd say the same thing (.) right ? 2034655_2043167
+*S1:	but we'd say oh you know psych people do better than verbal people (.) than engineering people . 2042807_2047053
+*S1:	but +... 2046794_2047294
+*S1:	if we look at whether the lines are parallel (.) whether (.) the decrease as you go to verbal (.) is the same or different for the two groups (.) you [/] you learn something about whether the two groups are different in more than just the sort_of (.) overall way . 2050775_2065724
+*S1:	and (.) if they're parallel (.) what you're saying is that this independent variable is affecting psych people and engineering people in exactly the same way . 2066965_2075124
+*S1:	<we don't> [/] we don't see anything that [/] that is any more interesting than the fact that psych people and engineering people are different and math and verbal are different . 2075915_2082814
+*S1:	mkay but if they're not parallel &=writing:board then we suddenly have something that's [/] that's interesting . 2084055_2095754
+*S1:	we say first of all (.) it's probably not a good idea to (.) talk about psych people and engineering people being affected by independent variable one in the same way . 2095555_2105962
+*S1:	because they're &~ati they seem to be affected in different ways . 2106883_2109544
+*S1:	and from this type of graph it appears that psych people do worse on verbal (.) and engineering people don't do any worse on verbal . 2109805_2117996
+*S1:	or you could also (.) say psych people improve on math and engineering people don't improve on math . 2118137_2122002
+*S1:	they mean the same thing . 2122163_2123204
+*S1:	but because they're not parallel (.) suddenly you're seeing that (.) this independent variable affects this independent variable differently . 2123325_2130614
+*S1:	and that's the key . 2131917_2132837
+*S1:	so when they're not parallel (.) suddenly you see something that's more interesting than just knowing the two main effects . 2133759_2137824
+*S1:	does that help ? 2139005_2139685
+*S5:	yes (.) thanks . 2139305_2140045
+*S1:	oh (.) okay . 2140526_2141066
+*S1:	other questions ? 2141607_2142247
+*S1:	yeah ? 2144109_2144609
+*S6:	but that wouldn't be a crossover interaction ? 2146992_2148673
+*S1:	right this would not be a crossover interaction . 2148713_2149894
+*S1:	because the +//. 2149614_2150634
+*S1:	even if this isn't significantly different (.) the fact is that this solid line never goes below the . 2151445_2156869
+*S6:	but if it +//. 2156449_2157049
+*S6:	can't you just follow that it would ? 2156589_2160031
+*S6:	or not ?
+*S1:	nope because this isn't a continuous variable . 2159812_2161833
+*S6:	oh <all right> [?] +/.
+*S1:	+, right ? 2163134_2163634
+*S1:	so [/] &~th so these are two discrete (.) things we could assign numbers to them but they're not meaningful they're ordinal +//. 2163435_2168842
+*S1:	ordinal no . 2169383_2170084
+*S1:	nominal .
+*S1:	yeah ? 2169624_2170124
+*S6:	what's an interpretation ? 2169704_2171005
+*S1:	what's what ? 2174371_2175051
+*S6:	an &~in interpretation ? 2176033_2176613
+*S1:	an interpretation (.) where on the list is that ? 2177275_2179678
+*S1:	oh .
+*S3:	is it just stuff like your test results . 2179279_2182123
+*S1:	yeah oh and interpreting is sort_of the ability to interpret statistics or graphs . 2181763_2185649
+*S1:	you should understand (.) how to interpret things . 2185670_2188354
+*S1:	so (.) if I give you a graph (.) that looks like this (.) you hafta be able to tell me if there's (.) a main effect for [/] &-um for field of study a main effect for (.) test type and if there's an interaction between the two . 2189515_2202994
+*S1:	also if I give you &-um the results of an SPSS ANOVA output (.) you have to tell me whether there're main effects or interactions and +//. 2203805_2212273
+*S1:	or what the P values are . 2212033_2213514
+*S1:	(0.5) other questions ? 2219445_2220085
+*S7:	this is a minor question . 2220666_2223107
+*S7:	&-um when you look at the ANOVA &-um I think when we did it (.) the lab in class you said there was that the residual was another word for between subjects +/. 2223948_2231954
+*S1:	mhm +/.
+*S7:	+, but in the book it said it was (.) the (.) for within . 2235761_2237282
+*S7:	so that's why I was confused . 2236923_2237984
+*S7:	so .
+*S1:	okay so when you see a residual (.) you should think of it +//. 2238105_2241590
+*S1:	it it's a little it's basically saying the stuff you can't explain . 2241470_2244314
+*S1:	if you're doing between subjects ANOVA that means it's the within subject stuff . 2245395_2248520
+*S1:	if you're doing a within subjects ANOVA it's the between stuff . 2248180_2250383
+*S7:	okay +/. 2250084_2250584
+*S1:	+, so we would just happen to be doing a within subjects ANOVA (.) repeated +/. 2250705_2253309
+*S7:	+, okay +/.
+*S1:	+, measures (.) so that +//. 2253149_2254852
+*S1:	basically the key is that you +//. 2254933_2256314
+*S1:	what you do is you look for (.) the stuff the [/] the stuff that's being described as the main effect . 2255895_2260186
+*S1:	and you compare it to the stuff being described as residual . 2260729_2262874
+*S1:	and (.) when you do your f@l test (.) you use (.) the (.) main effect thing as the first number and (.) the degrees of freedom and (.) the residual as the second number of degrees of freedom . 2263435_2272372
+*S7:	+, okay +/.
+*S1:	+, okay ? 2272253_2272753
+*S1:	(0.5) other questions ? 2277895_2278535
+*S1:	(0.4) so all the graph stuff makes sense (.) to people ? 2282458_2284439
+*S1:	if I had three (.) levels of an independent variable here you'd still be able to (.) tell if they were main effects or interactions ? 2286041_2291164
+*S1:	(0.4) yeah ? 2296095_2296595
+*S3:	could you do (.) an example of that ? 2296355_2299117
+*S1:	sure . 2298697_2299197
+*S1:	so (.) instead of math and verbal (.) we'll now pretend instead of the SATs it's the GREs . 2300178_2303860
+*S1:	so (.) we'll add (.) &=writes:board analytical +... 2304922_2308484
+*S1:	so (.) we're just talking about (.) &~ho what this graph would look like if we had three levels of one of the independent variables &-um and whether you could tell if there's main effects or interactions . 2311965_2319875
+*S1:	so math analytic and verbal . 2320396_2321757
+*S1:	and you're still on that same scale from &~t it's two hundred is that the lowest you can get on a section (.) on the SATs ? 2322619_2326824
+*S1:	yeah I think it's the same on the GREs . 2327695_2328995
+*S1:	so two hundred to eight hundred . 2329236_2330396
+*S1:	and [/] and you'll note I also did this thing with the two slashes because there's no zero on this scale &-um so (.) we would just have three points on here . 2331257_2340764
+*S1:	and we talked about this last time (.) if you have a two by three design (.) where one independent variable has two levels another one has three levels (.) you're better off putting the three level one on the x@l axis (.) and the two level one as lines . 2340945_2352144
+*S1:	it just tends to be easier to compare two lines to each_other than to compare three lines to each_other . 2352126_2356264
+*S1:	so what you would do is you draw (.) let [/] let's say that &-um a psych person isn't great on math &-um does very well on analytic and about the same on verbal . 2357065_2368154
+*S1:	and let's say the engineering person does perfectly on math &-um very well on analytical and bombs out on verbal (0.5) so (.) the first thing we look for (.) is [/] is there a main effect for (.) test type ? 2371595_2392955
+*S1:	math versus analytic versus verbal . 2393025_2394745
+*S1:	and how would you check to see if that's (.) a significant main effect ? 2395947_2398848
+*S5:	just check the (.) marginal means for each of the &~gr groups . 2400149_2406594
+*S1:	okay for which groups do we check the marginal means for ? 2406214_2407974
+*S5:	for the [/] the [/] the bottom and compare . 2411139_2413642
+*S1:	okay (.) so we check the marginal means of math versus analytic versus verbal . 2413282_2417087
+*S1:	so (.) the average of these two points (.) of these two points (.) and of these two points . 2417509_2421474
+*S1:	and let's say that we find that (.) analytic and verbal (.) are different . 2422155_2425760
+*S1:	so (.) our [/] our ANOVA would say that there is a main effect for independent variable one . 2425580_2430767
+*S1:	we'd hafta run some post_hoc tests <to find> [/] &~any to find out where the differences are . 2431630_2435114
+*S1:	but we would know that somewhere in here there's a pair of things (.) that are different +... 2434895_2438480
+*S1:	okay . 2441286_2441786
+*S1:	what about for independent variable two ? 2442348_2443870
+*S1:	how would we find out (.) if there's a significant main effect ? 2443591_2446054
+*S1:	(0.9) .
+*S8:	you add up their scores .
+*S1:	what's that ? 2456855_2457475
+*S8:	you add up their scores . 2457075_2459137
+*S1:	add up which scores ? 2458798_2459638
+*S8:	combined scores xxx . 2459398_2465226
+*S1:	okay so the average score (.) for psychology people and the average score for engineering people . 2464846_2469172
+*S1:	right . 2469833_2470333
+*S1:	it's the +//. 2470014_2471014
+*S1:	again (.) it's just the marginal means . 2470785_2472166
+*S1:	so the marginal means of eight hundred (.) let's say seven forty (.) and three hundred (.) would be like five something probably . 2472266_2479534
+*S1:	&-um and the average of (.) four hundred (.) six fifty and six fifty (.) it would be like (.) five something also (.) and if they're significantly different (.) we say that there's a main effect for (.) field and if they're not significantly different we say there's no main effect for field . 2480115_2494544
+*S1:	now this is an easy one . 2496445_2497607
+*S1:	is there an interaction ? 2497327_2498028
+*SS:	yes .
+*S1:	yeah because (.) the lines are definitely not parallel . 2500234_2504363
+*S1:	and if it turned out that instead of this type of (.) relationship (.) if instead we had something that looked like this &=writing:board even though part of it is parallel (.) and part of it's not parallel (.) if there's any part that's not parallel assuming the statistics show significance (.) this would be an interaction . 2505795_2528115
+*S1:	even though it's part parallel part not parallel . 2529485_2531366
+*S1:	because what you have to do is look at (.) the entire (.) compare the entire lines to each_other . 2531246_2535448
+*S1:	so if you've got three (.) levels of an independent variable or four or five (.) the lines hafta be entirely parallel the whole time (.) for there to be no interaction . 2536009_2543974
+*S1:	(0.5) okay (.) are there other questions about this type of stuff ? 2550515_2552416
+*S1:	(0.7) okay well (.) if there aren't why don't we take a five minute break ? 2561643_2563944
+*S1:	and if you guys can hand in your rough drafts (.) of paper number four &=multiple_overlapping_conversations_next_2:47 xxx . 2564827_2568443
+*SUF:	&-um I left mine at home .
+*S1:	can you get it to me by the end of the day today ? 2579347_2580662
+*SUF:	yes &-um I have to leave five minutes early I just wanted to talk to you or [?] ten minutes early .
+*S1:	mkay well (.) you should probably +//.
+*S1:	&-uh okay xxx ten minutes early (.) xxx hang out here until +/.
+*SUF:	okay (.) xxx +/.
+*S1:	+, xxx fifteen [?] .
+*SUF:	and then two way (.) design .
+*SUF:	oh <I forgot to bring this up> [?] .
+*SUF:	<two way design> [?] .
+*SUF:	that's [/] that's <everything else> [?] .
+*SUF:	two way design means t@l tests .
+*SUF:	independent or matching pair .
+*SUF:	what's the difference between a t@l test and ANOVA ?
+*SUF:	t@l test you do when there's only one independent variable .
+*SUF:	ANOVA you do <when there's others> [?] .
+*SUF:	okay (.) so that's two way design .
+*SUF:	then there's the factorial design .
+*SUF:	factorial is ANOVA .
+*SUF:	xxx well (.) any +//.
+*SUF:	ANOVA is more than one kind .
+*SUM:	xxx .
+*S1:	what's that ? 2621445_2622065
+*SUM:	I forgot <the independent> [?] . 2621866_2624090
+*S1:	oh: (.) big points off . 2624091_2625232
+*S1:	yeah it's okay . 2624892_2625633
+*S1:	it's just a rough draft . 2625333_2626374
+*SUM:	oh yeah .
+*SUF:	can I ask you a question <about this> [?] example ?
+*S1:	sure . 2630524_2631024
+*SUF:	okay .
+*SUF:	this one (.) for A (.) it says that there's only a main effect on the cartier [?] variable +/. 2638774_2642000
+*S1:	okay +/.
+*SUF:	+, which is this one .
+*S1:	+, mhm +/.
+*SUF:	+, why is there no main effect &=simultaneous_conversations . 2641780_2642761
+*S1:	okay we won't do this together . 2642462_2643443
+*S1:	what they're saying is that xxx together . 2643143_2644244
+*S1:	so (.) it was this far apart and you xxx we won't do something where [/] where there's a difference xxx we'll either state . 2645885_2649889
+*SUF:	okay so those'll [?] be on top of each_other .
+*S1:	right we'll either state that <the statistic degree> [?] xxx the end [?] (.) or they'll be touching each_other . 2649569_2652813
+*S11:	so the game wasn't even on TV last night .
+*SUM:	no but they won .
+*S11:	it's &~r they did ?
+*SUM:	yeah .
+*S11:	I heard they were up for like (.) by a_lot actually .
+*SUM:	yeah (.) that was nice .
+*SUM:	xxx .
+*S11:	see (.) good for you .
+*SUM:	yeah .
+*S11:	but it wasn't even on the xxx was on .
+*SUM:	yeah I know .
+*SUM:	&=end_simultaneous_conversations .
+*SUF:	okay (.) alright . 2652594_2653194
+*SUF:	that's why I was so +//. 2652854_2654415
+*SUF:	I was &~c really confused . 2653955_2655156
+*S1:	yeah (.) that's a bad example they give . 2655037_2659663
+*SUF:	okay (.) thank you . 2663897_2664898
+*S1:	mhm .
+*SUM:	do you have the quiz from . 2664538_2665658
+*S1:	I don't have it with me but if you wanna come up at the end of class I can show you <what your> [?] score was [?] . 2665358_2668481
+*SUM:	okay .
+*SUF:	how come I <get Indian> [?] ? 2668081_2668881
+*SUF:	&=laughs I'm not even Indian .
+*SUF:	maybe they think I'm Indian .
+*SUF:	absolute party of xxx .
+*SUF:	&-um: xxx .
+*SUF:	what the fuck is this shit ?
+*SUF:	&=laughs .
+*SUF:	ooh we decided that the owner of this list according to (.) xxx .
+*SUM:	you can close your email <and all that> [?] stuff ?
+*SUF:	well (.) we'll quit the job and do it next summer .
+*SUF:	xxx .
+*SUF:	you're so smart .
+*SU1:	that includes web browsers .
+*SUF:	I feel like <getting church up sad> [?] .
+*SUF:	<it was on accident> [?] . 2668802_2669582
+*S1:	they really should have like a switch right here where I can just turn off the internet or something .
+*S1:	&-um so just before we go into (.) xxx stuff (.) if any of you guys missed Wednesday and didn't get a chance to write up (.) the (.) draft of paper four (.) you should probably talk to me because it's based on an analysis we ran on the data on Wednesday . 2736895_2750374
+*S1:	and if (.) you don't have the data and the outcome you can't write up your (.) discussion section (.) and so I [?] should talk to you [?] at the end of class . 2750415_2756534
+*S1:	&-um mkay what we're gonna do (.) now is I'd like you guys to get into groups of three or four (.) and &-um I've got a list of studies &-um that've been run (.) and I think (.) nearly all of them have actually been published . 2758657_2772674
+*S1:	&-um and (.) your job is to find some confounds (.) in these studies . 2773275_2778143
+*S1:	every study has at least one confound &-um this is the fun part where you get to sort_of tear other people's work apart . 2777984_2783994
+*S1:	because [?] &-um as a psychologist other people tear your work apart all the time so it feels kinda good to find faults with other people . 2786357_2791445
+*S1:	so if you guys can get into groups (.) and go through these (.) then we'll talk about (th)em &=moving_into_groups . 2792088_2796274
+*S5:	whatever I'll take care of this later . 2821305_2822295
+*S5:	(0.6) alright Sarah .
+*S5:	(0.7) can you think of any possible confounds ? 2837055_2838715
+*S9:	I haven't even read it yet . 2838636_2844040
+*S9:	oh I thought you were &=laughs . 2866154_2870340
+*S5:	I know .
+*S5:	&=laughs no I was just reading the instructions . 2869961_2870921
+*S9:	&=laughs oh I know I was like what are those &=recordingrelated_conversation &=multiple_simultaneous_group_conversations_next_12:52 &=group_conversation_1 . 2870742_2871883
+*SUF:	I don't know what to do .
+*SUF:	can +//.
+*SUF:	the confounds (.) yeah like you know <I was just> [?] xxx . 2882015_2885760
+*S11:	is there just one sheet ? 2885660_2890127
+*SUF:	yep .
+*SUF:	Aaron [?] why don't you pass it around xxx .
+*S5:	&=laughs .
+*SUF:	okay .
+*SUF:	&-um . 2890128_2890628
+*SUF:	yeah what are confounds ? 2892091_2893732
+*SUF:	like xxx .
+*S11:	like a third variable that could affect things [?] . 2896845_2899112
+*SUF:	right . 2898833_2899333
+*SUF:	(0.24) .
+*SU12:	okay . 2929206_2929706
+*SU12:	whether the person was a [/] a boy or a girl ? 2932148_2935130
+*SU12:	how many boys and how many girls . 2936011_2937572
+*S11:	but it's not . 2937312_2938532
+*SU12:	or is that irrelevant ? 2938873_2940814
+*S11:	yeah that [/] that's not +//. 2940634_2941554
+*S11:	confound is like [/] like what +/. 2946345_2947726
+*SU12:	a variable not xxx +/.
+*S11:	+, what else besides the name change like besides the boy or girl name what else could've led to higher (.) ratings by (.) everybody ? 2947466_2953312
+*SU12:	if it was all boys <don't you think> [?] ? 2953213_2954814
+*S11:	but it's not .
+*S11:	even for female raters .
+*SUF:	oh (.) okay +...
+*SUF:	oh even okay so xxx &-um length of essay ? 2964956_2969973
+*S11:	maybe all the guys (.) why they would rate higher for shorter (.) and the guys all rate shorter (be)cause they're not like (.) they don't elaborate as much (.) that could be +... 2971405_2980392
+*S11:	like guys in general don't +/. 2981413_2982714
+*SUF:	xxx maybe +/.
+*S11:	+, no that +//. 2982554_2983554
+*S11:	you can't really say that though . 2985198_2990646
+*S11:	(0.8) .
+*SUF:	yeah maybe if they didn't elaborate enough well what else xxx &-um handwriting . 2990346_2995414
+*SUF:	if they were typed or (.) (be)cause maybe they weren't rated xxx handwriting .
+*S11:	but why would they rate (.) guys' . 3004707_3008196
+*SUF:	(be)cause if you couldn't read it (.) you'd be like +//. 3007857_3009360
+*SUF:	oh then guys . 3008940_3009600
+*S11:	guys are sloppier writing so they all typed and it's easier to read . 3009221_3010984
+*SUF:	&=laughs .
+*S11:	who knows ?
+*SUF:	couldn't it be like something just (.) like (.) something like that ? 3019851_3024898
+*SUF:	I mean isn't that what he's looking for ? 3024598_3027882
+*SUF:	something like .
+*S11:	because xxx type .
+*SUF:	the first thing (.) I +//. 3027563_3028683
+*SUF:	well I said typed and written . 3028203_3029144
+*SUF:	&=laughs .
+*S11:	guys type their papers (be)cause they're sloppier (.) writing . 3035627_3038970
+*SUF:	and so it looked nicer and it looked nicer +/. 3038670_3041292
+*S11:	yeah (.) (be)cause they're easier to read . 3041152_3043594
+*SUF:	+, and the way it was presented affected the . 3050558_3061431
+*SUF:	yeah (be)cause if you were to read a paper and one was typed and one was xxx handwritten you would assume that the one typed was better . 3064775_3071454
+*S11:	more effort and stuff xxx .
+*SUF:	yeah .
+*S11:	okay (0.28) . 3071094_3071594
+*SUF:	xxx like something like &-um boys typed (.) they had worse handwriting +/. 3078855_3089762
+*SUF:	+, and then the girls just <ignored it> [?] ?
+*S1:	&-um in this particular case they're [/] they're (.) written in the same way . 3089602_3092724
+*SUF:	oh .
+*S11:	oh: .
+*S1:	so (.) there's [/] there's gonna be &-um something in here that (.) <that might> [/] that might lead to a confound . 3093645_3099173
+*S1:	it's not as glaring as some of the examples we used earlier in the semester but (.) there's something in there that makes a difference . 3099194_3105182
+*SUF:	subjects were asked ? 3104923_3106104
+*SUF:	xxx do they use &-um would it something like that ? 3111488_3114851
+*SUF:	like (.) would it what kind of . 3114511_3115792
+*S1:	&-um so the &~con . 3115352_3115932
+*SUF:	how they would ask maybe ? 3115492_3116552
+*SUF:	like whether it was verbally or like if they just read it . 3116152_3118054
+*S1:	&-um (.) you can assume that it's the same . 3117814_3119014
+*SUF:	okay .
+*S1:	so you can assume that [/] that the only things that's that (.) are different in the two conditions are whether they see the name John Smith or Jane Smith on the top . 3120655_3127660
+*SUF:	okay .
+*SUF:	oh in the name ?
+*SUF:	John and Jane .
+*SUM:	was the point of the experiment ? 3127240_3129761
+*SUM:	to see if you +/.
+*S1:	they were +/.
+*SUM:	+, were kinda biased towards .
+*S1:	the interest was whether there was bias for [?] to male or female names .
+*S11:	there obviously was .
+*SUF:	they knew that they were fake names .
+*S1:	yeah that wouldn't .
+*S11:	does that matter ?
+*S1:	that +/.
+*S11:	xxx so they'd probably choose the +/.
+*S1:	+, &~wou wouldn't be a confound that could be a a weakness of the study .
+*S1:	but it would .
+*S11:	they'd probably choose the girl's name (.) <as a> [?] xxx .
+*S1:	this happens to be one of the hardest ones so <if you're> [/] if you're finding that you can't do it you might wanna move on and (.) go back to it to .
+*SUM:	xxx second one xxx you guys xxx .
+*S11:	xxx .
+*S11:	maybe just the teacher is more qualified .
+*SUM:	xxx .
+*S11:	yeah .
+*SUM:	xxx .
+*SUF:	what was +//.
+*SUF:	what'd you guys say ?
+*S11:	like the teachers are more qualified and [?] teach better or the students could be smarter .
+*S11:	whatever .
+*S11:	either one .
+*S11:	(1.23) .
+*SUF:	but also he [?] found their scores were closer so (.) xxx so xxx .
+*S11:	xxx .
+*SUF:	so would that be external validity [?] xxx [/] xxx &=group_conversation_2 (0.30) .
+*S5:	alright (.) can you think of any &~con .
+*S9:	read in your head &=laughs .
+*S5:	sorry .
+*S5:	(0.28) .
+*S9:	so (.) did you read ?
+*S5:	yeah I read it .
+*S5:	so basically they just changed the author's +/.
+*S9:	right +/.
+*S5:	+, the author's name .
+*S9:	the only thing I could think is +//.
+*S9:	but the see I don't know it's <relevant that> [?] whole thing like even for [?] female writers but it's the only thing I can think of that would be a confound is like what if there're more females reading (.) the male papers ?
+*S9:	something like that you know ?
+*S9:	or vice versa .
+*S5:	could something be that's confounded is the type of [/] of material they're reading too ?
+*S9:	unhunh (be)cause the it's .
+*S5:	oh (.) identical essay material +/.
+*S9:	no essay &~iden yeah +/.
+*S5:	+, I didn't see that +...
+*S9:	yeah xxx .
+*S5:	xxx varied the author's name <would hafta be> [?] mm (0.10) I don't really (.) I can't think of anything right away .
+*S9:	he said there's at least one for each xxx .
+*S5:	he did ?
+*S9:	yeah .
+*S9:	<I tell you what> [?] you wanna skip it and come back to it ?
+*S5:	let's come back .
+*S9:	+, we need to get the juices flowing here .
+*S5:	I know &=laughs:S9 so we [/] we get to one that we can find a_couple_of (th)em [?] &=laughs:S9 alright (.) let's read this one .
+*S5:	(0.20) .
+*S9:	oh this is dumb (0.8) .
+*S5:	it like it +//.
+*S5:	what's confounded is the [/] the subject xxx +/.
+*S9:	engineers +/.
+*S5:	+, and different type of people .
+*S9:	yeah (.) the engineers versus (.) psych people .
+*S5:	yeah .
+*S9:	and then actually that also means &-um different type of professors are teaching too .
+*S5:	that's true .
+*S5:	also just +/.
+*S9:	and +/.
+*S5:	+, the material's different too .
+*S5:	so (.) each like different material is probably better suited to be +/.
+*S9:	+, well no the &~po +/.
+*S5:	+, taught different ways .
+*S9:	well that's the point they're trying to find out if it's the material makes the difference .
+*S9:	so you have to vary the material .
+*S5:	oh okay I see what you're saying .
+*S9:	so did +//.
+*S9:	but (.) the professors are different (.) the people they're teaching are different .
+*S5:	that's enough .
+*S9:	&=laughs you're like ah: (.) I feel good [?] xxx +/.
+*S5:	yeah .
+*S9:	+, &-um xxx (0.33) .
+*S5:	hm (.) that's interesting +...
+*S5:	&=laughs:S9 .
+*S5:	what ?
+*S9:	that they received an electric shock when they're wrong .
+*S5:	&=laughs I know (0.11) .
+*S5:	well +//. 3136215_3136715
+*S5:	oh (.) the confounding variable is the dropout rate . 3136775_3139217
+*S9:	yeah that's what I was gonna say (.) dropout . 3138857_3141779
+*S5:	<what is> [/] &~th what is that called again ? 3141599_3143080
+*S9:	I don't know if I heard the name <I'd know> [?] .
+*S5:	that's a term here it's on here probably . 3143381_3145222
+*S5:	it's on &-um .
+*S9:	it's from like +//. 3145062_3146043
+*S9:	no I think it's just [?] this one +... 3145643_3147744
+*S9:	attrition . 3150615_3151115
+*S5:	yeah (.) &~attri subject attrition . 3151757_3152818
+*S9:	ah: ah: .
+*S5:	oh (.) oh_my_god I'm sorry . 3152899_3153899
+*S9:	it's okay .
+*S5:	yeah subject attrition . 3153720_3154621
+*S5:	(0.7) .
+*S9:	&-um .
+*S5:	Dan ?
+*S1:	yep ?
+*S5:	if something affects both groups equally (.) like <it's anoth(er)> [//] if it's another variable that's out there but affects them equally then it's not a really confounding variable right [?] ? 3164885_3174377
+*S1:	right right (.) for it to be confounding it hasta affect the groups differently . 3174077_3176640
+*S5:	so for example like in our (.) in that thing that we turned in today +/. 3176721_3179664
+*S1:	mhm +/.
+*S5:	+, like one of the things I mentioned as a limitation to the project was that (.) you know <the words> [/] the words varied (.) +/. 3180425_3186913
+*S1:	+, mhm +/.
+*S5:	+, between the different (.) groups but you know you &~co couldn't do anything about that . 3187294_3190378
+*S5:	I didn't say that was confounding because (.) it was +/. 3190599_3193562
+*S1:	+, right +/. 3193763_3194263
+*S5:	+, you know it was different for all groups . 3194003_3195344
+*S1:	right . 3195435_3195935
+*S1:	&~beca everybody saw all the same words in some +//. 3196115_3198417
+*S1:	in one of the conditions (.) because (.) <there were> [/] there were four lists of words . 3198177_3201479
+*S5:	yeah +/. 3201299_3201799
+*S1:	+, and there were four different conditions so it's somewhere along <the way> [?] (.) so &~i by our randomization it got rid of that as a confounding problem . 3201820_3208084
+*S5:	+, okay . 3207764_3208264
+*S1:	+, if it turned out that we kept the same lists for recall (.) and different lists for recognition (.) then there could be a confound because (.) the list type (.) varied at +//. 3208325_3217038
+*S1:	the same way that recall versus recognition varied . 3216618_3218721
+*S1:	does that make sense ? 3218542_3220484
+*S1:	so it was +/. 3220144_3220724
+*S5:	+, yeah +/.
+*S1:	+, there was a systematic difference that wasn't recognition versus recall but it was rather words . 3220505_3224356
+*S5:	+, okay .
+*S1:	+, but in that +//. 3224237_3225439
+*S1:	our case +/. 3225180_3225760
+*S1:	+, we got rid of that as a confound . 3225341_3226342
+*S5:	I just got three emails in the last three minutes .
+*S9:	does that mean that we did it +/. 3226063_3227024
+*S5:	+, oh I'm getting Mytalks that's why I keep getting these internet [?] xxx Julie . 3230117_3236802
+*S9:	does that mean we did it wrong ? 3236402_3238023
+*S9:	xxx assignment [?] ?
+*S5:	what ? 3242045_3242545
+*S9:	<do you think we did our> [?] homework assignment wrong ?
+*S5:	I dunno .
+*S5:	I just gotta tell her I can't talk to her right now . 3246891_3249694
+*S9:	yeah .
+*S9:	okay so there's attrition (.) okay I'll do the next one . 3296865_3298787
+*S5:	whatever .
+*S5:	okay .
+*S5:	xxx reactivity [?] doctor noun &=email_beep Julie .
+*S5:	&=laughs (0.12) &=laughs:S9 &=laughs:S5 &=laughs:S9 (0.6) .
+*S9:	whoa .
+*S5:	whoa .
+*S5:	&=laughs xxx (0.4) now that's surprising . 3298427_3299608
+*S5:	wouldn't you think that they would've scored (.) lower in the high pressure condition ? 3300390_3304395
+*S9:	yeah (.) well &~mayb <got it> [?] (.) well the point is that men supposedly work better under pressure than women . 3305698_3309743
+*S5:	no but the +//. 3310204_3310864
+*S5:	he's not testing that he's testing (.) creativity . 3310655_3312656
+*S9:	right (.) so that could be a &~found . 3314077_3316579
+*S5:	so that could be a confounding variable . 3316099_3317640
+*S9:	yeah +/.
+*S5:	+, that men are better &~u under high pressure +/. 3317960_3319981
+*S9:	+, well +/.
+*S5:	+, than women .
+*S9:	I don't know if he phrases it that way xxx hold on . 3320402_3323804
+*S9:	I have to read this again .
+*S9:	&=email_beep .
+*S5:	I have to tell her really quick or else gonna it's gonna get it's this is the eighth time . 3329585_3333376
+*S9:	all these beepings (.) they're driving me crazy +... 3333097_3334922
+*S9:	I'm in class .
+*S9:	(0.8) .
+*S9:	you're just gonna ditch her ?
+*S5:	no I have to (.) I can't (.) I just couldn't do it in that screen . 3347655_3350440
+*S5:	there . 3351284_3351784
+*S9:	please <put your hats inertial totally> [?] xxx .
+*S5:	so now she logged off (.) finally . 3352406_3355793
+*S5:	&=laughs .
+*S9:	<I don't want a girlfriend> [?] xxx .
+*S5:	okay . 3363285_3363785
+*S5:	so what do you think for that one ? 3364145_3365806
+*S5:	that's that [/] that could be confounded . 3365426_3366967
+*S5:	is that &~bu <but even> [/] but even so Sarah (.) do you notice that (.) <look how> [/] &~f look how the difference in scores +/. 3368228_3374492
+*S9:	you know what the +/. 3374333_3375293
+*S5:	+, with females .
+*S5:	even over both conditions [?] . 3374893_3377014
+*S9:	right (.) <you know what> [/] you know what the problem is ? 3377615_3379155
+*S9:	I think (.) it's the fact that (.) what if men are more suited to use (.) army compasses and monkey wrenches ? 3378976_3384960
+*S5:	&=laughs you're right . 3387463_3388103
+*S9:	that's what it is . 3387803_3388683
+*S5:	that's what it is . 3388263_3389344
+*S5:	you're right . 3389264_3389964
+*S5:	(0.10) .
+*S5:	xxx .
+*S9:	xxx (0.25) .
+*S9:	well maybe the new list of words really did have more annoying words . 3394995_3406264
+*S5:	and <maybe they> [/] maybe they just +... 3435315_3437256
+*S5:	that's not (.) yeah and that's not true . 3437016_3440177
+*S5:	wait a minute .
+*SUF:	it's true +... 3439798_3440418
+*S5:	what ? 3440018_3440518
+*S9:	I think it's that the new list of words may be less likable . 3440158_3442219
+*S5:	yeah <they could be> [/] they could be completely different . 3452215_3453916
+*S9:	exactly . 3453616_3454116
+*S9:	<block out the> [?] xxx (0.5) . 3456578_3460041
+*S5:	is that you beeping there ? 3459801_3464004
+*S9:	no the only ones +//. 3463644_3464604
+*S9:	Nina and you and this computer just doesn't beep . 3466026_3474882
+*S9:	&=laughs .
+*S5:	xxx zero &=laughs okay . 3474522_3475223
+*S5:	the number (0.7) .
+*S9:	this is actually true +... 3484015_3485255
+*S5:	&=laughs that is really funny . 3487877_3489158
+*S9:	you know what in the blizzard of seventy +//. 3489479_3490999
+*S9:	they had a blizzard in &~s nineteen seventy eight in [/] &~Ma in like Massachusetts (.) +/. 3490900_3493962
+*S5:	mhm +/.
+*S9:	+, or in New England &-um and it was in May . 3494682_3496884
+*S9:	or something like that . 3496684_3497804
+*S9:	yeah it was in May (.) which so it's really unusual (.) and I guess the snowdrifts were &~u it was like five feet you couldn't walk out your front door and stuff the snow was so high +/. 3497935_3504520
+*S5:	+, okay . 3504260_3504760
+*S9:	+, so the people were like (.) snowbound in their house for a_couple_of days +/. 3504880_3507822
+*S5:	+, <blocked in> [?] +/.
+*S9:	+, and apparently nine months later a_lot +/. 3507903_3509724
+*S5:	+, a_lot_of babies ?
+*S9:	+, of kids were born . 3509344_3510284
+*S9:	yeah like the [/] &~su the power was out for a few days and xxx and there were all these just babies born nine months later in Massachusetts . 3511035_3517100
+*S5:	it's like what Dan said remember Dan set that thing up on the overhead and he's like (.) those (.) &=laughs those Michigan winters . 3517180_3522204
+*S9:	&=laughs &=laughs:S5 yeah .
+*S9:	yeah alright .
+*S5:	alright .
+*S5:	&-uh (.) .
+*S9:	<that's the year I was> [?] born (.) . 3543985_3548693
+*S5:	following ideas [?] (0.20) .
+*S9:	what was that ?
+*S9:	sex spree .
+*S5:	sex spree . 3548333_3549174
+*S5:	that's kinda weird though (.) because (.) <I mean that> [?] . 3551895_3554616
+*S9:	there's no reason why it should've leveled off like that . 3554276_3556357
+*S5:	it shouldn't (.) I mean some people are &~ov weeks late (.) you know or weeks early . 3555958_3559079
+*S9:	yeah weeks late (.) weeks early yeah no one's on &~ti not enough people are on time . 3559120_3562862
+*S9:	xxx .
+*S5:	so what [/] what's the deal here ? 3563563_3565964
+*S5:	I don't know +/.
+*S5:	+, it's that (.) I don't think it's just a &~libid legitimate conclusion . 3566615_3569737
+*S9:	&-um there hasta be something going on in here that we haven't quite [?] picked up on . 3570558_3577923
+*S5:	yeah &-um . 3577463_3578043
+*S9:	it has something to do with the days of the week I think . 3577703_3579844
+*S5:	well they didn't say what day of the week (.) the [/] the black guy was . 3579975_3583303
+*S9:	right . 3582943_3583443
+*S9:	(0.18) maybe people like to have their kids at the beginning of the week . 3603592_3608762
+*S9:	&=laughs:S5 God (.) I wanna be able to go out this weekend .
+*S5:	get it over with . 3608362_3609183
+*S5:	&=laughs damn it I wanna enjoy my weekend . 3608783_3609804
+*S5:	&=laughs .
+*S9:	I was born on a Monday . 3616307_3617107
+*S5:	my mom was in labor with me on Friday the thirteenth . 3616747_3618409
+*S9:	&=laughs oh: +/.
+*S5:	+, for seventeen hours and I was born on Saturday . 3619010_3621393
+*S5:	the fourteenth .
+*S9:	my mom was in labor with me for thirty eight hours . 3621314_3624978
+*S5:	come on (.) I have +/. 3624578_3626040
+*S9:	<not kidding you> [?] +/.
+*S5:	+, never heard of anything that long . 3625780_3627241
+*S5:	did she have a c@l section ? 3627622_3628703
+*S9:	no . 3628604_3629104
+*S5:	after thirty eight hours ? 3629895_3631075
+*S9:	uhuh .
+*S9:	it was well you know when like from when the first contraction started (.) it was thirty eight hours . 3631696_3635759
+*S5:	that's a long time .
+*S9:	yeah (.) yeah I know .
+*S5:	my mom had a c@l section .
+*S9:	oh really . 3636940_3637540
+*S9:	that's why I'm always worried (be)cause that stuff's genetic (.) like you inherit that stuff . 3637340_3642984
+*S9:	like (.) if your mother's in (.) like xxx you will be too I'm like great (.) I'm gonna be in labor forever . 3644456_3649663
+*S5:	hours increase with each generation .
+*S9:	oh God don't say that .
+*S9:	&=end_simultaneous_group_conversations .
+*S1:	okay (.) let's talk about (.) what's wrong with these studies . 3649343_3650704
+*S1:	hopefully everybody's done at least I'm guessing since everybody's talking more loudly xxx excited .
+*S1:	so (.) &=laughs &-um so (.) the Goldberg study the Name Game (.) one of the hardest ones (.) so (.) could somebody tell me what possible confounds (.) there could be in this study ? 3651505_3660458
+*S1:	yeah ? 3660218_3660718
+*SUM:	people like the letters O and H better than A and B . 3662201_3664744
+*S1:	O and H might be liked better than A and B . 3665775_3668556
+*S1:	okay and it [?] might <be found> [?] that +/. 3668096_3669537
+*S9:	that's so weird +/.
+*S1:	+, in women's names <there's more> [/] there's more a@ls and e@ls than in men's names ? 3669237_3673460
+*SUF:	what ?
+*S8:	well in this example you have John and Jane . 3673261_3676943
+*S1:	okay those are just two examples . 3676764_3677904
+*S1:	what they actually did is they used just a whole bunch of names and the masculine and feminine forms of each . 3677825_3681991
+*SUF:	hm .
+*S1:	yeah ? 3685497_3685997
+*SUM:	we &-uh talked about the essay material (.) the material was something that was more stereotypically male like sports (.) it might be more apt to (.) <agree with the> [?] male versus the female . 3685617_3690404
+*S1:	okay so (.) if [/] if the material was such that people thought male as opposed to female (.) that would be &-um a weakness of the study but it wouldn't necessarily be a confound . 3694975_3706330
+*S1:	because it wouldn't be affecting one group and not the other group . 3706471_3709454
+*S9:	oh +/.
+*S1:	+, all conditions would see the same thing and (.) all conditions would presumably think male xxx even though they were different names . 3711335_3718324
+*S1:	so that could be a weakness of the study . 3718425_3719766
+*S1:	and if you were running <that study> [?] you'd hafta make sure that you chose something that wasn't (.) thought to be male or female or anything . 3719887_3725394
+*S1:	yeah ?
+*S8:	maybe males are more critical (.) than females (.) and (.) they &-uh females have higher scores for the essay because +/.
+*S9:	so why would they have rated it better ?
+*S8:	+, they rate higher .
+*S1:	so [/] so (.) the [/] the fact that both males and females scored males higher than females +... 3738615_3746284
+*S1:	you're saying if [/] if [/] if by difference between males and females are you talking about the difference between the (.) essay writers or the judges ? 3748975_3755872
+*SUF:	the judges . 3755692_3756273
+*S1:	okay so they're [/] they're (.) if [/] if we found the difference between male and female scores (.) like the [/] the male judge scores and the female judge scores (.) we [/] we would say that [/] that could be a problem or that could be an effect that we're interested in finding . 3757635_3769282
+*S1:	in this particular case we're gonna assume that the scores were both the same . 3769583_3772564
+*S1:	males scored males higher and females scored males higher +... 3773085_3775751
+*S1:	other possible ideas for what the confound is ? 3775512_3779463
+*S10:	could it also be (.) it depends on like the students that are evaluating it (.) like what [/] <what their> [/] &~back what their background is (.) like if you have (.) males (.) and females that are all the same discipline and all (.) like from the same area that's xxx that they'll both be different (.) if you take male engineers and female psych students then +/. 3780925_3796354
+*S1:	right (.) okay +/.
+*S10:	+, it would depend on .
+*S1:	so one thing you wanna make sure of is that you have &-um a random assignment to [/] to conditions you wanna randomly select males and females from the same population (.) and if you didn't do that [/] that could be a confound . 3800625_3811272
+*S1:	good . 3811232_3811732
+*S1:	other [/] other confounds with <the actual> [?] materials ? 3812373_3814594
+*S1:	(0.4) mkay well (.) it turns out that &-um <Venin Kasov> [?] looked at this study and he thought that maybe there's a problem with it . 3819715_3828214
+*S1:	and what he did (.) was he went through and looked at (.) the fact that (.) like how people rate different names . 3828355_3836666
+*S1:	he said forget about gender . 3836526_3837767
+*S1:	I'm interested are some names more positively connotated than others ? 3838810_3842454
+*S1:	and he found that in fact there is a difference the for example the name Waldo is rated less favorably than William . 3842735_3849165
+*S1:	even though they're both male names . 3849006_3851149
+*S1:	some names have (.) more positive connotations than others . 3851270_3854494
+*S1:	and it turns out that this happens for all different names (.) for various reasons (.) for example names that were very popular in the twenties and thirties might be associated with certain &~n concepts (.) and names that are &~s that were really popular in the eighties and nineties are associated with different concepts . 3854335_3867594
+*S1:	so (.) what he found was that he looked back at the names that were used in his actual study (.) and he found that the names that Goldberg had chosen (.) unwittingly were less attractive female names and more attractive male names . 3868715_3882923
+*S1:	so if you take the &~n a male name and you feminize it (.) just sort of the [/] &~w the way he did it [/] it turns out that (.) you have to make sure that you're [/] you're keeping it at the same attractiveness level and (.) he didn't do that . 3884165_3895874
+*S1:	&-um so what he did is he actually then took a whole huge corpus of names (.) and he compared male to female (.) ratings of males' and female names (.) and it turns out that the average is the same . 3896755_3907170
+*S1:	so it [/] it was just a problem with the selection of names . 3907671_3910334
+*S1:	so that if somebody were to try to rerun this study +/. 3911115_3913596
+*S10:	hm +/.
+*S1:	+, one thing they would wanna do is have the names pretested first (.) to make sure that they're equivalent as far as &-uh positive and negative connotations before you start making assumptions about gender . 3914317_3924724
+*S1:	okay ? 3926085_3926585
+*S1:	this is (.) the most (.) I think this is probably the most difficult one on the list so (.) does that +/. 3926465_3932389
+*S5:	+, yeah that's why we skipped it .
+*S1:	+, make sense ? 3931990_3932650
+*S1:	that [/] that [/] that would be a problem if (.) the names were different positively and negatively regardless of gender +..? 3933791_3938534
+*S1:	mkay so then the teaching one (.) statistics class . 3942726_3948314
+*S1:	yeah ? 3947934_3948434
+*SUM:	kids who take an engineering class are just better at like (.) statistics or had some more previous knowledge (.) so they scored higher . 3948035_3954164
+*S1:	okay so that engineering students are just different than psych students and they're better at statistics . 3954355_3957940
+*SUF:	yeah +/. 3958161_3958661
+*S1:	+, right (.) yeah . 3958261_3958962
+*S1:	if [/] <if you> [/] if you don't randomly assign people's conditions (.) then any differences that are (.) existing may be what results from your change in your dependent variable . 3960865_3969523
+*S1:	&-um so if you wanted to really be sure that this was the effect you would &-um randomly (.) you'd have the two versions of the engineering class and one would get one type and one would get another type the two versions of the (.) psych class and one would get one type of teaching and the other would get the other type of teaching . 3970525_3984864
+*S1:	and then you can get rid of the engineering versus psychology effect . 3985065_3987669
+*S1:	good . 3987430_3987930
+*S1:	okay the punishment one +... 3987530_3991357
+*S1:	Ashley [?] ?
+*SUF:	so (.) . 3990977_3991477
+*SUF:	the [/] &-um the people who dropped out were the ones who had the low scores (.) because they would get shocked a_lot +/.
+*S1:	mkay +/.
+*SUF:	+, xxx people (.) and the people who were getting shocked dropped out (.) so the people who xxx would <probably have an (.) effect> [?] . 4007548_4010630
+*S1:	okay so [/] &~su so subjects in the shocking condition dropped out more like (.) more frequently than subjects in the nonshocking condition . 4010370_4015154
+*S1:	and what'd we call that ? 4014954_4015934
+*SS:	subject attrition .
+*S1:	subject attrition right . 4015514_4016374
+*S1:	so (.) if you don't know what the difference between the people who dropped out and the people who stayed in is (.) you can't make the assumption that [/] that (.) they're the groups are actually different it might be all the wimps in one group dropped out and the wimps in the other group stayed . 4016655_4026114
+*S1:	xxx yeah ?
+*SUF:	could you also say that there's not (.) that the punishment versus reward isn't equal ? 4031086_4039312
+*SUF:	like you can't compare getting shocked to getting a dime .
+*S1:	right (.) it might be that punishment and reward aren't equal . 4038912_4040533
+*S1:	the shock might not be exactly ten cents worth of shock . 4040253_4042654
+*S1:	&=laughs &-um it might be that the equivalent (.) you know to (.) counter the equivalent pain of the shock it might actually be better to give people a dollar fifty for every one they got right (.) or twenty dollars or a hundred dollars . 4043615_4052891
+*S1:	something to try to even that out . 4053073_4054434
+*S1:	right so (.) you might have this [/] this &~disc difference (.) in the level (.) the intensity of the two conditions . 4055006_4059938
+*S1:	right ? 4060662_4061162
+*S1:	is that what you were <gonna say> [?] ? 4060802_4062044
+*S1:	mkay .
+*S1:	&-um the creativity study &-uh males versus females and writing down stuff about army compass and the monkey wrench +... 4064525_4071990
+*S1:	yeah ?
+*S9:	men might be more familiar with things to do with an army compass and a monkey wrench than women . 4075092_4078834
+*S1:	okay (.) so it might be that the [/] the objects are more masculine than (.) feminine . 4080995_4084898
+*S1:	yeah ?
+*S3:	and (.) he's just testing creativity (.) but then he brings in pressure <and that> [?] (.) which is another independent variable . 4085840_4092766
+*S3:	so there may be some sort of interaction . 4093748_4095409
+*S1:	right now that's not necessarily a confound that's actually a good thing right ? 4096065_4098849
+*S3:	why (.) if he's only testing for creativity ? 4099311_4101033
+*S1:	&-um he's testing for creativity and he's testing for (.) creativity under pressure . 4102116_4105622
+*S3:	it doesn't say that . 4105442_4106904
+*S1:	well (.) by including another independent variable that's essentially what he's doing (.) but (.) if he just uses the marginal means (.) of the high and low pressure in those situations (.) you should be able to tell the difference between males and females regardless of time pressure . 4108225_4118998
+*S1:	right ? 4120040_4120540
+*S3:	mhm +/.
+*S1:	+, so what he's trying to do is make the study a little more interesting . 4121342_4123324
+*S1:	unfortunately (.) he's got a confound <built with the beginning> [?] . 4123568_4125422
+*S1:	yeah ?
+*SUF:	&-um it's not like (.) &=cough excuse_me (.) externally &~v valid because (.) how can you really say that thinking of uses for (.) an army compass or a monkey wrench (.) are (.) gonna be examples of creativity ? 4129475_4139264
+*SUF:	<or they measure them> [?] ?
+*S1:	okay right so there may be (.) an external or ecological validity issue &-um certainly yeah if (.) you know (.) if creativity has nothing to do with (.) &~u [?] uses for a monkey wrench (.) then [/] then you don't really have (.) much validity . 4142885_4156424
+*S1:	good .
+*S1:	&-um so . 4158765_4159445
+*S5:	which [/] which validity was that ? 4159065_4160645
+*S5:	external ? 4160366_4160866
+*S9:	external validity . 4160786_4161486
+*S1:	yeah <it would be> [?] external validity (.) you could also argue for ecological validity . 4161206_4164068
+*S1:	if you (.) were trying to use creativity as a way of (.) sort_of measuring how well people will do in [/] in the world . 4164288_4169692
+*S1:	so (.) mere exposure . 4169552_4170432
+*S1:	by the way the name of this guy is E A J O N C (.) it's pronounced zionts@q (.) rhymes with science . 4174255_4179541
+*S1:	he (.) was at Michigan for most of his career he just moved to Stanford a few years ago . 4180283_4184207
+*S1:	&-um but he had the coolest name in psychology . 4183888_4186771
+*S1:	&-um . 4186651_4187151
+*SUF:	this is a pretty dumb study . 4186731_4188914
+*S1:	yeah (.) despite the xxx kind_of a dumb study (.) so what's wrong with it ? 4190025_4193534
+*SUF:	xxx .
+*S1:	xxx here [?] ?
+*S3:	well first of all the [/] the first list of words could've had like more positive connotations (.) or (.) better related to (.) and then like the second list of words could be words that they didn't even know (.) and stuff +//. 4198235_4210634
+*S3:	it didn't say what kind of (.) what like +//. 4211175_4213760
+*S3:	did they match the words to see if they were like same (.) like difficulty level and length and all that stuff ? 4213541_4218894
+*S1:	mm okay now since the task was to [/] to judge the words from the first list (.) that everybody saw (.) how would you think that the differences in the second list would make a difference ? 4219685_4228874
+*S1:	(0.7) so if [?] the words in the second list let's say they have negative connotations and the words in the first list have positive connotations (.) the task is to recall (.) or to [/] to judge the words in the first list . 4236175_4245507
+*S1:	how do you think (.) the fact that the words in the second list are negative (.) would make a difference ? 4246529_4250514
+*S4:	it would make the first list look better . 4253026_4255508
+*S3:	but no (.) &~l if (.) yeah (.) make the first list look better . 4255148_4260851
+*S3:	or you could (.) reverse it (.) and like (.) the other list looks [?] better . 4260592_4263513
+*S3:	so . 4263173_4263673
+*S1:	mkay but (.) what [?] I'm not sure is &~wha &~wh where what's causing the effect ? 4263213_4265034
+*S1:	so right before you make the judgment of the first list of words (.) of whether they're positive or negative (.) you see a &~se either a new list of words that are different (.) or you see that same first list . 4264835_4275790
+*S1:	and you do &~be and you rate the first list better . 4276351_4278874
+*SS:	xxx the first list .
+*S1:	what's that ? 4282115_4283376
+*S4:	there's nothing to compare to if you see the first list again . 4283016_4285699
+*S1:	okay so maybe you hafta think xxx compare xxx you'd [?] sort_of just judge (th)em all positive . 4286241_4289545
+*S4:	well (.) but didn't you say like you see a list and you &~s might see the same list again and you decide whether you like those words ? 4289546_4295374
+*S1:	so [/] so what he's trying to show +//. 4297565_4298826
+*S1:	what this &~th &~th this +//.
+*S1:	was [/] was he did a bunch of studies (.) in addition to this one some of (th)em were better than others . 4298587_4302333
+*S1:	<in one> [/] in one case he used subliminal presentation (.) and what he would do is people would be looking at a screen (.) and he would subliminally present (.) shapes (.) unusual shapes (.) not necessarily squares and circles but unusual shapes . 4303095_4315584
+*S1:	and then (.) they didn't know that they saw these things and &~the they were looking at them for like a millisecond (.) so it was way too (.) fast to even recognize that you saw something . 4316315_4323065
+*S1:	and then later on you would give (th)em a big (.) list of shapes and ask them to rate how positively or negatively they felt . 4323526_4329114
+*S1:	and (.) what he found was that &-um +... 4329855_4333897
+*S1:	&=writes:board the old (.) the new (.) the old shapes (.) were rated (.) more positively than the new shapes . 4336039_4343904
+*S1:	so (.) what he's saying is that (.) these ideas that mere exposure (.) just seeing something once (.) will make you feel more positive about it (.) than seeing something (.) seeing it for the first time . 4346105_4356544
+*S1:	so (.) in this particular study what he's doing is (.) instead of giving (th)em shapes that they don't &~s or things that they get subliminally he's presenting it &-um so that it's (.) conscious . 4356825_4366451
+*S1:	so they see a word (.) they see another word and then a week later they come back and they either see the same list or a different list . 4367352_4371974
+*S1:	so that [/] that particular method introduces a new confound . 4373665_4376287
+*S1:	and (.) I [/] I think that &~y you're getting at [/] at the point (.) it hasta do with the types of words that you're presented with (.) part of it . 4377909_4383793
+*S1:	can you think of some things that [/] that could lead you to (.) rate the old list better after having seen that a second time than having seen (.) a new list of words ? 4385175_4393220
+*S1:	(0.5) who's confused ? 4397924_4398584
+*S1:	mhm (.) go .
+*S10:	it also seems like well even outside of that like (.) a week has passed between them and so (.) there's all kind_of things that can affect how you feel about a certain (.) group of words or even just +/. 4402595_4414714
+*SUF:	like what ?
+*S10:	+, what your mood is (.) what your mood was last week and what your mood is this week (.) will affect like (.) how you rate (.) a list of words . 4416025_4422330
+*S1:	right (.) would you think that [/] that [/] that the mood would (.) differ between people who saw the same list twice and the people who saw (.) two different lists ? 4421930_4428494
+*S1:	(0.4) just remember that's the point of a confound . 4431845_4433385
+*S1:	yeah ?
+*SUM:	the second list might put people in the bad mood . 4433626_4438610
+*S1:	right +/.
+*SUM:	+, xxx .
+*S1:	right . 4438270_4438770
+*S1:	maybe reading the second list does something to people (.) that (.) reading the first list doesn't do to them . 4439591_4444434
+*S1:	so it might be for example that (.) if the second list includes some negative words people might be in a bad mood (.) and in a bad mood they might rate everything lower . 4444155_4452021
+*S1:	so (.) that might be what's causing the problem . 4453683_4455304
+*S1:	&-um so it's kind_of what you're saying is the idea that they might be in a different mood (.) but &~y what you need to be able to say is that (.) something in one condition caused their moods to change differently than in the other condition . 4456055_4465214
+*S1:	mkay ?
+*S1:	so let's talk about blackout babies have any of you guys ever heard that (.) about after a blackout there's (.) a rise in births ? 4469606_4477512
+*S1:	so (.) what's wrong with that ? 4477772_4480734
+*S1:	yeah ?
+*SUM:	<if you look at the [/] the results and then you might be saying> [?] xxx . 4498145_4499825
+*S1:	so (.) &~y you're saying that [/] that (.) . 4499465_4500426
+*SUM:	<it just might be (.) it just might happen that they might just have decided on Monday or Tuesday> [?] . 4500066_4510373
+*S1:	so it might not be nine months after it might be Monday Tuesday . 4510033_4512654
+*S1:	right .
+*SUM:	&-um I also don't xxx .
+*S1:	okay right (.) so [/] so rather than looking at Monday and Tuesday you're saying (.) to say take the [/] the week before and the week after the date (.) nine months later than the date (.) compare that to other times that xxx . 4536085_4546354
+*SUM:	xxx .
+*S1:	correct .
+*S1:	right .
+*S1:	now [/] now part of that is (.) part of this is [/] is good the fact the +//. 4554435_4559234
+*S1:	in fact it turns out that &-um there's about a week a standard deviation of [/] &-uh of birth is [/] is about a week in either direction (.) so there's nine months then plus or minus is a week . 4559115_4570714
+*S1:	<so you can see what these are> [?] so (.) getting [/] getting a bigger picture would be better . 4572145_4575249
+*S1:	but (.) you could imagine if (.) that standard deviation occurred all the time (.) the year before the same type of standard deviation occurred . 4575169_4581939
+*S1:	&-um and it wasn't you know there weren't as many &=sneeze:SUm <on Monday and Tuesday as compared to> [?] +/. 4582481_4585044
+*SS:	bless you +/.
+*S1:	+, Wednesday Thursday Friday .
+*S1:	it [/] it ends up turning out that [/] that &-um a_lot_of births aren't natural sort_of (.) you know (.) the babies coming let's rush to the hospital ones . 4588515_4599602
+*S1:	a_lot_of (th)em are induced &-um and then there are cesareans@n . 4599742_4603264
+*S1:	and (.) doctors tend to induce pregnancy and to do &~ce cesareans@n early in the week (.) as opposed to before the weekend . 4604595_4610903
+*S1:	because (.) they're gonna be at work the rest of the week so they can check up on the mother whereas if they do it on a Friday and then go (.) away for the weekend (.) the mother's in more trouble . 4611725_4619014
+*S1:	so in fact (.) somebody (.) did a follow+up on this because it seemed a little odd (.) and what they found (.) was that if you (.) look at it by day &=writing:board xxx it looks like this basically . 4620045_4629669
+*S1:	actually it probably dips down a little bit xxx so (.) you have this kind of (.) fact where (.) there're just more births on Monday and Tuesday than there are on other days of the week . 4647765_4653489
+*S1:	and somebody looked at the nine weeks before and the nine weeks after (.) looked at Monday and Tuesday versus the other days and they found that there was a significant difference . 4653890_4660094
+*S1:	so the fact that there were more births that day (.) didn't really mean as much (.) because (.) it was all part of a pattern . 4661285_4666368
+*S1:	and in fact (.) there weren't more births nine months after the blackout than (.) at other times . 4666549_4670712
+*S1:	xxx so .
+*S1:	yeah ?
+*S4:	but there [/] there weren't ? 4670572_4672233
+*S4:	couldn't it just be that (.) on that Monday of that particular week they were like so much higher than all the Mondays on the rest of the year ? 4673955_4681567
+*S4:	&~the or they didn't find that ? 4682128_4683310
+*S1:	it [/] it could have been (.) if [/] if that were the case . 4682930_4685493
+*S1:	right you would effect +//. 4685274_4686154
+*S1:	you [/] you would expect that there were a main effect (.) of that year versus other years (.) <you're assuming that [/] that was your particular interest> [?] (.) if there were a main effect (.) you might expect this . 4686435_4695414
+*S1:	&=writing:board right with this being this year (.) the year of the blackout this being the year before or after the blackout . 4699805_4703773
+*S1:	okay [?] and you can still see this pattern (.) right (.) Mondays would still be more than Thursdays (.) but what you would say is that (.) there's a main effect because two years differ (.) and there's no interaction because they're parallel . 4704675_4715334
+*S1:	mkay ?
+*S1:	so (.) and but that doesn't (.) negate the fact that there's still a main effect for day of the week . 4720976_4730722
+*S1:	so +... 4730343_4730843
+*S1:	what you should be able to get out_of this is the fact that (.) even studies that get published and that look good (.) can have confounds . 4730383_4733324
+*S1:	and your job when you come up with your final projects (.) is to try to get rid of as many confounds as you can (.) and ideally (.) you should think of a problem in the world (.) and try to operationalize that problem and try to run a study on that . 4734305_4747194
+*S1:	&-um and (.) I think what I can do is (.) just to get you thinking about this +... 4748025_4754133
+*S1:	I'll hand out &-um a description of the final project &-um . 4753833_4761143
+*SUF:	it's due April seventeenth right ? 4762935_4764957
+*S1:	yeah it's due at the end of the semester . 4764557_4765718
+*S1:	but there're different things going [/] going on between (.) now and then . 4766200_4769504
+*S1:	&-um the key that you should keep in mind is that you can work with a partner (.) in groups of up to two no more than two (.) and &-um if you work with a partner you guys can both run the same study and everything and you do it all together but you have to write up separate papers . 4771726_4786724
+*S1:	and (.) your grade isn't based on whether you find significance it's based on (.) how you (.) can present the data and (.) <how you> [/] &-um how you run your analysis and how you basically show that you understand all the stuff we've talked about this semester . 4788475_4802774
+*S1:	now fortunately (.) during the whole semester (.) you guys have gone through (.) all the different parts of (.) writing a paper so this shouldn't be too difficult . 4806225_4813424
+*S1:	you've written (.) an intro (.) a methods (.) a results (.) and a discussion section (.) so you can look back at those and [/] and [/] and directions that we've given you throughout [/] throughout the semester . 4813285_4825904
+*S1:	so (.) start thinking about ideas (.) start thinking about partnering up if you want &-um and starting next class we'll [/] we'll get into (.) more depth as far as what your projects are gonna <be like> [?] . 4826985_4836344
+*S1:	so (.) for those of you who haven't handed in (.) your assignment four and you need help doing the analysis stay here for a little bit (.) otherwise I'll talk to you Monday . 4838725_4843024
+*S5:	that's it .
+*S9:	hm .
+*S9:	so you were saying you're studying a_lot for the drugs exam ? 4854965_4857988
+*S5:	like you wouldn't believe . 4857588_4858569
+*S9:	I've read over my notes three times +//. 4858550_4862234
+*S9:	no (.) &~o .
+*S5:	I've read (th)em over &~t twice (.) two full times . 4861934_4863996
+*S9:	well I've done &~twi two full times . 4863637_4865058
+*S5:	but I feel like I don't even know exactly what he wants us to memorize . 4864878_4867762
+*S5:	like (.) do we need to know every single +/. 4867782_4869744
+*SUF:	I know +/.
+*S5:	+, you know &-um effect and you know that each drug has on you know +/. 4869965_4873349
+*SUF:	+, yeah +/.
+*S5:	+, psychomotor stimulant . 4873590_4874931
+*S9:	I just kind_of like &~s made it a little chart and kind of wrote down what the &~s basic things that each x@l [?] +/. 4875132_4879877
+*S5:	I did too (.) <that's why> [?] +/.
+*S9:	+, like (.) the fact that like all of them have rewarding effects except for hallucinogens and stuff like that . 4879618_4884904
+*S5:	they do ? 4885715_4887356
+*S5:	mm +/.
+*S9:	yeah +/.
+*S5:	+, I do just little xxx . 4886956_4887776
+*S9:	well they're all self-administered except for &~hall LSD isn't +/. 4887837_4891019
+*S9:	+, self-administered yeah that's kind_of essentially what I did too . 4890979_4893561
+*S9:	&-um . 4893201_4893701
+*S5:	but I mean xxx . 4894562_4895202
+*S9:	are you +//.
+*S9:	you're gonna go to the review today right ? 4894842_4897004
+*S5:	for sure . 4896884_4897544
+*S9:	you know what ? 4897164_4897864
+*S9:	I actually (.) when I was talking to Michelle last week I asked her you know about that whole thing about +//. 4897485_4902031
+*S9:	(be)cause remember the part where you &~ha it says write two important factors about each thing ? 4901771_4905676
+*S9:	and no one knows what the two factors they want you to write are ? 4905917_4908941
+*S5:	what are you talking about ? 4909483_4910483
+*S5:	she said that ? 4910384_4911024
+*S9:	remember the part (.) no remember the part of the exam that says write two ? 4911285_4914469
+*S5:	oh &~n oh yeah +/. 4914209_4914869
+*S9:	+, like remember how we were both like . 4914569_4915830
+*SUF:	are you talking about the definition things Sarah ?
+*S9:	like yeah . 4915431_4916031
+*SUF:	and how we were like you know (.) how do you know if they can xxx . 4915651_4923881
+*SUF:	you can argue it . 4923502_4924262
+*SUF:	well see that's the thing (.) they don't show us our exam . 4923802_4925243
+*SUF:	which &~piss .
+*SUF:	oh you can go back and get it . 4924843_4926104
+*S5:	you can go back I checked it . 4925985_4927426
+*S9:	yeah (.) I looked I saw mine . 4926986_4930671
+*S9:	&-um but anyways so I asked for like . 4930311_4931432
+*S5:	oh we just got an email from Osby . 4931032_4934877
+*SUF:	do you wanna go get yogurt ?
+*SU9:	I asked . 4934898_4935838
+*S9:	&-um did she send me one too or no ? 4935479_4936620
+*SUF:	I'm sorry . 4936240_4936800
+*S9:	oh that's okay . 4936440_4937140
+*S5:	oh it's about peer evals . 4936761_4937701
+*SUF:	I'm just tired . 4937321_4938002
+*S5:	not important . 4937602_4938162
+*S9:	well (.) whatever that's not about us . 4943430_4945333
+*S5:	I'm gonna write her back xxx . 4944873_4945774
+*SUF:	why are you writing her back ? 4945455_4946416
+*SUF:	we don't have peer evals . 4945996_4949743
+@End
