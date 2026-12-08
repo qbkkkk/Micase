@@ -1,0 +1,1693 @@
+@UTF8
+@PID:	11312/a-00065598-1
+@Begin
+@Languages:	eng
+@Participants:	S1 Participant, S2 Investigator
+@Options:	CA
+@ID:	eng|MICASE|S1|36;|male|NS||Participant|SF||
+@ID:	eng|MICASE|S2|60;|male|NSO||Investigator|SF||
+@Media:	int175sf003, audio
+@Date:	04-JAN-1996
+@Situation:	Interviewee's Office, North University Building
+*S1:	is this working ?
+%mor:	aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|working-Ger ?
+%gra:	1|3|COP 2|3|DET 3|0|ROOT 4|3|PUNCT
+*S2:	yeah it's working +...
+%mor:	intj|yeah pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|work-Part-Pres-S +...
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*S2:	&-um &~c could I take you back <to the> [/] to the beginning because you're a [/] a mycologist and you use you know a_lot more scientific techniques than some systematic botanists was it the sort_of +... 3166_13804
+%mor:	aux|could-Fin-S pron|I-Prs-Nom-S1 verb|take-Inf-S pron|you-Prs-Acc-S2 adv|back adp|to det|the-Def-Art noun|beginning-Ger sconj|because pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 det|a-Ind-Art noun|mycologist cconj|and pron|you-Prs-Nom-S2 verb|use-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 noun|alot adj|more-Cmp-S1 adj|scientific-S1 noun|technique-Plur-Acc sconj|than det|some-Def-Ind adj|systematic-S1 noun|botanist-Plur aux|be-Fin-Ind-Past-S3-irr pron|it-Prs-Nom-S3 det|the-Def-Art noun|sortof +...
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|ADVMOD 6|8|CASE 7|8|DET 8|3|OBL 9|13|MARK 10|13|NSUBJ 11|13|COP 12|13|DET 13|3|ADVCL 14|16|CC 15|16|NSUBJ 16|3|CONJ 17|16|OBJ 18|16|XCOMP 19|22|COMPOUND 20|22|AMOD 21|22|AMOD 22|18|OBJ 23|30|MARK 24|26|DET 25|26|AMOD 26|30|NSUBJ 27|30|COP 28|30|NSUBJ 29|30|DET 30|18|ADVCL 31|3|PUNCT
+*S2:	your interest in science that allowed you to choose mycology or was it because you got interested in mycology that (.) you developed (.) you know more scientific (.) techniques chemical &~tec or is that a bad question ? 16055_28784
+%mor:	pron|your-Prs-Gen-S2 noun|interest adp|in noun|science pron|that-Rel verb|allow-Fin-Ind-Past-S3 pron|you-Prs-Acc-S2 part|to verb|choose-Inf-S noun|mycology-Acc cconj|or aux|be-Fin-Ind-Past-S3-irr pron|it-Prs-Nom-S3 sconj|because pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Past-S2-irr adj|interested-S1 adp|in noun|mycology pron|that-Rel pron|you-Prs-Nom-S2 verb|develop-Fin-Ind-Past-S2 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adj|more-Cmp-S1 adj|scientific-S1 noun|technique-Plur noun|chemical-Acc cconj|or aux|be-Fin-Ind-Pres-S3 sconj|that det|a-Ind-Art adj|bad-S1 noun|question ?
+%gra:	1|2|NMOD-POSS 2|24|NSUBJ 3|4|CASE 4|2|NMOD 5|6|NSUBJ 6|4|ACL-RELCL 7|6|IOBJ 8|9|MARK 9|6|XCOMP 10|9|OBJ 11|13|CC 12|13|COP 13|6|CONJ 14|16|MARK 15|16|NSUBJ 16|6|ADVCL 17|16|XCOMP 18|19|CASE 19|17|OBL 20|22|OBJ 21|22|NSUBJ 22|19|ACL-RELCL 23|24|NSUBJ 24|0|ROOT 25|28|AMOD 26|28|AMOD 27|28|COMPOUND 28|24|OBJ 29|34|CC 30|34|COP 31|34|MARK 32|34|DET 33|34|AMOD 34|28|CONJ 35|24|PUNCT
+*S1:	&-uh it's [/] it's not easy to categorize that way &-um as an undergraduate I got interested in lichens +/. 29425_38558
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adj|easy-S1 part|to verb|categorize-Inf-S det|that-Def-Dem-Sing noun|way-Acc adp|as det|a-Ind-Art noun|undergraduate pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-irr adj|interested-S1 adp|in noun|lichen-Plur +/.
+%gra:	1|4|EXPL 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|6|MARK 6|4|CSUBJ 7|8|DET 8|6|OBJ 9|11|CASE 10|11|DET 11|6|OBL 12|13|NSUBJ 13|11|ACL-RELCL 14|13|XCOMP 15|16|CASE 16|14|OBL 17|4|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, which are (.) a type of fungal +/. 39460_41523
+%mor:	pron|which-Rel-S1 aux|be-Fin-Ind-Pres-P3 det|a-Ind-Art noun|type adp|of noun|fungal +/.
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|CASE 6|4|NMOD 7|4|PUNCT
+*S2:	+, right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, association . 41363_41863
+%mor:	noun|association .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	and I went to graduate school to do a master's degree on lichens . 42965_46749
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|to noun|graduate noun|school part|to verb|do-Inf-S det|a-Ind-Art noun|master~part|s noun|degree-Acc adp|on noun|lichen-Plur .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|COMPOUND 6|3|OBL 7|8|MARK 8|3|ADVCL 9|10|DET 10|12|NMOD-POSS 11|10|CASE 12|8|OBJ 13|14|CASE 14|8|OBL 15|3|PUNCT
+*S1:	and before I went to [/] &~grad to master's program at Washington (.) I went on a collecting trip +/. 47931_54460
+%mor:	cconj|and sconj|before pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|to noun|master~part|s noun|program adp|at propn|Washington pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|on det|a-Ind-Art noun|collect-Ger noun|trip +/.
+%gra:	1|12|CC 2|4|MARK 3|4|NSUBJ 4|12|ADVCL 5|8|CASE 6|8|NMOD-POSS 7|6|CASE 8|4|OBL 9|10|CASE 10|8|NMOD 11|12|NSUBJ 12|0|ROOT 13|16|CASE 14|16|DET 15|16|COMPOUND 16|12|OBL 17|12|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, in Idaho with (.) a guy named (.) Jack Tyler +/. 54981_57724
+%mor:	adp|in propn|Idaho adp|with det|a-Ind-Art noun|guy verb|name-Part-Past-S propn|Jack propn|Tyler +/.
+%gra:	1|2|CASE 2|0|ROOT 3|5|CASE 4|5|DET 5|2|NMOD 6|5|ACL 7|6|XCOMP 8|7|FLAT 9|2|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and he was collecting these truffles and false truffles . 59505_62330
+%mor:	cconj|and pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr verb|collect-Part-Pres-S det|this-Def-Dem-Plur noun|truffle-Plur-Acc cconj|and adj|false-S1 noun|truffle-Plur .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CC 8|9|AMOD 9|6|CONJ 10|4|PUNCT
+*S1:	and for various reasons I went from Washington back to Idaho mostly it hadta do with the Vietnam war and +/. 63393_69104
+%mor:	cconj|and adp|for adj|various-S1 noun|reason-Plur pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|from propn|Washington adv|back adp|to propn|Idaho adv|mostly pron|it-Prs-Nom-S3 aux|hadt-Fin-S verb|do-Inf-S adp|with det|the-Def-Art propn|Vietnam noun|war cconj|and +/.
+%gra:	1|6|CC 2|4|CASE 3|4|AMOD 4|6|OBL 5|6|NSUBJ 6|0|ROOT 7|8|CASE 8|6|OBL 9|6|ADVMOD 10|11|CASE 11|6|OBL 12|15|ADVMOD 13|15|NSUBJ 14|15|AUX 15|6|PARATAXIS 16|19|CASE 17|19|DET 18|19|COMPOUND 19|15|OBL 20|6|CONJ 21|6|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and draft status and the fact that my draft board was in Idaho (.) and I'd gotten more interested in truffles because &-um everything I found was a new record by several (.) hundreds of miles +/. 69445_83163
+%mor:	cconj|and noun|draft noun|status cconj|and det|the-Def-Art noun|fact sconj|that pron|my-Prs-Gen-S1 noun|draft noun|board aux|be-Fin-Ind-Past-S3-irr adp|in propn|Idaho cconj|and pron|I-Prs-Nom-S1~aux|would-Fin-Ind-Past-S1 verb|get-Part-Past-S-irr adv|more adj|interested-S1 adp|in noun|truffle-Plur sconj|because pron|everything-Tot-S1 pron|I-Prs-Nom-S1 verb|find-Fin-Ind-Past-S1-irr aux|be-Fin-Ind-Past-S3-irr det|a-Ind-Art adj|new-S1 noun|record adp|by adj|several-S1 noun|hundred-Plur adp|of noun|mile-Plur +/.
+%gra:	1|3|CC 2|3|COMPOUND 3|0|ROOT 4|6|CC 5|6|DET 6|3|CONJ 7|13|MARK 8|10|NMOD-POSS 9|10|COMPOUND 10|13|NSUBJ 11|13|COP 12|13|CASE 13|6|ACL 14|17|CC 15|17|NSUBJ 16|17|AUX 17|3|CONJ 18|19|ADVMOD 19|17|XCOMP 20|21|CASE 21|19|OBL 22|29|MARK 23|29|NSUBJ 24|25|NSUBJ 25|23|ACL-RELCL 26|29|COP 27|29|DET 28|29|AMOD 29|17|ADVCL 30|32|CASE 31|32|AMOD 32|29|NMOD 33|34|CASE 34|32|NMOD 35|3|PUNCT
+*S2:	+, oh okay +/. 83264_83884
+%mor:	intj|oh intj|okay +/.
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S1:	+, or a new species or whatever it was like a big treasure hunt +/. 84045_86454
+%mor:	cconj|or det|a-Ind-Art adj|new-S1 noun|species cconj|or pron|whatever-Rel-S1 pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adp|like det|a-Ind-Art adj|big-S1 noun|treasure noun|hunt +/.
+%gra:	1|4|CC 2|4|DET 3|4|AMOD 4|0|ROOT 5|6|CC 6|4|CONJ 7|8|NSUBJ 8|6|COP 9|13|CASE 10|13|DET 11|13|AMOD 12|13|COMPOUND 13|6|NMOD 14|4|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and it was pretty exciting because everything was new . 86215_88684
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|pretty adj|exciting-S1 sconj|because pron|everything-Tot-S1 aux|be-Fin-Ind-Past-S3-irr adj|new-S1 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|9|MARK 7|9|NSUBJ 8|9|COP 9|5|ADVCL 10|5|PUNCT
+*S1:	so I went back to Idaho and started a PhD with Tyler (.) well (.) as part of my alternative service as a conscientious objector &-uh I hadta do alternative service +/. 89005_100654
+%mor:	adv|so pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adv|back adp|to propn|Idaho cconj|and verb|start-Fin-Ind-Past-S1 det|a-Ind-Art noun|PhD-Acc adp|with propn|Tyler adv|well adp|as noun|part adp|of pron|my-Prs-Gen-S1 adj|alternative-S1 noun|service adp|as det|a-Ind-Art adj|conscientious-S1 noun|objector pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr~part|to verb|do-Inf-S adj|alternative-S1 noun|service-Acc +/.
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|6|CASE 6|3|OBL 7|8|CC 8|3|CONJ 9|10|DET 10|8|OBJ 11|12|CASE 12|8|OBL 13|8|ADVMOD 14|15|CASE 15|8|OBL 16|19|CASE 17|19|NMOD-POSS 18|19|AMOD 19|15|NMOD 20|23|CASE 21|23|DET 22|23|AMOD 23|15|NMOD 24|25|NSUBJ 25|23|ACL-RELCL 26|27|MARK 27|25|XCOMP 28|29|AMOD 29|27|OBJ 30|3|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and so I (.) went to work on &-uh ecosystems (.) forest ecosystems project (.) as a technician (.) and studied (.) decomposition (.) in [/] in the forest . 100815_114734
+%mor:	cconj|and adv|so pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|to noun|work adp|on noun|ecosystem-Plur noun|forest noun|ecosystem-Plur noun|project adp|as det|a-Ind-Art noun|technician cconj|and verb|study-Fin-Ind-Past-S1 noun|decomposition-Acc adp|in det|the-Def-Art noun|forest .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|6|CASE 6|4|OBL 7|11|CASE 8|11|COMPOUND 9|10|COMPOUND 10|11|COMPOUND 11|4|OBL 12|14|CASE 13|14|DET 14|11|NMOD 15|16|CC 16|4|CONJ 17|16|OBJ 18|20|CASE 19|20|DET 20|16|OBL 21|4|PUNCT
+*S1:	at the same time I was doing my PhD thesis at night and weekends +/. 115195_118319
+%mor:	adp|at det|the-Def-Art adj|same-S1 noun|time pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr verb|do-Part-Pres-S pron|my-Prs-Gen-S1 noun|PhD noun|thesis-Acc adp|at noun|night cconj|and noun|weekend-Plur +/.
+%gra:	1|4|CASE 2|4|DET 3|4|AMOD 4|7|OBL 5|7|NSUBJ 6|7|AUX 7|0|ROOT 8|10|NMOD-POSS 9|10|COMPOUND 10|7|OBJ 11|12|CASE 12|7|OBL 13|14|CC 14|12|CONJ 15|7|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, on a [/] a systematics monograph . 119162_121204
+%mor:	adp|on det|a-Ind-Art noun|systematics noun|monograph .
+%gra:	1|4|CASE 2|4|DET 3|4|COMPOUND 4|0|ROOT 5|4|PUNCT
+*S2:	+, right +/. 121506_122006
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, right so I was kinda two parallel &=laughs +/. 123189_125091
+%mor:	adj|right-S1 adv|so pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adv|kinda num|two adj|parallel-S1 +/.
+%gra:	1|7|DISCOURSE 2|7|ADVMOD 3|7|NSUBJ 4|7|COP 5|7|ADVMOD 6|7|NUMMOD 7|0|ROOT 8|7|PUNCT
+*S2:	+, right +/. 125793_126293
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, tracks that weren't really very related (.) except that (.) I was +... 126975_131682
+%mor:	noun|track-Plur pron|that-Rel aux|be-Fin-Ind-Past-P3-irr~part|not adv|really adv|very adj|related-S1 adp|except sconj|that pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr +...
+%gra:	1|0|ROOT 2|7|NSUBJ 3|7|COP 4|7|ADVMOD 5|7|ADVMOD 6|7|ADVMOD 7|1|ACL-RELCL 8|11|MARK 9|11|MARK 10|11|NSUBJ 11|7|ADVCL 12|1|PUNCT
+*S1:	I guess I've always been interested in ecology +/. 133346_135048
+%mor:	pron|I-Prs-Nom-S1 verb|guess-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 adv|always aux|be-Part-Past-S-irr adj|interested-S1 adp|in noun|ecology +/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|7|NSUBJ 4|7|AUX 5|7|ADVMOD 6|7|COP 7|2|CCOMP 8|9|CASE 9|7|OBL 10|2|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and I wanted to do more than just put names on things I +/. 135810_138654
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Past-S1 part|to verb|do-Inf-S adj|more-Cmp-S1 sconj|than adv|just verb|put-Fin-Past-S-irr noun|name-Plur-Acc adp|on noun|thing-Plur pron|I-Prs-Nom-S1 +/.
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|OBJ 7|9|MARK 8|9|ADVMOD 9|5|ADVCL 10|9|OBJ 11|12|CASE 12|9|OBL 13|3|DISCOURSE 14|3|PUNCT
+*S2:	+, right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, xxx to understand that truffles and false truffles and their biology and ecology (.) and I knew that &-uh truffles and false truffles were mycorrhizal . 138455_146747
+%mor:	part|to verb|understand-Inf-S sconj|that noun|truffle-Plur cconj|and adj|false-S1 noun|truffle-Plur cconj|and pron|their-Prs-Gen-P3 noun|biology cconj|and noun|ecology cconj|and pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Past-S1-irr sconj|that noun|truffle-Plur cconj|and adj|false-S1 noun|truffle-Plur aux|be-Fin-Ind-Past-P3-irr adj|mycorrhizal-S1 .
+%gra:	1|2|MARK 2|15|ADVCL 3|15|MARK 4|15|NSUBJ 5|7|CC 6|7|AMOD 7|4|CONJ 8|10|CC 9|10|NMOD-POSS 10|4|CONJ 11|12|CC 12|10|CONJ 13|14|CC 14|4|CONJ 15|0|ROOT 16|22|MARK 17|22|NSUBJ 18|20|CC 19|20|AMOD 20|17|CONJ 21|22|COP 22|15|CCOMP 23|15|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, therefore they were important in forest ecosystems +/. 148231_150473
+%mor:	adv|therefore pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Past-P3-irr adj|important-S1 adp|in noun|forest noun|ecosystem-Plur +/.
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|7|CASE 6|7|COMPOUND 7|4|OBL 8|4|PUNCT
+*S2:	+, right +/. 150494_150994
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, as mycorrhizal fungi and I wanted to know more about that (.) and I couldn't convince the forest ecosystem people (.) that [/] that was something they really needed to study . 151835_159665
+%mor:	adp|as adj|mycorrhizal-S1 noun|fungi cconj|and pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Past-S1 part|to verb|know-Inf-S adj|more-Cmp-S1 adp|about pron|that-Dem cconj|and pron|I-Prs-Nom-S1 aux|could-Fin-S~part|not verb|convince-Inf-S det|the-Def-Art noun|forest noun|ecosystem noun|person-Plur pron|that-Dem aux|be-Fin-Ind-Past-S3-irr pron|something-Ind-S1 pron|they-Prs-Nom-P3 adv|really verb|need-Fin-Ind-Past-P3 part|to verb|study-Inf-S .
+%gra:	1|3|CASE 2|3|AMOD 3|0|ROOT 4|6|CC 5|6|NSUBJ 6|3|CONJ 7|8|MARK 8|6|XCOMP 9|8|OBJ 10|11|CASE 11|9|OBL 12|16|CC 13|16|NSUBJ 14|16|AUX 15|16|ADVMOD 16|6|CONJ 17|20|DET 18|19|COMPOUND 19|20|COMPOUND 20|16|IOBJ 21|23|NSUBJ 22|23|COP 23|16|CCOMP 24|26|NSUBJ 25|26|ADVMOD 26|23|ACL-RELCL 27|28|MARK 28|26|XCOMP 29|3|PUNCT
+*S1:	and they eventually told me to go away and get my own grant because there wasn't gonna be enough money to do it (.) which is what I did . 160386_166634
+%mor:	cconj|and pron|they-Prs-Nom-P3 adv|eventually verb|tell-Fin-Ind-Past-P3-irr pron|I-Prs-Acc-S1 part|to verb|go-Inf-S adv|away cconj|and verb|get-Inf-S pron|my-Prs-Gen-S1 adj|own-S1 noun|grant-Acc sconj|because pron|there-Int-S1 aux|be-Fin-Ind-Past-S3-irr~part|not verb|go-Part-Pres-S~part|to aux|be-Inf-S adj|enough-S1 noun|money part|to verb|do-Inf-S pron|it-Prs-Acc-S3 pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|I-Prs-Nom-S1 verb|do-Fin-Ind-Past-S1-irr .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|IOBJ 6|7|MARK 7|4|XCOMP 8|7|ADVMOD 9|10|CC 10|7|CONJ 11|13|NMOD-POSS 12|13|AMOD 13|10|OBJ 14|18|MARK 15|18|EXPL 16|18|AUX 17|18|ADVMOD 18|4|ADVCL 19|22|MARK 20|22|COP 21|22|AMOD 22|18|XCOMP 23|24|MARK 24|22|ACL 25|24|OBJ 26|28|NSUBJ 27|28|COP 28|22|ACL-RELCL 29|30|NSUBJ 30|28|ACL-RELCL 31|4|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, so that's what got me into the ecosystems +/. 166975_168716
+%mor:	adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 verb|get-Fin-Ind-Past-S3-irr pron|I-Prs-Acc-S1 adp|into det|the-Def-Art noun|ecosystem-Plur +/.
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|ACL-RELCL 6|5|OBJ 7|9|CASE 8|9|DET 9|5|OBL 10|4|PUNCT
+*S2:	+, okay +/.
+%mor:	intj|okay +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, stuff (.) was trying to figure out how important these (.) fungi are that I'm interested +/. 169358_175003
+%mor:	noun|stuff aux|be-Fin-Ind-Past-S3-irr verb|try-Part-Pres-S part|to verb|figure-Inf-S adp|out adv|how adj|important-S1 det|this-Def-Dem-Plur noun|fungi-Plur aux|be-Fin-Ind-Pres-P3 sconj|that pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adj|interested-S1 +/.
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|COMPOUND-PRT 7|8|ADVMOD 8|5|CCOMP 9|10|DET 10|8|NSUBJ 11|8|COP 12|15|MARK 13|15|NSUBJ 14|15|COP 15|8|ADVCL 16|3|PUNCT
+*S2:	+, right +/. 174984_175484
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, in .
+%mor:	adv|in .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	because you say several times &-uh that they're &-uh important as food sources for small rodents and you often [?] +/. 176865_186178
+%mor:	sconj|because pron|you-Prs-Nom-S2 verb|say-Fin-Ind-Pres-S2 adj|several-S1 noun|time-Plur sconj|that pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|important-S1 adp|as noun|food noun|source-Plur adp|for adj|small-S1 noun|rodent-Plur cconj|and pron|you-Prs-Nom-S2 adv|often +/.
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|5|AMOD 5|3|OBL-UNMARKED 6|9|MARK 7|9|NSUBJ 8|9|COP 9|3|CCOMP 10|12|CASE 11|12|COMPOUND 12|9|OBL 13|15|CASE 14|15|AMOD 15|12|NMOD 16|18|CC 17|18|NSUBJ 18|9|CONJ 19|3|PUNCT
+*S1:	and I got into +/. 185898_186639
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-irr adp|into +/.
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*S2:	+, quite emphasize that people don't realize this very much and . 186239_190144
+%mor:	adv|quite verb|emphasize-Fin-Imp-S sconj|that noun|person-Plur aux|do-Fin-Ind-Pres-P3~part|not verb|realize-Inf-S pron|this-Dem-S1 adv|very adv|much cconj|and .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|7|MARK 4|7|NSUBJ 5|7|AUX 6|7|ADVMOD 7|2|CCOMP 8|7|OBJ 9|10|ADVMOD 10|7|ADVMOD 11|2|CONJ 12|2|PUNCT
+*S1:	I got interested in &~thi this (.) group of [/] of fungi because they have two important symbioses one is this one with trees for the nutrition +/. 190725_199178
+%mor:	pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-irr adj|interested-S1 adp|in det|this-Def-Dem-Sing noun|group adp|of noun|fungi-Plur sconj|because pron|they-Prs-Nom-P3 verb|have-Fin-Ind-Pres-P3 num|two adj|important-S1 noun|symbiose-Plur-Acc num|one aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|one adp|with noun|tree-Plur adp|for det|the-Def-Art noun|nutrition +/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|6|CASE 5|6|DET 6|2|OBL 7|8|CASE 8|6|NMOD 9|11|MARK 10|11|NSUBJ 11|2|ADVCL 12|14|NUMMOD 13|14|AMOD 14|11|OBJ 15|18|NSUBJ 16|18|COP 17|18|DET 18|14|ACL-RELCL 19|20|CASE 20|18|NMOD 21|23|CASE 22|23|DET 23|20|NMOD 24|2|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and the second is with animals for spore dispersal +/. 199800_202363
+%mor:	cconj|and det|the-Def-Art adj|second-S1 aux|be-Fin-Ind-Pres-S3 adp|with noun|animal-Plur adp|for noun|spore noun|dispersal +/.
+%gra:	1|6|CC 2|3|DET 3|6|NSUBJ 4|6|COP 5|6|CASE 6|0|ROOT 7|9|CASE 8|9|COMPOUND 9|6|NMOD 10|6|PUNCT
+*S2:	+, right +/. 202704_203204
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, which means they have real bottlenecks when it comes to being (.) dispersed +/. 203115_207337
+%mor:	pron|which-Rel-S1 verb|mean-Fin-Ind-Pres-S3 pron|they-Prs-Nom-P3 verb|have-Fin-Ind-Pres-P3 adj|real-S1 noun|bottleneck-Plur-Acc adv|when pron|it-Prs-Nom-S3 verb|come-Fin-Ind-Pres-S3 sconj|to aux|be-Part-Pres-S verb|disperse-Part-Past-S +/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|6|AMOD 6|4|OBJ 7|9|ADVMOD 8|9|NSUBJ 9|4|ADVCL 10|12|MARK 11|12|AUX-PASS 12|9|ADVCL 13|2|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and reestablishing new +/. 207438_208998
+%mor:	cconj|and verb|reestablish-Part-Pres-S adj|new-S1 +/.
+%gra:	1|2|CC 2|0|ROOT 3|2|XCOMP 4|2|PUNCT
+*S2:	+, right +/. 209339_209839
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, new colonies or whatever . 209739_211040
+%mor:	adj|new-S1 noun|colony-Plur cconj|or pron|whatever-Int-S1 .
+%gra:	1|2|AMOD 2|0|ROOT 3|4|CC 4|2|CONJ 5|2|PUNCT
+*S1:	and so that makes them intriguing . 211701_213261
+%mor:	cconj|and adv|so pron|that-Rel verb|make-Fin-Ind-Pres-S3 pron|they-Prs-Acc-P3 adj|intrigue-S1 .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|XCOMP 7|4|PUNCT
+*S2:	+, okay +/. 213562_214062
+%mor:	intj|okay +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, so I guess I don't yeah I +/. 215283_217164
+%mor:	adv|so pron|I-Prs-Nom-S1 verb|guess-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not intj|yeah pron|I-Prs-Nom-S1 +/.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|NSUBJ 5|3|CCOMP 6|5|ADVMOD 7|3|DISCOURSE 8|3|PARATAXIS 9|3|PUNCT
+*S2:	+, that's very helpful +/. 216704_217724
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|very adj|helpful-S1 +/.
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*S1:	+, wasn't satisfied just to put names on things . 218145_221149
+%mor:	aux|be-Fin-Ind-Past-S3-irr~part|not verb|satisfy-Part-Past-S adv|just part|to verb|put-Inf-S noun|name-Plur-Acc adp|on noun|thing-Plur .
+%gra:	1|3|AUX-PASS 2|3|ADVMOD 3|0|ROOT 4|6|ADVMOD 5|6|MARK 6|3|ADVCL 7|6|OBJ 8|9|CASE 9|6|OBL 10|3|PUNCT
+*S2:	right oh [/] oh yeah that's going to come up again a [/] a [/] a bit later &-um +... 220769_224655
+%mor:	intj|right intj|oh intj|yeah pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|come-Inf-S adp|up adv|again det|a-Ind-Art noun|bit adv|late +...
+%gra:	1|6|DISCOURSE 2|6|DISCOURSE 3|6|DISCOURSE 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|8|MARK 8|6|XCOMP 9|8|COMPOUND-PRT 10|8|ADVMOD 11|12|DET 12|13|OBL-UNMARKED 13|8|ADVMOD 14|6|PUNCT
+*S2:	right up to date now &-uh Bob Shaeffer's retired . 227360_230344
+%mor:	adv|right adp|up adp|to noun|date adv|now propn|Bob propn|Shaeffer~part|s verb|retire-Part-Past-S .
+%gra:	1|2|ADVMOD 2|4|CASE 3|4|CASE 4|9|OBL 5|9|ADVMOD 6|9|NMOD-POSS 7|6|FLAT 8|6|CASE 9|0|ROOT 10|9|PUNCT
+*S2:	you're left as the single curator of [/] of fungi . 231825_235330
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|leave-Part-Past-S-irr adp|as det|the-Def-Art adj|single-S1 noun|curator adp|of noun|fungi-Plur .
+%gra:	1|3|NSUBJ-PASS 2|3|AUX-PASS 3|0|ROOT 4|7|CASE 5|7|DET 6|7|AMOD 7|3|OBL 8|9|CASE 9|7|NMOD 10|3|PUNCT
+*S2:	is that gonna affect what you do very much or is that ? 235210_238936
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|that-Dem verb|go-Part-Pres-S~part|to verb|affect-Inf-S pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|do-Fin-Ind-Pres-S2 adv|very adv|much cconj|or aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|OBJ 7|8|NSUBJ 8|6|ACL-RELCL 9|10|ADVMOD 10|8|ADVMOD 11|13|CC 12|13|COP 13|10|CONJ 14|3|PUNCT
+*S1:	yeah it means I have less time to be as (.) diverse as I have been +/. 238516_244044
+%mor:	intj|yeah pron|it-Prs-Nom-S3 verb|mean-Fin-Ind-Pres-S3 pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 adj|less-Cmp-S1 noun|time-Acc part|to aux|be-Inf-S adv|as adj|diverse-S1 sconj|as pron|I-Prs-Nom-S1 aux|have-Fin-Ind-Pres-S1 aux|be-Part-Past-S-irr +/.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|NSUBJ 5|3|CCOMP 6|7|AMOD 7|5|OBJ 8|11|MARK 9|11|COP 10|11|ADVMOD 11|7|ACL 12|15|MARK 13|15|NSUBJ 14|15|AUX 15|11|ADVCL 16|3|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and I have &~had starting to shed (.) some kinds of research (.) because I just don't have time (.) and that's . 244225_250734
+%mor:	cconj|and pron|I-Prs-Nom-S1 aux|have-Fin-Ind-Pres-S1 verb|start-Part-Pres-S part|to verb|shed-Inf-S det|some-Def-Ind noun|kind-Plur-Acc adp|of noun|research sconj|because pron|I-Prs-Nom-S1 adv|just aux|do-Fin-Ind-Pres-S1~part|not verb|have-Inf-S noun|time-Acc cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|8|DET 8|6|OBJ 9|10|CASE 10|8|NMOD 11|16|MARK 12|16|NSUBJ 13|16|ADVMOD 14|16|AUX 15|16|ADVMOD 16|6|ADVCL 17|16|OBJ 18|20|CC 19|20|NSUBJ 20|16|CONJ 21|4|PUNCT
+*S2:	because of the curatorial &-uh thing and that &~r right ? 251236_254480
+%mor:	adp|because adp|of det|the-Def-Art adj|curatorial-S1 noun|thing-Ger cconj|and pron|that-Dem adj|right-S1 ?
+%gra:	1|5|CASE 2|1|FIXED 3|5|DET 4|5|AMOD 5|0|ROOT 6|7|CC 7|5|CONJ 8|5|DISCOURSE 9|5|PUNCT
+*S2:	okay . 254381_254881
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	so I'm &~star and because +... 254642_255462
+%mor:	adv|so pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 cconj|and adv|because +...
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|CC 5|3|CONJ 6|3|PUNCT
+*S1:	my mission I guess is better defined with the herbarium rather than an +//. 260835_266104
+%mor:	pron|my-Prs-Gen-S1 noun|mission pron|I-Prs-Nom-S1 verb|guess-Fin-Ind-Pres-S1 aux|be-Fin-Ind-Pres-S3 adv|well verb|define-Part-Past-S adp|with det|the-Def-Art noun|herbarium adv|rather adp|than det|a-Ind-Art +//.
+%gra:	1|2|NMOD-POSS 2|7|NSUBJ-PASS 3|4|NSUBJ 4|2|ACL-RELCL 5|7|AUX-PASS 6|7|ADVMOD 7|0|ROOT 8|10|CASE 9|10|DET 10|7|OBL 11|13|CC 12|11|FIXED 13|7|CONJ 14|7|PUNCT
+*S1:	as a &~as associate curator . 265745_267988
+%mor:	adp|as det|a-Ind-Art noun|associate noun|curator .
+%gra:	1|4|CASE 2|4|DET 3|4|COMPOUND 4|0|ROOT 5|4|PUNCT
+*S1:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, where I had &~m minimal curatorial +/. 268169_270814
+%mor:	adv|where pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr adj|minimal-S1 noun|curatorial-Acc +/.
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|AMOD 5|3|OBJ 6|3|PUNCT
+*S2:	+, oh yeah +/.
+%mor:	intj|oh intj|yeah +/.
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*S1:	+, responsibility I could interpret my (.) research a_lot broader (.) than I could (.) you know couldn't [?] now . 270695_279285
+%mor:	noun|responsibility pron|I-Prs-Nom-S1 aux|could-Fin-S verb|interpret-Inf-S pron|my-Prs-Gen-S1 noun|research-Acc adv|alot adj|broad-Cmp-S1 sconj|than pron|I-Prs-Nom-S1 aux|could-Fin-S pron|you-Prs-Nom-S2 verb|know-Inf-S aux|could-Fin-S~part|not adv|now .
+%gra:	1|4|VOCATIVE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|NMOD-POSS 6|4|OBJ 7|8|ADVMOD 8|4|XCOMP 9|13|MARK 10|13|NSUBJ 11|13|AUX 12|13|NSUBJ 13|8|ADVCL 14|8|ADVCL 15|14|ADVMOD 16|14|ADVMOD 17|4|PUNCT
+*S2:	so automatically even whether Bob was still here <as a> [/] as a curator you [/] you hafta (.) you know +/. 278886_285374
+%mor:	adv|so adv|automatically adv|even sconj|whether propn|Bob aux|be-Fin-Ind-Past-S3-irr adv|still adv|here adp|as det|a-Ind-Art noun|curator pron|you-Prs-Nom-S2 verb|haft-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 +/.
+%gra:	1|13|ADVMOD 2|13|ADVMOD 3|8|ADVMOD 4|8|MARK 5|8|NSUBJ 6|8|COP 7|8|ADVMOD 8|13|ADVCL 9|11|CASE 10|11|DET 11|8|OBL 12|13|NSUBJ 13|0|ROOT 14|15|NSUBJ 15|13|CCOMP 16|13|PUNCT
+*S1:	well +/. 285034_285534
+%mor:	intj|well +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, work with Rich or whatever it is and xxx or the technician ? 285805_289155
+%mor:	verb|work-Fin-Imp-S adp|with propn|Rich cconj|or pron|whatever-Rel-S1 pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 cconj|and cconj|or det|the-Def-Art noun|technician ?
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|5|CC 5|3|CONJ 6|7|NSUBJ 7|5|ACL-RELCL 8|11|CC 9|11|CC 10|11|DET 11|3|CONJ 12|1|PUNCT
+*S1:	a_lot [?] with the technician yeah . 289277_290680
+%mor:	noun|alot adp|with det|the-Def-Art noun|technician intj|yeah .
+%gra:	1|0|ROOT 2|4|CASE 3|4|DET 4|1|NMOD 5|1|DISCOURSE 6|1|PUNCT
+*S2:	yeah +/. 290341_290841
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and +... 290823_291323
+%mor:	cconj|and +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	the other (.) part of that is [/] is that (.) I've gotten into a rather large project and it's starting to (.) it's (.) scary I'm not sure I'm gonna get it finished and &-uh that means I'm gonna hafta shed some stuff +/. 293605_307484
+%mor:	det|the-Def-Art adj|other-S1 noun|part adp|of pron|that-Dem aux|be-Fin-Ind-Pres-S3 sconj|that pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|get-Part-Past-S-irr adp|into det|a-Ind-Art adv|rather adj|large-S1 noun|project cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|start-Part-Pres-S sconj|to pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|scary-S1 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 part|not adj|sure-S1 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|get-Inf-S pron|it-Prs-Acc-S3 verb|finish-Part-Past-S cconj|and pron|that-Dem verb|mean-Fin-Ind-Pres-S3 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|haft-Inf-S verb|shed-Inf-S det|some-Def-Ind noun|stuff-Acc +/.
+%gra:	1|3|DET 2|3|AMOD 3|10|NSUBJ-OUTER 4|5|CASE 5|3|NMOD 6|10|COP 7|10|MARK 8|10|NSUBJ 9|10|AUX 10|0|ROOT 11|15|CASE 12|15|DET 13|14|ADVMOD 14|15|AMOD 15|10|OBL 16|19|CC 17|19|NSUBJ 18|19|AUX 19|10|CONJ 20|23|MARK 21|23|NSUBJ 22|23|COP 23|19|ADVCL 24|27|NSUBJ 25|27|COP 26|27|ADVMOD 27|10|PARATAXIS 28|30|NSUBJ 29|30|AUX 30|27|CCOMP 31|32|MARK 32|30|XCOMP 33|32|OBJ 34|32|XCOMP 35|37|CC 36|37|NSUBJ 37|27|CONJ 38|40|NSUBJ 39|40|AUX 40|37|CCOMP 41|43|MARK 42|43|XCOMP 43|40|XCOMP 44|45|DET 45|43|OBJ 46|10|PUNCT
+*S2:	+, right +/. 307404_307904
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, in_order_to finish that project . 308505_310307
+%mor:	propn|inorderto noun|finish pron|that-Rel noun|project .
+%gra:	1|2|COMPOUND 2|0|ROOT 3|4|NSUBJ 4|2|ACL-RELCL 5|2|PUNCT
+*S2:	there's a new hire coming who's sort_of &~w working on the molecular level +/. 310168_314915
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|new-S1 noun|hire verb|come-Ger-S pron|who-Rel~aux|be-Fin-Ind-Pres-S3 noun|sortof verb|work-Part-Pres-S adp|on det|the-Def-Art adj|molecular-S1 noun|level +/.
+%gra:	1|2|EXPL 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|NSUBJ 6|5|ACL 7|9|NSUBJ 8|9|COP 9|5|ACL-RELCL 10|9|ACL 11|14|CASE 12|14|DET 13|14|AMOD 14|10|OBL 15|2|PUNCT
+*S1:	yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, on vascular plants who's gonna have . 314835_317419
+%mor:	adp|on adj|vascular-S1 noun|plant-Plur pron|who-Rel~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S~part|to verb|have-Inf-S .
+%gra:	1|3|CASE 2|3|AMOD 3|0|ROOT 4|6|NSUBJ 5|6|AUX 6|3|ACL-RELCL 7|8|MARK 8|6|XCOMP 9|3|PUNCT
+*S1:	I'm hoping to +/. 317299_319282
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|hope-Part-Pres-S part|to +/.
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*S2:	that +/.
+%mor:	pron|that-Dem +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, parasitize him yeah . 318862_320463
+%mor:	verb|parasitize-Fin-Imp-S pron|he-Prs-Acc-S3 intj|yeah .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|DISCOURSE 4|1|PUNCT
+*S2:	oh right . 320304_320884
+%mor:	intj|oh adj|right-S1 .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	&=laughs:S1 I mean this is [//] there's another person with your kind of experimental +/. 320845_324490
+%mor:	pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 pron|this-Dem-S1 pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|person adp|with pron|your-Prs-Gen-S2 noun|kind adp|of adj|experimental-S1 +/.
+%gra:	1|2|NSUBJ 2|5|PARATAXIS 3|5|NSUBJ 4|5|EXPL 5|0|ROOT 6|7|DET 7|5|NSUBJ 8|10|CASE 9|10|NMOD-POSS 10|7|NMOD 11|12|CASE 12|10|NMOD 13|5|PUNCT
+*S1:	yeah +/. 325192_325692
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, right ?
+%mor:	adj|right-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	bench sort_of interests technical interests right . 325753_328877
+%mor:	noun|bench noun|sortof noun|interest-Plur adj|technical-S1 noun|interest-Plur adv|right .
+%gra:	1|3|COMPOUND 2|5|COMPOUND 3|5|COMPOUND 4|5|AMOD 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*S2:	so that's gonna ? 328898_329779
+%mor:	adv|so pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S~part|to ?
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|XCOMP 6|4|PUNCT
+*S1:	different [/] different problem +/. 330501_332403
+%mor:	adj|different-S1 noun|problem +/.
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*S2:	right +/. 332604_333104
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, different group of organisms but (.) some of the techniques are the same . 332885_337010
+%mor:	adj|different-S1 noun|group adp|of noun|organism-Plur cconj|but det|some-Def-Ind adp|of det|the-Def-Art noun|technique-Plur aux|be-Fin-Ind-Pres-P3 det|the-Def-Art adj|same-S1 .
+%gra:	1|2|AMOD 2|0|ROOT 3|4|CASE 4|2|NMOD 5|12|CC 6|12|NSUBJ 7|9|CASE 8|9|DET 9|6|NMOD 10|12|COP 11|12|DET 12|2|CONJ 13|2|PUNCT
+*S2:	oh okay +... 336731_340075
+%mor:	intj|oh intj|okay +...
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S1:	I think what we'll find with him is that he won't have time to do [?] curator . 343521_345964
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|what-Rel-S1 pron|we-Prs-Nom-P1~aux|will-Fin-S verb|find-Inf-S adp|with pron|he-Prs-Acc-S3 aux|be-Fin-Ind-Pres-S3 sconj|that pron|he-Prs-Nom-S3 aux|will-Fin-S~part|not verb|have-Inf-S noun|time-Acc part|to verb|do-Inf-S noun|curator-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|14|NSUBJ-OUTER 4|6|NSUBJ 5|6|AUX 6|3|ACL-RELCL 7|8|CASE 8|6|OBL 9|14|COP 10|14|MARK 11|14|NSUBJ 12|14|AUX 13|14|ADVMOD 14|2|CCOMP 15|14|OBJ 16|17|MARK 17|15|ACL 18|17|OBJ 19|2|PUNCT
+*S2:	mhm .
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	is that (.) reasonable for a hotshot assistant professor to say you know you can (.) don't worry about that too much (.) at this stage ? 349385_358076
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|that-Dem adj|reasonable-S1 adp|for det|a-Ind-Art noun|hotshot noun|assistant noun|professor part|to verb|say-Inf-S pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 aux|can-Fin-S aux|do-Inf-S~part|not verb|worry-Inf-S adp|about pron|that-Dem adv|too adj|much-S1 adp|at det|this-Def-Dem-Sing noun|stage ?
+%gra:	1|3|COP 2|3|NSUBJ 3|0|ROOT 4|8|CASE 5|8|DET 6|8|COMPOUND 7|8|COMPOUND 8|3|OBL 9|10|MARK 10|3|CSUBJ 11|12|NSUBJ 12|10|CCOMP 13|17|NSUBJ 14|17|AUX 15|17|AUX 16|17|ADVMOD 17|12|CCOMP 18|19|CASE 19|17|OBL 20|21|ADVMOD 21|17|ADVMOD 22|24|CASE 23|24|DET 24|21|OBL 25|3|PUNCT
+*S1:	yeah . 357837_358337
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	I mean it would strike me as being reasonable it's like +/. 359158_361381
+%mor:	pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 pron|it-Prs-Nom-S3 aux|would-Fin-S verb|strike-Inf-S pron|I-Prs-Acc-S1 sconj|as aux|be-Part-Pres-S adj|reasonable-S1 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 intj|like +/.
+%gra:	1|2|NSUBJ 2|5|PARATAXIS 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|OBJ 7|9|MARK 8|9|COP 9|5|ADVCL 10|12|NSUBJ 11|12|COP 12|5|DISCOURSE 13|5|PUNCT
+*S1:	yeah it's +/. 361061_361902
+%mor:	intj|yeah pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 +/.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*S2:	+, taking administrative jobs in you know . 361482_363484
+%mor:	verb|take-Part-Pres-S adj|administrative-S1 noun|job-Plur-Acc adp|in pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 .
+%gra:	1|6|CSUBJ 2|3|AMOD 3|1|OBJ 4|5|CASE 5|1|OBL 6|0|ROOT 7|6|PUNCT
+*S1:	yeah that's what basically (.) how [/] &~w how it's treated . 365287_369552
+%mor:	intj|yeah pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Int-S1 adv|basically adv|how pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|treat-Part-Past-S .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|6|ADVMOD 6|4|ADVMOD 7|9|NSUBJ-PASS 8|9|AUX-PASS 9|4|ACL-RELCL 10|4|PUNCT
+*S2:	yeah +... 369192_369692
+%mor:	intj|yeah +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	yeah &-um you've got a_lot_of publications but (.) &=laughs:S2 unlike some people you don't do much editing ? 369273_375100
+%mor:	intj|yeah pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|get-Part-Past-S-irr noun|alotof noun|publication-Plur-Acc cconj|but adp|unlike det|some-Def-Ind noun|person-Plur pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|do-Inf-S adj|much-S1 noun|editing-Acc-Ger ?
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|COMPOUND 6|4|OBJ 7|14|CC 8|10|CASE 9|10|DET 10|14|OBL 11|14|NSUBJ 12|14|AUX 13|14|ADVMOD 14|4|CONJ 15|16|AMOD 16|14|OBJ 17|4|PUNCT
+*S2:	has that been a matter of policy or have I misread . 375481_378244
+%mor:	aux|have-Fin-Ind-Pres-S3 pron|that-Dem aux|be-Part-Past-S-irr det|a-Ind-Art noun|matter adp|of noun|policy cconj|or aux|have-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 verb|misread-Part-Past-S .
+%gra:	1|5|AUX 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|7|CASE 7|5|NMOD 8|11|CC 9|11|AUX 10|11|NSUBJ 11|5|CONJ 12|5|PUNCT
+*S1:	you mean &~edit editing of other people's stuff ? 379826_382209
+%mor:	pron|you-Prs-Nom-S2 verb|mean-Fin-Ind-Pres-S2 noun|editing-Acc-Ger adp|of adj|other-S1 noun|person-Plur~part|s noun|stuff ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|8|CASE 5|6|AMOD 6|8|NMOD-POSS 7|6|CASE 8|3|NMOD 9|2|PUNCT
+*S2:	right yeah (.) you know (.) on +/. 382009_382950
+%mor:	adv|right intj|yeah pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adp|on +/.
+%gra:	1|4|ADVMOD 2|4|DISCOURSE 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT 6|4|PUNCT
+*S1:	I [/] &~c I don't think +/.
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|think-Inf-S +/.
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*S2:	+, journals or edited books you work with this guy Anderson a_lot and he seems to do a whole stack of it right ? 382510_388077
+%mor:	noun|journal-Plur cconj|or verb|edit-Part-Past-S noun|book-Plur pron|you-Prs-Nom-S2 verb|work-Fin-Ind-Pres-S2 adp|with det|this-Def-Dem-Sing noun|guy propn|Anderson noun|alot cconj|and pron|he-Prs-Nom-S3 verb|seem-Fin-Ind-Pres-S3 part|to verb|do-Inf-S det|a-Ind-Art adj|whole-S1 noun|stack-Acc adp|of pron|it-Prs-Acc-S3 adv|right ?
+%gra:	1|6|NSUBJ 2|4|CC 3|4|AMOD 4|1|CONJ 5|6|NSUBJ 6|0|ROOT 7|11|CASE 8|11|DET 9|11|COMPOUND 10|11|COMPOUND 11|6|OBL 12|14|CC 13|14|NSUBJ 14|6|CONJ 15|16|MARK 16|14|XCOMP 17|19|DET 18|19|AMOD 19|16|OBJ 20|21|CASE 21|19|NMOD 22|16|ADVMOD 23|6|PUNCT
+*S2:	this David Anderson ? 388599_389700
+%mor:	det|this-Def-Dem-Sing propn|David propn|Anderson ?
+%gra:	1|2|DET 2|0|ROOT 3|2|FLAT 4|2|PUNCT
+*S1:	&-uh .
+*S2:	Aberdeen ? 390722_391222
+%mor:	propn|Aberdeen ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	David Atkinson . 391202_392283
+%mor:	propn|David propn|Atkinson .
+%gra:	1|0|ROOT 2|1|FLAT 3|1|PUNCT
+*S2:	Atkinson rather . 392344_393144
+%mor:	propn|Atkinson adv|rather .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*S1:	&-uh I don't consider myself a good writer . 393605_395507
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|consider-Inf-S pron|myself-Prs-Acc-reflx-S1 det|a-Ind-Art adj|good-S1 noun|writer .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|IOBJ 6|8|DET 7|8|AMOD 8|4|XCOMP 9|4|PUNCT
+*S2:	uhuh (.) alright .
+%mor:	intj|uhuh intj|alright .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	and that's why you <you know> [/] you know . 398392_401015
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|why pron|you-Prs-Acc-S2 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|7|NSUBJ 6|7|NSUBJ 7|4|ADVCL-RELCL 8|4|PUNCT
+*S1:	plus it [/] it requires more time than I [?] . 401056_405022
+%mor:	cconj|plus pron|it-Prs-Nom-S3 verb|require-Fin-Ind-Pres-S3 adj|more-Cmp-S1 noun|time-Acc adp|than pron|I-Prs-Nom-S1 .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|AMOD 5|3|OBJ 6|7|CASE 7|3|OBL 8|3|PUNCT
+*S2:	yeah I just wondered I mean <you know> [?] . 404622_406644
+%mor:	intj|yeah pron|I-Prs-Nom-S1 adv|just verb|wonder-Fin-Ind-Past-S1 pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|6|NSUBJ 6|4|CCOMP 7|8|NSUBJ 8|6|CCOMP 9|4|PUNCT
+*S1:	I do I do a_lot_of editing in the sense that I do a_lot_of grant proposal reviewing +/. 406585_410390
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 verb|do-Fin-Ind-Pres-S1 noun|alotof noun|editing-Acc-Ger adp|in det|the-Def-Art noun|sense sconj|that pron|I-Prs-Nom-S1 verb|do-Fin-Ind-Pres-S1 propn|alotof noun|grant noun|proposal-Acc verb|review-Ger-S +/.
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|6|COMPOUND 6|4|OBJ 7|9|CASE 8|9|DET 9|4|OBL 10|12|MARK 11|12|NSUBJ 12|9|ACL 13|15|COMPOUND 14|15|COMPOUND 15|12|OBJ 16|12|XCOMP 17|4|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and that kind of thing . 410211_411152
+%mor:	cconj|and det|that-Def-Dem-Sing noun|kind adp|of noun|thing-Ger .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*S2:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	okay . 412976_413476
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	but is that editing or is that (.) reviewing ? 414258_416641
+%mor:	cconj|but aux|be-Fin-Ind-Pres-S3 det|that-Def-Dem-Sing noun|editing-Ger cconj|or aux|be-Fin-Ind-Pres-S3 pron|that-Dem verb|review-Part-Pres-S ?
+%gra:	1|4|CC 2|4|COP 3|4|NSUBJ 4|0|ROOT 5|8|CC 6|8|COP 7|4|CONJ 8|4|CONJ 9|4|PUNCT
+*S2:	I mean is this . 416562_417423
+%mor:	pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 .
+%gra:	1|2|NSUBJ 2|4|PARATAXIS 3|4|COP 4|0|ROOT 5|4|PUNCT
+*S1:	it's reviewing (.) yeah . 417023_418184
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|review-Part-Pres-S intj|yeah .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*S2:	so you get the final product and say you say yes or no (.) you're not somebody knocks on your door and say (.) you know (.) could you read through this and (.) okay . 418265_427871
+%mor:	adv|so pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Pres-S2 det|the-Def-Art adj|final-S1 noun|product-Acc cconj|and verb|say-Fin-Imp-S pron|you-Prs-Nom-S2 verb|say-Fin-Ind-Pres-S2 intj|yes cconj|or intj|no pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 part|not pron|somebody-Ind-S1 verb|knock-Fin-Ind-Pres-S3 adp|on pron|your-Prs-Gen-S2 noun|door cconj|and verb|say-Fin-Ind-Pres-S pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 aux|could-Fin-S pron|you-Prs-Nom-S2 verb|read-Inf-S adp|through pron|this-Dem-S1 cconj|and intj|okay .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|6|DET 5|6|AMOD 6|3|OBJ 7|8|CC 8|3|CONJ 9|10|NSUBJ 10|8|CCOMP 11|10|DISCOURSE 12|18|CC 13|18|DISCOURSE 14|18|NSUBJ 15|18|AUX 16|17|ADVMOD 17|18|NSUBJ 18|3|CONJ 19|21|CASE 20|21|NMOD-POSS 21|18|OBL 22|23|CC 23|18|CONJ 24|25|NSUBJ 25|23|CCOMP 26|28|AUX 27|28|NSUBJ 28|25|CCOMP 29|30|CASE 30|28|OBL 31|32|CC 32|28|DISCOURSE 33|3|PUNCT
+*S2:	alright . 428832_429332
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	also I'm in a very esoteric field . 430573_432934
+%mor:	adv|also pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adp|in det|a-Ind-Art adv|very adj|esoteric-S1 noun|field .
+%gra:	1|8|ADVMOD 2|8|NSUBJ 3|8|COP 4|8|CASE 5|8|DET 6|7|ADVMOD 7|8|AMOD 8|0|ROOT 9|8|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, in some respects +/. 435435_436276
+%mor:	adp|in det|some-Def-Ind noun|respect-Plur +/.
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*S2:	+, right +/. 436518_437018
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, there isn't a body of people . 436859_438462
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Pres-S3~part|not det|a-Ind-Art noun|body adp|of noun|person-Plur .
+%gra:	1|2|EXPL 2|0|ROOT 3|2|ADVMOD 4|5|DET 5|2|NSUBJ 6|7|CASE 7|5|NMOD 8|2|PUNCT
+*S1:	although I just reviewed a manuscript for a woman at Berkeley . 439927_442693
+%mor:	sconj|although pron|I-Prs-Nom-S1 adv|just verb|review-Fin-Ind-Past-S1 det|a-Ind-Art noun|manuscript-Acc adp|for det|a-Ind-Art noun|woman adp|at propn|Berkeley .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|DET 9|6|NMOD 10|11|CASE 11|9|NMOD 12|4|PUNCT
+*S2:	uhuh +...
+%mor:	intj|uhuh +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	if you [/] you look at the publication record it there &~s sort_of seems to be quite a clear trend . 446315_450537
+%mor:	sconj|if pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adp|at det|the-Def-Art noun|publication noun|record pron|it-Prs-Acc-S3 pron|there-Prs-Gen-S3 noun|sortof verb|seem-Fin-Ind-Pres-S3 part|to aux|be-Inf-S det|quite-Def-Ind det|a-Ind-Art adj|clear-S1 noun|trend .
+%gra:	1|3|MARK 2|3|NSUBJ 3|11|ADVCL 4|7|CASE 5|7|DET 6|7|COMPOUND 7|3|OBL 8|11|NSUBJ 9|10|NMOD-POSS 10|11|NSUBJ 11|0|ROOT 12|17|MARK 13|17|COP 14|17|DET-PREDET 15|17|DET 16|17|AMOD 17|11|XCOMP 18|11|PUNCT
+*S2:	it seems to me that if when you're working on [/] on systematics (.) right ? 451158_456061
+%mor:	pron|it-Prs-Nom-S3 verb|seem-Fin-Ind-Pres-S3 adp|to pron|I-Prs-Acc-S1 sconj|that sconj|if adv|when pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|work-Part-Pres-S adp|on noun|systematics-Plur adv|right ?
+%gra:	1|2|EXPL 2|0|ROOT 3|4|CASE 4|2|OBL 5|10|MARK 6|10|MARK 7|10|ADVMOD 8|10|NSUBJ 9|10|AUX 10|2|ADVCL 11|12|CASE 12|10|OBL 13|10|ADVMOD 14|2|PUNCT
+*S2:	&-uh of [/] of fungi you tend to write on your own (.) or sometimes with one other person . 456001_461164
+%mor:	adp|of noun|fungi pron|you-Prs-Nom-S2 verb|tend-Fin-Ind-Pres-S2 part|to verb|write-Inf-S adp|on pron|your-Prs-Gen-S2 adj|own-S1 cconj|or adv|sometimes adp|with num|one adj|other-S1 noun|person .
+%gra:	1|2|CASE 2|4|OBL 3|4|NSUBJ 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|9|CASE 8|9|NMOD-POSS 9|6|OBL 10|15|CC 11|15|ADVMOD 12|15|CASE 13|15|NUMMOD 14|15|AMOD 15|9|CONJ 16|4|PUNCT
+*S2:	when you do a_lot_of the sort_of fungal ecology (.) you seem to join up with you know another person and there's a_couple_of others like (.) some [/] some paper on elevated atmospheric CO two and feedback (.) a kind_of a big interdisciplinary thing where you join up <with a> [/] with a +/. 461835_480964
+%mor:	adv|when pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2 verb|alotof-Inf-S det|the-Def-Art adj|sortof-S1 adj|fungal-S1 noun|ecology-Acc pron|you-Prs-Nom-S2 verb|seem-Fin-Ind-Pres-S2 part|to verb|join-Inf-S adp|up adp|with pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 det|another-Def-Ind noun|person-Acc cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|acoupleof noun|other-Plur adp|like det|some-Def-Ind noun|paper adp|on verb|elevate-Part-Past-S adj|atmospheric-S1 noun|CO num|two cconj|and noun|feedback det|a-Ind-Art noun|kindof det|a-Ind-Art adj|big-S1 adj|interdisciplinary-S1 noun|thing-Ger adv|where pron|you-Prs-Nom-S2 verb|join-Fin-Ind-Pres-S2 adp|up adp|with det|a-Ind-Art +/.
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|16|ADVCL 5|8|DET 6|8|AMOD 7|8|AMOD 8|4|OBJ 9|10|NSUBJ 10|8|ACL-RELCL 11|12|MARK 12|10|XCOMP 13|12|COMPOUND-PRT 14|12|OBL 15|16|NSUBJ 16|0|ROOT 17|18|DET 18|16|OBJ 19|21|CC 20|21|EXPL 21|16|CONJ 22|23|COMPOUND 23|21|NSUBJ 24|26|CASE 25|26|DET 26|23|NMOD 27|30|CASE 28|30|AMOD 29|30|AMOD 30|26|NMOD 31|30|NUMMOD 32|33|CC 33|30|CONJ 34|35|DET 35|39|OBL-UNMARKED 36|39|DET 37|39|AMOD 38|39|AMOD 39|21|PARATAXIS 40|42|ADVMOD 41|42|NSUBJ 42|39|ACL-RELCL 43|42|COMPOUND-PRT 44|42|OBL 45|16|PUNCT 46|16|PUNCT
+*S1:	I think that's +/. 480705_481325
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 +/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|2|PUNCT
+*S2:	+, group would that be fair &~assum fair guess ? 481025_482346
+%mor:	noun|group aux|would-Fin-S pron|that-Dem aux|be-Inf-S adj|fair-S1 adj|fair-S1 noun|guess ?
+%gra:	1|7|NSUBJ 2|7|AUX 3|7|NSUBJ 4|7|COP 5|7|AMOD 6|7|AMOD 7|0|ROOT 8|7|PUNCT
+*S1:	yeah (.) that's that's a [/] a function of the disciplines . 482207_486333
+%mor:	intj|yeah pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|function adp|of det|the-Def-Art noun|discipline-Plur .
+%gra:	1|7|DISCOURSE 2|7|NSUBJ 3|7|REPARANDUM 4|7|NSUBJ 5|7|COP 6|7|DET 7|0|ROOT 8|10|CASE 9|10|DET 10|7|NMOD 11|7|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, systematics tends to be &-uh systematics to me tends to be a +... 487616_492584
+%mor:	noun|systematics-Plur verb|tend-Fin-Ind-Pres-S3 part|to aux|be-Inf-S noun|systematics-Plur adp|to pron|I-Prs-Acc-S1 verb|tend-Fin-Ind-Pres-S3 part|to aux|be-Inf-S det|a-Ind-Art +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|MARK 4|5|COP 5|2|XCOMP 6|7|CASE 7|5|OBL 8|2|ADVCL 9|10|MARK 10|8|XCOMP 11|2|PUNCT 12|2|PUNCT
+*S1:	kind_of a solitary occupation . 496736_506272
+%mor:	verb|kindof-Fin-Imp-S det|a-Ind-Art adj|solitary-S1 noun|occupation-Acc .
+%gra:	1|0|ROOT 2|4|DET 3|4|AMOD 4|1|OBJ 5|1|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, (be)cause I consider it to be (0.6) it's kinda like solving a [/] &~prob a puzzle . 506093_507574
+%mor:	sconj|because pron|I-Prs-Nom-S1 verb|consider-Fin-Ind-Pres-S1 pron|it-Prs-Nom-S3 part|to aux|be-Inf-S pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|kinda sconj|like verb|solve-Part-Pres-S det|a-Ind-Art noun|puzzle-Acc .
+%gra:	1|3|MARK 2|3|NSUBJ 3|11|ADVCL 4|3|OBJ 5|6|MARK 6|3|XCOMP 7|11|NSUBJ-OUTER 8|11|COP 9|11|ADVMOD 10|11|MARK 11|0|ROOT 12|13|DET 13|11|OBJ 14|11|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, whereas the ecosystem stuff is done in collaboration with people because (.) no one person probably holds enough information to (.) +/. 510085_517971
+%mor:	sconj|whereas det|the-Def-Art noun|ecosystem noun|stuff aux|be-Fin-Ind-Pres-S3 verb|do-Part-Past-S-irr adp|in noun|collaboration adp|with noun|person-Plur sconj|because det|no-Def-Neg pron|one-Neg-S1 noun|person adv|probably verb|hold-Fin-Ind-Pres-S3 adj|enough-S1 noun|information-Acc part|to +/.
+%gra:	1|6|MARK 2|4|DET 3|4|COMPOUND 4|6|NSUBJ-PASS 5|6|AUX-PASS 6|0|ROOT 7|8|CASE 8|6|OBL 9|10|CASE 10|8|NMOD 11|16|MARK 12|14|DET 13|14|COMPOUND 14|16|NSUBJ 15|16|ADVMOD 16|6|ADVCL 17|18|AMOD 18|16|OBJ 19|6|PUNCT 20|6|PUNCT
+*S2:	+, right +/. 518753_519253
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, realize all the ramifications +/. 519393_520494
+%mor:	verb|realize-Fin-Imp-S det|all-Def-Tot det|the-Def-Art noun|ramification-Plur-Acc +/.
+%gra:	1|0|ROOT 2|4|DET-PREDET 3|4|DET 4|1|OBJ 5|1|PUNCT
+*S2:	+, yeah +/. 520674_521174
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, so you typically work (.) the other thing is that in order for me to (.) stay involved in some of the ecosystems stuff (.) I've (.) the only way I can do that +/. 520795_531131
+%mor:	adv|so pron|you-Prs-Nom-S2 adv|typically verb|work-Fin-Ind-Pres-S2 det|the-Def-Art adj|other-S1 noun|thing-Ger aux|be-Fin-Ind-Pres-S3 sconj|that adp|in noun|order sconj|for pron|I-Prs-Acc-S1 part|to verb|stay-Inf-S verb|involve-Part-Past-S adp|in det|some-Def-Ind adp|of det|the-Def-Art noun|ecosystem-Plur noun|stuff pron|I-Prs-Nom-S1~verb|have-Fin-Ind-Pres-S1 det|the-Def-Art adj|only-S1 noun|way-Acc pron|I-Prs-Nom-S1 aux|can-Fin-S verb|do-Inf-S pron|that-Dem +/.
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|NSUBJ-OUTER 8|24|COP 9|24|MARK 10|15|MARK 11|10|FIXED 12|15|MARK 13|15|NSUBJ 14|15|MARK 15|24|ADVCL 16|15|XCOMP 17|18|CASE 18|16|OBL 19|22|CASE 20|22|DET 21|22|COMPOUND 22|18|NMOD 23|24|NSUBJ 24|4|PARATAXIS 25|27|DET 26|27|AMOD 27|24|OBJ 28|30|NSUBJ 29|30|AUX 30|27|ACL-RELCL 31|30|OBJ 32|4|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, is to collaborate . 531813_532794
+%mor:	aux|be-Fin-Ind-Pres-S3 part|to verb|collaborate-Inf-S .
+%gra:	1|3|COP 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*S1:	in other words I don't think I'll ever write another proposal (.) +/. 534675_536957
+%mor:	adp|in adj|other-S1 noun|word-Plur pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|think-Inf-S pron|I-Prs-Nom-S1~aux|will-Fin-S adv|ever verb|write-Inf-S det|another-Def-Ind noun|proposal-Acc +/.
+%gra:	1|3|CASE 2|3|AMOD 3|7|OBL 4|7|NSUBJ 5|7|AUX 6|7|ADVMOD 7|0|ROOT 8|11|NSUBJ 9|11|AUX 10|11|ADVMOD 11|7|CCOMP 12|13|DET 13|11|OBJ 14|7|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, as a PI in ecosystems . 537818_539540
+%mor:	adp|as det|a-Ind-Art noun|PI adp|in noun|ecosystem-Plur .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, I [/] I'll collaborate as a Co_P_I but I don't think I'll ever write another [?] . 540481_543804
+%mor:	pron|I-Prs-Nom-S1~aux|will-Fin-S verb|collaborate-Inf-S adp|as det|a-Ind-Art propn|CoPI cconj|but pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|think-Inf-S pron|I-Prs-Nom-S1~aux|will-Fin-S adv|ever verb|write-Inf-S det|another-Def-Ind .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|11|CC 8|11|NSUBJ 9|11|AUX 10|11|ADVMOD 11|3|CONJ 12|15|NSUBJ 13|15|AUX 14|15|ADVMOD 15|11|CCOMP 16|15|OBJ 17|3|PUNCT
+*S2:	right (.) is that because you now feel that your major contribution to this is &~i &~i is knowing the organisms I mean is &~n the background or [/] &~i or [/] or has the sort_of ecosystem world moved on to more kind of you know high powered mathematical modeling or whatever else xxx ? 543855_563264
+%mor:	adj|right-S1 aux|be-Fin-Ind-Pres-S3 pron|that-Dem sconj|because pron|you-Prs-Nom-S2 adv|now verb|feel-Fin-Ind-Pres-S2 sconj|that pron|your-Prs-Gen-S2 adj|major-S1 noun|contribution adp|to pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Pres-S3 verb|know-Part-Pres-S det|the-Def-Art noun|organism-Plur-Acc pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|background cconj|or aux|have-Fin-Ind-Pres-S3 det|the-Def-Art noun|sortof noun|ecosystem noun|world verb|move-Part-Past-S adp|on adp|to adj|more-Cmp-S1 noun|kind adp|of pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adj|high-S1 verb|power-Part-Past-S adj|mathematical-S1 noun|modeling-Acc-Ger cconj|or pron|whatever-Int-S1 adv|else ?
+%gra:	1|7|DISCOURSE 2|7|COP 3|7|NSUBJ 4|7|MARK 5|7|NSUBJ 6|7|ADVMOD 7|0|ROOT 8|16|MARK 9|11|NMOD-POSS 10|11|AMOD 11|16|NSUBJ-OUTER 12|13|CASE 13|11|NMOD 14|16|AUX 15|16|AUX 16|7|CCOMP 17|18|DET 18|16|OBJ 19|20|NSUBJ 20|18|ACL-RELCL 21|23|COP 22|23|DET 23|16|CCOMP 24|30|CC 25|30|AUX 26|29|DET 27|29|COMPOUND 28|29|COMPOUND 29|30|NSUBJ-PASS 30|23|CONJ 31|30|COMPOUND-PRT 32|34|CASE 33|34|AMOD 34|30|OBL 35|36|CASE 36|34|NMOD 37|30|ADVCL 38|39|AMOD 39|41|AMOD 40|41|AMOD 41|37|OBJ 42|43|CC 43|41|CONJ 44|43|ADVMOD 45|7|PUNCT
+*S1:	no we have a proposal right now . 563245_564986
+%mor:	intj|no pron|we-Prs-Nom-P1 verb|have-Fin-Ind-Pres-P1 det|a-Ind-Art noun|proposal-Acc adv|right adv|now .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|ADVMOD 7|3|ADVMOD 8|3|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and we just submitted another one (.) and I +//. 565267_567570
+%mor:	cconj|and pron|we-Prs-Nom-P1 adv|just verb|submit-Fin-Ind-Past-P1 det|another-Def-Ind noun|one-Acc cconj|and pron|I-Prs-Nom-S1 +//.
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|6|DET 6|4|OBJ 7|8|CC 8|4|CONJ 9|4|PUNCT
+*S1:	as a collaborator . 567551_568311
+%mor:	adp|as det|a-Ind-Art noun|collaborator .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*S2:	+, right +/. 568692_569192
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, &-um (0.5) I've always felt that I have ideas +/. 569253_577163
+%mor:	pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 adv|always verb|feel-Part-Past-S-irr sconj|that pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 noun|idea-Plur-Acc +/.
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|7|MARK 6|7|NSUBJ 7|4|CCOMP 8|7|OBJ 9|4|PUNCT
+*S2:	+, yeah +/. 577224_577724
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and my problem is not coming up with ideas my &~t problem is usually finding enough time to do something &=laughs about the ideas +/. 578025_585079
+%mor:	cconj|and pron|my-Prs-Gen-S1 noun|problem aux|be-Fin-Ind-Pres-S3 part|not verb|come-Part-Pres-S adp|up adp|with noun|idea-Plur pron|my-Prs-Gen-S1 noun|problem aux|be-Fin-Ind-Pres-S3 adv|usually verb|find-Part-Pres-S adj|enough-S1 noun|time-Acc part|to verb|do-Inf-S pron|something-Ind-S1 adp|about det|the-Def-Art noun|idea-Plur +/.
+%gra:	1|6|CC 2|3|NMOD-POSS 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|6|COMPOUND-PRT 8|9|CASE 9|6|OBL 10|11|NMOD-POSS 11|14|NSUBJ 12|14|AUX 13|14|ADVMOD 14|6|ADVCL 15|16|AMOD 16|14|OBJ 17|18|MARK 18|16|ACL 19|18|OBJ 20|22|CASE 21|22|DET 22|19|NMOD 23|6|PUNCT
+*S2:	+, yeah well (.) that's right +/. 584840_585861
+%mor:	intj|yeah intj|well pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 +/.
+%gra:	1|5|DISCOURSE 2|5|DISCOURSE 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*S1:	+, &=laughs and so my contribution like on the recent proposal we got funded was +//. 589705_594411
+%mor:	cconj|and adv|so pron|my-Prs-Gen-S1 noun|contribution intj|like adp|on det|the-Def-Art adj|recent-S1 noun|proposal pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Past-P1-irr verb|fund-Part-Past-S aux|be-Fin-Ind-Past-S3-irr +//.
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NMOD-POSS 4|0|ROOT 5|9|DISCOURSE 6|9|CASE 7|9|DET 8|9|AMOD 9|4|NMOD 10|11|NSUBJ 11|9|ACL-RELCL 12|11|XCOMP 13|9|COP 14|4|PUNCT
+*S1:	is mainly as a (.) to provide the framework and the ideas +/. 594492_598317
+%mor:	aux|be-Fin-Ind-Pres-S3 adv|mainly adp|as det|a-Ind-Art part|to verb|provide-Inf-S det|the-Def-Art noun|framework-Acc cconj|and det|the-Def-Art noun|idea-Plur +/.
+%gra:	1|6|COP 2|6|ADVMOD 3|4|CASE 4|6|REPARANDUM 5|6|MARK 6|0|ROOT 7|8|DET 8|6|OBJ 9|11|CC 10|11|DET 11|8|CONJ 12|6|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and the other person (.) executes writes the proposal +/. 598638_602503
+%mor:	cconj|and det|the-Def-Art adj|other-S1 noun|person verb|execute-Fin-Ind-Pres-S3 verb|write-Fin-Ind-Pres-S3 det|the-Def-Art noun|proposal-Acc +/.
+%gra:	1|5|CC 2|4|DET 3|4|AMOD 4|5|NSUBJ 5|0|ROOT 6|5|XCOMP 7|8|DET 8|6|OBJ 9|5|PUNCT
+*S2:	+, yeah +/. 602564_603064
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and executes the [/] the research with some input from me as to you know what's going wrong and what needs to be done . 603365_609224
+%mor:	cconj|and verb|execute-Fin-Ind-Pres-S3 det|the-Def-Art noun|research-Acc adp|with det|some-Def-Ind noun|input adp|from pron|I-Prs-Acc-S1 sconj|as sconj|to pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adj|wrong-S1 cconj|and pron|what-Int-S1 verb|need-Fin-Ind-Pres-S3 part|to aux|be-Inf-S verb|do-Part-Past-S-irr .
+%gra:	1|2|CC 2|0|ROOT 3|4|DET 4|2|OBJ 5|7|CASE 6|7|DET 7|2|OBL 8|9|CASE 9|7|NMOD 10|13|MARK 11|10|FIXED 12|13|NSUBJ 13|2|ADVCL 14|16|NSUBJ 15|16|AUX 16|13|CCOMP 17|16|XCOMP 18|20|CC 19|20|NSUBJ 20|16|CONJ 21|23|MARK 22|23|AUX-PASS 23|20|XCOMP 24|2|PUNCT
+*S2:	<when I> [/] when I look through (.) it seems to me that the kind of the systematic stuff (.) over your career seems to go in certain kind of bursts . 610845_619814
+%mor:	adv|when pron|I-Prs-Nom-S1 verb|look-Fin-Ind-Pres-S1 adp|through pron|it-Prs-Nom-S3 verb|seem-Fin-Ind-Pres-S3 adp|to pron|I-Prs-Acc-S1 sconj|that det|the-Def-Art noun|kind adp|of det|the-Def-Art adj|systematic-S1 noun|stuff adp|over pron|your-Prs-Gen-S2 noun|career verb|seem-Fin-Ind-Pres-S3 part|to verb|go-Inf-S adp|in adj|certain-S1 noun|kind adp|of noun|burst-Plur .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|6|ADVCL 4|3|OBL 5|3|OBL 6|0|ROOT 7|8|CASE 8|6|OBL 9|19|MARK 10|11|DET 11|19|NSUBJ 12|15|CASE 13|15|DET 14|15|AMOD 15|11|NMOD 16|18|CASE 17|18|NMOD-POSS 18|15|NMOD 19|6|CCOMP 20|21|MARK 21|19|XCOMP 22|24|CASE 23|24|AMOD 24|21|OBL 25|26|CASE 26|24|NMOD 27|6|PUNCT
+*S2:	and now this may be just be because there're [/] there're [/] there're delays and time lags in publications but there's sort_of some stuff in sixty six sixty seven there's a_couple_of papers in eighty five (.) there's some papers +/. 621285_632299
+%mor:	cconj|and adv|now pron|this-Dem-S1 aux|may-Fin-S aux|be-Inf-S adv|just aux|be-Inf-S sconj|because pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 noun|delay-Plur cconj|and noun|time verb|lag-Fin-Ind-Pres-S3 adp|in noun|publication-Plur cconj|but pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|sortof det|some-Def-Ind noun|stuff adp|in num|sixty num|six num|sixty num|seven pron|there-Dem-S1~part|s noun|acoupleof noun|paper-Plur adp|in num|eighty num|five pron|there-Dem-S1~verb|be-Fin-Ind-Pres-S3 det|some-Def-Ind noun|paper-Plur +/.
+%gra:	1|10|CC 2|10|ADVMOD 3|10|NSUBJ-OUTER 4|10|AUX 5|10|COP 6|10|ADVMOD 7|10|COP 8|10|MARK 9|10|EXPL 10|0|ROOT 11|10|NSUBJ 12|13|CC 13|14|NSUBJ 14|10|CONJ 15|16|CASE 16|14|OBL 17|19|CC 18|19|EXPL 19|10|CONJ 20|19|NSUBJ 21|22|DET 22|19|NSUBJ 23|27|CASE 24|27|COMPOUND 25|27|COMPOUND 26|27|COMPOUND 27|31|NUMMOD 28|31|NMOD-POSS 29|28|CASE 30|31|COMPOUND 31|22|NMOD 32|34|CASE 33|34|NUMMOD 34|31|NMOD 35|36|EXPL 36|19|PARATAXIS 37|38|DET 38|36|NSUBJ 39|10|PUNCT
+*S1:	yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, five or six years ago and there's a_couple_of recent ones . 633201_636164
+%mor:	num|five cconj|or num|six noun|year-Plur adv|ago cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|acoupleof adj|recent-S1 noun|one-Plur .
+%gra:	1|4|NUMMOD 2|3|CC 3|1|CONJ 4|5|OBL-UNMARKED 5|0|ROOT 6|8|CC 7|8|EXPL 8|5|CONJ 9|11|COMPOUND 10|11|AMOD 11|8|NSUBJ 12|5|PUNCT
+*S2:	I wondered whether that whether I was right about that or whether this is ? 638415_641879
+%mor:	pron|I-Prs-Nom-S1 verb|wonder-Fin-Ind-Past-S1 sconj|whether sconj|that sconj|whether pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adj|right-S1 adp|about pron|that-Dem cconj|or sconj|whether pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|8|MARK 4|8|MARK 5|8|MARK 6|8|NSUBJ 7|8|COP 8|2|CCOMP 9|10|CASE 10|8|OBL 11|14|CC 12|14|MARK 13|14|NSUBJ 14|8|CONJ 15|2|PUNCT
+*S1:	yeah that's probably right . 641419_642740
+%mor:	intj|yeah pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|probably adj|right-S1 .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*S1:	it &-uh hasta do with what I'm involved in a big &~p . 643121_645584
+%mor:	pron|it-Prs-Nom-S3 verb|have-Fin-Ind-Pres-S3~part|to verb|do-Inf-S adp|with pron|what-Rel-S1 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|involve-Part-Past-S adp|in det|a-Ind-Art adj|big-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|6|CASE 6|4|OBL 7|9|NSUBJ-PASS 8|9|AUX-PASS 9|6|ACL-RELCL 10|12|CASE 11|12|DET 12|9|OBL 13|2|PUNCT
+*S2:	yeah that's right (.) that's what I was gonna say . 645304_647306
+%mor:	intj|yeah pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr verb|go-Part-Pres-S~part|to verb|say-Inf-S .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|7|NSUBJ 6|7|COP 7|4|PARATAXIS 8|10|NSUBJ 9|10|AUX 10|7|ACL-RELCL 11|12|MARK 12|10|XCOMP 13|4|PUNCT
+*S2:	there's a if [?] there's a big project that's &-uh taking your time away somewhat +/. 646986_652493
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art sconj|if pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|big-S1 noun|project pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|take-Part-Pres-S pron|your-Prs-Gen-S2 noun|time-Acc adv|away adv|somewhat +/.
+%gra:	1|2|EXPL 2|0|ROOT 3|2|NSUBJ 4|6|MARK 5|6|EXPL 6|2|ADVCL 7|9|DET 8|9|AMOD 9|6|NSUBJ 10|12|NSUBJ 11|12|AUX 12|9|ACL-RELCL 13|14|NMOD-POSS 14|12|OBJ 15|12|ADVMOD 16|12|ADVMOD 17|2|PUNCT
+*S1:	and I have several +/. 652213_652893
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 adj|several-S1 +/.
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*S2:	+, that's what you fall back on in some way (.) well not really fall back on but that's the sort_of steady state and then you get these peaks of other major project activity . 653135_661967
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|fall-Fin-Ind-Pres-S2 adv|back adp|on adp|in det|some-Def-Ind noun|way adv|well part|not adv|really verb|fall-Inf-S adv|back adp|on cconj|but pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|sortof-S1 adj|steady-S1 noun|state cconj|and adv|then pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Pres-S2 det|this-Def-Dem-Plur noun|peak-Plur-Acc adp|of adj|other-S1 adj|major-S1 noun|project noun|activity .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|NSUBJ 5|3|ACL-RELCL 6|5|ADVMOD 7|5|OBL 8|10|CASE 9|10|DET 10|5|OBL 11|14|ADVMOD 12|14|ADVMOD 13|14|ADVMOD 14|3|PARATAXIS 15|14|ADVMOD 16|14|ADVMOD 17|23|CC 18|23|NSUBJ 19|23|COP 20|23|DET 21|23|AMOD 22|23|AMOD 23|14|CONJ 24|27|CC 25|27|ADVMOD 26|27|NSUBJ 27|23|CONJ 28|29|DET 29|27|OBJ 30|34|CASE 31|34|AMOD 32|34|AMOD 33|34|COMPOUND 34|29|NMOD 35|3|PUNCT
+*S1:	yeah but (.) I have a couple big things going on in taxonomy that I've been working on for +/. 661888_666394
+%mor:	intj|yeah cconj|but pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 det|a-Ind-Art noun|couple adj|big-S1 noun|thing-Plur-Acc verb|go-Ger-S adp|on adp|in noun|taxonomy pron|that-Rel pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 aux|be-Part-Past-S-irr verb|work-Part-Pres-S adp|on adp|for +/.
+%gra:	1|4|DISCOURSE 2|4|CC 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|7|OBL-UNMARKED 7|8|AMOD 8|4|OBJ 9|8|ACL 10|9|COMPOUND-PRT 11|12|CASE 12|9|OBL 13|17|OBL 14|17|NSUBJ 15|17|AUX 16|17|AUX 17|12|ACL-RELCL 18|13|CASE 19|4|PUNCT 20|4|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, I hate to say it decades now I just haven't &~f . 667515_669920
+%mor:	pron|I-Prs-Nom-S1 verb|hate-Fin-Ind-Pres-S1 part|to verb|say-Inf-S pron|it-Prs-Acc-S3 noun|decade-Plur adv|now pron|I-Prs-Nom-S1 adv|just aux|have-Fin-Ind-Pres-S1~part|not .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|4|OBJ 6|7|OBL-UNMARKED 7|4|ADVMOD 8|10|NSUBJ 9|10|ADVMOD 10|2|PARATAXIS 11|10|ADVMOD 12|2|PUNCT
+*S2:	yeah well &=laughs you're not the only one around here who's been working on these things for decades [?] . 669621_673350
+%mor:	intj|yeah intj|well pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 part|not det|the-Def-Art adj|only-S1 noun|one adp|around adv|here pron|who-Rel~aux|be-Fin-Ind-Pres-S3 aux|be-Part-Past-S-irr verb|work-Part-Pres-S adp|on det|this-Def-Dem-Plur noun|thing-Plur adp|for noun|decade-Plur .
+%gra:	1|8|DISCOURSE 2|8|DISCOURSE 3|8|NSUBJ 4|8|COP 5|8|ADVMOD 6|8|DET 7|8|AMOD 8|0|ROOT 9|10|CASE 10|8|NMOD 11|14|NSUBJ 12|14|AUX 13|14|AUX 14|8|ACL-RELCL 15|17|CASE 16|17|DET 17|14|OBL 18|19|CASE 19|14|OBL 20|8|PUNCT
+*S1:	just [?] haven't finished yet . 673090_674172
+%mor:	adv|just aux|have-Fin-Ind-Pres-S1~part|not verb|finish-Part-Past-S adv|yet .
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*S2:	yeah .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	you know I do some sort of &-uh quite serious birdwatching (.) and the ornithologists you know tend to be &-uh kind of lumpers or splitters I mean they wanna divide species or xxx but (.) it seemed to me if I looked at for example your two &~n papers in &-uh nineteen eighty five in one case you're setting up a new genus on the other case you're saying these six species are actually all one . 677555_684272
+%mor:	pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|I-Prs-Nom-S1 verb|do-Fin-Ind-Pres-S1 det|some-Def-Ind noun|sort-Acc adp|of adv|quite adj|serious-S1 noun|birdwatching-Ger cconj|and det|the-Def-Art noun|ornithologist-Plur pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 verb|tend-Fin-Ind-Pres-P3 part|to aux|be-Inf-S noun|kind adp|of noun|lumper-Plur cconj|or noun|splitter-Plur pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 pron|they-Prs-Nom-P3 verb|want-Fin-Ind-Pres-P3~part|to verb|divide-Inf-S noun|species-Plur-Acc cconj|or cconj|but pron|it-Prs-Nom-S3 verb|seem-Fin-Ind-Past-S3 adp|to pron|I-Prs-Acc-S1 sconj|if pron|I-Prs-Nom-S1 verb|look-Fin-Ind-Past-S1 adp|at adp|for noun|example pron|your-Prs-Gen-S2 num|two noun|paper-Plur-Acc adp|in num|nineteen num|eighty num|five adp|in num|one noun|case pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|set-Part-Pres-S adp|up det|a-Ind-Art adj|new-S1 noun|genus-Acc adp|on det|the-Def-Art adj|other-S1 noun|case pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|say-Part-Pres-S det|this-Def-Dem-Plur num|six noun|species-Plur aux|be-Fin-Ind-Pres-P3 adv|actually det|all-Def-Tot num|one .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|6|DET 6|4|OBJ 7|10|CASE 8|9|ADVMOD 9|10|AMOD 10|6|NMOD 11|16|CC 12|13|DET 13|16|NSUBJ 14|15|NSUBJ 15|13|ACL-RELCL 16|2|CONJ 17|21|MARK 18|21|COP 19|21|ADVMOD 20|19|FIXED 21|16|XCOMP 22|23|CC 23|21|CONJ 24|25|NSUBJ 25|27|PARATAXIS 26|27|NSUBJ 27|16|PARATAXIS 28|29|MARK 29|27|XCOMP 30|29|OBJ 31|34|CC 32|34|CC 33|34|EXPL 34|27|CONJ 35|36|CASE 36|34|OBL 37|39|MARK 38|39|NSUBJ 39|55|ADVCL 40|39|OBL 41|42|CASE 42|39|OBL 43|45|NMOD-POSS 44|45|NUMMOD 45|39|OBJ 46|49|CASE 47|49|NUMMOD 48|49|NUMMOD 49|39|OBL 50|52|CASE 51|52|NUMMOD 52|39|OBL 53|55|NSUBJ 54|55|AUX 55|34|ADVCL 56|55|COMPOUND-PRT 57|59|DET 58|59|AMOD 59|55|OBJ 60|63|CASE 61|63|DET 62|63|AMOD 63|55|OBL 64|66|NSUBJ 65|66|AUX 66|55|PARATAXIS 67|69|DET 68|69|NUMMOD 69|73|NSUBJ 70|73|COP 71|73|ADVMOD 72|73|ADVMOD 73|66|CCOMP 74|2|PUNCT
+*S2:	so you don't have any predisposition to +//. 703115_706577
+%mor:	adv|so pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not verb|have-Inf-S det|any-Def-Ind noun|predisposition-Acc part|to +//.
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT 9|5|PUNCT
+*S2:	I mean (be)cause ornithologists seem to have a predisposition is to go one way or the other it all depends on the evidence . 706598_711601
+%mor:	pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 sconj|because noun|ornithologist-Plur verb|seem-Fin-Ind-Pres-P3 part|to verb|have-Inf-S det|a-Ind-Art noun|predisposition-Acc aux|be-Fin-Ind-Pres-S3 part|to verb|go-Inf-S num|one noun|way cconj|or det|the-Def-Art adj|other-S1 pron|it-Prs-Nom-S3 det|all-Def-Tot verb|depend-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|evidence .
+%gra:	1|2|NSUBJ 2|12|PARATAXIS 3|5|MARK 4|5|NSUBJ 5|12|ADVCL 6|7|MARK 7|5|XCOMP 8|9|DET 9|7|OBJ 10|12|COP 11|12|MARK 12|0|ROOT 13|14|NUMMOD 14|12|OBL-UNMARKED 15|17|CC 16|17|DET 17|14|CONJ 18|20|NSUBJ 19|18|DET 20|12|CONJ 21|23|CASE 22|23|DET 23|20|OBL 24|12|PUNCT
+*S1:	well (.) the group that I work in is so badly known +/. 711502_715124
+%mor:	intj|well det|the-Def-Art noun|group pron|that-Rel pron|I-Prs-Nom-S1 verb|work-Fin-Ind-Pres-S1 adp|in aux|be-Fin-Ind-Pres-S3 adv|so adv|badly verb|know-Part-Past-S-irr +/.
+%gra:	1|11|DISCOURSE 2|3|DET 3|11|NSUBJ-PASS 4|6|OBL 5|6|NSUBJ 6|3|ACL-RELCL 7|4|CASE 8|11|AUX-PASS 9|10|ADVMOD 10|11|ADVMOD 11|0|ROOT 12|11|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, that (.) you're gonna I've got (.) &~n I have a new genus right now +/. 716835_722962
+%mor:	sconj|that pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|go-Part-Pres-S~part|to pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|get-Part-Past-S-irr pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 det|a-Ind-Art adj|new-S1 noun|genus-Acc adv|right adv|now +/.
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|10|ADVCL 5|8|MARK 6|8|NSUBJ 7|8|AUX 8|4|XCOMP 9|10|NSUBJ 10|0|ROOT 11|13|DET 12|13|AMOD 13|10|OBJ 14|15|ADVMOD 15|10|ADVMOD 16|10|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, that I am working on that I'm gonna describe . 723183_724864
+%mor:	sconj|that pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Pres-S1 verb|work-Part-Pres-S adp|on sconj|that pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|describe-Inf-S .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBL 6|9|MARK 7|9|NSUBJ 8|9|AUX 9|4|ADVCL 10|11|MARK 11|9|XCOMP 12|4|PUNCT
+*S1:	but it's taken me (.) three weeks to figure out (.) that (.) to feel comfortable with the fact that it is a new genus my basic philosophy (.) and (.) part of what's (.) what the interaction is with the ecosystem in_order_to ask some ecosystem's or ecology type questions you hafta be able to put names on the organisms . 725725_743424
+%mor:	cconj|but pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|take-Part-Past-S-irr pron|I-Prs-Acc-S1 num|three noun|week-Plur part|to verb|figure-Inf-S adp|out sconj|that part|to verb|feel-Inf-S adj|comfortable-S1 adp|with det|the-Def-Art noun|fact sconj|that pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|new-S1 noun|genus pron|my-Prs-Gen-S1 adj|basic-S1 noun|philosophy cconj|and noun|part adp|of pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 det|the-Def-Art noun|interaction aux|be-Fin-Ind-Pres-S3 adp|with det|the-Def-Art noun|ecosystem noun|inorderto verb|ask-Fin-S det|some-Def-Ind noun|ecosystem~part|s cconj|or noun|ecology noun|type noun|question-Plur-Acc pron|you-Prs-Nom-S2 aux|hafta-Fin-Ind-Pres-S2 aux|be-Inf-S adj|able-S1 part|to verb|put-Inf-S noun|name-Plur-Acc adp|on det|the-Def-Art noun|organism-Plur .
+%gra:	1|4|CC 2|4|EXPL 3|4|AUX-PASS 4|0|ROOT 5|4|IOBJ 6|7|NUMMOD 7|4|OBL-UNMARKED 8|9|MARK 9|4|ADVCL 10|9|COMPOUND-PRT 11|13|MARK 12|13|MARK 13|9|XCOMP 14|13|XCOMP 15|17|CASE 16|17|DET 17|13|OBL 18|23|MARK 19|23|NSUBJ 20|23|COP 21|23|DET 22|23|AMOD 23|17|ACL 24|26|NMOD-POSS 25|26|AMOD 26|23|ACL-RELCL 27|32|CC 28|32|CONJ 29|30|CASE 30|28|NMOD 31|32|COP 32|26|CONJ 33|34|DET 34|35|NSUBJ 35|32|ACL-RELCL 36|39|CASE 37|39|DET 38|39|COMPOUND 39|32|NMOD 40|32|ACL-RELCL 41|42|DET 42|47|NMOD-POSS 43|42|CASE 44|45|CC 45|46|COMPOUND 46|47|COMPOUND 47|40|OBJ 48|51|NSUBJ 49|51|AUX 50|51|COP 51|47|ACL-RELCL 52|53|MARK 53|51|XCOMP 54|53|OBJ 55|57|CASE 56|57|DET 57|53|OBL 58|4|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, the taxonomy of my group is so bad that you can't put names on organisms therefore you're forced to [/] to do systematics +/. 744205_751639
+%mor:	det|the-Def-Art noun|taxonomy adp|of pron|my-Prs-Gen-S1 noun|group aux|be-Fin-Ind-Pres-S3 adv|so adj|bad-S1 sconj|that pron|you-Prs-Nom-S2 aux|can-Fin-S~part|not verb|put-Inf-S noun|name-Plur-Acc adp|on noun|organism-Plur adv|therefore pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|force-Part-Past-S part|to verb|do-Inf-S noun|systematics-Plur-Acc +/.
+%gra:	1|2|DET 2|8|NSUBJ 3|5|CASE 4|5|NMOD-POSS 5|2|NMOD 6|8|COP 7|8|ADVMOD 8|0|ROOT 9|13|MARK 10|13|NSUBJ 11|13|AUX 12|13|ADVMOD 13|8|CSUBJ 14|13|OBJ 15|16|CASE 16|13|OBL 17|20|ADVMOD 18|20|NSUBJ-PASS 19|20|AUX-PASS 20|13|ADVCL 21|22|MARK 22|20|XCOMP 23|22|OBJ 24|8|PUNCT
+*S2:	+, is the taxonomy ? 752542_753442
+%mor:	aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|taxonomy ?
+%gra:	1|3|COP 2|3|DET 3|0|ROOT 4|3|PUNCT
+*S1:	+, <in one> [/] in one sense . 753403_754124
+%mor:	adp|in num|one noun|sense .
+%gra:	1|3|CASE 2|3|NUMMOD 3|0|ROOT 4|3|PUNCT
+*S1:	and [/] and what that means is that (.) I (.) tend to favor (.) a systematics that (.) is practical +/. 754825_765082
+%mor:	cconj|and pron|what-Int-S1 pron|that-Dem verb|mean-Fin-Ind-Pres-S3 aux|be-Fin-Ind-Pres-S3 sconj|that pron|I-Prs-Nom-S1 verb|tend-Fin-Ind-Pres-S1 part|to verb|favor-Inf-S det|a-Ind-Art noun|systematics-Plur-Acc pron|that-Rel aux|be-Fin-Ind-Pres-S3 adj|practical-S1 +/.
+%gra:	1|8|CC 2|8|NSUBJ-OUTER 3|4|NSUBJ 4|2|ACL-RELCL 5|8|COP 6|8|MARK 7|8|NSUBJ 8|0|ROOT 9|10|MARK 10|8|XCOMP 11|12|DET 12|10|OBJ 13|15|NSUBJ 14|15|COP 15|12|ACL-RELCL 16|8|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and it works . 765424_766104
+%mor:	cconj|and pron|it-Prs-Nom-S3 verb|work-Fin-Ind-Pres-S3 .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*S1:	and if you've got a large number of species that are distinguished by what I consider poor characters +/. 767685_773052
+%mor:	cconj|and sconj|if pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|get-Part-Past-S-irr det|a-Ind-Art adj|large-S1 noun|number-Acc adp|of noun|species-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 verb|distinguish-Part-Past-S adp|by pron|what-Rel-S1 pron|I-Prs-Nom-S1 verb|consider-Fin-Ind-Pres-S1 adj|poor-S1 noun|character-Plur-Acc +/.
+%gra:	1|5|CC 2|5|MARK 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|8|DET 7|8|AMOD 8|5|OBJ 9|10|CASE 10|8|NMOD 11|13|NSUBJ-PASS 12|13|AUX-PASS 13|10|ACL-RELCL 14|15|CASE 15|13|OBL-AGENT 16|17|NSUBJ 17|15|ACL-RELCL 18|19|AMOD 19|17|OBJ 20|5|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and that one paper you're talking about was (.) I used statistical analysis +/. 774035_778060
+%mor:	cconj|and sconj|that num|one noun|paper pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|talk-Part-Pres-S adp|about aux|be-Fin-Ind-Past-S3-irr pron|I-Prs-Nom-S1 verb|use-Fin-Ind-Past-S1 adj|statistical-S1 noun|analysis-Acc +/.
+%gra:	1|11|CC 2|11|MARK 3|4|NUMMOD 4|11|NSUBJ-OUTER 5|7|NSUBJ 6|7|AUX 7|4|ACL-RELCL 8|7|OBL 9|11|COP 10|11|NSUBJ 11|0|ROOT 12|13|AMOD 13|11|OBJ 14|11|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, to resolve that problem +/. 779222_780564
+%mor:	part|to verb|resolve-Inf-S det|that-Def-Dem-Sing noun|problem-Acc +/.
+%gra:	1|2|MARK 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*S2:	+, right +/. 780464_780964
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, &-um then I'll lump them . 781545_783507
+%mor:	adv|then pron|I-Prs-Nom-S1~aux|will-Fin-S verb|lump-Inf-S pron|they-Prs-Acc-P3 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*S2:	+, yeah +/. 783768_784268
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, on the other hand if I think something is [/] is distinctive then I'll go ahead and describe it +... 784048_789034
+%mor:	adp|on det|the-Def-Art adj|other-S1 noun|hand sconj|if pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|something-Ind-S1 aux|be-Fin-Ind-Pres-S3 adj|distinctive-S1 adv|then pron|I-Prs-Nom-S1~aux|will-Fin-S verb|go-Inf-S adv|ahead cconj|and verb|describe-Inf-S pron|it-Prs-Acc-S3 +...
+%gra:	1|4|CASE 2|4|DET 3|4|AMOD 4|14|OBL 5|7|MARK 6|7|NSUBJ 7|14|ADVCL 8|10|NSUBJ 9|10|COP 10|7|CCOMP 11|14|ADVMOD 12|14|NSUBJ 13|14|AUX 14|0|ROOT 15|14|ADVMOD 16|17|CC 17|14|CONJ 18|17|OBJ 19|14|PUNCT
+*S1:	but the idea is [/] is that (.) people other than me should be able to sit down and put a name on something +/. 791498_796444
+%mor:	cconj|but det|the-Def-Art noun|idea aux|be-Fin-Ind-Pres-S3 sconj|that noun|person-Plur adj|other-S1 adp|than pron|I-Prs-Acc-S1 aux|should-Fin-S aux|be-Inf-S adj|able-S1 part|to verb|sit-Inf-S adp|down cconj|and verb|put-Inf-S det|a-Ind-Art noun|name-Acc adp|on pron|something-Ind-S1 +/.
+%gra:	1|12|CC 2|3|DET 3|12|NSUBJ-OUTER 4|12|COP 5|12|MARK 6|12|NSUBJ 7|6|AMOD 8|9|CASE 9|7|OBL 10|12|AUX 11|12|COP 12|0|ROOT 13|14|MARK 14|12|XCOMP 15|14|COMPOUND-PRT 16|17|CC 17|14|CONJ 18|19|DET 19|17|OBJ 20|21|CASE 21|17|OBL 22|12|PUNCT
+*S2:	+, right +/. 796165_796665
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, for whatever reason that they need a name . 796645_798688
+%mor:	adp|for det|whatever-Def-Int noun|reason sconj|that pron|they-Prs-Nom-P3 verb|need-Fin-Ind-Pres-P3 det|a-Ind-Art noun|name-Acc .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|6|MARK 5|6|NSUBJ 6|3|ACL 7|8|DET 8|6|OBJ 9|3|PUNCT
+*S2:	now &~th the guys down the corridor who do deal with vascular plants and &~th they develop their keys and [/] and [/] and so on . 799951_808664
+%mor:	adv|now det|the-Def-Art noun|guy-Plur adp|down det|the-Def-Art noun|corridor pron|who-Rel aux|do-Fin-Ind-Pres-P3 verb|deal-Inf-S adp|with adj|vascular-S1 noun|plant-Plur cconj|and pron|they-Prs-Nom-P3 verb|develop-Fin-Ind-Pres-P3 pron|their-Prs-Gen-P3 noun|key-Plur-Acc cconj|and adv|so adv|on .
+%gra:	1|3|ADVMOD 2|3|DET 3|0|ROOT 4|6|CASE 5|6|DET 6|3|NMOD 7|9|NSUBJ 8|9|AUX 9|6|ACL-RELCL 10|12|CASE 11|12|AMOD 12|9|OBL 13|15|CC 14|15|NSUBJ 15|9|CONJ 16|17|NMOD-POSS 17|15|OBJ 18|20|CC 19|20|ADVMOD 20|15|ADVMOD 21|3|PUNCT
+*S2:	these are sort_of usable (.) in the field right ? 808415_811857
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 noun|sortof adj|usable-S1 adp|in det|the-Def-Art noun|field adv|right ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|AMOD 5|7|CASE 6|7|DET 7|4|OBL 8|4|ADVMOD 9|3|PUNCT
+*S2:	because (.) while in your case you're often dealing with microns rather than millimeters and you hafta bring (th)em back and put (th)em +/. 811777_820583
+%mor:	sconj|because sconj|while adp|in pron|your-Prs-Gen-S2 noun|case pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|often verb|deal-Part-Pres-S adp|with noun|micron-Plur adv|rather adp|than noun|millimeter-Plur cconj|and pron|you-Prs-Nom-S2 aux|hafta-Fin-Ind-Pres-S2 verb|bring-Inf-S pron|they-Prs-Acc-P3 adp|back cconj|and verb|put-Fin-S pron|they-Prs-Acc-P3 +/.
+%gra:	1|9|MARK 2|9|MARK 3|5|CASE 4|5|NMOD-POSS 5|9|OBL 6|9|NSUBJ 7|9|AUX 8|9|ADVMOD 9|0|ROOT 10|11|CASE 11|9|OBL 12|14|CC 13|12|FIXED 14|11|CONJ 15|18|CC 16|18|NSUBJ 17|18|AUX 18|9|CONJ 19|18|OBJ 20|18|COMPOUND-PRT 21|22|CC 22|18|CONJ 23|22|OBJ 24|9|PUNCT
+*S1:	well the +/.
+%mor:	intj|well det|the-Def-Art +/.
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|PUNCT
+*S2:	+, under big microscopes and ? 820243_822124
+%mor:	adp|under adj|big-S1 noun|microscope-Plur cconj|and ?
+%gra:	1|3|CASE 2|3|AMOD 3|0|ROOT 4|3|CC 5|3|PUNCT
+*S1:	I can identify things &~t to genus in the field +/. 822445_825690
+%mor:	pron|I-Prs-Nom-S1 aux|can-Fin-S verb|identify-Inf-S noun|thing-Plur-Acc part|to noun|genus adp|in det|the-Def-Art noun|field +/.
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|CASE 6|3|OBL 7|9|CASE 8|9|DET 9|6|NMOD 10|3|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, okay . 826051_826551
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	now how I do that sometimes I'm not sure +/. 827153_829336
+%mor:	adv|now adv|how pron|I-Prs-Nom-S1 verb|do-Fin-Ind-Pres-S1 sconj|that adv|sometimes pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 part|not adj|sure-S1 +/.
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|ADVCL-RELCL 5|10|MARK 6|10|ADVMOD 7|10|NSUBJ 8|10|COP 9|10|ADVMOD 10|4|CCOMP 11|2|PUNCT
+*S1:	+, right +/. 829057_829557
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, but I would guess my accuracy is (.) ninety percent +/. 829417_832162
+%mor:	cconj|but pron|I-Prs-Nom-S1 aux|would-Fin-S verb|guess-Inf-S pron|my-Prs-Gen-S1 noun|accuracy aux|be-Fin-Ind-Pres-S3 num|ninety noun|percent +/.
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|NMOD-POSS 6|9|NSUBJ 7|9|COP 8|9|NUMMOD 9|4|CCOMP 10|4|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, but to put species names on things requires &-uh examination of the spores +/. 834545_840592
+%mor:	cconj|but part|to verb|put-Inf-S noun|species-Plur noun|name-Plur-Acc adp|on noun|thing-Plur verb|require-Fin-Ind-Pres-S3 noun|examination-Acc adp|of det|the-Def-Art noun|spore-Plur +/.
+%gra:	1|8|CC 2|3|MARK 3|8|CSUBJ 4|5|COMPOUND 5|3|OBJ 6|7|CASE 7|3|OBL 8|0|ROOT 9|8|OBJ 10|12|CASE 11|12|DET 12|9|NMOD 13|8|PUNCT
+*S2:	+, right +/. 840833_841333
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and so it's not practical +/. 840933_842434
+%mor:	cconj|and adv|so pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adj|practical-S1 +/.
+%gra:	1|6|CC 2|6|ADVMOD 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*S2:	+, right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, for me to try to identify things in the +/. 842475_844477
+%mor:	sconj|for pron|I-Prs-Acc-S1 part|to verb|try-Inf-S part|to verb|identify-Inf-S noun|thing-Plur-Acc adp|in det|the-Def-Art +/.
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|9|CASE 9|6|OBL 10|4|PUNCT
+*S2:	+, right [/] right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, field .
+%mor:	noun|field .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	I could probably give you a good guess (.) but +/. 845639_848723
+%mor:	pron|I-Prs-Nom-S1 aux|could-Fin-S adv|probably verb|give-Inf-S pron|you-Prs-Acc-S2 det|a-Ind-Art adj|good-S1 noun|guess-Acc cconj|but +/.
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|IOBJ 6|8|DET 7|8|AMOD 8|4|OBJ 9|4|CONJ 10|4|PUNCT
+*S2:	+, yeah +/. 849284_849784
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, I'd be wrong a_lot_o(f) the time too . 849665_851586
+%mor:	pron|I-Prs-Nom-S1~aux|would-Fin-S aux|be-Inf-S adj|wrong-S1 noun|alotof det|the-Def-Art noun|time adv|too .
+%gra:	1|5|NSUBJ 2|5|AUX 3|5|COP 4|5|AMOD 5|0|ROOT 6|7|DET 7|5|NMOD-UNMARKED 8|7|ADVMOD 9|5|PUNCT
+*S2:	yeah right +... 851166_851786
+%mor:	intj|yeah adj|right-S1 +...
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	right what is Kelly and Judd ? 851466_856249
+%mor:	adv|right pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 propn|Kelly cconj|and propn|Judd ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|COP 4|2|NSUBJ 5|6|CC 6|4|CONJ 7|2|PUNCT
+*S2:	color names ? 857150_857970
+%mor:	noun|color noun|name-Plur ?
+%gra:	1|2|COMPOUND 2|0|ROOT 3|2|PUNCT
+*S1:	it's a standard . 858211_859031
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|standard .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*S2:	just a color chart ? 859392_860652
+%mor:	adv|just det|a-Ind-Art noun|color noun|chart ?
+%gra:	1|4|ADVMOD 2|4|DET 3|4|COMPOUND 4|0|ROOT 5|4|PUNCT
+*S2:	a stamp collector's chart ? 861193_863034
+%mor:	det|a-Ind-Art noun|stamp noun|collector~part|s noun|chart ?
+%gra:	1|3|DET 2|3|COMPOUND 3|5|NMOD-POSS 4|3|CASE 5|0|ROOT 6|5|PUNCT
+*S1:	there are various competing color charts . 865625_867446
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 adj|various-S1 verb|compete-Ger-S noun|color noun|chart-Plur .
+%gra:	1|2|EXPL 2|0|ROOT 3|6|AMOD 4|6|AMOD 5|6|COMPOUND 6|2|NSUBJ 7|2|PUNCT
+*S2:	alright .
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	&-um going back to your (.) Destuntzia paper (.) remember that one ? 869568_876834
+%mor:	verb|go-Part-Pres-S adv|back adp|to pron|your-Prs-Gen-S2 propn|Destuntzia noun|paper verb|remember-Fin-Imp-S det|that-Def-Dem-Sing num|one ?
+%gra:	1|7|CSUBJ 2|1|ADVMOD 3|6|CASE 4|6|NMOD-POSS 5|6|COMPOUND 6|1|OBL 7|0|ROOT 8|9|DET 9|7|OBJ 10|7|PUNCT
+*S1:	yeah +/. 876414_876914
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, nineteen eighty five ? 876674_877574
+%mor:	num|nineteen num|eighty num|five ?
+%gra:	1|3|NUMMOD 2|3|NUMMOD 3|0|ROOT 4|3|PUNCT
+*S2:	well on of the (.) because it was a [/] a new genus and you found had three new species and so on (.) I'd like to talk to you a little bit about (.) how you come up with the names ? 878955_888591
+%mor:	intj|well adp|on adp|of det|the-Def-Art sconj|because pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr det|a-Ind-Art adj|new-S1 noun|genus cconj|and pron|you-Prs-Nom-S2 verb|find-Fin-Ind-Past-S2-irr verb|have-Fin-Ind-Past-S-irr num|three adj|new-S1 noun|species-Plur-Acc cconj|and adv|so adv|on pron|I-Prs-Nom-S1~aux|would-Fin-S verb|like-Inf-S part|to verb|talk-Inf-S adp|to pron|you-Prs-Acc-S2 det|a-Ind-Art adj|little-S1 noun|bit adp|about adv|how pron|you-Prs-Nom-S2 verb|come-Fin-Ind-Pres-S2 adp|up adp|with det|the-Def-Art noun|name-Plur ?
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|4|CASE 4|2|OBL 5|10|MARK 6|10|NSUBJ 7|10|COP 8|10|DET 9|10|AMOD 10|2|ADVCL 11|13|CC 12|13|NSUBJ 13|10|CONJ 14|13|CONJ 15|17|NUMMOD 16|17|AMOD 17|14|OBJ 18|23|CC 19|23|ADVMOD 20|23|ADVMOD 21|23|NSUBJ 22|23|AUX 23|10|CONJ 24|25|MARK 25|23|XCOMP 26|27|CASE 27|25|OBL 28|30|DET 29|30|AMOD 30|25|OBL-UNMARKED 31|32|CASE 32|25|OBL 33|34|NSUBJ 34|32|ADVCL-RELCL 35|34|COMPOUND-PRT 36|38|CASE 37|38|DET 38|34|OBL 39|2|PUNCT
+*S1:	okay . 889153_889653
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	Destuntzia himself in honor of professor Daniel E &~Stu Stuntz or +/. 891815_896198
+%mor:	propn|Destuntzia pron|himself-Prs-Acc-reflx-S3 adp|in noun|honor adp|of noun|professor propn|Daniel propn|E propn|Stuntz cconj|or +/.
+%gra:	1|0|ROOT 2|1|NMOD-UNMARKED 3|4|CASE 4|1|NMOD 5|6|CASE 6|4|NMOD 7|6|FLAT 8|7|FLAT 9|7|FLAT 10|7|CONJ 11|1|PUNCT
+*S1:	right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, whatever . 895838_896338
+%mor:	pron|whatever-Int-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	who was ? 896979_897660
+%mor:	pron|who-Int aux|be-Fin-Ind-Past-S3-irr ?
+%gra:	1|0|ROOT 2|1|COP 3|1|PUNCT
+*S1:	he was the mycologist at the University of Montana (.) who my major professor (.) Jack Tyler +/. 898381_902844
+%mor:	pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr det|the-Def-Art noun|mycologist adp|at det|the-Def-Art propn|University adp|of propn|Montana pron|who-Rel pron|my-Prs-Gen-S1 adj|major-S1 noun|professor propn|Jack propn|Tyler +/.
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|7|CASE 6|7|DET 7|4|NMOD 8|9|CASE 9|7|NMOD 10|14|NSUBJ 11|13|NMOD-POSS 12|13|AMOD 13|7|APPOS 14|13|APPOS 15|14|FLAT 16|4|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, my PhD professor (.) was a &~st well was a (.) quote student of his +/. 904525_912144
+%mor:	pron|my-Prs-Gen-S1 noun|PhD noun|professor aux|be-Fin-Ind-Past-S3-irr det|a-Ind-Art adv|well aux|be-Fin-Ind-Past-S3-irr det|a-Ind-Art noun|quote noun|student adp|of pron|his-Prs-S3 +/.
+%gra:	1|3|NMOD-POSS 2|3|COMPOUND 3|10|NSUBJ 4|10|COP 5|10|DET 6|10|ADVMOD 7|10|COP 8|10|DET 9|10|COMPOUND 10|0|ROOT 11|12|CASE 12|10|NMOD 13|10|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, this involved lineage but &-uh worked with Doctor Stuntz (.) and Tyler's the one that wanted to name it Destuntzia +/. 913185_920482
+%mor:	det|this-Def-Dem-Sing verb|involve-Part-Past-S noun|lineage cconj|but verb|work-Fin-Ind-Past-S3 adp|with propn|Doctor propn|Stuntz cconj|and propn|Tyler~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|one pron|that-Rel verb|want-Fin-Ind-Past-S3 part|to verb|name-Inf-S pron|it-Prs-Acc-S3 propn|Destuntzia-Acc +/.
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|5|CC 5|3|CONJ 6|7|CASE 7|5|OBL 8|7|FLAT 9|13|CC 10|13|NSUBJ 11|13|COP 12|13|DET 13|5|CONJ 14|15|NSUBJ 15|13|ACL-RELCL 16|17|MARK 17|15|XCOMP 18|17|OBJ 19|17|OBJ 20|3|PUNCT
+*S2:	+, okay +/. 920844_921344
+%mor:	intj|okay +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, because what happened in that case is I picked up several things that I decided were new and different and Tyler had already decided the one thing that he had +/. 921185_929984
+%mor:	sconj|because pron|what-Int-S1 verb|happen-Fin-Ind-Past-S3 adp|in det|that-Def-Dem-Sing noun|case aux|be-Fin-Ind-Pres-S3 pron|I-Prs-Nom-S1 verb|pick-Fin-Ind-Past-S1 adp|up adj|several-S1 noun|thing-Plur-Acc pron|that-Rel pron|I-Prs-Nom-S1 verb|decide-Fin-Ind-Past-S1 aux|be-Fin-Ind-Past-P3-irr adj|new-S1 cconj|and adj|different-S1 cconj|and propn|Tyler aux|have-Fin-Ind-Past-S3-irr adv|already verb|decide-Part-Past-S det|the-Def-Art num|one noun|thing-Acc-Ger pron|that-Rel pron|he-Prs-Nom-S3 verb|have-Fin-Ind-Past-S3-irr +/.
+%gra:	1|9|MARK 2|9|NSUBJ-OUTER 3|2|ACL-RELCL 4|6|CASE 5|6|DET 6|3|OBL 7|9|COP 8|9|NSUBJ 9|0|ROOT 10|9|COMPOUND-PRT 11|12|AMOD 12|9|OBJ 13|17|NSUBJ 14|15|NSUBJ 15|12|ACL-RELCL 16|17|COP 17|12|ACL-RELCL 18|19|CC 19|17|CONJ 20|24|CC 21|24|NSUBJ 22|24|AUX 23|24|ADVMOD 24|9|CONJ 25|27|DET 26|27|NUMMOD 27|24|OBJ 28|30|OBJ 29|30|NSUBJ 30|27|ACL-RELCL 31|9|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, was new and different and (.) since I had the greater bulk of the material we decided to &-uh that I would go ahead and write the paper up but he insisted that it be named after this Stuntz (.) my personal preference would not be to name it after somebody (.) +/. 930645_944914
+%mor:	aux|be-Fin-Ind-Past-S3-irr adj|new-S1 cconj|and adj|different-S1 cconj|and sconj|since pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr det|the-Def-Art adj|great-Cmp-S1 noun|bulk-Acc adp|of det|the-Def-Art noun|material pron|we-Prs-Nom-P1 verb|decide-Fin-Ind-Past-P1 adp|to sconj|that pron|I-Prs-Nom-S1 aux|would-Fin-S verb|go-Inf-S adv|ahead cconj|and verb|write-Inf-S det|the-Def-Art noun|paper-Acc adp|up cconj|but pron|he-Prs-Nom-S3 verb|insist-Fin-Ind-Past-S3 sconj|that pron|it-Prs-Nom-S3 aux|be-Inf-S verb|name-Part-Past-S sconj|after det|this-Def-Dem-Sing propn|Stuntz pron|my-Prs-Gen-S1 adj|personal-S1 noun|preference aux|would-Fin-S part|not aux|be-Inf-S part|to verb|name-Inf-S pron|it-Prs-Acc-S3 adp|after pron|somebody-Ind-S1 +/.
+%gra:	1|2|COP 2|0|ROOT 3|4|CC 4|2|CONJ 5|16|CC 6|8|MARK 7|8|NSUBJ 8|16|ADVCL 9|11|DET 10|11|AMOD 11|8|OBJ 12|14|CASE 13|14|DET 14|11|NMOD 15|16|NSUBJ 16|2|CONJ 17|16|OBL 18|21|MARK 19|21|NSUBJ 20|21|AUX 21|16|CCOMP 22|21|ADVMOD 23|24|CC 24|21|CONJ 25|26|DET 26|24|OBJ 27|24|COMPOUND-PRT 28|30|CC 29|30|NSUBJ 30|2|CONJ 31|34|MARK 32|34|NSUBJ-PASS 33|34|AUX-PASS 34|30|CCOMP 35|45|MARK 36|40|DET 37|45|NSUBJ 38|40|NMOD-POSS 39|40|AMOD 40|45|NSUBJ-OUTER 41|45|AUX 42|45|ADVMOD 43|45|COP 44|45|MARK 45|34|ADVCL 46|45|OBJ 47|48|CASE 48|45|OBL 49|2|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and especially in that at that time Stuntz was alive (.) and I would be very reluctant to name it after somebody else living . 945735_953381
+%mor:	cconj|and adv|especially adp|in sconj|that adp|at det|that-Def-Dem-Sing noun|time propn|Stuntz aux|be-Fin-Ind-Past-S3-irr adj|alive-S1 cconj|and pron|I-Prs-Nom-S1 aux|would-Fin-S aux|be-Inf-S adv|very adj|reluctant-S1 part|to verb|name-Inf-S pron|it-Prs-Acc-S3 adp|after pron|somebody-Ind-S1 adj|else-S1 verb|live-Ger-S .
+%gra:	1|10|CC 2|10|ADVMOD 3|10|MARK 4|10|MARK 5|7|CASE 6|7|DET 7|10|OBL 8|10|NSUBJ 9|10|COP 10|0|ROOT 11|16|CC 12|16|NSUBJ 13|16|AUX 14|16|COP 15|16|ADVMOD 16|10|CONJ 17|18|MARK 18|16|XCOMP 19|18|OBJ 20|21|CASE 21|18|OBL 22|21|AMOD 23|21|ACL 24|10|PUNCT
+*S2:	<well okay> [?] so what's a Stuntz foray ? 954643_956464
+%mor:	intj|well intj|okay adv|so pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art propn|Stuntz noun|foray ?
+%gra:	1|4|DISCOURSE 2|4|DISCOURSE 3|4|ADVMOD 4|0|ROOT 5|8|COP 6|8|DET 7|8|COMPOUND 8|4|NSUBJ 9|4|PUNCT
+*S1:	that is a (.) gathering of mycologists and students from various institutions &-uh at a what's it called oh Boy Scout camp +/. 957415_968722
+%mor:	pron|that-Dem aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|gathering-Ger adp|of noun|mycologist-Plur cconj|and noun|student-Plur adp|from adj|various-S1 noun|institution-Plur adp|at det|a-Ind-Art pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 verb|call-Part-Past-S intj|oh propn|Boy propn|Scout noun|camp-Acc +/.
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|CASE 6|4|NMOD 7|8|CC 8|6|CONJ 9|11|CASE 10|11|AMOD 11|6|NMOD 12|14|CASE 13|14|DET 14|11|NMOD 15|17|AUX-PASS 16|17|NSUBJ-PASS 17|14|ACL-RELCL 18|21|DISCOURSE 19|21|COMPOUND 20|19|FLAT 21|17|OBJ 22|4|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, or some other place in the woods typically where +/. 968523_971304
+%mor:	cconj|or det|some-Def-Ind adj|other-S1 noun|place adp|in det|the-Def-Art noun|wood-Plur adv|typically adv|where +/.
+%gra:	1|4|CC 2|4|DET 3|4|AMOD 4|0|ROOT 5|7|CASE 6|7|DET 7|4|NMOD 8|9|ADVMOD 9|4|ADVMOD 10|4|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, it's a center for collecting over a weekend and (.) putting names on things and exchanging information . 971855_977599
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|center sconj|for verb|collect-Ger-S adp|over det|a-Ind-Art noun|weekend cconj|and verb|put-Part-Pres-S noun|name-Plur-Acc adp|on noun|thing-Plur cconj|and verb|exchang-Part-Pres-S noun|information-Acc .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|MARK 6|4|ACL 7|9|CASE 8|9|DET 9|6|OBL 10|11|CC 11|6|CONJ 12|11|OBJ 13|14|CASE 14|11|OBL 15|16|CC 16|11|CONJ 17|16|OBJ 18|4|PUNCT
+*S2:	right . 977659_978159
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	that sounds good . 977819_978840
+%mor:	pron|that-Dem verb|sound-Fin-Ind-Pres-S3 adj|good-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|2|PUNCT
+*S2:	is Harkness a hero of yours ? 980021_981802
+%mor:	aux|be-Fin-Ind-Pres-S3 propn|Harkness det|a-Ind-Art noun|hero adp|of pron|your-Prs-S2 ?
+%gra:	1|4|COP 2|4|NSUBJ 3|4|DET 4|0|ROOT 5|6|CASE 6|4|NMOD 7|4|PUNCT
+*S1:	&-um . 981943_982443
+*S2:	one or two bits in this paper about Harkness eight +//. 984565_987268
+%mor:	num|one cconj|or num|two noun|bit-Plur adp|in det|this-Def-Dem-Sing noun|paper adp|about propn|Harkness num|eight +//.
+%gra:	1|4|NUMMOD 2|3|CC 3|1|CONJ 4|0|ROOT 5|7|CASE 6|7|DET 7|4|NMOD 8|9|CASE 9|4|NMOD 10|9|NUMMOD 11|4|PUNCT
+*S2:	eighteen ninety nine and (.) suggesting you know that maybe he got it right and later people were perhaps quite not got it right I mean . 987128_994979
+%mor:	num|eighteen num|ninety num|nine cconj|and verb|suggest-Part-Pres-S pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 sconj|that adv|maybe pron|he-Prs-Nom-S3 verb|get-Fin-Ind-Past-S3-irr pron|it-Prs-Acc-S3 adj|right-S1 cconj|and adv|late noun|person-Plur aux|be-Fin-Ind-Past-P3-irr adv|perhaps adv|quite part|not verb|get-Part-Past-S-irr pron|it-Prs-Acc-S3 adv|right pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 .
+%gra:	1|3|NUMMOD 2|3|NUMMOD 3|0|ROOT 4|5|CC 5|3|CONJ 6|7|NSUBJ 7|5|CCOMP 8|11|MARK 9|11|ADVMOD 10|11|NSUBJ 11|7|CCOMP 12|11|OBJ 13|11|XCOMP 14|21|CC 15|21|ADVMOD 16|21|NSUBJ 17|21|AUX 18|21|ADVMOD 19|21|ADVMOD 20|21|ADVMOD 21|11|CONJ 22|21|OBJ 23|21|ADVMOD 24|25|NSUBJ 25|21|PARATAXIS 26|3|PUNCT
+*S1:	well I've really never thought of him as a hero I &~di . 994599_998724
+%mor:	intj|well pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 adv|really adv|never verb|think-Part-Past-S-irr adp|of pron|he-Prs-Acc-S3 adp|as det|a-Ind-Art noun|hero pron|I-Prs-Nom-S1 .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|AUX 4|6|ADVMOD 5|6|ADVMOD 6|0|ROOT 7|8|CASE 8|6|OBL 9|11|CASE 10|11|DET 11|6|OBL 12|6|PARATAXIS 13|6|PUNCT
+*S2:	well perhaps hero is a sort_of jokey term but I mean a . 998565_1001350
+%mor:	intj|well adv|perhaps noun|hero aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|sortof-S1 adj|jokey-S1 noun|term cconj|but pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 det|a-Ind-Art .
+%gra:	1|8|DISCOURSE 2|8|ADVMOD 3|8|NSUBJ 4|8|COP 5|8|DET 6|8|AMOD 7|8|AMOD 8|0|ROOT 9|11|CC 10|11|NSUBJ 11|8|CONJ 12|8|PUNCT 13|8|PUNCT
+*S1:	well (.) I thought it was amazing that he did what he did +/. 1000970_1004939
+%mor:	intj|well pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Past-S1-irr pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|amazing-S1 sconj|that pron|he-Prs-Nom-S3 verb|do-Fin-Ind-Past-S3-irr pron|what-Rel-S1 pron|he-Prs-Nom-S3 verb|do-Fin-Ind-Past-S3-irr +/.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|6|EXPL 5|6|COP 6|3|CCOMP 7|9|MARK 8|9|NSUBJ 9|6|CSUBJ 10|9|OBJ 11|12|NSUBJ 12|10|ACL-RELCL 13|3|PUNCT
+*S2:	yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, given the time and state of things . 1004860_1006723
+%mor:	verb|give-Part-Past-S-irr det|the-Def-Art noun|time-Acc cconj|and noun|state adp|of noun|thing-Plur .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CC 5|3|CONJ 6|7|CASE 7|5|NMOD 8|1|PUNCT
+*S2:	+, right +/. 1006624_1007124
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, Gilke [?] is another one that I feel (.) never received the recognition in her lifetime that she should've received . 1007525_1013864
+%mor:	propn|Gilke aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|one pron|that-Rel pron|I-Prs-Nom-S1 verb|feel-Fin-Ind-Pres-S1 adv|never verb|receive-Part-Past-S det|the-Def-Art noun|recognition-Acc adp|in pron|her-Prs-Gen-S3 noun|lifetime sconj|that pron|she-Prs-Nom-S3 aux|should-Fin-S~aux|have-Inf-S verb|receive-Part-Past-S .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|9|OBJ 6|7|NSUBJ 7|4|ACL-RELCL 8|9|ADVMOD 9|7|XCOMP 10|11|DET 11|9|OBJ 12|14|CASE 13|14|NMOD-POSS 14|9|OBL 15|19|MARK 16|19|NSUBJ 17|19|AUX 18|19|AUX 19|9|CCOMP 20|4|PUNCT
+*S2:	uhuh (0.8) do people name things after Harkness ? 1022545_1024627
+%mor:	intj|uhuh aux|do-Fin-Ind-Pres-P3 noun|person-Plur verb|name-Inf-S noun|thing-Plur-Acc adp|after propn|Harkness ?
+%gra:	1|4|DISCOURSE 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|7|CASE 7|4|OBL 8|4|PUNCT
+*S1:	yeah +/. 1024628_1025128
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, I mean Harknissiae ? 1024788_1026029
+%mor:	pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 propn|Harknissiae-Acc ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*S2:	do you get those ? 1026170_1027271
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|get-Inf-S pron|that-Dem-P1 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*S1:	yeah Harknessiae . 1027072_1028473
+%mor:	intj|yeah propn|Harknessiae .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	and the Latin names that you choose ? 1031819_1033621
+%mor:	cconj|and det|the-Def-Art adj|Latin-S1 noun|name-Plur pron|that-Rel pron|you-Prs-Nom-S2 verb|choose-Fin-Ind-Pres-S2 ?
+%gra:	1|4|CC 2|4|DET 3|4|AMOD 4|0|ROOT 5|7|OBJ 6|7|NSUBJ 7|4|ACL-RELCL 8|4|PUNCT
+*S2:	they . 1034103_1034603
+%mor:	pron|they-Prs-Nom-P3 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	xxx it usually hasta do with some distinctive what I think is something distinctive about the species (.) like &~So Sax Montana Rocky Mountains . 1035825_1042983
+%mor:	pron|it-Prs-Nom-S3 adv|usually x|hasta verb|do-Fin-Ind-Pres-S3 adp|with det|some-Def-Ind adj|distinctive-S1 pron|what-Rel-S1 pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 aux|be-Fin-Ind-Pres-S3 pron|something-Ind-S1 adj|distinctive-S1 adp|about det|the-Def-Art noun|species-Plur adp|like propn|Sax propn|Montana propn|Rocky propn|Mountain-Plur .
+%gra:	1|4|NSUBJ 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|8|CASE 6|8|DET 7|8|AMOD 8|4|OBL 9|10|NSUBJ 10|8|ACL-RELCL 11|12|COP 12|10|CCOMP 13|12|AMOD 14|16|CASE 15|16|DET 16|13|OBL 17|21|CASE 18|21|COMPOUND 19|21|COMPOUND 20|21|COMPOUND 21|16|NMOD 22|4|PUNCT
+*S2:	right . 1042964_1043464
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	I don't like color (.) terms for species names (.) Crescia [?] Rubens and stuff that +/. 1045185_1051733
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|like-Inf-S noun|color noun|term-Plur-Acc adp|for noun|species noun|name-Plur propn|Crescia propn|Rubens cconj|and noun|stuff pron|that-Dem +/.
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|COMPOUND 6|4|OBJ 7|9|CASE 8|9|COMPOUND 9|6|NMOD 10|9|APPOS 11|10|FLAT 12|13|CC 13|10|CONJ 14|10|APPOS 15|4|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, Smith [?] used +... 1051454_1052414
+%mor:	propn|Smith verb|use-Fin-Ind-Past-S3 +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*S1:	partly (be)cause I don't like color as a character +/. 1055119_1056841
+%mor:	adv|partly sconj|because pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|like-Inf-S noun|color-Acc adp|as det|a-Ind-Art noun|character +/.
+%gra:	1|6|ADVMOD 2|6|MARK 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|6|OBJ 8|10|CASE 9|10|DET 10|6|OBL 11|6|PUNCT
+*S2:	+, uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, which I shouldn't admit but I'm partially color+blind . 1057002_1059064
+%mor:	pron|which-Rel-S1 pron|I-Prs-Nom-S1 aux|should-Fin-S~part|not verb|admit-Inf-S cconj|but pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adv|partially adj|colorblind-S1 .
+%gra:	1|5|OBJ 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|10|CC 7|10|NSUBJ 8|10|COP 9|10|ADVMOD 10|5|CONJ 11|5|PUNCT
+*S2:	uhuh +...
+%mor:	intj|uhuh +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	&=laughs:S1 well that's (.) that actually is (.) &=laughs (be)cause there's a little sentence in one of your methodologies that's a little strange (.) and &-uh <that might> [/] that might actually explain that &=laughs oh actually that's brilliant . 1062525_1075724
+%mor:	intj|well pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|that-Dem adv|actually aux|be-Fin-Ind-Pres-S3 sconj|because pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|little-S1 noun|sentence adp|in num|one adp|of pron|your-Prs-Gen-S2 noun|methodology-Plur pron|that-Rel~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|little-S1 adj|strange-S1 cconj|and pron|that-Dem aux|might-Fin-S adv|actually verb|explain-Inf-S sconj|that intj|oh adv|actually pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|brilliant-S1 .
+%gra:	1|9|DISCOURSE 2|9|NSUBJ-OUTER 3|9|REPARANDUM 4|9|NSUBJ-OUTER 5|9|ADVMOD 6|9|COP 7|9|MARK 8|9|EXPL 9|0|ROOT 10|12|DET 11|12|AMOD 12|9|NSUBJ 13|14|CASE 14|12|NMOD 15|17|CASE 16|17|NMOD-POSS 17|14|NMOD 18|22|NSUBJ 19|22|COP 20|21|DET 21|22|OBL-UNMARKED 22|12|ACL-RELCL 23|27|CC 24|27|NSUBJ 25|27|AUX 26|27|ADVMOD 27|9|CONJ 28|33|MARK 29|33|DISCOURSE 30|33|ADVMOD 31|33|NSUBJ 32|33|COP 33|27|CCOMP 34|9|PUNCT
+*S2:	okay I'll write that up (.) <and you can tell me about it> [?] . 1077036_1080138
+%mor:	intj|okay pron|I-Prs-Nom-S1~aux|will-Fin-S verb|write-Inf-S pron|that-Dem adp|up cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|tell-Inf-S pron|I-Prs-Acc-S1 adp|about pron|it-Prs-Acc-S3 .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|4|COMPOUND-PRT 7|10|CC 8|10|NSUBJ 9|10|AUX 10|4|CONJ 11|10|IOBJ 12|13|CASE 13|10|OBL 14|4|PUNCT
+*S2:	and you named one of them the last one for Herb Saylor ? 1080679_1083941
+%mor:	cconj|and pron|you-Prs-Nom-S2 verb|name-Fin-Ind-Past-S2 num|one adp|of pron|they-Prs-Acc-P3 det|the-Def-Art adj|last-S1 noun|one-Acc adp|for propn|Herb propn|Saylor ?
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|CASE 6|4|NMOD 7|9|DET 8|9|AMOD 9|3|OBJ 10|11|CASE 11|9|NMOD 12|11|FLAT 13|3|PUNCT
+*S1:	yeah (.) he's an amateur +/. 1084543_1085743
+%mor:	intj|yeah pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|amateur +/.
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*S1:	that's what I +/. 1086324_1087164
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|I-Prs-Nom-S1 +/.
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|NSUBJ 5|3|PUNCT
+*S1:	+, who has a very good knowledge of (.) hypogeous fungi and has spent a_lot_o(f) time collecting things and was never able to realize his ambition to become a mycologist +/. 1086905_1095584
+%mor:	pron|who-Rel verb|have-Fin-Ind-Pres-S3 det|a-Ind-Art adv|very adj|good-S1 noun|knowledge-Acc adp|of adj|hypogeous-S1 noun|fungi cconj|and aux|have-Fin-Ind-Pres-S3 verb|spend-Part-Past-S-irr noun|alotof noun|time-Acc verb|collect-Part-Pres-S noun|thing-Plur-Acc cconj|and aux|be-Fin-Ind-Past-S3-irr adv|never adj|able-S1 part|to verb|realize-Inf-S pron|his-Prs-Gen-S3 noun|ambition-Acc part|to verb|become-Inf-S det|a-Ind-Art noun|mycologist +/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|DET 4|5|ADVMOD 5|6|AMOD 6|2|OBJ 7|9|CASE 8|9|AMOD 9|6|NMOD 10|12|CC 11|12|AUX 12|2|CONJ 13|14|COMPOUND 14|12|OBJ 15|12|ADVCL 16|15|OBJ 17|20|CC 18|20|COP 19|20|ADVMOD 20|12|CONJ 21|22|MARK 22|20|XCOMP 23|24|NMOD-POSS 24|22|OBJ 25|26|MARK 26|24|ACL 27|28|DET 28|26|XCOMP 29|2|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, because he (.) because of family situations and because he could make more money as an engineer working for the Caterpillar corporation . 1097225_1102912
+%mor:	sconj|because pron|he-Prs-Nom-S3 adp|because adp|of noun|family noun|situation-Plur cconj|and sconj|because pron|he-Prs-Nom-S3 aux|could-Fin-S verb|make-Inf-S adj|more-Cmp-S1 noun|money-Acc adp|as det|a-Ind-Art noun|engineer verb|work-Ger-S adp|for det|the-Def-Art propn|Caterpillar noun|corporation .
+%gra:	1|6|MARK 2|6|NSUBJ 3|6|CASE 4|3|FIXED 5|6|COMPOUND 6|0|ROOT 7|11|CC 8|11|MARK 9|11|NSUBJ 10|11|AUX 11|6|CONJ 12|13|AMOD 13|11|OBJ 14|16|CASE 15|16|DET 16|11|OBL 17|16|ACL 18|21|CASE 19|21|DET 20|21|COMPOUND 21|17|OBL 22|6|PUNCT
+*S2:	mhm (.) hm (.) alright . 1103033_1106237
+%mor:	intj|mhm intj|hm intj|alright .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|DISCOURSE 4|1|PUNCT
+*S2:	okay . 1106578_1107078
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	where is East &{l=PRON__front_a Malling ? 1107759_1108800
+%mor:	adv|where aux|be-Fin-Ind-Pres-S3 propn|East propn|Malling-Ger ?
+%gra:	1|0|ROOT 2|1|COP 3|4|COMPOUND 4|1|NSUBJ 5|1|PUNCT
+*S2:	&}l=PRON__front_a .
+*S1:	East &{l=PRON__back_a Malling ? 1109422_1110663
+%mor:	propn|East propn|Malling-Ger ?
+%gra:	1|2|COMPOUND 2|0|ROOT 3|2|PUNCT
+*S1:	&}l=PRON__back_a .
+*S2:	&{l=PRON__back_a Malling .
+%mor:	propn|Malling-Ger .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	&}l=PRON__back_a .
+*S1:	it's in Kent . 1110663_1111684
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adp|in propn|Kent .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|CASE 4|0|ROOT 5|4|PUNCT
+*S2:	okay (.) I ought to know that . 1113785_1114906
+%mor:	intj|okay pron|I-Prs-Nom-S1 aux|ought-Fin-S part|to verb|know-Inf-S pron|that-Dem .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|OBJ 7|3|PUNCT
+*S2:	I've now moved on to the &-uh you know the Soil Biotron +/. 1115128_1119036
+%mor:	pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 adv|now verb|move-Part-Past-S adp|on adp|to det|the-Def-Art pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 det|the-Def-Art propn|Soil propn|Biotron-Acc +/.
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|COMPOUND-PRT 6|7|CASE 7|9|REPARANDUM 8|9|NSUBJ 9|4|PARATAXIS 10|12|DET 11|12|COMPOUND 12|9|OBJ 13|4|PUNCT
+*S1:	right +/. 1119418_1119918
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, thing . 1119859_1120359
+%mor:	noun|thing-Ger .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	was that your term ? 1120841_1122804
+%mor:	aux|be-Fin-Ind-Past-S3-irr sconj|that pron|your-Prs-Gen-S2 noun|term ?
+%gra:	1|4|COP 2|4|MARK 3|4|NMOD-POSS 4|0|ROOT 5|4|PUNCT
+*S1:	Biotron was the [/] the name that's in the literature for similar facilities is Rhizotron . 1123815_1129881
+%mor:	propn|Biotron aux|be-Fin-Ind-Past-S3-irr det|the-Def-Art noun|name pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adp|in det|the-Def-Art noun|literature adp|for adj|similar-S1 noun|facility-Plur aux|be-Fin-Ind-Pres-S3 propn|Rhizotron .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|9|NSUBJ 6|9|COP 7|9|CASE 8|9|DET 9|4|ACL-RELCL 10|12|CASE 11|12|AMOD 12|9|NMOD 13|14|COP 14|4|ACL-RELCL 15|4|PUNCT
+*S2:	right (.) that [/] that's an older name right ? 1130082_1132464
+%mor:	adj|right-S1 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|old-Cmp-S1 noun|name adv|right ?
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|COP 4|6|DET 5|6|AMOD 6|0|ROOT 7|6|ADVMOD 8|6|PUNCT
+*S1:	right and we chose Biotron (.) because we felt it reflected (.) the interaction the biology of below ground rather than just the focus on roots +... 1132195_1144804
+%mor:	adj|right-S1 cconj|and pron|we-Prs-Nom-P1 verb|choose-Fin-Ind-Past-P1-irr propn|Biotron-Acc sconj|because pron|we-Prs-Nom-P1 verb|feel-Fin-Ind-Past-P1-irr pron|it-Prs-Nom-S3 verb|reflect-Fin-Ind-Past-S3 det|the-Def-Art noun|interaction-Acc det|the-Def-Art noun|biology adp|of adp|below noun|ground adv|rather adp|than adv|just det|the-Def-Art noun|focus adp|on noun|root-Plur +...
+%gra:	1|4|DISCOURSE 2|4|CC 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|8|MARK 7|8|NSUBJ 8|4|ADVCL 9|10|NSUBJ 10|8|CCOMP 11|12|DET 12|10|OBJ 13|14|DET 14|12|APPOS 15|17|CASE 16|17|CASE 17|14|NMOD 18|22|CC 19|18|FIXED 20|22|ADVMOD 21|22|DET 22|14|CONJ 23|24|CASE 24|22|NMOD 25|4|PUNCT
+*S2:	the one that's up at the biological station and the one at East &~Ma Malling (.) these're the two main ones ? 1147665_1154153
+%mor:	det|the-Def-Art noun|one pron|that-Rel~aux|be-Fin-Ind-Pres-S3 adv|up adp|at det|the-Def-Art adj|biological-S1 noun|station cconj|and det|the-Def-Art noun|one adp|at propn|East propn|Malling-Ger pron|this-Dem-P1~aux|be-Fin-Ind-Pres-P3 det|the-Def-Art num|two adj|main-S1 noun|one-Plur ?
+%gra:	1|2|DET 2|21|NSUBJ 3|5|NSUBJ 4|5|COP 5|2|ACL-RELCL 6|9|CASE 7|9|DET 8|9|AMOD 9|5|OBL 10|12|CC 11|12|DET 12|2|CONJ 13|15|CASE 14|15|COMPOUND 15|12|NMOD 16|21|NSUBJ 17|21|COP 18|21|DET 19|21|NUMMOD 20|21|AMOD 21|0|ROOT 22|21|PUNCT
+*S1:	no there [/] there're a bunch +/. 1153933_1156016
+%mor:	intj|no pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 det|a-Ind-Art noun|bunch +/.
+%gra:	1|3|DISCOURSE 2|3|EXPL 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, now . 1156136_1156636
+%mor:	adv|now .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	now is there (.) this is all sort_of +/. 1157358_1159100
+%mor:	adv|now aux|be-Fin-Ind-Pres-S3 pron|there-Int-S1 pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|all-Def-Tot adj|sortof-S1 +/.
+%gra:	1|7|ADVMOD 2|7|COP 3|7|EXPL 4|7|NSUBJ 5|7|COP 6|7|ADVMOD 7|0|ROOT 8|7|PUNCT
+*S1:	well +/.
+%mor:	intj|well +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, the last decade or what ? 1158880_1160602
+%mor:	det|the-Def-Art adj|last-S1 noun|decade cconj|or pron|what-Int-S1 ?
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|5|CC 5|3|CONJ 6|3|PUNCT
+*S1:	I should give you a paper +/. 1160382_1161463
+%mor:	pron|I-Prs-Nom-S1 aux|should-Fin-S verb|give-Inf-S pron|you-Prs-Acc-S2 det|a-Ind-Art noun|paper-Acc +/.
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|IOBJ 5|6|DET 6|3|OBJ 7|3|PUNCT
+*S2:	okay +/. 1161704_1162204
+%mor:	intj|okay +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, I'll give you a paper +/. 1162335_1163295
+%mor:	pron|I-Prs-Nom-S1~aux|will-Fin-S verb|give-Inf-S pron|you-Prs-Acc-S2 det|a-Ind-Art noun|paper-Acc +/.
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|IOBJ 5|6|DET 6|3|OBJ 7|3|PUNCT
+*S2:	+, right +/. 1163397_1163897
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, the there're at least two major different types +/. 1163557_1167864
+%mor:	det|the-Def-Art pron|there-Int-S1~aux|be-Fin-Ind-Pres-P3 adp|at adj|least-Sup-S1 num|two adj|major-S1 adj|different-S1 noun|type-Plur +/.
+%gra:	1|9|DET 2|3|EXPL 3|9|COP 4|5|CASE 5|6|NMOD 6|9|NUMMOD 7|9|AMOD 8|9|AMOD 9|0|ROOT 10|9|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and there're ones that are used as lysimeters to study (.) physical processes in soils like the effect of fertilization and water movement (.) and then there are ones that are designed to look at biology . 1168145_1177804
+%mor:	cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 noun|one-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 verb|use-Part-Past-S adp|as noun|lysimeter-Plur part|to verb|study-Inf-S adj|physical-S1 noun|process-Plur-Acc adp|in noun|soil-Plur adp|like det|the-Def-Art noun|effect adp|of noun|fertilization cconj|and noun|water noun|movement cconj|and adv|then pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 noun|one-Plur pron|that-Rel aux|be-Fin-Ind-Pres-P3 verb|design-Part-Past-S part|to verb|look-Inf-S adp|at noun|biology .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|3|NSUBJ 5|7|NSUBJ-PASS 6|7|AUX-PASS 7|4|ACL-RELCL 8|9|CASE 9|7|OBL 10|11|MARK 11|7|ADVCL 12|13|AMOD 13|11|OBJ 14|15|CASE 15|11|OBL 16|18|CASE 17|18|DET 18|15|NMOD 19|20|CASE 20|18|NMOD 21|23|CC 22|23|COMPOUND 23|18|NMOD 24|27|CC 25|27|ADVMOD 26|27|EXPL 27|3|CONJ 28|27|NSUBJ 29|31|NSUBJ-PASS 30|31|AUX-PASS 31|28|ACL-RELCL 32|33|MARK 33|31|XCOMP 34|35|CASE 35|33|OBL 36|3|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and there're far fewer ones to study biology than there are ones to study physical factors . 1178765_1184141
+%mor:	cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 adv|far adj|few-Cmp-S1 noun|one-Plur part|to verb|study-Inf-S noun|biology-Acc sconj|than pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 noun|one-Plur part|to verb|study-Inf-S adj|physical-S1 noun|factor-Plur-Acc .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|5|ADVMOD 5|6|AMOD 6|3|NSUBJ 7|8|MARK 8|6|ACL 9|8|OBJ 10|12|MARK 11|12|EXPL 12|8|ADVCL 13|12|NSUBJ 14|15|MARK 15|13|ACL 16|17|AMOD 17|15|OBJ 18|3|PUNCT
+*S2:	oh okay (0.8) . 1184303_1185003
+%mor:	intj|oh intj|okay .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S1:	John Tanner wrote a paper +/. 1194265_1195245
+%mor:	propn|John propn|Tanner verb|write-Fin-Ind-Past-S3-irr det|a-Ind-Art noun|paper-Acc +/.
+%gra:	1|3|NSUBJ 2|1|FLAT 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, something on inventive minds (.) trying to figure out where I was coming from on the Biotron xxx . 1196388_1201414
+%mor:	pron|something-Ind-S1 adp|on adj|inventive-S1 noun|mind-Plur verb|try-Ger-S part|to verb|figure-Inf-S adp|out adv|where pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr verb|come-Part-Pres-S adp|from adp|on det|the-Def-Art propn|Biotron .
+%gra:	1|0|ROOT 2|4|CASE 3|4|AMOD 4|1|NMOD 5|4|ACL 6|7|MARK 7|5|XCOMP 8|7|COMPOUND-PRT 9|12|ADVMOD 10|12|NSUBJ 11|12|AUX 12|7|CCOMP 13|12|OBL 14|16|CASE 15|16|DET 16|12|OBL 17|1|PUNCT
+*S2:	oh okay . 1201635_1202696
+%mor:	intj|oh intj|okay .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	you have a copy of that or should I ? 1203478_1205120
+%mor:	pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art noun|copy-Acc adp|of pron|that-Dem cconj|or aux|should-Fin-S pron|I-Prs-Nom-S1 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|6|CASE 6|4|NMOD 7|8|CC 8|2|CONJ 9|8|NSUBJ 10|2|PUNCT
+*S1:	yeah I have a copy of that +/. 1204640_1206041
+%mor:	intj|yeah pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 det|a-Ind-Art noun|copy-Acc adp|of pron|that-Dem +/.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|CASE 7|5|NMOD 8|3|PUNCT
+*S2:	oh okay +/. 1205641_1206241
+%mor:	intj|oh intj|okay +/.
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S1:	+, I may have to xerox it but I have one . 1206823_1208344
+%mor:	pron|I-Prs-Nom-S1 aux|may-Fin-S verb|have-Inf-S part|to verb|xerox-Inf-S pron|it-Prs-Acc-S3 cconj|but pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 num|one .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|OBJ 7|9|CC 8|9|NSUBJ 9|3|CONJ 10|9|OBJ 11|3|PUNCT
+*S2:	one of the papers that you have that's one of the &~co coauthored papers this is the New Dawn paper ? 1210345_1215528
+%mor:	num|one adp|of det|the-Def-Art noun|paper-Plur pron|that-Rel pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 num|one adp|of det|the-Def-Art verb|coauthor-Part-Past-S noun|paper-Plur pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|New-S1 propn|Dawn noun|paper ?
+%gra:	1|10|NSUBJ 2|4|CASE 3|4|DET 4|1|NMOD 5|7|OBJ 6|7|NSUBJ 7|4|ACL-RELCL 8|7|OBJ 9|10|COP 10|0|ROOT 11|14|CASE 12|14|DET 13|14|AMOD 14|10|NMOD 15|20|NSUBJ 16|20|COP 17|20|DET 18|20|AMOD 19|20|COMPOUND 20|14|ACL-RELCL 21|10|PUNCT
+*S2:	do you know where this metaphor of the New Dawn came from was that you or some or one of the others or ? 1215368_1222193
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|know-Inf-S adv|where det|this-Def-Dem-Sing noun|metaphor adp|of det|the-Def-Art adj|New-S1 propn|Dawn verb|come-Fin-Ind-Past-S3-irr adp|from aux|be-Fin-Ind-Past-S3-irr sconj|that pron|you-Prs-Nom-S2 cconj|or det|some-Def-Ind cconj|or num|one adp|of det|the-Def-Art noun|other-Plur cconj|or ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|DET 6|11|NSUBJ 7|10|CASE 8|10|DET 9|10|AMOD 10|6|NMOD 11|4|ADVCL-RELCL 12|11|OBL 13|3|CCOMP 14|15|MARK 15|11|NSUBJ 16|17|CC 17|15|CONJ 18|19|CC 19|15|CONJ 20|22|CASE 21|22|DET 22|19|NMOD 23|3|PUNCT 24|3|PUNCT
+*S1:	gee I don't really know . 1221793_1223053
+%mor:	intj|gee pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not adv|really verb|know-Inf-S .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ 3|6|AUX 4|6|ADVMOD 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*S2:	it &~d doesn't matter . 1222713_1224074
+%mor:	pron|it-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3~part|not verb|matter-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*S2:	just wondered whether (0.6) . 1225025_1226165
+%mor:	adv|just verb|wonder-Fin-Ind-Past-S1 sconj|whether .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|XCOMP 4|2|PUNCT
+*S1:	&=laughs I have a terrible memory . 1226126_1233435
+%mor:	pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 det|a-Ind-Art adj|terrible-S1 noun|memory-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|OBJ 6|2|PUNCT
+*S2:	when you're the second author of a paper that the +//. 1234798_1237581
+%mor:	adv|when pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 det|the-Def-Art adj|second-S1 noun|author adp|of det|a-Ind-Art noun|paper pron|that-Rel det|the-Def-Art +//.
+%gra:	1|6|ADVMOD 2|6|NSUBJ 3|6|COP 4|6|DET 5|6|AMOD 6|0|ROOT 7|9|CASE 8|9|DET 9|6|NMOD 10|11|NSUBJ 11|9|ACL-RELCL 12|6|PUNCT
+*S2:	this means that +... 1239063_1240164
+%mor:	pron|this-Dem-S1 verb|mean-Fin-Ind-Pres-S3 pron|that-Dem +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*S2:	you're not the primary writer right but you coauthor it or you argue about it ? 1242265_1247532
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 part|not det|the-Def-Art adj|primary-S1 noun|writer adj|right-S1 cconj|but pron|you-Prs-Nom-S2 verb|coauthor-Fin-Ind-Pres-S2 pron|it-Prs-Nom-S3 cconj|or pron|you-Prs-Nom-S2 verb|argue-Fin-Ind-Pres-S2 adp|about pron|it-Prs-Acc-S3 ?
+%gra:	1|6|NSUBJ 2|6|COP 3|6|ADVMOD 4|6|DET 5|6|AMOD 6|0|ROOT 7|6|ADVMOD 8|10|CC 9|10|NSUBJ 10|6|CONJ 11|10|OBJ 12|14|CC 13|14|NSUBJ 14|10|CONJ 15|16|CASE 16|14|OBL 17|6|PUNCT
+*S1:	well (.) in my associations (.) it doesn't matter who did the research whoever writes the paper (.) is the first author +/. 1247312_1255623
+%mor:	intj|well adp|in pron|my-Prs-Gen-S1 noun|association-Plur pron|it-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3~part|not verb|matter-Inf-S pron|who-Int verb|do-Fin-Ind-Past-S3-irr det|the-Def-Art noun|research-Acc pron|whoever-Rel-S1 verb|write-Fin-Ind-Pres-S3 det|the-Def-Art noun|paper-Acc aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|first-S1 noun|author +/.
+%gra:	1|8|DISCOURSE 2|4|CASE 3|4|NMOD-POSS 4|8|OBL 5|8|EXPL 6|8|AUX 7|8|ADVMOD 8|0|ROOT 9|10|NSUBJ 10|8|CCOMP 11|12|DET 12|10|OBJ 13|14|NSUBJ 14|12|ACL-RELCL 15|16|DET 16|14|OBJ 17|20|COP 18|20|DET 19|20|AMOD 20|8|CCOMP 21|8|PUNCT
+*S2:	right +/. 1255584_1256084
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and then the other author assignments are based on the degree of contribution . 1256385_1260631
+%mor:	cconj|and adv|then det|the-Def-Art adj|other-S1 noun|author noun|assignment-Plur aux|be-Fin-Ind-Pres-P3 verb|base-Part-Past-S adp|on det|the-Def-Art noun|degree adp|of noun|contribution .
+%gra:	1|8|CC 2|8|ADVMOD 3|6|DET 4|6|AMOD 5|6|COMPOUND 6|8|NSUBJ-PASS 7|8|AUX-PASS 8|0|ROOT 9|11|CASE 10|11|DET 11|8|OBL 12|13|CASE 13|11|NMOD 14|8|PUNCT
+*S2:	right . 1260892_1261392
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	but when you say that the first author writes the paper . 1263036_1265960
+%mor:	cconj|but adv|when pron|you-Prs-Nom-S2 verb|say-Fin-Ind-Pres-S2 sconj|that det|the-Def-Art adj|first-S1 noun|author verb|write-Fin-Ind-Pres-S3 det|the-Def-Art noun|paper-Acc .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|9|MARK 6|8|DET 7|8|AMOD 8|9|NSUBJ 9|4|CCOMP 10|11|DET 11|9|OBJ 12|4|PUNCT
+*S1:	yeah that's what they do . 1267023_1268384
+%mor:	intj|yeah pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Rel-S1 pron|they-Prs-Nom-P3 verb|do-Fin-Ind-Pres-P3 .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|6|NSUBJ 6|4|ACL-RELCL 7|4|PUNCT
+*S2:	but (.) second and third authors get to comment on it and discuss it and modify it and argue about it +/. 1268805_1276135
+%mor:	cconj|but adj|second-S1 cconj|and adj|third-S1 noun|author-Plur verb|get-Fin-Ind-Pres-P3 part|to verb|comment-Inf-S adp|on pron|it-Prs-Acc-S3 cconj|and verb|discuss-Inf-S pron|it-Prs-Acc-S3 cconj|and verb|modify-Inf-S pron|it-Prs-Acc-S3 cconj|and verb|argue-Inf-S adp|about pron|it-Prs-Acc-S3 +/.
+%gra:	1|6|CC 2|5|AMOD 3|4|CC 4|2|CONJ 5|6|NSUBJ 6|0|ROOT 7|8|MARK 8|6|XCOMP 9|10|CASE 10|8|OBL 11|12|CC 12|8|CONJ 13|12|OBJ 14|15|CC 15|12|CONJ 16|15|OBJ 17|18|CC 18|15|CONJ 19|20|CASE 20|18|OBL 21|6|PUNCT
+*S1:	right +/. 1275975_1276475
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, and the usual thing <a &~co> [?] . 1276276_1277417
+%mor:	cconj|and det|the-Def-Art adj|usual-S1 noun|thing-Ger punct|a .
+%gra:	1|4|CC 2|4|DET 3|4|AMOD 4|0|ROOT 5|4|PUNCT 6|4|PUNCT
+*S1:	but the one who actually +/. 1276937_1278238
+%mor:	cconj|but det|the-Def-Art noun|one pron|who-Rel adv|actually +/.
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|5|NSUBJ 5|3|ADVMOD 6|3|PUNCT
+*S2:	right +/. 1278920_1279420
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, sits down and physically writes +/. 1279441_1280882
+%mor:	verb|sit-Fin-Ind-Pres-S3 adp|down cconj|and adv|physically verb|write-Fin-Ind-Pres-S3 +/.
+%gra:	1|0|ROOT 2|1|COMPOUND-PRT 3|5|CC 4|5|ADVMOD 5|1|CONJ 6|1|PUNCT
+*S2:	+, right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, it gets to be first author . 1280682_1282004
+%mor:	pron|it-Prs-Nom-S3 verb|get-Fin-Ind-Pres-S3 part|to aux|be-Inf-S adj|first-S1 noun|author .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|MARK 4|6|COP 5|6|AMOD 6|2|XCOMP 7|2|PUNCT
+*S2:	right . 1281804_1282304
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	for a person who says that he doesn't think he's a very good writer (.) in fact looking at the record there's lots_of stuff you've written of your own and there's quite a_lot_of coauthored stuff where you obviously were the primary writer . 1282805_1295664
+%mor:	adp|for det|a-Ind-Art noun|person pron|who-Rel verb|say-Fin-Ind-Pres-S3 sconj|that pron|he-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3~part|not verb|think-Inf-S pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adv|very adj|good-S1 noun|writer adp|in noun|fact verb|look-Ger-S adp|at det|the-Def-Art noun|record pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 adj|lotsof-S1 noun|stuff pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|write-Part-Past-S-irr adp|of pron|your-Prs-Gen-S2 adj|own-S1 cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|quite-Def-Ind propn|alotof verb|coauthor-Part-Past-S noun|stuff adv|where pron|you-Prs-Nom-S2 adv|obviously aux|be-Fin-Ind-Past-S2-irr det|the-Def-Art adj|primary-S1 noun|writer .
+%gra:	1|3|CASE 2|3|DET 3|24|OBL 4|5|NSUBJ 5|3|ACL-RELCL 6|10|MARK 7|10|NSUBJ 8|10|AUX 9|10|ADVMOD 10|5|CCOMP 11|16|NSUBJ 12|16|COP 13|16|DET 14|15|ADVMOD 15|16|AMOD 16|10|CCOMP 17|18|CASE 18|16|OBL 19|16|ACL 20|22|CASE 21|22|DET 22|19|OBL 23|24|EXPL 24|0|ROOT 25|26|AMOD 26|24|NSUBJ 27|29|NSUBJ 28|29|AUX 29|26|ACL-RELCL 30|32|CASE 31|32|NMOD-POSS 32|29|OBL 33|35|CC 34|35|EXPL 35|24|CONJ 36|39|DET-PREDET 37|39|COMPOUND 38|39|AMOD 39|35|NSUBJ 40|46|ADVMOD 41|46|NSUBJ 42|46|ADVMOD 43|46|COP 44|46|DET 45|46|AMOD 46|39|ACL-RELCL 47|24|PUNCT
+*S2:	right ? 1297685_1298185
+%mor:	adj|right-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	yeah if I'm first author yeah . 1299266_1302208
+%mor:	intj|yeah sconj|if pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adj|first-S1 noun|author intj|yeah .
+%gra:	1|6|DISCOURSE 2|6|MARK 3|6|NSUBJ 4|6|COP 5|6|AMOD 6|0|ROOT 7|6|DISCOURSE 8|6|PUNCT
+*S2:	so +... 1302388_1302888
+%mor:	adv|so +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	&~y perhaps you feel that this is a [/] a general comment of your field or you +/. 1302889_1308072
+%mor:	adv|perhaps pron|you-Prs-Nom-S2 verb|feel-Fin-Ind-Pres-S2 sconj|that pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|general-S1 noun|comment adp|of pron|your-Prs-Gen-S2 noun|field cconj|or pron|you-Prs-Acc-S2 +/.
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|9|MARK 5|9|NSUBJ 6|9|COP 7|9|DET 8|9|AMOD 9|3|CCOMP 10|12|CASE 11|12|NMOD-POSS 12|9|NMOD 13|14|CC 14|12|CONJ 15|3|PUNCT
+*S1:	no I +/.
+%mor:	intj|no pron|I-Prs-Nom-S1 +/.
+%gra:	1|0|ROOT 2|1|VOCATIVE 3|1|PUNCT
+*S2:	+, or you're average or you know ? 1308813_1311294
+%mor:	cconj|or pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|average-S1 cconj|or pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|7|CC 6|7|NSUBJ 7|4|CONJ 8|4|PUNCT
+*S1:	no I'm not I'm below average . 1311375_1312997
+%mor:	intj|no pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 part|not pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adp|below adj|average-S1 .
+%gra:	1|8|DISCOURSE 2|3|NSUBJ 3|8|REPARANDUM 4|8|ADVMOD 5|8|NSUBJ 6|8|COP 7|8|CASE 8|0|ROOT 9|8|PUNCT
+*S1:	I think I write like a German . 1314039_1315641
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 verb|write-Fin-Ind-Pres-S1 adp|like det|a-Ind-Art propn|German .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|7|CASE 6|7|DET 7|4|OBL 8|2|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, I have too many . 1318046_1318967
+%mor:	pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 adv|too adj|many-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|2|OBJ 5|2|PUNCT
+*S2:	that's not a bad thing in science necessarily . 1318587_1320610
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 part|not det|a-Ind-Art adj|bad-S1 noun|thing-Ger adp|in noun|science adv|necessarily .
+%gra:	1|6|NSUBJ 2|6|COP 3|6|ADVMOD 4|6|DET 5|6|AMOD 6|0|ROOT 7|8|CASE 8|6|NMOD 9|6|ADVMOD 10|6|PUNCT
+*S1:	well I have too many dependent clauses +/. 1320711_1322574
+%mor:	intj|well pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 adv|too adj|many-S1 adj|dependent-S1 noun|clause-Plur-Acc +/.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|ADVMOD 5|7|AMOD 6|7|AMOD 7|3|OBJ 8|3|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and &-uh my logic is hard for people to follow I think . 1323715_1327483
+%mor:	cconj|and pron|my-Prs-Gen-S1 noun|logic aux|be-Fin-Ind-Pres-S3 adj|hard-S1 sconj|for noun|person-Plur part|to verb|follow-Inf-S pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 .
+%gra:	1|5|CC 2|3|NMOD-POSS 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|9|MARK 7|9|NSUBJ 8|9|MARK 9|5|CSUBJ 10|11|NSUBJ 11|5|PARATAXIS 12|5|PUNCT
+*S1:	I've been told that actually . 1328125_1329387
+%mor:	pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 aux|be-Part-Past-S-irr verb|tell-Part-Past-S-irr sconj|that adv|actually .
+%gra:	1|4|NSUBJ-PASS 2|4|AUX 3|4|AUX-PASS 4|0|ROOT 5|6|MARK 6|4|ADVMOD 7|4|PUNCT
+*S2:	oh well I'll [/] I'll remember that (.) you wait (un)til you see my writing . 1329609_1332494
+%mor:	intj|oh intj|well pron|I-Prs-Nom-S1~aux|will-Fin-S verb|remember-Inf-S sconj|that pron|you-Prs-Nom-S2 verb|wait-Fin-Ind-Pres-S2 sconj|until pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 pron|my-Prs-Gen-S1 noun|writing-Acc-Ger .
+%gra:	1|5|DISCOURSE 2|5|DISCOURSE 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|8|MARK 7|8|NSUBJ 8|5|CCOMP 9|11|MARK 10|11|NSUBJ 11|8|ADVCL 12|13|NMOD-POSS 13|11|OBJ 14|5|PUNCT
+*S2:	&=laughs could I take you on to &-um one of your (.) latest papers . 1335865_1342790
+%mor:	aux|could-Fin-S pron|I-Prs-Nom-S1 verb|take-Inf-S pron|you-Prs-Acc-S2 adp|on adp|to num|one adp|of pron|your-Prs-Gen-S2 adj|late-Sup-S1 noun|paper-Plur .
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|COMPOUND-PRT 6|7|CASE 7|3|OBL 8|11|CASE 9|11|NMOD-POSS 10|11|AMOD 11|7|NMOD 12|3|PUNCT
+*S2:	this is the Materials for the +/. 1342831_1344672
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|material-Plur adp|for det|the-Def-Art +/.
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|CASE 6|4|NMOD 7|4|PUNCT
+*S1:	Hypogeous +/.
+%mor:	propn|Hypogeous +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, Hypogeous I'm glad you pronounced that first &-uh Mycoflora . 1345433_1347254
+%mor:	intj|hypogeous pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adj|glad-S1 pron|you-Prs-Nom-S2 verb|pronounce-Fin-Ind-Past-S2 det|that-Def-Dem-Sing adj|first-S1 propn|Mycoflora-Acc .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|6|NSUBJ 6|4|CCOMP 7|9|DET 8|9|AMOD 9|6|OBJ 10|4|PUNCT
+*S2:	&-um it's [/] it's clear I think that [/] that &~fr from what you said right at the beginning and [/] and from my own reading is that for you a [/] a [/] a flora is something rather more than what say Bill might think of it as being . 1350055_1365154
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|clear-S1 pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 sconj|that adp|from pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|say-Fin-Ind-Past-S2-irr adv|right adp|at det|the-Def-Art noun|beginning-Ger cconj|and adp|from pron|my-Prs-Gen-S1 adj|own-S1 noun|reading-Ger aux|be-Fin-Ind-Pres-S3 sconj|that adp|for pron|you-Prs-Acc-S2 det|a-Ind-Art noun|flora aux|be-Fin-Ind-Pres-S3 pron|something-Ind-S1 adv|rather adj|more-Cmp-S1 adp|than pron|what-Int-S1 verb|say-Fin-Ind-Pres-P3 propn|Bill aux|might-Fin-S verb|think-Inf-S adp|of pron|it-Prs-Acc-S3 sconj|as aux|be-Part-Pres-S .
+%gra:	1|3|EXPL 2|3|COP 3|0|ROOT 4|5|NSUBJ 5|3|CSUBJ 6|27|MARK 7|8|CASE 8|27|NSUBJ-OUTER 9|10|NSUBJ 10|8|ACL-RELCL 11|14|ADVMOD 12|14|CASE 13|14|DET 14|10|OBL 15|19|CC 16|19|CASE 17|19|NMOD-POSS 18|19|AMOD 19|14|CONJ 20|27|COP 21|27|MARK 22|23|CASE 23|27|OBL 24|25|DET 25|27|NSUBJ 26|27|COP 27|5|CCOMP 28|29|ADVMOD 29|27|AMOD 30|31|CASE 31|27|NMOD 32|31|ACL-RELCL 33|35|NSUBJ 34|35|AUX 35|32|CCOMP 36|37|CASE 37|35|OBL 38|39|MARK 39|35|ADVCL 40|3|PUNCT
+*S2:	that . 1365805_1366305
+%mor:	pron|that-Dem .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	it's more than a list of species yeah . 1366005_1367966
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|more-Cmp-S1 adp|than det|a-Ind-Art noun|list adp|of noun|species-Plur intj|yeah .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|8|CASE 8|6|NMOD 9|3|DISCOURSE 10|3|PUNCT
+*S2:	it's not a &~re just a regional inventory you wanna know (.) not only you know where they are and how many they are but [/] but why and how they got there . 1367686_1376694
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not det|a-Ind-Art adv|just det|a-Ind-Art adj|regional-S1 noun|inventory pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2~part|to verb|know-Inf-S part|not adv|only pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adv|where pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 cconj|and adv|how adj|many-S1 pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 cconj|but adv|why cconj|and adv|how pron|they-Prs-Nom-P3 verb|get-Fin-Ind-Past-P3-irr adv|there .
+%gra:	1|8|NSUBJ 2|8|COP 3|8|ADVMOD 4|8|DET 5|8|ADVMOD 6|8|DET 7|8|AMOD 8|0|ROOT 9|10|NSUBJ 10|8|ACL-RELCL 11|12|MARK 12|10|XCOMP 13|16|ADVMOD 14|16|ADVMOD 15|16|NSUBJ 16|12|CCOMP 17|16|CCOMP 18|19|NSUBJ 19|17|COP 20|22|CC 21|22|ADVMOD 22|17|CONJ 23|24|NSUBJ 24|22|COP 25|26|CC 26|22|CONJ 27|28|CC 28|26|CONJ 29|30|NSUBJ 30|26|ADVCL-RELCL 31|30|ADVMOD 32|8|PUNCT
+*S1:	right . 1376374_1376874
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	&-um does that mean that +... 1379857_1382481
+%mor:	aux|do-Fin-Ind-Pres-S3 pron|that-Dem verb|mean-Inf-S pron|that-Dem +...
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*S2:	you're more &~depende I mean if [/] if you were going to write (.) a Hypogeous +/. 1385889_1389394
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|more pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 sconj|if pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Past-S2-irr verb|go-Part-Pres-S part|to verb|write-Inf-S det|a-Ind-Art propn|Hypogeous-Acc +/.
+%gra:	1|5|NSUBJ 2|5|COP 3|5|ADVMOD 4|5|NSUBJ 5|0|ROOT 6|9|MARK 7|9|NSUBJ 8|9|AUX 9|5|ADVCL 10|11|MARK 11|9|XCOMP 12|13|DET 13|11|OBJ 14|5|PUNCT
+*S1:	I am writing +/.
+%mor:	pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Pres-S1 verb|write-Part-Pres-S +/.
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*S2:	+, Mycoflora for the Great Basin right ? 1392705_1394487
+%mor:	propn|Mycoflora adp|for det|the-Def-Art adj|great-S1 propn|Basin adv|right ?
+%gra:	1|0|ROOT 2|5|CASE 3|5|DET 4|5|AMOD 5|1|NMOD 6|1|ADVMOD 7|1|PUNCT
+*S1:	I'm I am writing it yeah . 1394448_1395770
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Pres-S1 verb|write-Part-Pres-S pron|it-Prs-Acc-S3 intj|yeah .
+%gra:	1|5|NSUBJ-OUTER 2|5|REPARANDUM 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|OBJ 7|5|DISCOURSE 8|5|PUNCT
+*S2:	I mean how many genera are there and how many species and how long is it going to take you and how much (.) is known and ? 1395370_1403064
+%mor:	pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 adv|how adj|many-S1 noun|genera-Plur aux|be-Fin-Ind-Pres-P3 adv|there cconj|and adv|how adj|many-S1 noun|species-Plur cconj|and adv|how adv|long aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 verb|go-Part-Pres-S part|to verb|take-Inf-S pron|you-Prs-Acc-S2 cconj|and adv|how adj|much-S1 aux|be-Fin-Ind-Pres-S3 verb|know-Part-Past-S-irr cconj|and ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|5|AMOD 5|7|NSUBJ 6|7|COP 7|2|CCOMP 8|17|CC 9|10|ADVMOD 10|11|AMOD 11|17|NSUBJ 12|17|CC 13|14|ADVMOD 14|17|ADVMOD 15|17|AUX 16|17|NSUBJ 17|7|CONJ 18|19|MARK 19|17|XCOMP 20|19|OBJ 21|25|CC 22|23|ADVMOD 23|25|NSUBJ-PASS 24|25|AUX-PASS 25|19|CONJ 26|2|PUNCT 27|2|PUNCT
+*S1:	well I'm guessing that there's (.) I [/] I could count but [?] I probably have thirty five or forty genera and probably a hundred species +/. 1403375_1411103
+%mor:	intj|well pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|guess-Part-Pres-S sconj|that pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 pron|I-Prs-Nom-S1 aux|could-Fin-S verb|count-Inf-S cconj|but pron|I-Prs-Nom-S1 adv|probably verb|have-Fin-Ind-Pres-S1 num|thirty num|five cconj|or num|forty noun|genera-Plur-Acc cconj|and adv|probably det|a-Ind-Art num|hundred noun|species-Plur +/.
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|MARK 6|7|EXPL 7|4|CCOMP 8|10|NSUBJ 9|10|AUX 10|7|CCOMP 11|14|CC 12|14|NSUBJ 13|14|ADVMOD 14|4|CONJ 15|19|NUMMOD 16|19|NUMMOD 17|18|CC 18|16|CONJ 19|14|OBJ 20|24|CC 21|24|ADVMOD 22|24|DET 23|24|NUMMOD 24|19|CONJ 25|4|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, be my guess right now . 1411764_1412844
+%mor:	aux|be-Fin-Imp-S pron|my-Prs-Gen-S1 noun|guess adv|right adv|now .
+%gra:	1|3|COP 2|3|NMOD-POSS 3|0|ROOT 4|5|ADVMOD 5|3|ADVMOD 6|3|PUNCT
+*S2:	right (.) and how many of them have you tackled in some (.) preliminary way ? 1414665_1419249
+%mor:	adj|right-S1 cconj|and adv|how adj|many-S1 adp|of pron|they-Prs-Acc-P3 aux|have-Fin-Ind-Pres-P3 pron|you-Prs-Nom-S2 verb|tackle-Part-Past-S adp|in det|some-Def-Ind adj|preliminary-S1 noun|way ?
+%gra:	1|9|DISCOURSE 2|9|CC 3|4|ADVMOD 4|9|NSUBJ 5|6|CASE 6|4|NMOD 7|9|AUX 8|9|NSUBJ 9|0|ROOT 10|13|CASE 11|13|DET 12|13|AMOD 13|9|OBL 14|9|PUNCT
+*S1:	most of them . 1420290_1421171
+%mor:	adj|most-Sup-S1 adp|of pron|they-Prs-Acc-P3 .
+%gra:	1|0|ROOT 2|3|CASE 3|1|NMOD 4|1|PUNCT
+*S2:	most of them . 1420991_1423112
+%mor:	adj|most-Sup-S1 adp|of pron|they-Prs-Acc-P3 .
+%gra:	1|0|ROOT 2|3|CASE 3|1|NMOD 4|1|PUNCT
+*S1:	that's [?] they're sitting right there . 1422733_1424914
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|sit-Part-Pres-S adv|right adv|there .
+%gra:	1|5|NSUBJ-OUTER 2|5|REPARANDUM 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|ADVMOD 7|5|ADVMOD 8|5|PUNCT
+*S2:	right . 1424574_1425074
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	but [/] but then if you look at [/] at that [/] that article (.) that Materials for [?] there's actually for you a very long introduction . 1425705_1434596
+%mor:	cconj|but adv|then sconj|if pron|you-Prs-Nom-S2 verb|look-Fin-Ind-Pres-S2 adp|at det|that-Def-Dem-Sing noun|article sconj|that noun|material-Plur adp|for pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 adv|actually adp|for pron|you-Prs-Acc-S2 det|a-Ind-Art adv|very adj|long-S1 noun|introduction .
+%gra:	1|13|CC 2|13|ADVMOD 3|5|MARK 4|5|NSUBJ 5|13|ADVCL 6|8|CASE 7|8|DET 8|5|OBL 9|13|MARK 10|13|NSUBJ 11|12|CASE 12|13|EXPL 13|0|ROOT 14|13|ADVMOD 15|16|CASE 16|13|OBL 17|20|DET 18|19|ADVMOD 19|20|AMOD 20|13|NSUBJ 21|13|PUNCT
+*S2:	&=laughs &-uh before we get to the taxonomic treatment +/. 1437821_1440224
+%mor:	sconj|before pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Pres-P1 adp|to det|the-Def-Art adj|taxonomic-S1 noun|treatment +/.
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|7|CASE 5|7|DET 6|7|AMOD 7|3|OBL 8|3|PUNCT
+*S1:	right +/. 1440204_1440704
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, where you're talking a great deal &~a about &~m . 1441015_1443899
+%mor:	adv|where pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|talk-Part-Pres-S det|a-Ind-Art adj|great-S1 noun|deal-Acc adp|about .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|4|PUNCT 9|4|PUNCT
+*S1:	mechanisms . 1445682_1446182
+%mor:	noun|mechanism-Plur .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	mechanisms +... 1446263_1446763
+%mor:	noun|mechanism-Plur +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	so you know your account (.) your final account is gonna (.) hafta deal with all these forest islands and how they +/. 1450145_1461453
+%mor:	adv|so pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|your-Prs-Gen-S2 noun|account pron|your-Prs-Gen-S2 adj|final-S1 noun|account aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S~part|to part|hafta verb|deal-Inf-S adp|with det|all-Def-Tot det|this-Def-Dem-Plur noun|forest noun|island-Plur cconj|and adv|how pron|they-Prs-Nom-P3 +/.
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|5|NMOD-POSS 5|3|IOBJ 6|8|NMOD-POSS 7|8|AMOD 8|10|NSUBJ 9|10|AUX 10|3|CCOMP 11|13|MARK 12|13|ADVMOD 13|10|XCOMP 14|18|CASE 15|18|DET-PREDET 16|18|DET 17|18|COMPOUND 18|13|OBL 19|21|CC 20|21|ADVMOD 21|18|CONJ 22|3|PUNCT
+*S1:	yeah &~wh +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, are [?] in some and not in others and . 1461093_1463234
+%mor:	aux|be-Fin-Ind-Pres-P3 adp|in det|some-Def-Ind cconj|and part|not adp|in noun|other-Plur cconj|and .
+%gra:	1|3|COP 2|3|CASE 3|0|ROOT 4|7|CC 5|7|ADVMOD 6|7|CASE 7|3|CONJ 8|7|CC 9|3|PUNCT
+*S1:	the way I envision the book it will have chapters on &-uh what are the hypogeous fungi ? 1463035_1470384
+%mor:	det|the-Def-Art noun|way pron|I-Prs-Nom-S1 verb|envision-Fin-Ind-Pres-S1 det|the-Def-Art noun|book-Acc pron|it-Prs-Nom-S3 aux|will-Fin-S verb|have-Inf-S noun|chapter-Plur-Acc adp|on pron|what-Int-S1 aux|be-Fin-Ind-Pres-P3 det|the-Def-Art adj|hypogeous-S1 noun|fungi-Plur ?
+%gra:	1|2|DET 2|9|OBL-UNMARKED 3|4|NSUBJ 4|2|ACL-RELCL 5|6|DET 6|4|OBJ 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|9|OBJ 11|12|CASE 12|9|OBL 13|16|COP 14|16|DET 15|16|AMOD 16|12|ACL-RELCL 17|9|PUNCT
+*S2:	right +/. 1470124_1470624
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, something about their biology and ecology (.) it will have (.) a discussion of the Great Basin +/. 1470665_1476112
+%mor:	pron|something-Ind-S1 adp|about pron|their-Prs-Gen-P3 noun|biology cconj|and noun|ecology pron|it-Prs-Nom-S3 aux|will-Fin-S verb|have-Inf-S det|a-Ind-Art noun|discussion-Acc adp|of det|the-Def-Art adj|great-S1 propn|Basin +/.
+%gra:	1|9|NSUBJ 2|4|CASE 3|4|NMOD-POSS 4|1|NMOD 5|6|CC 6|4|CONJ 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|11|DET 11|9|OBJ 12|15|CASE 13|15|DET 14|15|AMOD 15|11|NMOD 16|9|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and its history +/. 1476673_1477694
+%mor:	cconj|and pron|its-Prs-Gen-S3 noun|history +/.
+%gra:	1|3|CC 2|3|NMOD-POSS 3|0|ROOT 4|3|PUNCT
+*S2:	+, right +/. 1477654_1478154
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and &-uh then &-uh some &-uh discussion of the biogeography of the truffles in relation to their hosts . 1478895_1485872
+%mor:	cconj|and adv|then det|some-Def-Ind noun|discussion adp|of det|the-Def-Art noun|biogeography adp|of det|the-Def-Art noun|truffle-Plur adp|in noun|relation adp|to pron|their-Prs-Gen-P3 noun|host-Plur .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|DET 4|0|ROOT 5|7|CASE 6|7|DET 7|4|NMOD 8|10|CASE 9|10|DET 10|7|NMOD 11|12|CASE 12|7|NMOD 13|15|CASE 14|15|NMOD-POSS 15|12|NMOD 16|4|PUNCT
+*S2:	+, right +/. 1486114_1486614
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, so what you're &~star what you see in the papers that've been published are some preliminary attempts to &-uh grapple with some of those issues . 1486735_1494988
+%mor:	adv|so pron|what-Rel-S1 pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|in det|the-Def-Art noun|paper-Plur pron|that-Rel~aux|have-Fin-Ind-Pres-P3 aux|be-Part-Past-S-irr verb|publish-Part-Past-S aux|be-Fin-Ind-Pres-P3 det|some-Def-Ind adj|preliminary-S1 noun|attempt-Plur part|to verb|grapple-Inf-S adp|with det|some-Def-Ind adp|of det|that-Def-Dem-Plur noun|issue-Plur .
+%gra:	1|18|ADVMOD 2|18|NSUBJ 3|5|NSUBJ 4|5|COP 5|2|ACL-RELCL 6|7|NSUBJ 7|5|ACL-RELCL 8|10|CASE 9|10|DET 10|7|OBL 11|14|NSUBJ-PASS 12|14|AUX 13|14|AUX-PASS 14|10|ACL-RELCL 15|18|COP 16|18|DET 17|18|AMOD 18|0|ROOT 19|20|MARK 20|18|ACL 21|22|CASE 22|20|OBL 23|25|CASE 24|25|DET 25|22|NMOD 26|18|PUNCT
+*S2:	&~s so I would be right in thinking that . 1496111_1498734
+%mor:	adv|so pron|I-Prs-Nom-S1 aux|would-Fin-S aux|be-Inf-S adj|right-S1 sconj|in verb|think-Part-Pres-S pron|that-Dem .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|AUX 4|5|COP 5|0|ROOT 6|7|MARK 7|5|ADVCL 8|7|OBJ 9|5|PUNCT
+*S1:	and some of those are in conflict with (.) some thinking about (.) the way speciation occurs . 1498355_1505346
+%mor:	cconj|and det|some-Def-Ind adp|of pron|that-Dem-P1 aux|be-Fin-Ind-Pres-P3 adp|in noun|conflict adp|with det|some-Def-Ind verb|think-Ger-S adp|about det|the-Def-Art noun|way noun|speciation verb|occur-Fin-Ind-Pres-S3 .
+%gra:	1|7|CC 2|7|NSUBJ 3|4|CASE 4|2|NMOD 5|7|COP 6|7|CASE 7|0|ROOT 8|9|CASE 9|7|OBL 10|9|ACL 11|13|CASE 12|13|DET 13|10|OBL 14|15|NSUBJ 15|13|ACL-RELCL 16|7|PUNCT
+*S2:	right . 1506789_1507289
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	I mean it would be my guess that +... 1507991_1510114
+%mor:	pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 pron|it-Prs-Nom-S3 aux|would-Fin-S aux|be-Inf-S pron|my-Prs-Gen-S1 noun|guess pron|that-Dem +...
+%gra:	1|2|NSUBJ 2|7|PARATAXIS 3|7|NSUBJ 4|7|AUX 5|7|COP 6|7|NMOD-POSS 7|0|ROOT 8|7|OBL-UNMARKED 9|7|PUNCT
+*S2:	taking that kind of approach (.) makes you a little bit more dependent on sort_of general advances in biology and ecology than say Bill in the Flora where he can +/. 1512055_1522711
+%mor:	verb|take-Part-S det|that-Def-Dem-Sing noun|kind-Acc adp|of noun|approach verb|make-Fin-Ind-Pres-S3 pron|you-Prs-Acc-S2 det|a-Ind-Art adj|little-S1 noun|bit adv|more adj|dependent-S1 adp|on adj|sortof-S1 adj|general-S1 noun|advance-Plur adp|in noun|biology cconj|and noun|ecology adp|than verb|say-Inf-S propn|Bill-Acc adp|in det|the-Def-Art propn|flora adv|where pron|he-Prs-Nom-S3 aux|can-Fin-S +/.
+%gra:	1|6|CSUBJ 2|3|DET 3|1|OBJ 4|5|CASE 5|3|NMOD 6|0|ROOT 7|6|OBJ 8|10|DET 9|10|AMOD 10|11|OBL-UNMARKED 11|12|ADVMOD 12|6|XCOMP 13|16|CASE 14|16|AMOD 15|16|AMOD 16|12|OBL 17|18|CASE 18|16|NMOD 19|20|CC 20|18|CONJ 21|22|MARK 22|6|ADVCL 23|22|OBJ 24|26|CASE 25|26|DET 26|22|OBL 27|29|ADVMOD 28|29|NSUBJ 29|26|ACL-RELCL 30|6|PUNCT
+*S1:	well you +/. 1523112_1523873
+%mor:	intj|well pron|you-Prs-Acc-S2 +/.
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	+, <with what with before> [?] they can just go [/] go ahead as it were . 1525435_1528180
+%mor:	adp|with pron|what-Int-S1 adp|with sconj|before pron|they-Prs-Nom-P3 aux|can-Fin-S adv|just verb|go-Inf-S adv|ahead sconj|as pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr .
+%gra:	1|2|CASE 2|0|ROOT 3|2|CASE 4|8|MARK 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|2|ADVCL 9|8|ADVMOD 10|12|MARK 11|12|NSUBJ 12|8|ADVCL 13|2|PUNCT
+*S1:	there're two reasons that I selected the Great Basin +/. 1528402_1530806
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-P3 num|two noun|reason-Plur pron|that-Rel pron|I-Prs-Nom-S1 verb|select-Fin-Ind-Past-S1 det|the-Def-Art adj|great-S1 propn|Basin-Acc +/.
+%gra:	1|2|EXPL 2|0|ROOT 3|4|NUMMOD 4|2|NSUBJ 5|7|OBJ 6|7|NSUBJ 7|4|ACL-RELCL 8|10|DET 9|10|AMOD 10|7|OBJ 11|2|PUNCT
+*S2:	uhuh +/.
+%mor:	intj|uhuh +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, okay one is it had never been collected +/. 1531169_1533393
+%mor:	intj|okay num|one aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 aux|have-Fin-Ind-Past-S3-irr adv|never aux|be-Part-Past-S-irr verb|collect-Part-Past-S +/.
+%gra:	1|8|DISCOURSE 2|8|NSUBJ-OUTER 3|8|COP 4|8|NSUBJ-PASS 5|8|AUX 6|8|ADVMOD 7|8|AUX-PASS 8|0|ROOT 9|8|PUNCT
+*S2:	+, right +/. 1533454_1533954
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, in fact I tried (.) I think it was eighty two (.) to get funded to collect that and I couldn't get funding from the National Science Foundation (be)cause they said (.) the probability of &~su &~su success was low even though I had good circumstantial evidence that +/. 1534635_1546774
+%mor:	adp|in noun|fact pron|I-Prs-Nom-S1 verb|try-Fin-Ind-Past-S1 pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr num|eighty num|two part|to aux|get-Inf-S verb|fund-Part-Past-S part|to verb|collect-Inf-S pron|that-Dem cconj|and pron|I-Prs-Nom-S1 aux|could-Fin-S~part|not verb|get-Inf-S noun|funding-Acc-Ger adp|from det|the-Def-Art adj|National-S1 propn|Science propn|Foundation sconj|because pron|they-Prs-Nom-P3 verb|say-Fin-Ind-Past-P3-irr det|the-Def-Art noun|probability adp|of noun|success aux|be-Fin-Ind-Past-S3-irr adj|low-S1 adv|even sconj|though pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr adj|good-S1 adj|circumstantial-S1 noun|evidence-Acc pron|that-Dem +/.
+%gra:	1|2|CASE 2|4|OBL 3|4|NSUBJ 4|0|ROOT 5|6|NSUBJ 6|4|CCOMP 7|10|NSUBJ 8|10|COP 9|10|NUMMOD 10|6|CCOMP 11|13|MARK 12|13|AUX-PASS 13|10|ADVCL 14|15|MARK 15|13|ADVCL 16|15|OBJ 17|21|CC 18|21|NSUBJ 19|21|AUX 20|21|ADVMOD 21|4|CONJ 22|21|OBJ 23|27|CASE 24|27|DET 25|27|AMOD 26|27|COMPOUND 27|22|NMOD 28|30|MARK 29|30|NSUBJ 30|21|ADVCL 31|32|DET 32|36|NSUBJ 33|34|CASE 34|32|NMOD 35|36|COP 36|30|CCOMP 37|40|ADVMOD 38|40|MARK 39|40|NSUBJ 40|36|ADVCL 41|43|AMOD 42|43|AMOD 43|40|OBJ 44|40|OBJ 45|4|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, things occurred there because no one had ever collected anything there . 1547715_1550658
+%mor:	noun|thing-Plur verb|occur-Fin-Ind-Past-P3 adv|there sconj|because det|no-Def-Neg pron|one-Neg-S1 aux|have-Fin-Ind-Past-S3-irr adv|ever verb|collect-Part-Past-S pron|anything-Ind-S1 adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|9|MARK 5|6|DET 6|9|NSUBJ 7|9|AUX 8|9|ADVMOD 9|2|ADVCL 10|9|OBJ 11|9|ADVMOD 12|2|PUNCT
+*S2:	was it too xeric that would be the reason ? 1550258_1552000
+%mor:	aux|be-Fin-Ind-Past-S3-irr pron|it-Prs-Nom-S3 adv|too adj|xeric-S1 pron|that-Dem aux|would-Fin-S aux|be-Inf-S det|the-Def-Art noun|reason ?
+%gra:	1|4|COP 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|9|NSUBJ 6|9|AUX 7|9|COP 8|9|DET 9|4|PARATAXIS 10|4|PUNCT
+*S1:	it just hadn't been collected . 1551721_1552962
+%mor:	pron|it-Prs-Nom-S3 adv|just aux|have-Fin-Ind-Past-S3-irr~part|not aux|be-Part-Past-S-irr verb|collect-Part-Past-S .
+%gra:	1|6|NSUBJ-PASS 2|6|ADVMOD 3|6|AUX 4|6|ADVMOD 5|6|AUX-PASS 6|0|ROOT 7|6|PUNCT
+*S2:	mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, <and they> [/] and they thought there were (.) too few forests +/. 1552922_1556507
+%mor:	cconj|and pron|they-Prs-Nom-P3 verb|think-Fin-Ind-Past-P3-irr pron|there-Int-S1 verb|be-Fin-Ind-Past-P3-irr adv|too adj|few-S1 noun|forest-Plur +/.
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|EXPL 5|3|CCOMP 6|7|ADVMOD 7|8|AMOD 8|5|NSUBJ 9|3|PUNCT
+*S2:	+, yeah +/. 1557749_1558249
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, to [/] to make it worth my time and I would spend too much time with little result . 1557869_1561654
+%mor:	part|to verb|make-Inf-S pron|it-Prs-Acc-S3 adj|worth-S1 pron|my-Prs-Gen-S1 noun|time cconj|and pron|I-Prs-Nom-S1 aux|would-Fin-S verb|spend-Inf-S adv|too adj|much-S1 noun|time-Acc adp|with adj|little-S1 noun|result .
+%gra:	1|2|MARK 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|6|NMOD-POSS 6|4|OBL-UNMARKED 7|10|CC 8|10|NSUBJ 9|10|AUX 10|2|CONJ 11|12|ADVMOD 12|13|AMOD 13|10|OBJ 14|16|CASE 15|16|AMOD 16|10|OBL 17|2|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, the other reason I chose it was because the [/] &-uh the fact that through the analysis of packrat middens +/. 1563035_1570545
+%mor:	det|the-Def-Art adj|other-S1 noun|reason pron|I-Prs-Nom-S1 verb|choose-Fin-Ind-Past-S1-irr pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr sconj|because det|the-Def-Art noun|fact sconj|that adp|through det|the-Def-Art noun|analysis adp|of noun|packrat noun|midden-Plur +/.
+%gra:	1|3|DET 2|3|AMOD 3|10|NSUBJ 4|5|NSUBJ 5|3|ACL-RELCL 6|5|OBJ 7|10|COP 8|10|MARK 9|10|DET 10|0|ROOT 11|14|MARK 12|14|CASE 13|14|DET 14|10|NMOD 15|17|CASE 16|17|COMPOUND 17|14|NMOD 18|10|PUNCT
+*S2:	+, mhm +/.
+%mor:	intj|mhm +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, they've [?] been able to work out the paleohistory for the last ten thousand years in such great detail about vegetation +/. 1570906_1576694
+%mor:	pron|they-Prs-Nom-P3~aux|have-Fin-Ind-Pres-P3 aux|be-Part-Past-S-irr adj|able-S1 part|to verb|work-Inf-S adp|out det|the-Def-Art noun|paleohistory-Acc adp|for det|the-Def-Art adj|last-S1 num|ten num|thousand noun|year-Plur adp|in adj|such-S1 adj|great-S1 noun|detail adp|about noun|vegetation +/.
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|COP 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|COMPOUND-PRT 8|9|DET 9|6|OBJ 10|15|CASE 11|15|DET 12|15|AMOD 13|14|COMPOUND 14|15|NUMMOD 15|6|OBL 16|19|CASE 17|19|AMOD 18|19|AMOD 19|6|OBL 20|21|CASE 21|19|NMOD 22|4|PUNCT
+*S2:	+, okay +/.
+%mor:	intj|okay +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and all that stuff (.) which is (.) you're right it sets the general background that I can ask &~f some (.) well ask ? 1577175_1585694
+%mor:	cconj|and det|all-Def-Tot det|that-Def-Dem-Sing noun|stuff pron|which-Rel-S1 aux|be-Fin-Ind-Pres-S3 pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|right-S1 pron|it-Prs-Nom-S3 verb|set-Fin-Ind-Pres-S3 det|the-Def-Art adj|general-S1 noun|background-Acc pron|that-Rel pron|I-Prs-Nom-S1 aux|can-Fin-S verb|ask-Inf-S det|some-Def-Ind adv|well verb|ask-Inf-S ?
+%gra:	1|11|CC 2|4|DET-PREDET 3|4|DET 4|11|NSUBJ-OUTER 5|9|NSUBJ 6|9|COP 7|9|NSUBJ 8|9|COP 9|4|ACL-RELCL 10|11|NSUBJ 11|0|ROOT 12|14|DET 13|14|AMOD 14|11|OBJ 15|18|OBJ 16|18|NSUBJ 17|18|AUX 18|14|ACL-RELCL 19|20|DET 20|21|ADVMOD 21|18|XCOMP 22|11|PUNCT
+*S1:	yeah ask some interesting questions about (.) where the truffles are and how they got there and whether they're actually evolving or just going extinct . 1586105_1594070
+%mor:	intj|yeah verb|ask-Fin-Imp-S det|some-Def-Ind adj|interesting-S1 noun|question-Plur-Acc adp|about adv|where det|the-Def-Art noun|truffle-Plur aux|be-Fin-Ind-Pres-P3 cconj|and adv|how pron|they-Prs-Nom-P3 verb|get-Fin-Ind-Past-P3-irr adv|there cconj|and sconj|whether pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|actually verb|evolve-Part-Pres-S cconj|or adv|just verb|go-Part-Pres-S adj|extinct-S1 .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|OBJ 6|7|CASE 7|2|OBL 8|9|DET 9|10|NSUBJ 10|7|COP 11|14|CC 12|7|CONJ 13|14|NSUBJ 14|12|ADVCL-RELCL 15|14|ADVMOD 16|21|CC 17|21|MARK 18|21|NSUBJ 19|21|AUX 20|21|ADVMOD 21|14|CONJ 22|24|CC 23|24|ADVMOD 24|21|CONJ 25|24|XCOMP 26|2|PUNCT
+*S1:	and so (.) yeah there were a couple reasons I chose the [/] the Great Basin as a +/. 1595291_1600074
+%mor:	cconj|and adv|so intj|yeah pron|there-Int-S1 verb|be-Fin-Ind-Past-P3-irr det|a-Ind-Art noun|couple noun|reason-Plur pron|I-Prs-Nom-S1 verb|choose-Fin-Ind-Past-S1-irr det|the-Def-Art adj|great-S1 propn|Basin-Acc adp|as det|a-Ind-Art +/.
+%gra:	1|5|CC 2|5|ADVMOD 3|5|DISCOURSE 4|5|EXPL 5|0|ROOT 6|8|DET 7|8|COMPOUND 8|5|NSUBJ 9|10|NSUBJ 10|8|ACL-RELCL 11|13|DET 12|13|AMOD 13|10|OBJ 14|10|OBL 15|5|PUNCT 16|5|PUNCT
+*S2:	+, okay +/. 1599674_1600174
+%mor:	intj|okay +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, as a place to work . 1603959_1604719
+%mor:	adp|as det|a-Ind-Art noun|place part|to verb|work-Inf-S .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|5|MARK 5|3|ACL 6|3|PUNCT
+*S2:	alright +...
+%mor:	intj|alright +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	I think I'm getting pretty well to &-um towards the end &-uh +... 1604299_1608924
+%mor:	pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|get-Part-Pres-S adv|pretty adv|well adp|to adp|towards det|the-Def-Art noun|end +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|NSUBJ 4|5|AUX 5|2|CCOMP 6|7|ADVMOD 7|5|ADVMOD 8|5|OBL 9|11|CASE 10|11|DET 11|5|OBL 12|2|PUNCT
+*S2:	&~s some years ago quite some years ago now I came to talk to you and borrow your [/] your reprint requests and you were telling me at that time that you often did (.) often ordered something like three hundred copies of &-uh offprints especially in the (.) ecology kind of area +/. 1612695_1628724
+%mor:	det|some-Def-Ind noun|year-Plur adv|ago det|quite-Def-Ind det|some-Def-Ind noun|year-Plur adv|ago adv|now pron|I-Prs-Nom-S1 verb|come-Fin-Ind-Past-S1-irr part|to verb|talk-Inf-S adp|to pron|you-Prs-Acc-S2 cconj|and verb|borrow-Inf-S pron|your-Prs-Gen-S2 noun|reprint noun|request-Plur-Acc cconj|and pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Past-S2-irr verb|tell-Part-Pres-S pron|I-Prs-Acc-S1 adp|at det|that-Def-Dem-Sing noun|time sconj|that pron|you-Prs-Nom-S2 adv|often aux|do-Fin-Ind-Past-S2-irr adv|often verb|order-Part-Past-S pron|something-Ind-S1 adp|like num|three num|hundred noun|copy-Plur adp|of noun|offprint-Plur adv|especially adp|in det|the-Def-Art noun|ecology noun|kind adp|of noun|area +/.
+%gra:	1|2|DET 2|3|OBL-UNMARKED 3|10|ADVMOD 4|6|DET-PREDET 5|6|DET 6|7|OBL-UNMARKED 7|10|ADVMOD 8|10|ADVMOD 9|10|NSUBJ 10|0|ROOT 11|12|MARK 12|10|XCOMP 13|14|CASE 14|12|OBL 15|16|CC 16|12|CONJ 17|19|NMOD-POSS 18|19|COMPOUND 19|16|OBJ 20|23|CC 21|23|NSUBJ 22|23|AUX 23|10|CONJ 24|23|IOBJ 25|27|CASE 26|27|DET 27|23|OBL 28|33|MARK 29|33|NSUBJ 30|33|ADVMOD 31|33|AUX 32|33|ADVMOD 33|23|CCOMP 34|33|OBJ 35|38|CASE 36|37|COMPOUND 37|38|NUMMOD 38|34|NMOD 39|40|CASE 40|38|NMOD 41|45|ADVMOD 42|45|CASE 43|45|DET 44|45|COMPOUND 45|33|OBL 46|47|CASE 47|45|NMOD 48|10|PUNCT
+*S1:	right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, and [/] and I you know I notice that those seventy seven papers are still cited in the Science Citation Index +/. 1628805_1635453
+%mor:	cconj|and pron|I-Prs-Nom-S1 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|I-Prs-Nom-S1 verb|notice-Fin-Ind-Pres-S1 sconj|that det|that-Def-Dem-Plur num|seventy num|seven noun|paper-Plur aux|be-Fin-Ind-Pres-P3 adv|still verb|cite-Part-Past-S adp|in det|the-Def-Art propn|Science propn|Citation propn|Index +/.
+%gra:	1|4|CC 2|4|NSUBJ 3|4|NSUBJ 4|0|ROOT 5|6|NSUBJ 6|4|CCOMP 7|14|MARK 8|11|DET 9|11|NUMMOD 10|11|NUMMOD 11|14|NSUBJ-PASS 12|14|AUX-PASS 13|14|ADVMOD 14|6|CCOMP 15|19|CASE 16|19|DET 17|19|COMPOUND 18|19|COMPOUND 19|14|OBL 20|4|PUNCT
+*S1:	+, yeah I haven't looked for a while +/. 1635093_1636194
+%mor:	intj|yeah pron|I-Prs-Nom-S1 aux|have-Fin-Ind-Pres-S1~part|not verb|look-Part-Past-S adp|for det|a-Ind-Art noun|while +/.
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|8|CASE 7|8|DET 8|5|OBL 9|5|PUNCT
+*S2:	+, to this day or whatever &=laughs I was there with my graduate assistant this morning looking you up &-uh . 1635874_1640900
+%mor:	adp|to det|this-Def-Dem-Sing noun|day cconj|or pron|whatever-Rel-S1 pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adv|there adp|with pron|my-Prs-Gen-S1 noun|graduate noun|assistant det|this-Def-Dem-Sing noun|morning-Ger verb|look-Part-Pres-S pron|you-Prs-Acc-S2 adp|up .
+%gra:	1|3|CASE 2|3|DET 3|15|OBL 4|5|CC 5|3|CONJ 6|8|NSUBJ 7|8|COP 8|5|ACL-RELCL 9|12|CASE 10|12|NMOD-POSS 11|12|COMPOUND 12|8|OBL 13|14|DET 14|15|OBL-UNMARKED 15|0|ROOT 16|15|OBJ 17|15|COMPOUND-PRT 18|15|PUNCT
+*S1:	you'll see a big difference in the way they're cited . 1641662_1643904
+%mor:	pron|you-Prs-Nom-S2~aux|will-Fin-S verb|see-Inf-S det|a-Ind-Art adj|big-S1 noun|difference-Acc adp|in det|the-Def-Art noun|way pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|cite-Part-Past-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|DET 5|6|AMOD 6|3|OBJ 7|9|CASE 8|9|DET 9|6|NMOD 10|12|NSUBJ-PASS 11|12|AUX-PASS 12|9|ACL-RELCL 13|3|PUNCT
+*S2:	uhuh .
+%mor:	intj|uhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	well I didn't +... 1645555_1646415
+%mor:	intj|well pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Past-S1-irr~part|not +...
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*S2:	would you like to tell me about that because &-uh I mean (be)cause I didn't look at the actual papers I just looked at the . 1647676_1652379
+%mor:	aux|would-Fin-S pron|you-Prs-Nom-S2 verb|like-Inf-S part|to verb|tell-Inf-S pron|I-Prs-Acc-S1 adp|about pron|that-Dem sconj|because pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 sconj|because pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Past-S1-irr~part|not verb|look-Inf-S adp|at det|the-Def-Art adj|actual-S1 noun|paper-Plur pron|I-Prs-Nom-S1 adv|just verb|look-Fin-Ind-Past-S1 adp|at det|the-Def-Art .
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|IOBJ 7|8|CASE 8|5|OBL 9|11|MARK 10|11|NSUBJ 11|3|ADVCL 12|16|MARK 13|16|NSUBJ 14|16|AUX 15|16|ADVMOD 16|5|ADVCL 17|20|CASE 18|20|DET 19|20|AMOD 20|16|OBL 21|23|NSUBJ 22|23|ADVMOD 23|20|ACL-RELCL 24|25|CASE 25|23|OBL 26|3|PUNCT
+*S1:	well systematists@n don't tend to cite other . 1651959_1655541
+%mor:	intj|well n|systematist-Plur aux|do-Fin-Ind-Pres-P3~part|not verb|tend-Inf-S part|to verb|cite-Inf-S adj|other-S1 .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|7|MARK 7|5|XCOMP 8|7|XCOMP 9|5|PUNCT
+*S2:	oh no I know that [/] that's become very clear . 1655161_1657403
+%mor:	intj|oh intj|no pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|become-Part-Past-S-irr adv|very adj|clear-S1 .
+%gra:	1|4|DISCOURSE 2|4|DISCOURSE 3|4|NSUBJ 4|0|ROOT 5|7|NSUBJ 6|7|AUX 7|4|CCOMP 8|9|ADVMOD 9|7|XCOMP 10|4|PUNCT
+*S1:	yeah (.) they don't cite papers . 1657163_1659544
+%mor:	intj|yeah pron|they-Prs-Nom-P3 aux|do-Fin-Ind-Pres-P3~part|not verb|cite-Inf-S noun|paper-Plur-Acc .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|5|PUNCT
+*S2:	no they're all hidden away in the notes . 1660185_1662287
+%mor:	intj|no pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|all verb|hide-Part-Past-S-irr adv|away adp|in det|the-Def-Art noun|note-Plur .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ-PASS 3|5|AUX-PASS 4|5|ADVMOD 5|0|ROOT 6|5|ADVMOD 7|9|CASE 8|9|DET 9|5|OBL 10|5|PUNCT
+*S1:	well they're yeah they're hidden away <in the> [/] in the species descriptions . 1662689_1666315
+%mor:	intj|well pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 intj|yeah pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|hide-Part-Past-S-irr adv|away adp|in det|the-Def-Art noun|species noun|description-Plur .
+%gra:	1|7|DISCOURSE 2|7|NSUBJ-PASS 3|7|REPARANDUM 4|7|DISCOURSE 5|7|NSUBJ-PASS 6|7|AUX-PASS 7|0|ROOT 8|7|ADVMOD 9|12|CASE 10|12|DET 11|12|COMPOUND 12|7|OBL 13|7|PUNCT
+*S2:	yes that's right (.) yeah . 1666115_1667397
+%mor:	intj|yes pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 intj|yeah .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*S2:	quite strange actually . 1668159_1669260
+%mor:	adv|quite adj|strange-S1 adv|actually .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*S1:	yeah it is because it makes us look bad . 1669822_1671724
+%mor:	intj|yeah pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 sconj|because pron|it-Prs-Nom-S3 verb|make-Fin-Ind-Pres-S3 pron|we-Prs-Acc-P1 verb|look-Inf-S adj|bad-S1 .
+%gra:	1|6|DISCOURSE 2|6|NSUBJ-OUTER 3|6|COP 4|6|MARK 5|6|NSUBJ 6|0|ROOT 7|6|OBJ 8|6|XCOMP 9|8|XCOMP 10|6|PUNCT
+*S2:	yeah <you never> [/] you never look as though &=laughs:S1 anybody but they're doing some of your work is of_course you know you're more cited than anybody else in the building I suspect huh ? 1671535_1679421
+%mor:	intj|yeah pron|you-Prs-Nom-S2 adv|never verb|look-Fin-Ind-Pres-S2 adp|as adp|through pron|anybody-Ind-S1 cconj|but pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|do-Part-Pres-S det|some-Def-Ind adp|of pron|your-Prs-Gen-S2 noun|work aux|be-Fin-Ind-Pres-S3 noun|ofcourse pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|more verb|cite-Part-Past-S adp|than pron|anybody-Ind-S1 adj|else-S1 adp|in det|the-Def-Art noun|building-Ger pron|I-Prs-Nom-S1 verb|suspect-Fin-Ind-Pres-S1 intj|huh ?
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|7|CASE 6|7|CASE 7|4|OBL 8|17|CC 9|11|NSUBJ 10|11|AUX 11|17|CSUBJ 12|11|OBJ 13|15|CASE 14|15|NMOD-POSS 15|12|NMOD 16|17|COP 17|4|CONJ 18|19|NSUBJ 19|17|ACL-RELCL 20|23|NSUBJ-PASS 21|23|AUX-PASS 22|23|ADVMOD 23|19|CCOMP 24|25|CASE 25|23|OBL 26|25|AMOD 27|29|CASE 28|29|DET 29|25|NMOD 30|31|NSUBJ 31|29|ACL-RELCL 32|31|OBJ 33|4|PUNCT
+*S1:	yeah on the ecology stuff . 1679021_1679902
+%mor:	intj|yeah adp|on det|the-Def-Art noun|ecology noun|stuff .
+%gra:	1|5|DISCOURSE 2|5|CASE 3|5|DET 4|5|COMPOUND 5|0|ROOT 6|5|PUNCT
+*S2:	yeah +/. 1679562_1680062
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and part of that is a function of getting a paper picked up in a review . 1682685_1686913
+%mor:	cconj|and noun|part adp|of pron|that-Dem aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|function sconj|of verb|get-Ger-S det|a-Ind-Art noun|paper-Acc verb|pick-Part-Past-S adp|up adp|in det|a-Ind-Art noun|review .
+%gra:	1|7|CC 2|7|NSUBJ 3|4|CASE 4|2|NMOD 5|7|COP 6|7|DET 7|0|ROOT 8|9|MARK 9|7|ACL 10|11|DET 11|9|OBJ 12|11|ACL 13|12|COMPOUND-PRT 14|16|CASE 15|16|DET 16|12|OBL 17|7|PUNCT
+*S2:	+, right . 1687175_1687675
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, and methods papers tend to get +/. 1689079_1690842
+%mor:	cconj|and noun|method-Plur noun|paper-Plur verb|tend-Fin-Ind-Pres-P3 part|to verb|get-Inf-S +/.
+%gra:	1|4|CC 2|3|COMPOUND 3|4|NSUBJ 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|4|PUNCT
+*S2:	+, yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, cited more . 1690523_1691404
+%mor:	verb|cite-Fin-Ind-Past-S adj|more-Cmp-S1 .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*S2:	yeah . 1691084_1691584
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	although I notice that there are some citations for the sort_of the Soil Biotron series of papers you [/] you hoping that's gonna take off in some other kinda way or ? 1693085_1702431
+%mor:	sconj|although pron|I-Prs-Nom-S1 verb|notice-Fin-Ind-Pres-S1 sconj|that pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 det|some-Def-Ind noun|citation-Plur adp|for det|the-Def-Art noun|sortof det|the-Def-Art propn|Soil propn|Biotron noun|series adp|of noun|paper-Plur pron|you-Prs-Nom-S2 verb|hope-Part-Pres-S pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S~part|to verb|take-Inf-S adp|off adp|in det|some-Def-Ind adj|other-S1 adj|kinda-S1 noun|way cconj|or ?
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|6|MARK 5|6|EXPL 6|3|CCOMP 7|8|DET 8|6|NSUBJ 9|11|CASE 10|11|DET 11|8|NMOD 12|15|DET 13|15|COMPOUND 14|15|COMPOUND 15|8|APPOS 16|17|CASE 17|15|NMOD 18|19|NSUBJ 19|11|ACL-RELCL 20|22|NSUBJ 21|22|AUX 22|19|CCOMP 23|24|MARK 24|22|XCOMP 25|24|COMPOUND-PRT 26|30|CASE 27|30|DET 28|30|AMOD 29|30|AMOD 30|24|OBL 31|19|CONJ 32|3|PUNCT
+*S1:	&-uh I basically consider myself done on the &~si Soil Biotron . 1701991_1707314
+%mor:	pron|I-Prs-Nom-S1 adv|basically verb|consider-Fin-Ind-Pres-S1 pron|myself-Prs-Acc-reflx-S1 verb|do-Part-Past-S-irr adp|on det|the-Def-Art propn|Soil propn|Biotron .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|XCOMP 6|9|CASE 7|9|DET 8|9|COMPOUND 9|5|OBL 10|3|PUNCT
+*S2:	is this as a result of having this major project out in the field +/. 1709355_1713179
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 adp|as det|a-Ind-Art noun|result sconj|of verb|have-Ger-S det|this-Def-Dem-Sing adj|major-S1 noun|project-Acc adp|out adp|in det|the-Def-Art noun|field +/.
+%gra:	1|5|COP 2|5|NSUBJ 3|5|CASE 4|5|DET 5|0|ROOT 6|7|MARK 7|5|ACL 8|10|DET 9|10|AMOD 10|7|OBJ 11|7|COMPOUND-PRT 12|14|CASE 13|14|DET 14|7|OBL 15|5|PUNCT
+*S1:	yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, in the in the Great basin or is it a [/] &-uh a kind of you know lack of interest in general ? 1713080_1718928
+%mor:	adp|in det|the-Def-Art adp|in det|the-Def-Art adj|great-S1 noun|basin cconj|or aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 det|a-Ind-Art noun|kind adp|of pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 noun|lack-Acc adp|of noun|interest adp|in adj|general-S1 ?
+%gra:	1|6|CASE 2|6|DET 3|6|CASE 4|6|DET 5|6|AMOD 6|14|OBL 7|11|CC 8|11|COP 9|11|NSUBJ 10|11|DET 11|14|NSUBJ 12|13|CASE 13|11|NMOD 14|0|ROOT 15|14|OBJ 16|17|CASE 17|15|NMOD 18|19|CASE 19|17|NMOD 20|14|PUNCT
+*S1:	it's not a lack of interest it's a lack of time . 1718808_1721051
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not det|a-Ind-Art noun|lack adp|of noun|interest pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|lack adp|of noun|time .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|ADVMOD 4|5|DET 5|0|ROOT 6|7|CASE 7|5|NMOD 8|11|NSUBJ 9|11|COP 10|11|DET 11|5|PARATAXIS 12|13|CASE 13|11|NMOD 14|5|PUNCT
+*S2:	yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, between the curation and the +/. 1721852_1723374
+%mor:	adp|between det|the-Def-Art noun|curation cconj|and det|the-Def-Art +/.
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|5|CC 5|3|CONJ 6|3|PUNCT
+*S2:	+, yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, I should (.) I don't know if I should say this (.) the director requested that I (.) the [/] the way he put it was (.) several years ago was that he prefer that I not do any more root research . 1725385_1736284
+%mor:	pron|I-Prs-Nom-S1 aux|should-Fin-S pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S sconj|if pron|I-Prs-Nom-S1 aux|should-Fin-S verb|say-Inf-S pron|this-Dem-S1 det|the-Def-Art noun|director verb|request-Fin-Ind-Past-S3 sconj|that pron|I-Prs-Nom-S1 det|the-Def-Art noun|way pron|he-Prs-Nom-S3 verb|put-Fin-Ind-Past-S3-irr pron|it-Prs-Acc-S3 aux|be-Fin-Ind-Past-S3-irr adj|several-S1 noun|year-Plur adv|ago aux|be-Fin-Ind-Past-S3-irr sconj|that pron|he-Prs-Nom-S3 verb|prefer-Fin-Ind-Pres-S3 sconj|that pron|I-Prs-Nom-S1 part|not verb|do-Fin-Ind-Pres-S1 det|any-Def-Ind adj|more-Cmp-S1 noun|root noun|research-Acc .
+%gra:	1|6|NSUBJ 2|6|AUX 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|10|MARK 8|10|NSUBJ 9|10|AUX 10|6|CCOMP 11|10|OBJ 12|13|DET 13|14|NSUBJ 14|10|CCOMP 15|29|MARK 16|29|REPARANDUM 17|18|DET 18|29|NSUBJ-OUTER 19|20|NSUBJ 20|18|ACL-RELCL 21|20|OBJ 22|29|COP 23|24|AMOD 24|25|OBL-UNMARKED 25|29|ADVMOD 26|29|COP 27|29|MARK 28|29|NSUBJ 29|6|CCOMP 30|33|MARK 31|33|NSUBJ 32|33|ADVMOD 33|29|CCOMP 34|37|DET 35|37|AMOD 36|37|COMPOUND 37|33|OBJ 38|6|PUNCT
+*S1:	(0.7) .
+*S2:	they wanted other people to do root research in there ? 1744185_1746648
+%mor:	pron|they-Prs-Nom-P3 verb|want-Fin-Ind-Past-P3 adj|other-S1 noun|person-Plur-Acc part|to verb|do-Inf-S noun|root noun|research-Acc adp|in adv|there ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|AMOD 4|2|OBJ 5|6|MARK 6|2|XCOMP 7|8|COMPOUND 8|6|OBJ 9|10|CASE 10|6|OBL 11|2|PUNCT
+*S1:	no they felt that it &~w didn't fit the mission of the herbarium . 1746648_1749271
+%mor:	intj|no pron|they-Prs-Nom-P3 verb|feel-Fin-Ind-Past-P3-irr sconj|that pron|it-Prs-Nom-S3 aux|do-Fin-Ind-Past-S3-irr~part|not verb|fit-Inf-S det|the-Def-Art noun|mission-Acc adp|of det|the-Def-Art noun|herbarium .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|8|MARK 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|3|CCOMP 9|10|DET 10|8|OBJ 11|13|CASE 12|13|DET 13|10|NMOD 14|3|PUNCT
+*S2:	oh okay . 1750534_1751154
+%mor:	intj|oh intj|okay .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*S2:	oh that director not the director of the biological station . 1752677_1755721
+%mor:	intj|oh det|that-Def-Dem-Sing noun|director part|not det|the-Def-Art noun|director adp|of det|the-Def-Art adj|biological-S1 noun|station .
+%gra:	1|6|DISCOURSE 2|3|DET 3|6|NSUBJ 4|6|ADVMOD 5|6|DET 6|0|ROOT 7|10|CASE 8|10|DET 9|10|AMOD 10|6|NMOD 11|6|PUNCT
+*S1:	no this director +/. 1755722_1756622
+%mor:	intj|no det|this-Def-Dem-Sing noun|director +/.
+%gra:	1|3|DISCOURSE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*S2:	alright (.) yeah +/. 1756483_1757323
+%mor:	intj|alright intj|yeah +/.
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*S1:	+, yeah and I've +/. 1761156_1762657
+%mor:	intj|yeah cconj|and pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 +/.
+%gra:	1|4|DISCOURSE 2|4|CC 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*S2:	+, no but well I mean +/. 1762317_1764138
+%mor:	intj|no cconj|but intj|well pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 +/.
+%gra:	1|0|ROOT 2|5|CC 3|5|DISCOURSE 4|5|NSUBJ 5|1|PARATAXIS 6|1|PUNCT
+*S1:	+, I tended to I've tended to ignore it but . 1763758_1765579
+%mor:	pron|I-Prs-Nom-S1 verb|tend-Fin-Ind-Past-S1 part|to pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|tend-Part-Past-S part|to verb|ignore-Inf-S pron|it-Prs-Acc-S3 cconj|but .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|MARK 4|6|NSUBJ 5|6|AUX 6|2|CCOMP 7|8|MARK 8|6|XCOMP 9|8|OBJ 10|2|PUNCT 11|2|PUNCT
+*S2:	but you could see I mean I'm an outsider but I don't know the field +/. 1765139_1767180
+%mor:	cconj|but pron|you-Prs-Nom-S2 aux|could-Fin-S verb|see-Inf-S pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 det|a-Ind-Art noun|outsider cconj|but pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S det|the-Def-Art noun|field-Acc +/.
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|NSUBJ 6|4|PARATAXIS 7|10|NSUBJ 8|10|COP 9|10|DET 10|4|CCOMP 11|15|CC 12|15|NSUBJ 13|15|AUX 14|15|ADVMOD 15|10|CONJ 16|17|DET 17|15|OBJ 18|4|PUNCT
+*S1:	no I +/. 1766900_1767460
+%mor:	intj|no pron|I-Prs-Nom-S1 +/.
+%gra:	1|0|ROOT 2|1|VOCATIVE 3|1|PUNCT
+*S2:	+, but you could see it's not (.) it's [/] <it's a> [/] &~p it's a possible position to [/] to take . 1766980_1772564
+%mor:	cconj|but pron|you-Prs-Nom-S2 aux|could-Fin-S verb|see-Inf-S pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|possible-S1 noun|position part|to verb|take-Inf-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|12|NSUBJ 6|12|COP 7|12|ADVMOD 8|12|NSUBJ 9|12|COP 10|12|DET 11|12|AMOD 12|4|CCOMP 13|14|MARK 14|12|ACL 15|4|PUNCT
+*S1:	well the other thing about (.) some of that stuff is it's gotten away from (.) having a direct feedback into the (.) my interests in ecology and biology of the +/. 1772575_1782883
+%mor:	intj|well det|the-Def-Art adj|other-S1 noun|thing-Ger adp|about det|some-Def-Ind adp|of det|that-Def-Dem-Sing noun|stuff aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-irr adv|away sconj|from verb|have-Part-Pres-S det|a-Ind-Art adj|direct-S1 noun|feedback-Acc adp|into det|the-Def-Art pron|my-Prs-Gen-S1 noun|interest-Plur adp|in noun|ecology cconj|and noun|biology adp|of det|the-Def-Art +/.
+%gra:	1|13|DISCOURSE 2|4|DET 3|4|AMOD 4|13|NSUBJ-OUTER 5|6|CASE 6|4|NMOD 7|9|CASE 8|9|DET 9|6|NMOD 10|13|COP 11|13|NSUBJ 12|13|AUX 13|0|ROOT 14|13|ADVMOD 15|16|MARK 16|13|ADVCL 17|19|DET 18|19|AMOD 19|16|OBJ 20|23|CASE 21|23|DET 22|23|NMOD-POSS 23|16|OBL 24|25|CASE 25|23|NMOD 26|27|CC 27|25|CONJ 28|29|CASE 29|25|NMOD 30|13|PUNCT
+*S2:	right [/] right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, false truffles . 1782704_1783484
+%mor:	adj|false-S1 noun|truffle-Plur .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*S1:	it's gotten +... 1783384_1784024
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-irr +...
+%gra:	1|3|NSUBJ 2|3|AUX-PASS 3|0|ROOT 4|3|PUNCT
+*S1:	kind_of +/.
+%mor:	propn|kindof +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S2:	+, yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, off the off the path . 1787756_1791504
+%mor:	adp|off det|the-Def-Art adp|off det|the-Def-Art noun|path .
+%gra:	1|5|CASE 2|5|DET 3|5|CASE 4|5|DET 5|0|ROOT 6|5|PUNCT
+*S2:	+, right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, but I still have an interest in it and that's the +/. 1791305_1793228
+%mor:	cconj|but pron|I-Prs-Nom-S1 adv|still verb|have-Fin-Ind-Pres-S1 det|a-Ind-Art noun|interest-Acc adp|in pron|it-Prs-Acc-S3 cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art +/.
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|6|DET 6|4|OBJ 7|8|CASE 8|6|NMOD 9|12|CC 10|12|NSUBJ 11|12|COP 12|4|CONJ 13|4|PUNCT
+*S2:	+, right +/.
+%mor:	adj|right-S1 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, reason why I'm collaborating (.) with [/] with Lussenhop . 1792789_1794833
+%mor:	noun|reason adv|why pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|collaborate-Part-Pres-S adp|with propn|Lussenhop .
+%gra:	1|0|ROOT 2|5|ADVMOD 3|5|NSUBJ 4|5|AUX 5|1|ACL-RELCL 6|7|CASE 7|5|OBL 8|1|PUNCT
+*S2:	you used to get all these reprint requests they've all disappeared because of email and the rest of it ? 1797695_1802861
+%mor:	pron|you-Prs-Nom-S2 verb|use-Fin-Ind-Past-S2 part|to verb|get-Inf-S det|all-Def-Tot det|this-Def-Dem-Plur noun|reprint noun|request-Plur-Acc pron|they-Prs-Nom-P3~aux|have-Fin-Ind-Pres-P3 adv|all verb|disappear-Part-Past-S adp|because adp|of noun|email cconj|and det|the-Def-Art noun|rest adp|of pron|it-Prs-Acc-S3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|8|DET-PREDET 6|8|DET 7|8|COMPOUND 8|4|OBJ 9|12|NSUBJ 10|12|AUX 11|12|ADVMOD 12|8|ACL-RELCL 13|15|CASE 14|13|FIXED 15|12|OBL 16|18|CC 17|18|DET 18|15|CONJ 19|20|CASE 20|18|NMOD 21|2|PUNCT
+*S1:	most people xerox stuff now I get +/. 1802742_1805164
+%mor:	adj|most-Sup-S1 noun|person-Plur verb|xerox-Fin-Ind-Pres-P3 noun|stuff-Acc adv|now pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Pres-S1 +/.
+%gra:	1|2|AMOD 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|ADVMOD 6|7|NSUBJ 7|3|PARATAXIS 8|3|PUNCT
+*S2:	yeah +/.
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, stuff from overseas but +/. 1804845_1806686
+%mor:	noun|stuff adp|from adv|overseas cconj|but +/.
+%gra:	1|0|ROOT 2|3|CASE 3|1|NMOD 4|1|CONJ 5|1|PUNCT
+*S2:	+, but just +/. 1806467_1807187
+%mor:	cconj|but adv|just +/.
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*S1:	+, but just the odd thing . 1807608_1809390
+%mor:	cconj|but adv|just det|the-Def-Art adj|odd-S1 noun|thing-Ger .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*S2:	just the Chinese or whatever else ? 1809030_1810652
+%mor:	adv|just det|the-Def-Art adj|Chinese-S1 cconj|or pron|whatever-Int-S1 adv|else ?
+%gra:	1|3|ADVMOD 2|3|DET 3|0|ROOT 4|5|CC 5|3|CONJ 6|5|ADVMOD 7|3|PUNCT
+*S1:	yeah and especially now that I'm not publishing in mycorrhizae . 1810572_1812454
+%mor:	intj|yeah cconj|and adv|especially adv|now sconj|that pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 part|not verb|publish-Part-Pres-S adp|in noun|mycorrhizae .
+%gra:	1|9|DISCOURSE 2|9|CC 3|4|ADVMOD 4|9|ADVMOD 5|9|MARK 6|9|NSUBJ 7|9|AUX 8|9|ADVMOD 9|0|ROOT 10|11|CASE 11|9|OBL 12|9|PUNCT
+*S1:	it's +/. 1815106_1815606
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 +/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*S2:	ahhah +/.
+%mor:	intj|ahhah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, pretty well dried up . 1818569_1820129
+%mor:	adv|pretty adv|well verb|dry-Part-Past-S adp|up .
+%gra:	1|2|ADVMOD 2|3|ADVMOD 3|0|ROOT 4|3|COMPOUND-PRT 5|3|PUNCT
+*S1:	(0.6) .
+*S2:	you cope with page charges and all those stuff and all those things ? 1819669_1822611
+%mor:	pron|you-Prs-Nom-S2 verb|cope-Fin-Ind-Pres-S2 adp|with noun|page noun|charge-Plur cconj|and det|all-Def-Tot det|that-Def-Dem-Plur noun|stuff cconj|and det|all-Def-Tot det|that-Def-Dem-Plur noun|thing-Plur ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|COMPOUND 5|2|OBL 6|9|CC 7|9|DET-PREDET 8|9|DET 9|5|CONJ 10|13|CC 11|13|DET-PREDET 12|13|DET 13|5|CONJ 14|2|PUNCT
+*S1:	yeah I've been lucky in that I've managed to stay funded . 1822291_1825694
+%mor:	intj|yeah pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 aux|be-Part-Past-S-irr adj|lucky-S1 adp|in sconj|that pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|manage-Part-Past-S part|to verb|stay-Inf-S verb|fund-Part-Past-S .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|AUX 4|5|COP 5|0|ROOT 6|10|MARK 7|10|MARK 8|10|NSUBJ 9|10|AUX 10|5|ADVCL 11|12|MARK 12|10|XCOMP 13|12|XCOMP 14|5|PUNCT
+*S2:	yeah +... 1825554_1826054
+%mor:	intj|yeah +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	I've had (.) the Great Basin project's is in its second three year funding from the National Science Foundation so (.) and they [/] they're the ones that have told me not to go on a for a third (.) grant because they want to see a (.) book . 1828345_1843214
+%mor:	pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|have-Part-Past-S-irr det|the-Def-Art adj|great-S1 propn|Basin noun|project-Acc~part|s aux|be-Fin-Ind-Pres-S3 adp|in pron|its-Prs-Gen-S3 adj|second-S1 num|three noun|year noun|funding-Ger adp|from det|the-Def-Art adj|National-S1 propn|Science propn|Foundation adv|so cconj|and pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 det|the-Def-Art noun|one-Plur pron|that-Rel aux|have-Fin-Ind-Pres-P3 verb|tell-Part-Past-S-irr pron|I-Prs-Acc-S1 part|not part|to verb|go-Inf-S adp|on det|a-Ind-Art adp|for det|a-Ind-Art adj|third-S1 noun|grant sconj|because pron|they-Prs-Nom-P3 verb|want-Fin-Ind-Pres-P3 part|to verb|see-Inf-S det|a-Ind-Art noun|book-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|7|DET 5|7|AMOD 6|7|COMPOUND 7|3|OBJ 8|7|CASE 9|15|COP 10|15|CASE 11|15|NMOD-POSS 12|15|AMOD 13|14|NUMMOD 14|15|COMPOUND 15|3|OBL 16|20|CASE 17|20|DET 18|20|AMOD 19|20|COMPOUND 20|15|NMOD 21|26|ADVMOD 22|26|CC 23|26|NSUBJ 24|26|COP 25|26|DET 26|15|CONJ 27|29|NSUBJ 28|29|AUX 29|26|ACL-RELCL 30|29|IOBJ 31|33|ADVMOD 32|33|MARK 33|29|XCOMP 34|35|CASE 35|33|OBL 36|39|CASE 37|39|DET 38|39|AMOD 39|33|OBL 40|42|MARK 41|42|NSUBJ 42|33|ADVCL 43|44|MARK 44|42|XCOMP 45|46|DET 46|44|OBJ 47|3|PUNCT
+*S2:	it'll be a book ? 1845245_1846105
+%mor:	pron|it-Prs-Nom-S3~aux|will-Fin-S aux|be-Inf-S det|a-Ind-Art noun|book ?
+%gra:	1|5|NSUBJ 2|5|AUX 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*S1:	if I get it done yeah +/. 1847507_1848727
+%mor:	sconj|if pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Pres-S1 pron|it-Prs-Acc-S3 verb|do-Part-Past-S-irr intj|yeah +/.
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|XCOMP 6|3|DISCOURSE 7|3|PUNCT
+*S2:	yeah +/. 1848607_1849107
+%mor:	intj|yeah +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*S1:	+, &=laughs it's scaring me right now . 1850649_1852791
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|scare-Part-Pres-S pron|I-Prs-Acc-S1 adv|right adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|ADVMOD 6|3|ADVMOD 7|3|PUNCT
+*S2:	okay well that's all I have to ask you (.) for the moment . 1852471_1855973
+%mor:	intj|okay intj|well pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|all-Def-Tot pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 part|to verb|ask-Inf-S pron|you-Prs-Acc-S2 adp|for det|the-Def-Art noun|moment .
+%gra:	1|5|DISCOURSE 2|5|DISCOURSE 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|7|NSUBJ 7|5|ACL-RELCL 8|9|MARK 9|7|XCOMP 10|9|IOBJ 11|13|CASE 12|13|DET 13|9|OBL 14|5|PUNCT
+*S1:	okay (.) good . 1856074_1857014
+%mor:	intj|okay adj|good-S1 .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+@End
