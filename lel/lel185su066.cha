@@ -1,0 +1,1266 @@
+@UTF8
+@PID:	11312/a-00065620-1
+@Begin
+@Languages:	eng
+@Participants:	S1 Teacher, S2 Student, S3 Student, S4 Student, S34 Student, S35 Student, SUM Unidentified, S5 Student, S6 Student, S33 Student, S36 Student, SS Unidentified, S37 Student, S24 Student, S7 Student, S8 Student, S30 Student, S31 Student, S9 Student, S38 Student, S10 Student, SU27 Student, S11 Student, S12 Student, S39 Student, S32 Student, S41 Student, S42 Student, S13 Student, S14 Student, S15 Student, S29 Student, S26 Student, S43 Student, S16 Student, S17 Student, S47 Student, S44 Student, S45 Student, S46 Student, S18 Student, S19 Student, S20 Student, S21 Student, S22 Student, S23 Student, SUF Unidentified, SU Unidentified, S25 Student, S48 Student, SU26 Student, S27 Student, S28 Student, S49 Student, S50 Student
+@Options:	CA
+@ID:	eng|MICASE|S1|36;|male|NS||Teacher|JF||
+@ID:	eng|MICASE|S2|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S3|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S4|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S34|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S35|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|SUM|20;|male|NS||Unidentified|UN||
+@ID:	eng|MICASE|S5|20;|male|NNS||Student|SU||
+@ID:	eng|MICASE|S6|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S33|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S36|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|SS|20;||NS||Unidentified|UN||
+@ID:	eng|MICASE|S37|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S24|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S7|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S8|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S30|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S31|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S9|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S38|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S10|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|SU27|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S11|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S12|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S39|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S32|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S41|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S42|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S13|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S14|20;|male|NNS||Student|SU||
+@ID:	eng|MICASE|S15|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S29|20;|male|NRN||Student|SU||
+@ID:	eng|MICASE|S26|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S43|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S16|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S17|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S47|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S44|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S45|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S46|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S18|20;|male|NNS||Student|SU||
+@ID:	eng|MICASE|S19|20;|female|NNS||Student|SU||
+@ID:	eng|MICASE|S20|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S21|20;|male|NNS||Student|SU||
+@ID:	eng|MICASE|S22|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S23|20;|female|NNS||Student|SU||
+@ID:	eng|MICASE|SUF|20;|female|NS||Unidentified|UN||
+@ID:	eng|MICASE|SU|20;||NS||Unidentified|UN||
+@ID:	eng|MICASE|S25|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S48|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|SU26|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S27|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S28|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S49|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S50|20;|male|NS||Student|SU||
+@Media:	lel185su066, audio
+@Date:	04-OCT-1999
+@Situation:	Lecture Hall, Business School
+*S1:	can you &-uh give your attention to [/] &-uh to Dan for a moment ? 1545_4750
+*S2:	&-uh once again I'm your section rep [: representative] my name is Daniel Cohen (.) just wanted to remind you &-uh what's going on in SGA . 7756_12804
+*S2:	I'm gonna send out an email &-um I was looking to do it today but it might be tomorrow just to let you know (.) general email but tomorrow (.) at four thirty in Hale Auditorium there's gonna be the forty second annual business leadership awards ceremony . 12925_23621
+*S2:	that's four thirty (.) in Hale . 23802_25744
+*S2:	Sam Zell (.) of the Sam Zell and Robert Lurie (.) Institute for &~en Entrepreneurial Studies will be presenting (.) a section on &~entrepreneuria entrepreneurialship@n (.) one oh [: zero] one (.) and &-um student government just wanted everyone to know about that and &-uh try to attend that . 25845_38804
+*S2:	so it's four thirty tomorrow in Hale Auditorium (.) and &-um go check it out (.) it should be very interesting . 38605_45316
+*S2:	it's the forty second annual (.) leadership +//. 45337_48321
+*S2:	business leadership award . 48342_49383
+*S2:	thank you . 49384_50044
+*S2:	(0.5) .
+*S1:	&-uh okay before we get started today &-uh with (.) a few announcements regarding class and also &-um &-uh &-uh the material we're gonna cover . 57455_66084
+*S1:	&-uh you'll notice there's some microphones here at the front of the room (.) and that's because &-uh for today's class we're being &-uh taped for a &~veri very special project that's going on here at the University of Michigan . 66385_78261
+*S1:	it has nothing to do (.) with your grades . 78382_80184
+*S1:	it has nothing to do with what's going on at the Business School . 80165_82651
+*S1:	it hasta do with a very special &~daya database &-um that they're putting together here . 82612_87164
+*S1:	and to tell you a little bit about that &-uh Janine is going to explain why &-uh we've been chosen to do this thing . 87285_93382
+*S1:	&=micase_recording_announcement .
+*S1:	just a few reminders . 188430_190374
+*S1:	due dates . 239005_239665
+*S1:	today by five PM your classified ads are due . 239846_243031
+*S1:	&-um the individual writing assignment is due Friday at five . 242691_246497
+*S1:	&-um couple of &~re &-uh responses to some questions I've gotten . 246779_250204
+*S1:	you can (.) respond to the questions as questions or you could write your essay just responding to the three questions or you can put it together as an integrated essay (.) without saying that this is the (.) plot for one this is two and this is three . 250605_262244
+*S1:	so whichever one enables you (.) to come up with the best argument (.) how to make the best case for what you're arguing (.) please follow that format . 262345_269356
+*S1:	whichever works best for you &-um the other thing is you can use materials through Wednesday's class . 269597_274344
+*S1:	so &-um and all of those topics are listed +//. 275285_278315
+*S1:	again (.) you gotta be careful not +//. 278477_280564
+*S1:	you can't possibly use every single concept we've covered &-uh choose a select few that you want to use &-um that will enable you to &-uh make the best diagnosis and [/] &-um and best plan of action . 280305_292024
+*S1:	another point of clarification (.) in terms of (.) write+ups of case questions (.) you're given prep questions for every case we cover that's to help you prepare for class . 294375_303621
+*S1:	I don't expect those to be handed in (.) except if I announce in advance that I want them (.) alright ? 303981_308944
+*S1:	&~an and (.) then you'll be given <your automatic> [/] &-um your automatic credit for doing it if you turn them in . 309305_314584
+*S1:	we do highly suggest that you write them up (.) for class it enables you to prepare (.) you then have a record (.) of the case (.) for your notes for later when you go back to do assignments &-uh but for example today and Wednesday (.) I do not expect you to hand in write+ups of the questions . 314605_329344
+*S1:	&-uh for next &~cla class we are going to be focusing on <Stripe and> [?] Space (.) okay ? 329965_335163
+*S1:	that's the case that I want you to focus on again there're prep questions for that (.) then (.) you may (.) &~w wanna just jot this down on your syllabus (.) pages sixty nine through seventy three <in the> [/] in the (.) Presiding Motivating Jobs that +//. 335385_347564
+*S1:	those are the pages you wanna focus on just skim the rest (.) (be)cause we're gonna be focusing on the job characteristics model (.) and also the Lawlor reading Choosing an Involvement Strategy . 347365_356157
+*S1:	so that's where you wanna focus your attention is on (.) pages sixty nine through seventy three in the Involvement yeah ? 356658_361464
+*S3:	&-um as far as the writing assignment's concerned &-uh if we use (.) like the (.) course pack as sources do you want them documented like ? 361445_367533
+*S1:	no you do not (.) you do not have to give me &-um elaborate footnotes or a bibliography for what you use in your individual writing assignment . 367394_374404
+*S1:	but if you do use an article (.) just put like (.) the author's name in parentheses (.) say where you're getting it from don't just say &-um as the course pack says (.) I need to know where you're taking something from (.) I don't need elaborate footnotes the key is (.) to focus on (.) the &-uh managerial diagnosis . 374805_390004
+*S1:	so focus on sixty nine (.) through seventy three +... 391565_394589
+*S1:	so what are we gonna cover today ? 397514_398915
+*S1:	today's class (.) is one of two on motivation . 398956_401679
+*S1:	we're going to &-uh look at (.) motivation in the workplace . 401800_405144
+*S1:	&-uh today we're gonna look in particular at (.) external sources (.) of motivation that is (.) what other than the content of the job (.) can motivate people to do a good job at work and to (.) deliver the sort_of performance you're looking for ? 406065_420004
+*S1:	Wednesday <we'll look a> [//] &~mor we'll look more closely at (.) how you can structure the content of tasks so that they're motivating . 421445_427396
+*S1:	we'll look at the internal components of the work (.) for how you motivate . 427397_430764
+*S1:	&-um and I'm gonna introduce (.) multiple frameworks many of which &~yo you read about for today (.) and then we'll apply expectancy theory (.) to the case of Hauser Foods . 431105_439544
+*S1:	so (.) that's where we're going to &-um focus attention (.) where I'd like to start though is on something that I think hits home (.) which is grades right ? 441045_449664
+*S1:	if you think about money in the workplace (.) grades is a little bit (.) like the equivalent of that (.) for students in a university (.) and here are two points of view about the effectiveness of grades as a motivator David Reisman Ford Professor of Social Sciences Emeritus at Harvard University says (.) when the freshman seminar program was inaugurated (.) I was one of its chief defenders and argued successfully (.) that it should be ungraded . 449665_458344
+*S1:	faculty members who opposed this said that without evaluations (.) students would get by with shoddy work . 473235_478879
+*S1:	I didn't think so . 479140_480180
+*S1:	the freshman seminar and the senior thesis are the two great opportunities for Harvard students to really get engaged . 480260_485604
+*S1:	I sometimes ask an undergraduate (.) did you take a freshman seminar ? 486085_489413
+*S1:	quite often the answer is no it's one less chance for an A . 489716_492964
+*S1:	so there's Reisman's point of view (.) questioning (.) the impact of grades and here's Robert Cole (.) what he hasta say &-um after attending the University of Michigan Cole who attended the University of Michigan recalls his choice of a major . 493805_509524
+*S1:	in my first literature course in college (.) I thought I'd written a damn good paper on Homer's Odyssey . 509845_514794
+*S1:	I got a c@l minus on my sixth paper I got an a@l minus (.) and I was so proud of myself . 515055_519764
+*S1:	looking back I realize that the professor could've given me a@ls on all six papers (.) but if he'd done that I wouldn't (ha)ve studied literature . 520215_526640
+*S1:	I would have felt literature must be for idiots if I can spend three hours on a paper (.) and get an a@l minus . 527041_532044
+*S1:	so there Cole's suggesting right that grades are in fact an effective motivator they get you to focus (.) on the task at hand they've developed (.) his (.) love for literature whereas Reisman says (.) oh you know grades really displace people's attention to this great opportunity to [?] the freshman seminar (.) so I'm curious (.) what's your sense of grades ? 533005_543573
+*S1:	is there too much emphasis on grades here ? 553305_555448
+*S1:	or do you think that they're a critical motivator for learning ? 555870_558254
+*S1:	what's your sense ? 558856_559677
+*S1:	any opinions ? 560960_561621
+*S1:	any thoughts ? 561722_562382
+*S1:	Michael ? 562884_563384
+*S4:	&-um I think they're a good motivator (.) I think it &-uh brings out competition (.) in our environment and &-um pushes kids to like strive and be the best +/. 563345_572338
+*S1:	mhm +/.
+*S4:	+, you know without (th)em (.) I would probably do like (.) half as much . 572760_575964
+*S1:	mhm (.) &~jus other thoughts ? 579095_579815
+*S1:	Melissa ? 579855_580355
+*S34:	&-um I think they're a really good motivator I was in the Residential College my first two years (.) and I totally slacked off (.) because we got evaluations and we didn't get grades . 580155_590042
+*S1:	&~d does everybody know what goes on in [/] in the RC ? 590302_592483
+*S1:	&~wh why don't you explain a little bit . 592684_594124
+*S34:	you just get pass fail (.) and then you get a little written (.) explanation as to what (.) you do in the class and then how (.) you personally perform in there . 594245_603684
+*S34:	so I personally like totally slacked off (.) because I knew I wasn't getting a grade in the course . 604705_613837
+*S1:	so +/. 613698_614198
+*S1:	+, <we [/] we> [?] +/.
+*S1:	+, good [?] (.) like (.) points of view here that say yeah they're [/] they're a crucial motivator . 613738_617142
+*S1:	Emily ? 617463_617963
+*S34:	&-um I think it really &~depen depends on the individual because I know for me &-um I like to learn just to learn and +/. 618865_626044
+*S1:	uhuh +/.
+*S34:	+, I get pleasure out_of that (.) and so when there's grades and (.) that puts a_lot_of &-um it puts a_lot_of pressure that I don't need and I think it detracts from learning sometimes (.) so I think it really depends on whether you're (.) already a very motivated individual (.) or whether you need (.) like external motivation . 626245_642724
+*S1:	mhm .
+*S1:	so (.) you've just suggested that there are (.) remember back to the &-uh second class ? 643545_648192
+*S1:	individual differences in how we're going to react to the exact same (.) type of motivation . 648313_652961
+*S1:	other thoughts about this ? 653502_654724
+*S1:	Dan ? 654464_654964
+*S35:	&-um I think grades are definitely a motivator (.) but I don't know that they motivate (.) towards the right behavior . 655625_660498
+*S1:	like what ? 660740_661461
+*S1:	Kim [?] +/.
+*SUM:	yeah +/.
+*S1:	+, any thoughts about ? 661362_662303
+*S35:	well I think there's &-um it's definitely possible to &~m with so much emphasis on grades you can motivate yourself to do something to get a grade without (.) actually learning (.) which is what the grade is supposed to make you do . 662455_674763
+*S1:	so +/. 674683_675183
+*SUM:	focusing xxx +/.
+*S1:	+, it's called +//. 674863_677404
+*S1:	does anyone (.) know what that's called ? 677495_679217
+*S1:	Tariq ?
+*S5:	rewarding A while hoping for B . 679297_681460
+*S1:	yeah so we have the folly going on there and then there's also (.) there's another term that was used in your reading anyone (.) have any thoughts about that ? 681320_687549
+*S1:	there's something that they [/] they talk about goal displacement right ? 687930_691054
+*S1:	that the grade is there to try and reinforce (.) try and motivate a certain type of behavior and instead of (.) learning the stuff what you're really (.) reinforcing is getting the grade . 691105_699831
+*S1:	that the grade is there to motivate a certain type of behavior . 700111_702393
+*S1:	other thoughts about this (.) how you feel ? 702493_704354
+*S1:	Kelly ? 704334_704834
+*S6:	I think sometimes the grade is too like it may +/. 705135_708396
+*S1:	just speak up . 707957_708637
+*S6:	+, oh (.) I think +/. 708177_708737
+*S6:	+, sometimes with grades it may (.) influence the way you think about a class like (.) if you're sitting in lecture and you really enjoy the class but you take the first exam and you get a C or a D on it +/. 708397_716562
+*S1:	+, uhuh +/.
+*S6:	+, all of the sudden you hate the class and you'll never take another class in that subject again . 716482_719924
+*S6:	whereas if you didn't have the grade you may be more apt to say well I really enjoy the material (.) I'll sit and listen (.) <to some> [?] more . 720275_725744
+*S1:	so (.) then (.) there's taking what (.) Emily said one step further which is it's not just that it distracts you when you're doing it but like if you really love it and then you get a bad grade +/. 726145_735258
+*S6:	it discourages you .
+*S1:	+, your attitude changes . 736341_737542
+*S1:	Beth ? 738484_738984
+*S33:	I don't think that (.) the (.) grades necessarily reflect (.) learning (.) either like I don't think they're a good reflection . 739185_744202
+*S33:	in classes where I've gotten you know like a [/] a b@l minus or something I feel like I've learned far (.) more over the course of the class than perhaps something where I went in with (.) knowledge already and just could ace the exam without even (.) listening (.) I don't feel like I learned anything in that class so (.) I don't know as I should be rewarded (.) I +/. 744725_761064
+*S1:	mm +/.
+*S33:	+, mean yeah I knew the material but did I really learn anything ? 760605_764530
+*S33:	no . 764490_764990
+*S1:	mhm so who &~n so grade +//. 764570_765631
+*S1:	it's not clear what grades are necessarily rewarding or even motivating Rich ? 765412_769317
+*S36:	I think that a concrete example of this like goal displacement thing is that (.) like you look at someone's GPA . 769478_774384
+*S36:	the concept of a GPA presupposes that all classes are created equal . 774965_778570
+*S36:	but what you have at Michigan especially is that people actively seek out the absolute easiest classes in the school (.) &=laughs because they know they'll get an A in those classes . 778591_786144
+*S36:	and &~th &~n and in doing so they [/] they're removing you_know the challenges away from their academic experience and I think that's at the sense where (.) grades just you know (.) ruin things . 786525_795556
+*S1:	so wait a second . 795517_796397
+*S1:	how'd all of you (.) end up (.) here at the Business School where +//. 796538_799742
+*S1:	how do we treat grades here at the Business School ? 799422_801524
+*SUM:	well +/.
+*S1:	+, I'm no (.) I'm (.) it's . 802705_804066
+*S4:	well if you look +//. 803967_804908
+*S4:	even if you wanna get into the Business School for example I mean this is a_lot_o(f) the times the way they do it they padded their GPA with (.) you know . 804608_810839
+*SUM:	well [?] .
+*SS:	xxx .
+*S1:	go ahead +...
+*S1:	go on .
+*S1:	Jason ? 811261_811761
+*S37:	if you talk to like the admissions people like that's not what <they say> [/] they say that (.) they look for the people that take the strong classes and I know for myself that [/] that's not true (be)cause I (.) barely took any (.) easy classes I took maybe (.) one easy class that's considered an easy class and (.) I didn't get all a@ls and &-uh like I (.) did poorly in a_lot_of classes but +/. 813285_831164
+*S1:	mhm +/.
+*S37:	+, I was still +//. 831345_832025
+*S37:	I still got in here just because I took (.) a hard schedule . 831966_834789
+*S1:	mhm (.) so it's schedule grades (.) other things ? 834870_837875
+*S1:	David ? 837595_838095
+*S24:	&-uh mine was (.) more of the [/] the improper motivation because all through +//. 837715_840880
+*S24:	like even for a test (.) you studied very hard but then like often right after the test (.) I mean (.) next couple of days I won't even know the information that xxx &=laughs . 843695_853542
+*S24:	it's totally gone out_of my life . 853182_856624
+*S1:	but that never happens in organizational behavior . 856605_858888
+*S24:	no +/.
+*S1:	+, &=laughs never . 860171_860671
+*S1:	other thoughts ? 860812_861472
+*S1:	Tariq ?
+*S5:	&-um just to take a stab at the Business School again &-um &=laughs we already +//. 861353_865579
+*S5:	&=laughs like they say they take the best students alright ? 866422_868364
+*S5:	you've got the best students (.) but the first thing they tell you when you come here is that (.) most of you are gonna get a b@l minus or a b@l flat . 868125_873212
+*S5:	I mean (.) you're taking the best students (.) and you're telling them that all of you are gonna get different grades +/. 873513_877398
+*S1:	uhuh +/.
+*S5:	+, where's the question of (.) me (.) being rewarded for what I am ? 877680_881204
+*S1:	+, uhuh +/.
+*S5:	+, rather than me being placed in one bell curve and say hey you're there (.) you know ? 881185_885089
+*S5:	where's the reward factor ? 885030_886171
+*S5:	I work my +//. 886432_887292
+*S5:	weekends I work Sundays but I'm not going to get rewarded because I know that (.) there's a curve that's facing me you know (.) it's not me +/. 888154_894142
+*S1:	+, uhuh +/.
+*S5:	+, so grades don't really reflect my effort . 894142_896084
+*S1:	so (.) it's (.) suggesting that maybe grades aren't the best motivator especially when you get to the Business School Jessica ? 896465_901452
+*S7:	yeah I was gonna say that (.) same thing (.) that he said (.) when you have like a median that could be a median (.) you can work your (.) butt off and you're not gonna &~g get +//. 901192_909604
+*S7:	nine ninety five could be a b@l minus (.) if everyone knows it so (.) it takes the emphasis away from like (.) you knowing it to like you concerned with if everyone else knows it (.) and it's +/. 909265_917896
+*S1:	uhuh +/.
+*S7:	+, it does the opposite almost it's like +/. 918238_920120
+*S7:	+, I mean <I could study this much> [/] I could study this much and I'll still get the same grade . 920020_923164
+*S1:	so it can have like (.) some dysfunctional effects after all . 923345_926891
+*S1:	other thoughts Mike ? 926892_927873
+*S3:	I also think it depends on &-um how it's graded (.) like whether it's objective or (.) subjective . 928175_932803
+*S3:	(be)cause I know that like if something's like cut and dry (.) you_know such as like &~a an economics answer like if you &~n +//. 933605_939034
+*S3:	I [/] I think grades could be a good motivator (be)cause you're actually learning the information and like (.) if you put (.) right answer you're gonna get (.) the better grade . 939335_944844
+*S3:	whereas (.) if you write a paper which is like graded (.) you_know based on your (.) teacher's interpretation of your paper and you may think it's like really +/. 945005_951633
+*S1:	mhm +/.
+*S3:	+, great and your teacher may [?] (.) not think the same way and I think that [/] that also causes like a little problem (.) (be)cause (.) as far as like (.) grades are concerned +/. 951754_959824
+*S1:	+, mm +/.
+*S3:	+, (be)cause if you get the grade you're not expecting on the paper which +//. 959805_961968
+*S3:	you feel like how +//. 962571_963512
+*S3:	who is that person to like judge my work +/. 963453_965717
+*S1:	+, mhm +/.
+*S3:	+, you know based on +//. 965758_966820
+*S3:	these are my thoughts +/. 966420_967361
+*S1:	+, mhm +/.
+*S3:	+, and like I don't appreciate you . 967222_968764
+*S1:	<so there> [/] so there's some situational factors that come into play (.) like whether you're at the Business School (.) whether it's a subjective (.) so+called subjective (.) examination of your abilities (.) or whether it's an objective test where there's data and a right or wrong answer . 969645_983624
+*S1:	so one of the reasons (.) that (.) we introduce motivation that way is because (.) you day to day experience with grades what often happens in the workplace which is (.) you know there's this one type of motivator +//. 984185_995401
+*S1:	typically in the workplace it's money +//. 995542_997344
+*S1:	that we think can deliver all sorts of results that we're after . 997855_1001458
+*S1:	and it (.) in fact turns out (.) that maybe it has some (.) consequences we didn't expect . 1001839_1007164
+*S1:	so we wanna be (.) particularly careful (.) in thinking about motivation (.) in thinking about (.) what we use to motivate people (.) and in thinking about (.) what sorts of things we wanna motivate . 1007465_1018344
+*S1:	and we'll look (.) carefully at the Hauser Foods case &-um in thinking about those questions . 1018505_1023936
+*S1:	but (.) let me give you just a brief overview (.) of motivation . 1023876_1027583
+*S1:	the first question you wanna answer when you're a manager (.) when you're in an organization is you wanna understand (.) what are people being motivated to do ? 1028705_1036516
+*S1:	are people motivated to do the tasks that we seek (.) them to do ? 1036437_1041083
+*S1:	right ? 1041084_1041584
+*S1:	so we first wanna be able to detect motivation and there are three questions you wanna ask (.) when you wanna know (.) if people are motivated or not . 1042185_1049974
+*S1:	the first one is direction right ? 1049955_1051797
+*S1:	where is their effort directed ? 1051597_1053219
+*S1:	what tasks are getting done ? 1053660_1055582
+*S1:	right ? 1055763_1056263
+*S1:	this (.) basic thing (.) where is their effort directed ? 1058815_1061356
+*S1:	the second (.) is amplitude right ? 1061637_1063899
+*S1:	how much effort are they devoting (.) to a particular task ? 1063779_1068102
+*S1:	how much of a task is getting done ? 1068123_1070264
+*S1:	that's the second diagnostic question when we wanna figure out if people are motivated (.) or not (.) to do something that we want (.) that we want them to get done . 1071225_1080698
+*S1:	finally persistence (.) right ? 1080699_1082761
+*S1:	how long does their effort last ? 1083222_1085104
+*S1:	how long are they doing a particular task ? 1086525_1088967
+*S1:	okay those are the three (.) questions for (.) detecting whether in fact (.) what we want to motivate (.) is being motivated right ? 1088968_1096558
+*S1:	we want a particular task to get done (.) we wanna ask those questions . 1097040_1100784
+*S1:	now why do you care about motivation right ? 1100845_1102947
+*S1:	if a task is getting done or people are performing (.) why do you really care about motivation ? 1102607_1107093
+*S1:	well the reason is (.) quite simple performance (.) we tend to believe (.) is a function (.) of motivation (.) and skill . 1107414_1114403
+*S1:	right ? 1114544_1115044
+*S1:	people can be equipped to do a task but if they're not motivated (.) who cares how qualified they are they won't get it done . 1115065_1121014
+*S1:	so on the one hand if we want tasks performed (.) we wanna know about motivation (.) but we also care about people right ? 1120995_1127444
+*S1:	we also care that people (.) are satisfied in the jobs that they're doing . 1127285_1131150
+*S1:	and so (.) the way to make sure that they're satisfied (.) is to motivate them appropriately . 1132512_1136978
+*S1:	so how do you start to think about motivation ? 1138481_1140724
+*S1:	and let me introduce (.) multiple frameworks (.) all of which you read about for today (.) in the chapter overview (.) and there're (.) there are three categories of frameworks <that I> [/] &-um that I talked about . 1140605_1153404
+*S1:	&-uh the first focus is on needs that is the way you motivate people is you find out what their needs are (.) and then (.) you address those needs . 1153785_1161997
+*S1:	and the extent to which you can address those needs (.) will motivate (.) their behavior . 1162278_1166524
+*S1:	the second looks at (.) an implicit calculation that models human behavior (.) as though there's this implicit calculation going on within people's brains (.) and the third says (.) well you need to put certain conditions into place within an organization . 1166865_1179264
+*S1:	and when you put those conditions into place (.) you'll be able to motivate folks . 1179545_1183543
+*S1:	so the needs (.) frameworks &-um one of them (.) very popular one (.) is &-uh Abraham Maslow's hierarchy of needs the idea is (.) you need to take care of people's needs (.) at the lowest level (.) physiological needs (.) before you then address (.) higher level needs like safety or security's next (.) then after that there're social needs (.) right ? 1183665_1203835
+*S1:	esteem needs and self-actualization there's this pyramid in your reading (.) the idea is (.) people need to have their (.) most basic needs taken care of you take care of those first (.) and then you move up the ladder and typically within an organization (.) it's the higher level needs that we need to address . 1204005_1219004
+*S1:	right ? 1219375_1219875
+*S1:	now (.) unfortunately though Maslow's hierarchy is incredibly appealing there's been no empirical research supporting it . 1220116_1228166
+*S1:	now (.) Persberg came along and said (.) well there's really (.) two different types of needs . 1228407_1234554
+*S1:	we've got things that are called hygiene factors (.) and things called motivators . 1234925_1239030
+*S1:	hygiene factors (.) are the things that hafta be in place (.) for people (.) not to be dissatisfied . 1239792_1246040
+*S1:	so pay attention there to the double negative right ? 1246322_1248664
+*S1:	the idea is (.) the more of these things you have (.) doesn't motivate people (.) but you need a certain threshold level of these hygiene factors (.) in order for people not to be dissatisfied . 1248605_1258082
+*S1:	right ? 1258283_1258783
+*S1:	this will just keep them from being &-um upset and disgruntled so (.) things like (.) believe it or not (.) salary (.) or work policies (.) certain things hafta be in place for people not to be dissatisfied . 1259555_1270324
+*S1:	but then (.) after that (.) you can't necessarily motivate people (.) with more of those hygiene types (be)cause you then have to rely on the motivators . 1270825_1278863
+*S1:	so motivators include things like the way you design (.) the job or responsibility the more of them you give people the more you can motivate (.) the kinds of performance that you want . 1279645_1288918
+*S1:	finally &-uh David McClellan (.) a social psychologist +//. 1289800_1292743
+*S1:	and I [/] I talked about his theory when we discussed individual differences but he says (.) well people differ on their need for achievement their need for affiliation and their need for power . 1293285_1302117
+*S1:	and you should identify what people's different individual needs are (.) where're they +//. 1302518_1306964
+*S1:	who's strong in a need for affiliation ? 1306915_1308695
+*S1:	you know what ? 1309156_1309876
+*S1:	it might be best to give them a job (.) where they can (.) satisfy that need they'll be more of a +//. 1309516_1314499
+*S1:	motivated to do it . 1314119_1315540
+*S1:	right ? 1315620_1316120
+*S1:	people who are high on the need for achievement (.) set out really (.) challenging goals for them . 1316121_1321364
+*S1:	right ? 1321604_1322104
+*S1:	need for power you might wanna be able to show somebody (.) how (.) the better job that they do the more control the more authority you'll give them . 1321915_1328764
+*S1:	so identify people's individual needs (.) and then give them the opportunity (.) to achieve (.) and to meet those needs now (.) implicit calculation in [?] these theories . 1328725_1337504
+*S1:	and &-um I'm gonna give you a handout (.) <at the> [//] &-uh towards the end of class with &-uh models of these theories on them . 1337865_1344075
+*S1:	the idea here is not that people explicitly are systematically making these sorts of calculations . 1343995_1349243
+*S1:	the idea is rather (.) we can model their behavior (.) in light of (.) the calculations that are going on in their minds . 1349705_1356397
+*S1:	so for example there's equity theory . 1356839_1358982
+*S1:	right ? 1359003_1359503
+*S1:	the idea with equity theory is that somehow I'm gonna be motivated (.) by the extent to which (.) I'm calculating (.) what I'm getting (.) in return for my effort compared to what other people are getting in return for their effort . 1360165_1372864
+*S1:	right ? 1372704_1373204
+*S1:	so if I'm getting paid a_lot_of money (.) for the effort I'm putting in and I see that other people (.) are getting paid a_lot less (.) for the effort they're putting in (.) I'm gonna really increase my effort (.) (be)cause I wanna see it (.) as (.) being somewhat equitable . 1373425_1386882
+*S1:	now (.) the reverse happens . 1387003_1388384
+*S1:	if I see people (.) doing the same effort (.) putting in the same effort I'm putting in (.) right ? 1388605_1394032
+*S1:	the input is the same (.) and their outcome is a_lot bigger they're getting a_lot more for it (.) I'm gonna start to reduce my effort . 1394414_1401584
+*S1:	(be)cause I wanna even the scales right ? 1402325_1404026
+*S1:	I'm calculating somehow in my mind (.) that (.) it should be an equitable distribution the outcome (.) compared to the input (.) should be the same for me as it is for others . 1403947_1413540
+*S1:	so that's (.) equity theory there's +//. 1413400_1416384
+*S1:	expectancy theory is another sort_of way (.) another sort_of (.) calculation model (.) that we'll talk about and apply to Hauser Foods we'll talk about that a little later (.) but the final (.) framework you might think about (.) when you consider motivation (.) is putting in place (.) the appropriate set of conditions (.) right ? 1416235_1434984
+*S1:	you can either set up (.) goals , just establish goals . 1434845_1439271
+*S1:	doesn't make a difference what people's individual differences are . 1439071_1442015
+*S1:	who cares what the calculations are that are going in their minds ? 1441895_1444618
+*S1:	set out (.) challenging goals (.) and that can motivate behavior . 1444719_1448344
+*S1:	or alternatively there's the idea (.) that if we set up the right set of reinforcements (.) the right set of (.) punishments (.) and rewards again it doesn't make a difference how people differ (.) doesn't make a difference what they're calculating . 1448405_1458844
+*S1:	figure out what behavior you want (.) reinforce it with punishments or rewards . 1459586_1463382
+*S1:	(0.5) so regardless of what framework you use (.) and the key in thinking &-uh about motivation is to use multiple frameworks (be)cause the more frameworks you have (.) or if you (.) rely on a variety of frameworks (.) it enables you to address more problems . 1469705_1483763
+*S1:	right ? 1484424_1484924
+*S1:	and it &~e enables you to address problems (.) in a varieties of ways . 1484705_1488313
+*S1:	(be)cause no one solution (.) is going to take care of all problems . 1488154_1491903
+*S1:	and you wanna be able to look at certain managerial problems certain motivational problems (.) through a variety of lenses (.) so you can attack a problem (.) effectively now (.) when you're thinking about motivation frameworks (.) a_lot_of them (.) concentrate on carrots right ? 1492225_1506364
+*S1:	on rewards some of them focus on sticks on using punishments (.) and you wanna be careful (.) to make sure you're paying attention to both punishments and rewards . 1506105_1514404
+*S1:	and you wanna (.) make sure that you diagnose a situation to determine (.) well (.) what kind of behavior's being punished ? 1515565_1521599
+*S1:	what kind of behavior's being rewarded ? 1521440_1523163
+*S1:	and also (.) pay attention to whether (.) this is a theory or your approach is cognitive in nature (.) are you taking stock of the thoughts that are going on in people's minds and how they might (.) be evaluating the situation ? 1523505_1534724
+*S1:	or are you (.) applying a behavioral theory like reinforcement theory which is (.) who cares what's going on in people's brains ? 1535265_1541683
+*S1:	all you care about is (.) look for the behavior that you wanna reinforce (.) set up the appropriate rewards and the appropriate punishments (.) reinforce the behaviors (.) and you'll get what you're looking for . 1542185_1552840
+*S1:	and important [/] important [/] important (.) right ? 1553682_1555924
+*S1:	pay attention to individual differences that's why you want multiple frameworks people aren't going to be motivated (.) by the exact same thing right ? 1556205_1564024
+*S1:	they're going to be motivated (.) by a variety of different things so you want multiple lenses (.) for trying to approach (.) motivation (.) <when you have a> [/] &~w when you have a large workforce (.) or even a small workforce . 1563885_1577102
+*S1:	you motivate it . 1577703_1578884
+*S1:	now (.) you're going to get to something called principle agent theory . 1578705_1582131
+*S1:	when you get to business economics and there (.) the magic bullet is going to be (.) set up the right incentives . 1582393_1587984
+*S1:	now that's a very powerful theory but what I want you to remember is (.) it's one of many theories (.) that exist (.) for how you motivate behavior . 1588785_1595974
+*S1:	and you never wanna lose track of the variety of ways (.) of looking at motivation . 1596175_1600220
+*S1:	if you were Brenda Cooper . 1600762_1603104
+*S1:	what are you gonna do in this situation ? 1603335_1604696
+*S1:	any thoughts ? 1605557_1606198
+*S1:	Cheol ?
+*S8:	I think &-um first thing she should do is [/] is to +//. 1607680_1611564
+*S8:	(be)cause they kept emphasizing that &-um Jay (.) the guy that headed [/] headed the Florida (.) team was (.) one of them . 1611765_1618623
+*S8:	so I think she needs to somehow gain their trust (.) by (.) either convincing them that (.) it's not in [//] you_know (.) to her advantage to (.) sell them out to the upper management (.) and therefore get (.) some information about how the Florida team manages to (.) keep their sales (.) and then (.) do that for the rest of her district +/. 1619185_1641705
+*S1:	uhuh +/.
+*S8:	+, so that (.) the [/] &-uh the results can be like (.) more attributable to her . 1642105_1646831
+*S1:	mhm .
+*S1:	&-uh okay anybody here &~w wanna play Jay ? 1647453_1650076
+*S1:	anybody here from the Florida sales team ? 1651038_1652980
+*S1:	anyone ? 1652880_1653380
+*S1:	okay . 1654603_1655103
+*S1:	go ahead (.) Brenda (.) you're having a conversation with Jay . 1657365_1660608
+*S1:	you gotta get +//. 1660769_1661529
+*S1:	you have a plan of action go ahead . 1662231_1663952
+*S1:	you have some ideas let's see the follow+through . 1664133_1665534
+*S8:	&-um so Jay how do you (.) keep your sales &-uh ten percent above the prime (.) throughout the year ? 1666475_1673306
+*S3:	good teamwork we work together +/. 1673988_1675449
+*S8:	teamwork +/. 1675390_1675890
+*S3:	+, we stay (.) in contact (.) that's about it . 1676652_1678354
+*S8:	come_on Jay (.) you know (.) &=laughs I'm one of the guys (.) &=laughs xxx you know &-uh exactly (.) tell me a little more about how you do that . 1679676_1688154
+*S3:	&-um I don't know you know we [/] &-uh we cover for each_other we make sure we get on each_other's &-uh butts per_se and you know (.) make sure everyone's getting the job done (.) help each_other out &=background_noise <you know> [?] helpful hints . 1688515_1698291
+*S8:	you don't think I'm gonna sell you out do you ? 1697971_1699593
+*S3:	sell us out to who ? 1699253_1700294
+*S3:	<I don't> [/] I don't understand what you're saying . 1703615_1706638
+*S3:	&=laughs .
+*S1:	hey [?] (.) alright (.) settle down .
+*S1:	so (.) you know &-uh believe it or not this is probably how the conversation would likely start . 1706299_1710363
+*S1:	and that's (.) a good line of attack right ? 1710725_1712727
+*S1:	try and get their trust now there is somebody who knows (.) exactly what's going on down in Florida . 1712387_1718274
+*S1:	right ? 1718825_1719325
+*S1:	and a_lot_of you are gonna go off you're gonna become (.) maybe investment bankers or consultants or you may manage organizations (.) you may become lawyers (.) you're gonna have access to confidential information right ? 1719305_1729934
+*S1:	confidential information someone's taken you (.) in (.) and counted on you (.) counted on your honesty and your secrecy . 1730116_1737393
+*S1:	and yet you know that if you share that information (.) a much (.) larger number of people (.) are going to benefit from that information . 1737715_1745064
+*S1:	so suppose you're the researcher (.) hired by Columbia University you're just down there doing research (.) what are you gonna do with that information ? 1745565_1752194
+*S1:	what do you think you'd do in this situation ? 1752445_1754027
+*S1:	any thoughts ? 1754088_1754788
+*S1:	Danielle ? 1754749_1755249
+*S30:	well since it's confidential you can't (.) she can't (.) go to Brenda Cooper but (.) what she can do (.) is in talking to the people in Florida (.) she can kind_of convince them that (.) Brenda Cooper isn't out to do +//. 1757785_1770094
+*S30:	to (.) harm them she just wants to work with them to motivate them to be better salespeople . 1770235_1774818
+*S1:	<yell out> [?] again (.) go ahead (.) let's [/] let's hear it . 1774538_1777619
+*S1:	hear it .
+*S30:	I'm starting ? 1777159_1777720
+*S30:	okay . 1777380_1777880
+*S1:	yeah you're [/] you're you're the researcher go ahead +/. 1778220_1782763
+*S3:	<and who am I> [?] ?
+*S1:	+, Jay .
+*S3:	+, alright [?] +/.
+*S1:	one more time . 1782583_1784704
+*S1:	how's this gonna go ? 1785055_1787056
+*S30:	well I know that you have (.) a very low level of trust for Brenda (.) and the (.) senior management but really what they're +//. 1786616_1792720
+*S30:	they're not out to punish you or to harm you (.) they just want Hauser Foods to be one of the better companies in the industry . 1792480_1797944
+*S30:	and so by cheating them and not trusting them (.) you're slowing down the progress of Hauser Foods so (.) really there's nothing to fear there . 1798845_1807444
+*S3:	yeah but see I'm [/] I'm getting paid with a little bitty salary that I get (.) rewarded based on my (.) you_know performance here as our little group employment . 1807595_1814664
+*S3:	so (.) why would I jeopardize (.) you_know having our sales get (.) bumped up next year and not being able to meet our goals and not getting paid while the people in the head office (.) you_know get paid the same regardless of (.) you_know how (.) we perform ? 1815165_1826824
+*S3:	so (.) we're gonna take care of ourselves and (.) screw the company . 1826825_1830403
+*S3:	&=laughs .
+*S1:	go ahead .
+*S31:	<if I> [/] if I were Brenda I think I would &-uh push to have their compensation switched instead of having (.) them compensated based on &-um the amount they exceed their [/] their sales plan every year (.) I would have them (.) compensated like solely on commission (.) so based on how much (.) like how many units they sell +/. 1834465_1853524
+*S1:	uhuh +/.
+*S31:	+, that way they're encouraged some more instead of just selling above (.) the sales plan . 1853735_1857801
+*S1:	+, ah +/. 1857942_1858442
+*S31:	+, and that way the sales plan isn't changed . 1858042_1859644
+*S1:	so you might think about starting to tinker with [/] with how they're compensated so let's start to &-uh &=writing:board let's start to investigate the roots of this problem right ? 1859825_1874524
+*S1:	forget about Brenda (.) forget about the Florida sales team (.) for now . 1875225_1879009
+*S1:	let's think about Hauser Foods okay ? 1878569_1880792
+*S1:	you're Hauser Foods Company you're the senior management (.) what are your objectives ? 1881213_1884737
+*S1:	what do you want ? 1884758_1885678
+*S1:	what is it you're after here ? 1885819_1887280
+*S1:	what do you want ? 1887281_1890104
+*S1:	Brady ? 1889895_1890395
+*S9:	xxx increased demand for your product as_well_as &-uh diversify into other (.) lines (.) besides just baby food . 1889995_1900902
+*S1:	increase demand what was the second thing ? 1901082_1902963
+*S9:	&-um diversify your &-um market . 1902643_1904324
+*S1:	diversify your market . 1904735_1905995
+*S9:	with (.) other products .
+*S1:	&=writing:board what other things do you want ? 1915723_1917064
+*S1:	Jason ? 1917544_1918044
+*S37:	&-uh you wanna be like (.) the best in your field . 1918405_1920387
+*S1:	&=writing:board what else do you really want if you're this company (.) Damon ? 1929222_1931444
+*S38:	&-uh they wanted new ideas for selling the products . 1931825_1934348
+*S1:	&=writing:board what other sorts of things do they want here ? 1940280_1942283
+*S1:	John ? 1942544_1943044
+*S10:	&-uh it's not explicitly stated but I'm assuming a loyal staff because you depend on them for innovation and product development . 1943115_1948598
+*S1:	&=writing:board other things ? 1948358_1949018
+*S1:	Andrew ? 1948659_1949159
+*SU27:	profits and growth . 1957475_1958515
+*SU27:	<you're basically> [/] you're basically . 1958255_1959796
+*S1:	&=writing:board what other sorts of things do we want ? 1968423_1970024
+*S1:	Daniel ? 1969624_1970124
+*S2:	they want their staff to work a hundred percent (.) at their hundred percent level . 1970395_1973019
+*S2:	to do everything they can do to (.) increase sales . 1973121_1974843
+*S1:	&=writing:board other things that we want here ? 1986135_1987575
+*S1:	good Barry ?
+*S11:	are we assuming that the &-uh senior management has the same desires and interests as the stockholders ? 1989537_1993740
+*S11:	or are we ? 1994160_1994840
+*S1:	well suppose you did assume that ? 1995001_1996562
+*S1:	would that . 1996542_1997182
+*S11:	that seems to be what we're assuming here (.) in this case . 1996802_1998863
+*S1:	yeah (.) and what else (.) what +//. 1998904_2000384
+*S1:	&~i if that's not the case what else do they want ? 2000445_2002515
+*S11:	maybe they want job security +/. 2002317_2003582
+*S1:	ah +/.
+*S11:	+, money .
+*S1:	&=writing:board want some job security . 2017605_2018546
+*S1:	other things that they want ? 2018748_2019931
+*S1:	xxx .
+*S12:	they want the employees to work as a group with really good communication . 2019652_2023342
+*S1:	ah &=writing:board good Mike ? 2023845_2035601
+*S3:	they want their staff to meet the plan no matter what . 2035342_2037624
+*S1:	<meet the plan> [/] &=writing:board meet the plan (.) no matter what . 2038155_2047362
+*S1:	right ? 2047542_2048042
+*S1:	go ahead Andrea ? 2048283_2049103
+*S39:	loyal customer base ? 2049164_2050284
+*S1:	they want (.) they don't just want a loyal staff they also want &=writing:board a loyal customer base . 2050615_2058941
+*S1:	Tariq ?
+*S5:	&-um while they want the staff to (.) meet the &~plan [/] plan and (.) be +//. 2059022_2063084
+*S5:	give hundred percent effort they want perfect paperwork turned in for everything . 2063445_2066629
+*S1:	ah &=writing:board where would we be without paperwork right ? 2066570_2076004
+*S1:	so &=writing:board let's look at Brenda Cooper let's look at her situation (.) what does she really want ? 2076185_2087322
+*S1:	what is it that she wants ? 2087463_2088644
+*S1:	Marcy ?
+*S32:	she heard that [/] that if she meets the sales plan or whatever the chances are good for her being promoted . 2090545_2102083
+*S1:	&=writing:board maybe promotion Wynn ? 2101784_2102744
+*S41:	she wants the district managers under her to (.) communicate more +/. 2103405_2106730
+*S1:	hm ?
+*S41:	+, convey their feelings more to her . 2107512_2109134
+*S1:	&=writing:board Cynthia ? 2108714_2109214
+*S42:	well this is more of like her own personal goal but she wants to do well in her job . 2119550_2128382
+*S1:	&=writing:board other things what else is she looking for ? 2127943_2129264
+*S1:	go ahead Kurt ? 2128864_2129524
+*S13:	&-uh I think she wants job security because she's not entirely confident (.) in keeping her position . 2129665_2134451
+*S1:	so job security other things ? 2136674_2138336
+*S1:	Fu Keung ?
+*S14:	large bonus from (.) business sales . 2138076_2139818
+*S1:	one more time . 2140700_2141420
+*S14:	bonus from increase of sales (.) I mean the bonus from (.) the mark [?] the marks in business strategies . 2141080_2143523
+*S1:	so . 2154414_2154914
+*S1:	&=writing:board so they increase their sales +/. 2154494_2155735
+*S14:	and get bonus +/. 2155976_2156796
+*S1:	+, oh and they get +//. 2156697_2157878
+*S1:	and &~di what does she feel about that ? 2157779_2159561
+*S1:	does she want the bonus ? 2159882_2160883
+*S14:	yep (.) potentially large bonus . 2161023_2162104
+*S1:	so she wants to increase sales (.) (be)cause she wants the bonus from it . 2166205_2170231
+*S1:	go ahead Phil ?
+*S15:	she wants innovation and (.) more motivated salespeople (.) working under her +/. 2169791_2174518
+*S1:	ahhah +/.
+*S15:	+, in other regions (.) districts &=while_writing_on_board_on_board . 2174479_2175580
+*S1:	other things ? 2192316_2193217
+*S1:	good Aveetra [?] ? 2192917_2193597
+*S29:	&-uh she wants (.) the district managers if they have any new idea to share it with others so that (.) everyone could benefit from it . 2193257_2199724
+*S1:	hah &=writing:board other things ? 2206315_2207115
+*S1:	good Adam ? 2207896_2208636
+*S26:	&-uh she wants trust with her district managers . 2208996_2210817
+*S1:	tops [?] (.) trust (.) Rebecca ? 2210798_2212358
+*S43:	&-um I think she wants to be like an extension of the senior management (.) because &-um they're all in what Atlanta Georgia and the sales team's down in Florida . 2212899_2221184
+*S1:	mhm &=writing:board so she wants to feel like she's an extension of the senior managers . 2233005_2235708
+*S1:	okay (.) other things ? 2236471_2237632
+*S1:	Lauren ?
+*S12:	well in accordance with that I feel like she wants power especially over the Florida sales team . 2237412_2242260
+*S12:	she feels like she can't (.) do anything without them . 2241980_2244504
+*S1:	huh .
+*S5:	and I guess in addition to sharing ideas more than anything else in her life I thought she wants to know Florida's secret . 2247145_2251839
+*S1:	ah . 2252483_2252983
+*S1:	&=writing:board okay what does this bunch of guys down in Florida what do they want ? 2272255_2275279
+*S1:	I mean what is it they're after ? 2274939_2276661
+*S1:	Adam ? 2276382_2276882
+*S16:	they want to protect themselves . 2276522_2277844
+*S1:	&=writing:board and how ? 2292189_2292950
+*S1:	how are they gonna be able to protect themselves ? 2293031_2294452
+*S1:	what's one +//.
+*S1:	what're some of the things that . 2294333_2295394
+*SUM:	maintaining their secret so they can (.) maintain their strong performance numbers . 2294974_2297097
+*S1:	ahhah (.) oh so there's something else they want ? 2296957_2298519
+*SUM:	they wanna maintain their strong performance numbers xxx . 2298700_2301324
+*S1:	oh (.) okay . 2300984_2301524
+*S1:	&=writing:board other things (.) that they want ? 2309375_2312118
+*S1:	Ron ?
+*S17:	they wanna (.) like make large bonuses while working in a relaxed environment . 2311778_2315001
+*S1:	okay so there's two things there . 2315683_2317244
+*S1:	&=writing:board other things ? 2326735_2327435
+*S1:	&~tha that they want ? 2328236_2329016
+*S1:	go ahead Matt ? 2329037_2329837
+*S47:	&-um they really want profit sharing (.) when it comes down to like (.) producing their secret (.) they only get a thousand dollars if they do that +/. 2329718_2336504
+*S1:	uhuh +/.
+*S47:	+, instead if (.) they would get a profit +/.
+*S1:	+, oh +/.
+*S47:	+, they'd make a_lot more money .
+*S1:	&=writing:board other things ?
+*S1:	Veraden [?] ?
+*S44:	they want their freedom (.) to individually do their job . 2353515_2356557
+*S1:	and freedom from what in particular ? 2357579_2359060
+*S44:	freedom from &-uh like the district manager not telling them exactly what to do . 2360041_2363584
+*S1:	uhuh +...
+*S1:	and is there something in particular ? 2367705_2368806
+*S1:	they just wanna be left alone and there's one thing that really bugs +//. 2369007_2372432
+*S1:	Pierre ?
+*S45:	I was gonna say they want the need for affiliation . 2373033_2375016
+*S1:	okay (.) and with who ? 2375578_2376879
+*S45:	&-uh just their coworkers +/. 2376519_2378682
+*S1:	uhuh +/.
+*S45:	+, like (.) their boss Jay anyway . 2378843_2380224
+*S1:	&=writing:board other things ? 2392976_2393596
+*S1:	what else do they want ? 2393297_2394858
+*S1:	Dan ?
+*S2:	they want (.) to be (.) a true team . 2394718_2396239
+*S2:	when the new guy came in and <tried to> [/] tried to do everything himself they [/] they wanted to make +//. 2396059_2399602
+*S2:	they kinda cut him down until he became (.) a team player . 2399562_2402004
+*S1:	mhm .
+*S1:	that's kind_of +//.
+*S1:	that's (.) the kind of affiliation they want other things ? 2404325_2406791
+*S1:	Ron ?
+*S46:	for the amount of (.) money that they gain they wanna keep the [/] the work load about the same . 2407555_2410764
+*S1:	ahhah (.) so &=writing:board other things ? 2413145_2422479
+*S1:	Marcy ? 2422279_2422779
+*S32:	&-um they complain about the amount of time they have because they have to fill out so much +//. 2422379_2426064
+*S32:	so many papers for those people in Atlanta they say they don't have enough time to actually do the job they're supposed to be doing . 2425925_2430544
+*S1:	so (.) like (.) you want (.) time (.) free &=writing:board alright (.) they want their freedom and (.) God this paperwork is an annoyance (.) other things (.) Chaitanya ? 2430745_2449704
+*S18:	they wanna keep their jobs secure because they're not sure that they'd be earning the same kind of money (.) that their (.) education . 2450485_2454650
+*S1:	so (.) they want some security there (.) Supriya ? 2454370_2455451
+*S19:	they care more for the betterment of their team than the company . 2455151_2460358
+*S1:	ahhah (.) so &=writing:board let's preserve the welfare of the team before the company . 2465705_2479804
+*S1:	Petro ?
+*S20:	I think it's actually they want control over the sales plan because (.) they're [/] they're you know going crazy over why (.) over [/] over why they might lose their jobs and [/] and if they just had some input into the plan (.) (be)cause there's a disconnect between what the executives want and what they deliver +/. 2480865_2495684
+*S1:	uhuh +/.
+*S20:	+, so if they had some sort of a say (.) in what (.) you know projections should be maybe (.) they won't have to worry that much . 2496525_2502544
+*S1:	ahhah .
+*S1:	Dror ?
+*S21:	building on what he said they wanna keep the sales (.) figure (.) low enough (.) so as not (.) so as not to increase the expectations of the senior management +/. 2504795_2511739
+*S1:	ahhah +/.
+*S21:	+, so they can (.) be assured of like (.) the same (.) amount of reward next year (.) just to have a consistent . 2512300_2517323
+*S1:	so we can kinda control things if we can maintain the sales quota . 2521025_2525592
+*S1:	good Zack ?
+*S22:	I think they all feel like they're &-uh somehow beating the system and that gives them a feeling of power +/. 2525773_2530581
+*S1:	ah +/.
+*S22:	+, that they wanna maintain . 2530943_2531904
+*S1:	&=writing:board Karina ?
+*S23:	&-um I think they want (.) to reserve a bigger bonus when their suggested +//. 2547130_2554781
+*S23:	suggestion plan works . 2554501_2555302
+*S1:	&=writing:board so kind_of like (.) they want a share of profit for the ideas . 2554922_2556804
+*S1:	now (.) &~le let's freeze this for a second . 2556925_2559107
+*S1:	and let's [/] <let's see> [/] &-uh let's see how we're all doing right ? 2559529_2565438
+*S1:	&-um headquarters are they getting the paperwork they want ? 2565459_2568523
+*S1:	are they getting this ? 2568423_2569444
+*SUF:	mhm +/.
+*S1:	+, yeah for the most part yeah they're getting this . 2570695_2572716
+*S1:	so they're getting the paperwork . 2572996_2574057
+*S1:	&-um senior managers now (.) they get job security ? 2574577_2577879
+*S1:	how's that looking ? 2578000_2578880
+*S1:	Barry ? 2579300_2579800
+*S1:	how's that looking ? 2579621_2580461
+*S11:	it's not so good right now . 2580201_2582802
+*S1:	no not so good . 2582403_2583283
+*S1:	are they increasing demand successfully here ? 2583343_2585544
+*SS:	no .
+*S1:	no we're not doing so good there . 2586805_2588247
+*S1:	communication a_lot_o(f) stuff flowing between (.) we're not doing so good there . 2588388_2592014
+*S1:	are we diversifying products at this company ? 2592015_2594159
+*SS:	no +/.
+*S1:	+, not so much . 2594480_2595421
+*S1:	meeting the plan ? 2595803_2596704
+*SS:	+, no +/.
+*SUF:	+, yeah +/.
+*SUM:	+, not now [?] .
+*S1:	+, well we're beginning to slip (.) every now and then (.) are we the best company in the field at this point ? 2598475_2604122
+*S1:	it's questionable (.) we getting lots_of new ideas ? 2605084_2607526
+*SS:	+, no +/. 2611092_2611592
+*S1:	+, &~o our staff's loyal (.) right ? 2611713_2612934
+*S1:	&=laughs &-um how about profits and growth ? 2615295_2617036
+*S1:	what's happening here ? 2616797_2617898
+*S1:	anyone have a figure on that ? 2618119_2619520
+*SS:	+, decrease in numbers +/.
+*S1:	+, how much ? 2621343_2621963
+*S1:	say it out ? 2621904_2622644
+*SU:	+, three percent +/.
+*SU:	+, three percent +/.
+*SUM:	+, I said it's decreasing by three percent +/. 2623646_2624827
+*SUM:	+, decreasing by three percent +/. 2624508_2625388
+*S1:	+, right (.) going down by three percent . 2625048_2628092
+*S1:	we want it to increase it's going down . 2627933_2629574
+*S1:	and (.) is our staff working at a hundred percent effort to increase sales ? 2630496_2633820
+*S1:	well &-um it's interesting . 2636125_2637947
+*S1:	we got a_lot_o(f) wants (.) and it's not clear exactly what we're getting . 2638628_2642834
+*S1:	okay &=laughs now we [?] now (.) <we have> [?] Brenda right ? 2646147_2647948
+*S1:	&-um she have a motivated staff ? 2647649_2648929
+*SS:	+, no +/. 2648709_2649209
+*S1:	+, okay &-um does she feel as though she's got the control to be the extension of senior management ? 2648890_2653753
+*S1:	is she controlling people in Florida ? 2653653_2655194
+*SS:	+, no +/.
+*S1:	+, okay (.) how about (.) promotion ? 2656385_2658346
+*S1:	how's she looking for promotion at this +//. 2658366_2660067
+*S1:	well let's hold off on that . 2659747_2661088
+*S1:	she get communication ? 2661108_2661888
+*S1:	are people sharing ideas amongst her districts ? 2662129_2664050
+*SS:	+, no +/. 2665711_2666211
+*S1:	+, &-um does she (.) have Florida's secret ? 2665811_2668272
+*S1:	Mike ? 2668213_2668713
+*S3:	+, nope +/.
+*S1:	+, no can +//. 2669053_2669713
+*S1:	well can't convince you yet . 2669614_2671034
+*S1:	&=laughs &-um does she wanna +//. 2671125_2673047
+*S1:	is she doing well in her &~jo we'll hold that for a second . 2672788_2674991
+*S1:	job security (.) well +//. 2675132_2676373
+*S1:	is she increasing sales ? 2676194_2677435
+*S3:	+, no +/. 2677556_2678056
+*S1:	+, is she getting a bonus ? 2677596_2680040
+*SUM:	+, no +/.
+*S1:	+, <is that> [/] is that guaranteed ? 2679861_2681964
+*SUM:	+, no +/.
+*S1:	+, huh that's (.) one question (.) is she getting a_lot_of innovative ideas from the staff ? 2683305_2687313
+*SUM:	+, no +/. 2687093_2687593
+*SUM:	+, unhunh +/.
+*S1:	+, hm .
+*S1:	and then (.) she have the trust of everybody ? 2689238_2691722
+*SUF:	+, no +/.
+*SUM:	+, no +/. 2691684_2692184
+*S1:	+, hm .
+*S1:	okay so now let's look (.) what are her chances for promotion is she doing well in her job and does she have a good chance of job security now least on &-uh how this looks ? 2694715_2702960
+*S1:	hm .
+*S1:	&=laughs alright so the Florida (.) let's look at the Florida folks . 2702760_2708904
+*S1:	&-um are they protecting secrecy ? 2709025_2710726
+*S1:	how we doing Mike ? 2710687_2711688
+*S3:	+, yes +/.
+*S1:	+, yeah . 2712289_2712789
+*S1:	okay we got that (.) security ? 2712710_2714692
+*S1:	we got job security at this point ? 2714913_2716635
+*S1:	&-um are we maintaining perfect numbers ? 2716696_2718618
+*S1:	are we hitting our numbers every year ? 2718339_2719940
+*SU:	+, oh yeah +/.
+*SU:	+, mhm +/.
+*S1:	+, looks good . 2720362_2721122
+*S1:	&-um are we controlling plan ? 2721343_2722644
+*S1:	for the most part ? 2724265_2725205
+*SUM:	+, yeah +/. 2725266_2725766
+*S1:	+, well . 2726368_2726868
+*S1:	they're not really giving us control but are we figuring out how to do it ? 2727129_2730273
+*SUF:	+, yeah +/. 2731296_2731796
+*S1:	+, I think so . 2731496_2732276
+*S1:	right ? 2732337_2732837
+*S1:	bonuses ? 2733259_2733759
+*S1:	are we getting our usual bonuses for hitting plan ? 2734320_2736743
+*SS:	+, yes +/. 2736564_2737064
+*S1:	+, yeah how about for new ideas ? 2738676_2740036
+*S1:	how do we feel about getting that ? 2739877_2741398
+*S1:	are we sharing in the profits from new ideas ? 2741118_2743079
+*SS:	+, no +/.
+*S1:	+, no [?] it doesn't look that way . 2744020_2745241
+*S1:	&-uh are we maintaining the sales quota at just about the right level ? 2745221_2748824
+*SS:	+, yes +/.
+*S1:	+, yeah we're doing that &-um is this still the same relaxed environment we all came to know and love ? 2749275_2753899
+*SS:	+, yeah +/.
+*S1:	+, okay &-um how about (.) the freedom and time free of paperwork how's that going ? 2754800_2760064
+*S1:	I mean (.) gosh we're delivering that so we still don't (.) have that kind of freedom . 2760785_2765591
+*S1:	do we have a nice team environment here ? 2766112_2767974
+*S1:	trust affiliation amongst the group ? 2767674_2769677
+*SS:	+, yeah +/.
+*S1:	+, we're sticking together (.) Zack how we doing ? 2770098_2774403
+*S1:	we beating the system ? 2774103_2775084
+*S1:	we feeling good about ourselves ? 2775265_2776646
+*S1:	so if you looked at some internal warfare here (.) at Hauser Foods &-uh who's coming out ahead ? 2779613_2785544
+*SS:	+, Florida +/.
+*S1:	+, Florida someone wanna identify the folly for us ? 2789365_2791810
+*S1:	Petro you started us down that [/] that route (.) what's the folly here ? 2791811_2795559
+*S1:	what's going on here ? 2796403_2797384
+*S20:	&-uh they wanted to (.) like if [/] if they help (.) and the whole company does well then they can keep their jobs but if they don't help the company they +//. 2798705_2806878
+*S20:	like the [/] the rewards don't really match what kind of inputs they wanna give out . 2806479_2810204
+*S1:	okay and [/] &~so and [/] and &~wha what's the company rewarding and what's it getting and what does it want ? 2810055_2814317
+*S1:	and what +//. 2814198_2814838
+*S1:	I mean what's going on here ? 2814638_2815898
+*S1:	you read about the folly &~wha what's (.) happening here ? 2815539_2818300
+*S1:	anyone know ? 2818821_2819701
+*S1:	Jason ? 2819902_2820402
+*S37:	the company is rewarding for (.) continued growth but to +//. 2820802_2823964
+*S37:	in_order_to get that continued growth they have to work <harder and> [/] harder and harder (.) and these people (.) don't wanna +//. 2824365_2829571
+*S37:	like (.) the time effort that they would have to put in to work <harder and> [/] harder and harder isn't worth it to them . 2829372_2834118
+*S1:	okay so &~th the company wants more and they're not getting the right sort of stuff Mike ? 2834419_2838664
+*S4:	&-um the company is rewarding competition within the (.) company +/. 2838625_2841970
+*S1:	okay +/.
+*S4:	+, instead of competition within &~com against competing industries +/. 2841931_2845817
+*S1:	+, okay +/.
+*S4:	+, or (.) &~c competing companies within the industry . 2846098_2848361
+*S1:	alright so that +//. 2848542_2849443
+*S1:	so the reward +//. 2849203_2849944
+*S1:	they want competition externally and they're getting it internally (.) Paul ? 2849805_2854251
+*S25:	so there's reinforcement for the Florida team to do what they're doing right now and keeping a secret that they . 2854131_2858858
+*S1:	why ? 2859119_2859619
+*S25:	because if they did +//. 2860060_2861462
+*S25:	the [/] &~al the alternative is . 2861102_2862764
+*S1:	which is ? 2862584_2863264
+*S25:	giving the information to the (.) senior managers would just would (.) just increase their work level and the same amount of +//. 2863485_2869894
+*S25:	with the same amount of pay they're getting right now . 2869914_2871716
+*S1:	ahhah .
+*S1:	so if I share my ideas what happens ? 2872418_2874660
+*S1:	+, what happens if I share my ideas ? 2875883_2877324
+*S1:	Beth ?
+*S33:	you +//.
+*S33:	they lose out they +/. 2879395_2880195
+*S1:	they lose out +/. 2879776_2880436
+*S33:	+, don't have their security anymore . 2879996_2882417
+*S1:	and what does senior management want after all ? 2882117_2884338
+*SUM:	innovation . 2884499_2884999
+*S1:	+, they want innovation . 2885339_2886120
+*S1:	but if I share my ideas (.) I lose out . 2886360_2889522
+*S1:	so what's senior management rewarding again ? 2889482_2891624
+*S5:	paperwork . 2891964_2892464
+*S5:	paperwork . 2893575_2894075
+*S1:	they're rewarding paperwork . 2894575_2895736
+*S1:	and they're rewarding what ? 2896297_2897637
+*SUM:	secrecy +/.
+*SUM:	+, secrecy +/.
+*S1:	+, maintain those numbers (.) hit plan (.) deliver the paperwork (.) but guess what ? 2897618_2903301
+*S1:	we need new ideas . 2902981_2904242
+*S1:	right ? 2905103_2905603
+*S1:	we need new ideas if we're going to survive . 2905303_2907284
+*S1:	so (.) let's now take a closer look at (.) this folly based on (.) expectancy theory (0.39) everyone have a handout ? 2909045_2921073
+*SUM:	+, no +/. 2957667_2958167
+*S1:	+, (0.6) is there one more (.) extra someplace ? 2957747_2965224
+*S15:	there's a bunch of extras here .
+*S1:	oh thanks .
+*S1:	&=pause_while_lowering_screen so (.) again this is one of those (.) implicit calculation models it's saying that (.) you can model human behavior (.) based on what's implicitly going on (.) within people's brains (.) it's not necessarily the case people are making this kind_of a systematic calculation (.) but this is a way that we can evaluate the way rewards (.) for motivational schemes are working . 2995105_3013604
+*S1:	and the idea is that (.) there's some probability (.) that people believe +//. 3013906_3017523
+*S1:	there's some probability people place on (.) whether or not their effort is gonna produce a given performance (.) and then they also have some (.) probabilistic judgment on whether their performance is gonna deliver a certain outcome (.) and then they place a certain value it's called valence (.) a certain value (.) on the outcomes . 3017445_3032924
+*S1:	and the valence can be positive or negative . 3033346_3035341
+*S1:	so there's a probability from zero to one (.) that people place on (.) whether or not their effort'll produce a performance (.) whether performance will lead to an outcome (.) both of those have probabilities and then you multiply those probabilities (.) by the valence (.) the value the attractiveness of the outcome to the person (.) and then you can determine (.) what it is people are likely (.) to be motivated to do . 3035465_3058345
+*S1:	you wanna answer three questions (.) from people (.) from the people's point of view right ? 3059925_3064271
+*S1:	if I try can I perform ? 3064892_3066414
+*S1:	if I perform (.) will I receive the outcome ? 3067036_3069118
+*S1:	how much do I value (.) or disvalue (.) a particular outcome ? 3069699_3073244
+*S1:	right ? 3074637_3075137
+*S1:	so now &=writing:board_and_raising_screen you're Brenda Cooper right ? 3075045_3094364
+*S1:	and you're trying to figure out what am I gonna do to change stuff in Florida ? 3094805_3098230
+*S1:	so first I wanna diagnose using expectancy theory (.) what people are likely (.) to be motivated to do right now . 3098672_3105064
+*S1:	what are the three key performances (.) the three key tasks (.) that we expect the Florida team to get done ? 3105215_3111921
+*S1:	what are the three big things ? 3112261_3113642
+*S1:	David ? 3113923_3114423
+*S24:	paperwork .
+*S1:	pardon ? 3114383_3114883
+*S24:	paperwork .
+*S1:	&=writing:board can't sleep without the paperwork . 3122355_3123715
+*S1:	other things (.) Supriya ? 3123936_3125296
+*S19:	meet the sales plan . 3125116_3126757
+*S1:	meet the plan &=writing:board what else do we want ? 3126978_3134623
+*S1:	Matt ? 3135384_3135884
+*S47:	I'm not really sure is it innovate ? 3135484_3136764
+*S1:	right . 3137639_3138139
+*S1:	&=writing:board now let's assign probabilities if they put (.) the effort in Rich ? 3153135_3156377
+*S36:	I just wanna say I think this (.) meet the plan concept is really ridiculous I mean (.) we want them to sell as many things as they possibly can . 3156118_3162904
+*S36:	we want them to do their best we don't want them to [/] to fix them up with some &~medio you know mediocre standard (.) and say well as long as you get this you're doing a good job when really it's not the best they can do . 3163125_3171576
+*S1:	right so (.) let's look at why maybe some of that's happening . 3172397_3175501
+*S1:	it's a great point let's see why that's happening . 3175662_3177664
+*S1:	now (.) if they put the effort in can they meet the plan ? 3178445_3181048
+*S1:	I mean if they do the work (.) then what probability would you put on that ? 3181229_3184673
+*S1:	let's just use (.) low moderate or high . 3184373_3186536
+*S1:	if they <do the> [/] do the work (.) if they put in the effort (.) can they meet (.) the existing sales plan ? 3186436_3190862
+*SUM:	mhm +/.
+*S1:	+, would you say that's low or moderate or high ? 3190742_3192564
+*SS:	+, high . 3192164_3192664
+*S1:	+, okay +... 3195936_3196436
+*S1:	if they put the effort in can they finish the paperwork ? 3197717_3199758
+*S1:	I mean (.) is +//. 3200159_3200839
+*S1:	what's the likelihood they can do that if they actually do the work . 3201420_3204341
+*S1:	can they do the paperwork ? 3204222_3205242
+*S1:	put in the effort ? 3205543_3206443
+*S1:	would you say that's low moderate high ? 3207284_3208864
+*SS:	+, high . 3208675_3209175
+*S1:	+, okay so if they actually sit down and do it +... 3210376_3212777
+*S1:	how about new ideas ? 3214899_3215959
+*S1:	what's the likelihood if they put in the effort they can come up with new ideas ? 3216880_3220022
+*S1:	I mean they got a good one now (.) but where would you put that ? 3219782_3222523
+*S1:	low moderate high ? 3222384_3223944
+*S1:	what do you think ? 3225475_3226476
+*SS:	+, high +/.
+*S1:	+, high ? 3226236_3226736
+*S1:	so if they put the effort in (.) guaranteed they can come out with new ideas ? 3226516_3229778
+*SUF:	+, moderate +/.
+*SS:	+, moderate +/. 3229939_3230439
+*S1:	+, and who's +//. 3231300_3231940
+*S1:	&~wh why [/] why would it be moderate ? 3231580_3233181
+*S12:	maybe because (.) I mean they've been in the market for (.) thirty years and they haven't had so many new ideas . 3233561_3238544
+*S1:	so they're sitting on a pretty good one down in Florida (.) but (.) you know it's a moderate probability . 3240545_3246296
+*S1:	we can put the effort in (.) we might get a new idea . 3246798_3250364
+*S1:	(0.7) what happens if we meet plan ? 3258255_3259675
+*S1:	if we meet the existing sales plan what happens ? 3260016_3262117
+*S1:	Brian ?
+*S48:	you get a bonus .
+*S1:	you get your bonus +... 3263018_3265140
+*S1:	anything else happen if we meet plan ? 3269383_3271124
+*S1:	Kurt ?
+*S13:	you get the opportunity to meet the bonus next year . 3273505_3275868
+*S1:	you get the opportunity to do what ? 3276450_3278012
+*S13:	to meet the bonus again the next year it's not just a one time deal it's something that can be recurrent . 3277872_3281257
+*S1:	okay so (.) you can make it a recurring bonus here +... 3281118_3285064
+*S1:	what else happens <if you> [/] if you meet plan ? 3287855_3289758
+*S1:	Dror ?
+*S21:	it raises &~expect &-uh expectations . 3289638_3292122
+*S1:	okay . 3292364_3292864
+*S1:	&=writing:board &-um what value do we place <on the> [/] &-uh on the recurring bonus ? 3308565_3312409
+*S1:	do we like that ? 3313251_3314152
+*S1:	as the Florida sales team is that a positive thing or a negative thing ? 3314113_3317056
+*SS:	positive +/.
+*S1:	+, and how about the &-uh fact that the expectations go up if we meet plan ? 3318619_3321803
+*S1:	how do we feel about that ? 3321623_3322764
+*SS:	+, negative +/.
+*S1:	+, &-uh okay . 3325916_3326736
+*S1:	anything else from meeting plan ? 3326597_3327997
+*S1:	that happens ? 3328378_3329098
+*S1:	Ron ?
+*S17:	you keep your job xxx . 3329519_3331741
+*S1:	ah you keep &~yo and (.) do we put a +//. 3331841_3333863
+*S1:	what kind_of a value do we put on that ? 3333883_3335584
+*S17:	positive .
+*S1:	+, &=writing:board anything else ? 3341685_3342345
+*S1:	Tariq ?
+*S5:	your level of (.) income (.) dollars don't go up they stay the same year after year because (.) your expectations are going up but your [/] your income is the same . 3343027_3349816
+*S1:	ahhah .
+*S1:	so this might be (.) a little bit more of a +//. 3351079_3353201
+*S1:	it might be a double negative (be)cause of what's happened here . 3352761_3355464
+*S1:	Cheol ?
+*S8:	job security goes down . 3356025_3357566
+*S8:	because it becomes more difficult (.) to &-uh be &-uh . 3358908_3362212
+*S1:	right ? 3361752_3362252
+*S1:	so we better hope that someone in addition to Albi discovered (.) the new market . 3364236_3370003
+*S1:	how about paperwork ? 3370064_3370904
+*S1:	what's the outcome ? 3370945_3371785
+*S1:	if we do the paperwork what happens +..? 3371626_3373287
+*S1:	Marcy ?
+*S32:	<you keep> [/] you keep Atlanta happy (.) with your (.) progress . 3375811_3384643
+*S1:	&=writing:board how do we feel about that ? 3384323_3385504
+*S1:	do we (.) &~wha what value +//. 3386245_3387926
+*S1:	what valence is there to that ? 3387787_3389409
+*SUF:	&-um they like (.) (be)cause it gives (th)em their freedom (.) it gets Atlanta . 3389149_3393675
+*S1:	&=writing:board I know we like that (.) anything else come from doing the paperwork ? 3397341_3399884
+*S1:	Zack ?
+*S22:	&-um you have less time to do things like cold calls +... 3400585_3404269
+*S22:	&-uh getting customers and things like that . 3406814_3408956
+*S1:	and how do we feel about that ? 3409578_3410899
+*S1:	we have less time to do cold calls and sales do we like that ? 3411580_3414424
+*S22:	no <definitely not> [?] +/. 3414084_3414964
+*S1:	+, we don't really like that . 3419726_3421007
+*S1:	okay how about (.) <if we> [/] if we innovate (.) if we come up with some new ideas what do we get outta this ? 3420707_3424031
+*S1:	what's the outcome if we come up with new ideas ? 3423612_3424813
+*S1:	<yeah Phil> [?] ?
+*S15:	you get a (.) really small thousand dollar bonus . 3424433_3433104
+*S1:	and why do they think that's really small ? 3433825_3435486
+*S15:	because (.) if you come up a good new idea then (.) you know the company's gonna raise their sales expectations you know <they're gonna> [/] they're gonna think with the new idea you'll be able to sell a_lot more and (.) in the long term it's gonna decrease your income and you have to work a_lot harder . 3435847_3448244
+*S1:	mm +/.
+*S15:	+, <to meet level> [?] .
+*S1:	and so +//. 3450645_3451245
+*S1:	and [/] and why in particular do you think we think this one thousand dollar bonus is like (.) alright anyone wanna apply anything +/. 3450985_3457095
+*S1:	+, from [/] from what +/. 3456935_3458417
+*SUM:	+, (be)cause (.) in terms of +/.
+*S1:	+, David ?
+*S24:	&-um that the theory (.) that +//. 3458117_3459319
+*S24:	I think it was like (.) equity I think where &-uh they're putting in something that's gonna make the company a_lot_o(f) money +/. 3462485_3469233
+*S1:	right +/. 3469234_3469734
+*S24:	+, the company's only giving them a small portion of it (.) so they're like why (.) put in the effort ? 3469515_3474501
+*S24:	if [/] if nobody (.) you know (.) they're gonna reap all the rewards . 3474381_3476784
+*S1:	why bother ? 3478406_3479067
+*S1:	anything else that we get from innovating or new ideas ? 3478707_3481253
+*S1:	something else happen here ? 3481134_3482436
+*S1:	Rich ? 3483240_3483740
+*S36:	well I think that this +//. 3483862_3484903
+*S36:	like (.) our expectations are gonna be raised because (.) now I mean (.) you know (.) &~th &~th the [/] &-uh the plans <are gonna> [/] are gonna go up and it's gonna get more difficult for us to [/] to meet the plans and (.) that's obviously a negative . 3485055_3497424
+*S1:	huh . 3497544_3498044
+*S1:	<but you got this> [?] other negative . 3501308_3506715
+*S1:	&=writing:board now . 3506455_3506955
+*S1:	go ahead (.) Damon ? 3506515_3507195
+*S38:	also they still have to take time away from their making cold calls and things like that (.) meaning they would have to work longer hours . 3506996_3513164
+*S1:	ahhah +/.
+*S38:	+, if they wanted to meet the plan . 3515186_3518971
+*S1:	so (.) there's another thing we don't want . 3518551_3519993
+*S1:	John ? 3519613_3520113
+*S10:	well if they can keep the new ideas secret like they have been doing then (.) it's positive because it's like a free ride for them (.) so . 3519713_3524499
+*S1:	ahhah and (.) what do I want as (.) what do I want as Brenda Cooper ? 3524279_3528124
+*S1:	do I want to keep (th)em secret ? 3528506_3529771
+*S1:	sorry (.) do I wanna keep (th)em (.) secret ? 3529472_3532124
+*S10:	no you wanna +/.
+*S1:	+, so now <if I'm> [/] if I'm Brenda and I'm looking at this and I'm trying to model what's going on down there (.) why it is that (.) something phenomenal (i)s going down there (.) but (.) woof (.) what is it ? 3532845_3545261
+*S1:	where is it that +//. 3544942_3545942
+*S1:	what do we want right ? 3546304_3547364
+*S1:	we want new ideas . 3547311_3548422
+*S1:	and yet (.) what we're doing is (.) we're gonna raise expectations we're gonna take away time (.) and maybe we'll give (th)em a small bonus which we know just &~ma makes (th)em angrier (.) when they look at that small bonus . 3549725_3562544
+*S1:	hm .
+*S1:	so you get a task (.) to complete right ? 3566005_3568568
+*S1:	(0.9) right ? 3577501_3578001
+*S1:	&~he <here's where> [/] here's where we stand with this . 3578262_3580444
+*S1:	right ? 3581095_3581595
+*S1:	the sales force wants money right ? 3581295_3583316
+*S1:	<they want> [/] they want the bonus they want consistency (.) they would prefer not to have any paperwork (.) they'd like a bigger reward for their suggestions and they really like the solidarity right ? 3583056_3591963
+*S1:	it's us against the rest of this (.) company . 3591643_3593964
+*S1:	now Brenda Cooper (.) remember this is gonna be the position that (.) many of you will be in you're not gonna be running the company (.) at least for (.) you know five to ten years &-um you can control the sales quotas within the region (.) bonus allocation in the region (.) you can control the paperwork and you can [/] can control communication in the region (.) so your challenge is (.) what are you gonna do ? 3594465_3617385
+*S1:	you're not a senior manager yet . 3617105_3618947
+*S1:	it's where you'd like to be . 3618567_3619949
+*S1:	what are you gonna do (.) so that maybe you can find out what they're doing down in Florida ? 3619869_3623915
+*S1:	maybe you could change the reward scheme so this doesn't keep happening in all of your districts ? 3624397_3628684
+*S1:	and you can become the hero (.) do well in your job get job security (.) become an extension of senior management and get promotion . 3628925_3636300
+*S1:	what's the sort_of thing that you can do ? 3636541_3638464
+*S1:	now (.) we're gonna break up into groups (.) so that as groups you come up with (.) some &-uh brainstorm creative ideas and the way we'll do this we're break up into &-uh &-um nine groups (.) and let's start counting off with &-uh Daniel we'll go across the room and I'll just point because some of the rows are out_of line . 3638265_3654004
+*S1:	go ahead . 3654366_3654973
+*S1:	&=students_counting_off .
+*S1:	so does everybody have a group number ? 3687455_3690216
+*S1:	okay hold on (.) and here (.) is where you can assemble in your groups and remember the idea is you wanna come up (.) you're Brenda Cooper (.) what is the bonus system you're going to use ? 3689896_3698782
+*S1:	what's the bonus system you're going to use ? 3699783_3701984
+*S1:	&-um and is it alright ? 3702125_3704388
+*S1:	are +//.
+*S1:	do the group ones +//. 3704910_3706012
+*S1:	will you agree (.) is it okay if they tape you as part of the group discussion for the web ? 3705772_3710060
+*S1:	just let them know and you can be over here . 3710081_3712244
+*S1:	xxx .
+*S1:	please make sure you introduce yourselves to one another (.) before you start the task . 3746125_3751344
+*S1:	xxx &=begin_smallgroup_conversation .
+*SU26:	I xxx should go around and say everybody's name &=recordingrelated_speech . 3778125_3787383
+*S25:	Paul .
+*S27:	Andy .
+*S28:	I'm Kate .
+*S26:	Adam .
+*S2:	Dan .
+*S22:	Zack .
+*S28:	what's your name again ?
+*S25:	Paul Paul &=instructor_addresses_entire_class .
+*S1:	okay you wanna take about (.) five to ten minutes in your groups (.) here's the restatement of the problem (.) this is a little more explicit than you need to be (.) the key is (.) what is the bonus system ? 3797275_3805600
+*S1:	what reward system are you gonna come up with (.) as Brenda Cooper ? 3805600_3807962
+*S1:	to try and (.) achieve the goals (.) that you're after . 3807602_3812124
+*S1:	okay so be clear (.) about the specifics (.) of your program . 3813255_3816978
+*S1:	you can consider (.) all of the various factors that are gonna influence the effectiveness in your system . 3816999_3822424
+*S1:	but the key is here to focus on the question you started the whole search with (.) which is if you're Brenda Cooper what are you gonna do to change things ? 3826009_3833058
+*S1:	&=continue_smallgroup_conversation_at_63:43 .
+*S25:	well I think &-uh . 3832778_3833559
+*S1:	come up with some creative ideas and we'll reconvene in a few minutes .
+*S25:	I think basically (.) in_order_to make the company happy Brenda needs to (.) stimulate sales overall . 3833139_3837284
+*S25:	and (.) the biggest problem is (.) that people aren't happy with (.) compensation &-uh regarding their new idea . 3838245_3843656
+*S25:	I_mean (.) in_order_to stimulate sales overall we need to get new &~idea ideas . 3843557_3846683
+*S25:	and so (.) she needs to reallocate (.) the bonus of the system I think (.) in some way to get (.) a_lot more (.) bonus on [/] on not necessarily (.) being a plan as much as having new ideas to stimulate sales . 3848145_3857562
+*S25:	because that way (.) it should just be a downfall . 3863235_3865877
+*S25:	there're &~n there should be a (.) like a waterfall effect . 3865898_3869461
+*S25:	if [/] if everyone understands (.) the new ideas . 3869962_3872304
+*S22:	I think one of the important things they have to do is like (.) in the following year when they raise expectations they also have to give (th)em like a pay raise (.) too (.) like +/. 3873685_3880124
+*S25:	xxx salary [?] +/.
+*S22:	+, (be)cause they're working for the same amount and they have to make more sales it doesn't seem logical that they should give (th)em just a flat_out (.) pay raise (.) and then (.) also give (th)em a bonus something like xxx . 3881955_3890664
+*S28:	see I think there's a bigger issue here though and that's that the sales like (.) expectations are set from up above and people have no say in [/] &-um in what will happen (.) in what the goals will be for the next term (.) and I think that they almost need to redirect the attention (.) and have it &~st begin with the &-um sales crews that are in the different locations that are +//. 3893525_3911424
+*S28:	fall underneath Brenda (.) have them set goals for themselves and give input (.) that way they feel (.) like they'll set goals (.) that they think will be &-um feasible (.) and what they think will be &-um I don't know what the word is but &-um +/. 3911085_3927044
+*S2:	attainable .
+*S28:	+, not attainable but (.) fair for what +//. 3927885_3929747
+*S28:	for the amount they're getting paid and so that way they set their goals up accordingly and then Brenda can use that information (.) to (.) help set the expectations (.) or set the goals for the upper level +/. 3929568_3939684
+*S2:	+, right +/.
+*S28:	+, when she meets with them .
+*S2:	yeah I think that's important we learned about that at the very beginning (.) if [/] &~yo if [/] if the upper management sets the goals then the lower management's +//. 3941065_3946451
+*S2:	I mean the lower people aren't gonna wanna do it xxx that's entirely xxx it's true . 3946472_3949375
+*S25:	yeah there [/] there was +//. 3948955_3949836
+*S25:	it was +//. 3949456_3950036
+*S25:	what was it ? 3949757_3950497
+*S25:	it was in the &-uh reading . 3950077_3951298
+*S2:	it's like &~on it was one of the first readings . 3951599_3953020
+*S25:	it was one of the .
+*S28:	yeah it was under the sales plan . 3952701_3954202
+*S25:	it like said it +/. 3954023_3954923
+*S28:	+, oh are you talking about ? 3954483_3955744
+*S25:	no it was like &-um it was just (.) it was just where (.) like that (.) it was one of those &-uh ideas of like (.) if the employee sets (.) the goal with management +/. 3955625_3965219
+*S28:	oh that I have it in my notes .
+*S2:	yeah [/] yeah I have it also (.) it's in the back of my xxx +/. 3965019_3966641
+*S25:	<you know> [/] you know what I mean ? 3966201_3967543
+*S28:	it's on the same page as the expectancy theory +/. 3967123_3968544
+*S2:	&~ye yes +/.
+*S28:	+, <that's what> [?] I'm talking about .
+*S25:	+, right +/.
+*S28:	+, it's on the back side xxx .
+*S2:	&~entire entirely that . 3971205_3972065
+*S25:	so anyways . 3971785_3972406
+*S2:	I [/] I was also thinking +/. 3972486_3973387
+*S25:	okay +/.
+*S2:	+, even &-um creating a stock option (.) for the +//. 3973308_3975630
+*S2:	in the company (be)cause that's one thing that (.) doesn't seem like there is (.) right now the [/] the employees are +//. 3975210_3979235
+*S2:	don't really feel like they're that much +//. 3978835_3980157
+*S2:	like it doesn't matter what happens to the company like they just wanna (.) like themselves they wanna do well +/. 3979957_3983241
+*S25:	+, especially +/. 3983141_3983641
+*S2:	+, if they're given stocks . 3983442_3984563
+*S25:	especially for like the new ideas they bring +/. 3984283_3985644
+*S2:	right +/.
+*S25:	+, that would increase the sales and increase profitability of the company . 3986085_3988848
+*S2:	exactly and <if they> [/] if they own stock in the company that's gonna want +//. 3989490_3991913
+*S2:	they're gonna want the company to do better . 3991513_3993035
+*S25:	and (.) to go along with &-um like setting [/] &~go setting goals like at the lower levels they should just like increase the communication and that's +/. 3992735_3998023
+*S2:	yeah +/.
+*S25:	+, like definitely lacking +/. 3997724_3998564
+*S2:	+, yeah that goes along with Kate's idea .
+*S25:	+, they're [?] keeping secrets I mean if she'd have like (.) talked to them developed some trust you know maybe develop some like (.) some kind of retreats +/. 3998915_4005480
+*S2:	+, yeah +/.
+*S25:	+, some team building you know and just kinda worked together in those kinda like (.) one on one situations . 4005541_4009604
+*S26:	I think &~a at a company level I mean <at a> [/] at a district level with [/] with Brenda and [/] and as a company level at all because if +//. 4010045_4016075
+*S26:	everyone in the +//. 4016317_4017258
+*S26:	all the salespeople are like +//. 4017519_4018700
+*S26:	basically hate the company (.) you know ? 4018661_4020524
+*S25:	yeah +/. 4020204_4020704
+*S26:	+, so along with stock options which I think is a great idea (.) I think (.) you know (.) some kind_of like (.) the company should +//. 4020745_4026755
+*S26:	I mean for +//. 4026816_4027636
+*S26:	I guess Brenda is not in control other than &-uh you know (.) resaying to the company what she thinks is &-uh +//. 4027337_4032024
+*S26:	somehow getting a company (.) organization or a event together (.) to increase (.) employee morale . 4033175_4038820
+*S27:	what do you think about the &-uh paperwork (.) also ? 4038520_4041462
+*S27:	is that something that we're gonna just +//. 4041222_4042643
+*S27:	we would eliminate (.) or ? 4042924_4044044
+*SUM:	at least decrease .
+*SU27:	yeah .
+*S26:	I think we should decrease paperwork . 4047285_4048986
+*S28:	well <and then> [?] we don't know what the paperwork is +/. 4048667_4050588
+*S2:	yeah +/.
+*S28:	+, it could be really vital information . 4050369_4051670
+*S28:	what we could do is hire out someone to be support +/. 4051971_4054534
+*S2:	+, yeah +/.
+*S28:	+, staff and to deal with the sales representatives <to take> [/] to take that (.) part of their job away from them if it's so tedious and they don't like it . 4054414_4062504
+*S28:	I think it would make sense to hire someone who could help them . 4065308_4068693
+*S2:	+, yeah (.) I think that's a good idea +/. 4068353_4069454
+*S28:	+, and eliminate that so they have more time to do (.) other things I also thought that one of the things that was missing (.) in the dynamics was &-um +//. 4069054_4074502
+*S28:	Brenda has just hired on . 4074223_4075724
+*S28:	she's a recent MBA (.) and (.) here she is like she's the manager of these people it said have been with the company for like twenty years . 4075425_4081432
+*S28:	or [//] and they had only <high school> [/] high school education . 4081293_4083876
+*S28:	they might feel threatened by (.) her and that she's like making more than them and she's setting all these goals for them when she has no idea (.) really what the company is . 4083816_4090164
+*S2:	+, she's not like one of the boys just as Jay was xxx +/. 4092616_4094296
+*S28:	+, right .
+*S28:	+, so along the same lines then [?] she really needs to get in touch with people +/. 4093877_4096898
+*S25:	+, mhm +/.
+*S28:	+, &-um and become part of the staff instead of (.) being the manager (.) like +... 4097659_4100921
+*S28:	so she takes away that threatening atmosphere . 4100541_4105364
+*S2:	I think the problem with &-um separate from that (.) <with the> [/] with the whole bonus system and with &-uh increasing sales (.) were that they were always (.) they +//. 4106605_4113494
+*S2:	if you pushed the maximum they increased the sales it was kinda like (.) if you had a really [/] really great year one year then (.) the next year it could be like not such a good year but you still &~ro &~yo they're +//. 4113235_4120244
+*S2:	you're expected to get at least ten percent above that . 4120905_4122927
+*S2:	so in essence not (.) creating (.) any expectations of sales based on the previous year but (.) kinda based on <like a> [/] like a moving scale or like [/] like costs us [?] I don't know like something +/. 4123108_4131739
+*S25:	like average growth +/.
+*S2:	+, yeah an average growth like something else +/. 4131640_4133502
+*S28:	+, yeah +/.
+*S2:	+, in [/] in (.) in the environment +/. 4133282_4135104
+*S28:	+, I like that (.) yeah that's good .
+*S2:	+, it's &-uh yeah .
+*S26:	yeah (.) I definitely think (.) that it's ridiculous that they always increase the plan +... 4136795_4141298
+*S26:	&-um no matter what +/. 4141098_4145361
+*S2:	yeah +/.
+*S26:	+, they don't take into anything except the fact that (.) you know sales . 4144961_4148183
+*S2:	right (be)cause you have an incredible year one year because +/. 4147783_4149844
+*S26:	right +/.
+*S2:	+, the +//.
+*S2:	if the economy's doing really well and then +/. 4150645_4155090
+*S26:	+, yeah +/.
+*S2:	+, the next year the economy could be [/] be doing horribly and sales will go down there's nothing to . 4154731_4157214
+*S27:	what if you just went (.) entirely on +//. 4156754_4158916
+*S27:	based on commission rather than bonus <as a> [/] as a percentage of your sales . 4158717_4162461
+*S27:	do you think that would motivate in the same way ? 4162262_4164584
+*S25:	it would but (.) in some instances like some markets might be +//. 4164605_4167673
+*S25:	have a higher demand than others . 4167394_4168756
+*S25:	so that (.) I mean if you had better sales manager in one &~mar xxx market (.) it +//. 4169039_4171464
+*S25:	you would maybe get cheated because they don't have the access of more employees but (.) then &~yo &~s it might be good to set like (.) some kind of (.) commission off of like (.) okay you're expected maybe this much (.) and if (.) after you exceed that +/. 4172646_4184862
+*SUM:	exceed +/. 4184482_4184982
+*S25:	+, you exceed from what you're expected you xxx it's all commission . 4184622_4186324
+*S2:	that would also (.) if it's on commission it's gonna (.) take away from the team effect . 4188185_4191531
+*S2:	and it's gonna make it more of an individual . 4191553_4193396
+*S25:	well it could be like a team commission (.) like if your team does +/. 4193658_4195962
+*S2:	<oh yeah> [?] that's good +/.
+*S25:	+, overall better . 4195943_4196744
+*S2:	&-um .
+*S28:	I also think that bonuses can be spread out to (.) spend on the more of the <familiar tokens> [?] with (.) other departments like other +//. 4199845_4206644
+*S28:	she said she's got five district managers under her (.) working with them and to create (.) both camaraderie and competition between the two like oh well we're the Florida sales team <could do> [?] better (.) and so that way (.) it'd +//. 4206685_4218144
+*S28:	they aren't gonna get direct money bonus but saying like okay we're gonna take you guys all +//. 4218395_4222457
+*S28:	like &~p &~p Peterson's [?] takes everyone to Cedar +//. 4222077_4224759
+*S28:	or (.) Disney World for a week at the end of your internship . 4224639_4227220
+*S28:	and I think that . 4227100_4228521
+*S2:	it's almost like having like a reward like xxx . 4228101_4230142
+*S28:	yeah .
+*S26:	I was gonna &~s Cedar Point's a long drive . 4229782_4231383
+*S26:	&=laughs don't you think ?
+*S28:	shut up . 4232624_4233424
+*S28:	yeah . 4235236_4235736
+*S28:	it was Disney World though that's what it was . 4235396_4241540
+*S26:	yeah +/.
+*S1:	take just another couple minutes to jot down your ideas and then let's (.) reconvene . 4241100_4245122
+*S28:	okay did we (.) touch on the main points xxx . 4245203_4248364
+*S25:	<I dunno> [?] he just took away so [?] .
+*SUM:	&=laughs .
+*SUM:	yeah &=laughs .
+*S28:	our basis of commission is gonna be +//. 4251886_4253387
+*S28:	or I mean our basis of reward is what ? 4252927_4254830
+*S28:	commission ? 4256954_4257454
+*S28:	or +... 4261842_4262342
+*S2:	so +/. 4261922_4262422
+*SUM:	+, yeah +/.
+*S2:	+, let's talk about the average growth (.) instead of the +//. 4261982_4263744
+*SUM:	+, yeah +/.
+*S2:	+, instead of like <basing it> [/] basing it on the [?] (.) previous increases <I mean> [?] on that xxx growth from that year like average growth <in the> [/] in the economy in that year . 4264015_4270640
+*S2:	and then (.) based on that the bonuses . 4270660_4272041
+*S2:	but I also think bonuses &~sh it should (.) be less important as opposed to like a base salary being more important +/. 4272201_4275484
+*S26:	+, base salary xxx +/.
+*S28:	yeah (.) I thought of a base salary . 4275224_4276184
+*S2:	so [/] so say increase base salary (.) and still have bonuses but make them (.) be dependent on . 4278845_4283492
+*S26:	should we try to +//.
+*S26:	should we try to direct bonuses more to innovation (.) than to just in sales ? 4283032_4287939
+*S26:	to stimulate +/.
+*S2:	+, do both (.) I mean xxx . 4290123_4290843
+*S26:	we &~ca <we can> [/] we can create more of a like a (.) &~sa salary system (.) and [/] and extra (.) well . 4291965_4297044
+*S28:	I was (.) I was reading in a magazine about &~ar a article about a guy who &-um every year that he increases growth he gets like ten percent of the sales (.) and the company (.) the people ask how could you do that [/] that's so expensive you're giving him all this extra money (.) but (.) the way the management decided was yeah I give him ten percent &~b &~c we +//. 4298125_4315324
+*S28:	the company keeps ninety percent (.) on [?] the net sales of the profit (.) +/. 4315385_4318368
+*SU26:	right +/.
+*S28:	+, &-um and the guy has had increasing sales for like the past thirty years and yeah they keep giving him more money and more money but the sales keep going <up and> [/] <up and> [/] up and I thought that was a really (.) not +//. 4318790_4327863
+*S28:	and a really innovative idea the way the company was actually showing them (.) I think that what you're doing is a really good job (.) and I encourage you to do this in the future and I will pay you accordingly . 4328825_4337003
+*S28:	I just thought it was a really good idea .
+*S2:	I'll have to jot that down +/. 4336763_4337664
+*S28:	yeah +/.
+*S2:	+, and [/] and concise it .
+*S26:	so basically then [?] it's a commission . 4347345_4348646
+*S28:	yeah it is a commission but it's (.) yeah . 4349908_4351530
+*S28:	but it's based on their profits instead of &=small_group_conversation_ends_at_72:21 . 4351150_4353472
+*S1:	alright (.) can I get your attention please ? 4353093_4355175
+*S1:	but I +//.
+*S1:	so what sorts of ideas have you come up with <what sorts of> [/] &-uh what sorts of things might [/] might Brenda Cooper do ? 4354795_4362184
+*S1:	as the regional manager ? 4362625_4365232
+*S1:	to reconfigure the [/] the reward system . 4364952_4367238
+*S1:	what do you think (.) what do you think she might do ? 4367320_4369184
+*S1:	Kirk ?
+*S1:	you wanna stand up ?
+*S49:	&-um (.) instead of basing &-um your salary (.) on how you do compared to the plan (.) they might wanna base it on a percent (.) of your sales . 4370645_4378804
+*S1:	uhuh +/.
+*S49:	+, so (.) that gives you more incentive to [/] to (.) keep (.) selling &-um well I mean once you get to +//. 4379685_4386133
+*S49:	<it's not> [/] it's not gonna hurt you to work harder (.) it's you know there's a positive reinforcement . 4386534_4391019
+*S1:	okay so you're not punished for (.) increasing the quota . 4391200_4394644
+*S1:	but (.) you're in fact rewarded for it . 4395445_4397755
+*S1:	other ideas ? 4397557_4398339
+*S1:	Mike ? 4398241_4398741
+*S3:	we kind_of like thought that in like the short term (.) and then in the long term like (.) in the long term there's a_lot_of like (.) better alternatives as far as like her going through senior management and getting things like passed but like (.) something is due to like profit sharing . 4400775_4411764
+*S3:	whereas like (.) if you increase profits and you're getting some percent of it &~reflec reflected in your bonuses as opposed to like a one time deal (.) also like you know (.) stock options or (.) things that just happen in the short term (.) where she has little control over what senior management does it just &-um kinda like managing [?] the role system xxx in such a way that it's like &-um rewarding the entire region . 4411585_4430984
+*S3:	therefore like they might be like +//. 4431535_4432935
+*S3:	they might +//. 4432675_4433756
+*S3:	one district might be more prone to like (.) share their ideas because if someone's slacking in their district then (.) they're gonna actually be hurt . 4433676_4439880
+*S3:	it has its like (.) negative side (.) but like as a whole it might (.) stimulate . 4439620_4443843
+*S1:	and how would you do that ? 4443823_4445144
+*S1:	any of the groups have thoughts about how you would do that ? 4445325_4447507
+*S1:	&~h how might you do it ? 4448269_4449410
+*S1:	how might you (.) do that so you get the whole region +//. 4449030_4452215
+*S1:	you reward performance in the whole region ? 4452476_4454559
+*S1:	any [/] any thoughts about how you might do that ? 4455060_4458004
+*S1:	Kurt ?
+*S13:	you could have little bonuses for the whole region instead of specific districts (.) say the whole (.) region meets their sales quota then (.) everybody in the region gets a bonus but the region doesn't then nobody gets a bonus . 4459125_4470044
+*S1:	so therefore (.) if we find out (.) that there's an elderly market for baby food (.) maybe we won't keep it to ourselves because if the whole region increases in sales (.) we get a bigger bonus other thoughts ? 4470845_4483181
+*S1:	what else might you do for the bonus system ? 4483382_4485223
+*S1:	good Jessica ? 4485044_4485844
+*S7:	we said that &-um you should take xxx away from like (.) the internal company and make it like (.) just (.) industry competition (.) (be)cause the whole problem is that (.) like the Florida people don't wanna help the (.) Chicago people or whatever (.) and &-um the whole (.) company (.) wants to help each_other then they'll do better overall +/. 4486145_4501724
+*S1:	mhm +/.
+*S7:	+, so even with like (.) regional (.) competition would be in the company . 4510418_4514502
+*S1:	so just maybe some +//. 4514342_4515382
+*S1:	create some (.) regional (.) competition here any other [/] other thoughts (.) from any of the groups ? 4515263_4517684
+*S1:	good Daniel ?
+*S2:	we're talking for (.) as far as bonuses instead of each year (.) your growth (.) your [/] your sales hafta be like ten percent more in_order_to [/] in_order_to [/] in_order_to get a bonus (.) instead make it (.) based on (.) a the average economic growth (.) in the in +//. 4518375_4530904
+*S2:	as a whole &~i in the economy and on that you get the bonus not based on like +//. 4530965_4534770
+*S2:	so you [/] you're taking away from like (.) if you do really well this year (.) you have to do even better next year this way it's more like you're doing well (.) and each (.) it it's independent almost . 4534891_4543284
+*S1:	so there's some kind of objective criterion that we're linking (.) the reward to (.) right ? 4543225_4547795
+*S1:	we're gonna look at general (.) economic conditions (.) Adam (.) &~wha ? 4547837_4550964
+*S26:	&-um (.) Daniel mentioned when we were talking (.) about stock options (.) I thought that was a really good idea (.) to increase &-uh kind_of awareness of the company as a whole . 4551485_4560617
+*S1:	mhm (.) so it's a way to [/] to build the corporate spirit (.) in the long term (.) if we can get (.) the attention of senior &{l=SIC managepers@u &}l=SIC &~Geor ? 4560257_4565864
+*S50:	this doesn't really have to do with the [/] the bonus system it hasta do with &~compen the role of compensation +/. 4566595_4570557
+*S1:	uhuh +/.
+*S50:	+, we thought that maybe they should &-uh increase their base salary (be)cause right now they don't really feel like they're part of the company they feel like they're hired guns they're just (.) you know looking out for [/] for themselves they're selling the product but they don't really (.) &~i identify with the company (.) +/. 4570817_4581644
+*S1:	+, uhuh +/.
+*S50:	+, behind the product if they raise their base salary maybe (.) they would feel like they have a (.) some kind of stake +/. 4583387_4588695
+*S1:	+, uhuh +/.
+*S50:	+, in the future of the company . 4588295_4589176
+*S1:	so (.) and [/] and it'll also give (th)em that sense of consistent earnings right ? 4589317_4592441
+*S1:	that [/] that [/] that they were after (.) Marcy ? 4592181_4594484
+*S32:	to increase innovation &-um sometimes companies if you (.) introduce a new idea say they (.) introduce to the elderly market (.) and the sales of the whole company go up &~b by ten percent (.) that team would be rewarded a certain percentage of that . 4594445_4607304
+*S1:	uhuh +/.
+*S32:	as a bonus +/.
+*S1:	+, so that (.) hey . 4608625_4610207
+*S32:	you're thinking more of the company as a whole rather than just yourself . 4610970_4613515
+*S1:	so our fate isn't just how we do down here it's how the whole (.) company does . 4613556_4617264
+*S1:	good .
+*S1:	Beth ?
+*S33:	we brainstormed a little bit kinda combining those last two where &-um the increase in base salary would come as a result of (.) innovation and new ideas so that they would see kind_of a long term effect +/. 4618605_4627900
+*S1:	ah +/.
+*S33:	+, of their innovations . 4628021_4628762
+*S1:	mhm (.) David ? 4628763_4629383
+*S24:	&-uh one of the things we came up with (.) is that if they sort_of centralized the paperwork (.) then they could sell more (.) without feeling that they were spending more time (.) selling (.) because they said oh we have to do the paperwork so we can't sell (.) well they'd (.) be working the same amount of time but could still sell more (.) and we could get a bonus also . 4630345_4648224
+*S1:	ahhah so there's a way we can reconfigure the tasks that they're doing which is a perfect transition to Wednesday's class (.) we're gonna look at the way jobs are structured to motivate (.) but you see there's a variety of ways that you can think about motivating people . 4648985_4661304
+*S1:	what I wanna call your attention to is (.) oftentimes when we think about changing reward schemes (.) we think a_lot about well what new arrows might we add (.) right ? 4661555_4669421
+*S1:	what new (.) performances do we want what new outcomes could we add ? 4669581_4673444
+*S1:	you also wanna think about well how do you get rid of obstacles ? 4674005_4676589
+*S1:	what [/] what sorts of arrows might you wanna erase ? 4676730_4679715
+*S1:	like (.) how could you get rid of this right ? 4679776_4682180
+*S1:	if you meet plan expectations go up . 4681881_4684184
+*S1:	and remember they're dealing with a mature product here (.) it's a mature product line so if you keep ratcheting up the quota (.) you're just not gonna get it . 4684325_4692056
+*S1:	there's no more market for baby food (.) other than what we found with the elderly so we really do depend on this . 4691676_4697904
+*S1:	so you wanna focus (.) both on adding (.) arrows right ? 4697965_4701072
+*S1:	adding outcomes and (.) looking at which arrows that currently exist right ? 4700913_4704943
+*S1:	which outcomes related to which performances (.) are obstructing the sort (.) the sorts of &-uh effort the sorts of &-uh performances that we're looking for (.) how do we get rid of the obstructing (.) arrows ? 4704925_4717962
+*S1:	now (.) this is in a handout that you can pick up &-um on your way out there are two piles it's the exact same handout (.) pick one up on your way out (.) the [/] the idea is look when you're thinking about rewards as managers (.) make sure you're linking (.) the performance you want (.) to the rewards right ? 4719625_4736184
+*S1:	that wasn't happening at Hauser Foods . 4736795_4738836
+*S1:	rewards weren't linked to the performance that <they wanted> [/] they wanted new ideas (.) that's &~wh that wasn't what was being rewarded (.) and make sure you're very careful to think about what is it that I want to (.) reward anyway ? 4739316_4749803
+*S1:	is it effort ? 4749684_4750464
+*S1:	is it ability ? 4750364_4751104
+*S1:	what is it that I wanna reward ? 4752415_4753715
+*S1:	or (.) results I mean grades (.) tend to (.) reward results (.) when in fact a_lot_of what we get (.) a_lot_of what [/] what we might like rewarding sometimes is effort and ability . 4753796_4765684
+*S1:	and there're different times you wanna reward (.) effort (.) different times you wanna reward (.) ability sometimes (.) you just wanna (.) reward (.) results but be very clear about (.) what it is you're after and therefore what you're going to reward . 4766225_4778624
+*S1:	make sure you pick up a handout I'll be in my office in about ten minutes (un)til seven . 4778915_4782657
+*S1:	&-um and see you Wednesday . 4783418_4785579
+*S1:	oh please just +//. 4787480_4788641
+*S1:	can I get your attention ? 4788381_4789341
+*S1:	if you were asked to fill out a pink form could you make sure that you fill that out before you leave ? 4789622_4794084
+*S1:	and drop it off (.) up front ? 4794249_4795641
+*S1:	thanks .
+*S1:	xxx .
+@End
