@@ -1,0 +1,1201 @@
+@UTF8
+@PID:	11312/a-00065689-1
+@Begin
+@Languages:	eng
+@Participants:	S1 Teacher, S2 Student, R1 Investigator, SS Student, S3 Student, S7 Student, S10 Student, S4 Student, S6 Student, SUF Student, S9 Student, S5 Student, S8 Student, S11 Student
+@Options:	CA
+@ID:	eng|MICASE|S1|36;|female|NS||Teacher|JF||
+@ID:	eng|MICASE|S2|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|R1|36;|female|NS||Investigator|RE||
+@ID:	eng|MICASE|SS|20;||NS||Student|UN||
+@ID:	eng|MICASE|S3|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S7|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S10|20;|female|NS||Student|JU||
+@ID:	eng|MICASE|S4||female|NS||Student|SU||
+@ID:	eng|MICASE|S6|20;|female|NS||Student|JU||
+@ID:	eng|MICASE|SUF|20;|female|NS||Student|UN||
+@ID:	eng|MICASE|S9|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S5|20;|female|NS||Student|JU||
+@ID:	eng|MICASE|S8|20;|male|NS||Student|JU||
+@ID:	eng|MICASE|S11||female|NS||Student|UN||
+@Media:	ofc575mu046, audio
+@Date:	11-NOV-1998
+@Situation:	Instructor's Office, Mason Hall
+*S1:	numerical value or your cutoff value the point that indicates where you should reject and where you should accept h@l naught (.) depending on which side you fall . 2005_8896
+*S2:	and then so that would +//. 9337_11220
+*S2:	like (.) assuming that these are the right numbers +/. 11722_13444
+*S1:	right . 13264_13764
+*S2:	+, that would be the number +/. 13575_15356
+*S1:	+, compared +/.
+*S2:	+, that I get and I would compare that to (.) the (.) value on the chart . 15236_22003
+*S1:	right . 21643_22143
+*S1:	exactly .
+*S2:	and if the value on the chart is smaller or larger ? 21743_23304
+*S1:	well it depends on what your h@l one and h@l naught look like you need to set up your hypotheses so there's really some good (.) you know there's some good practice to start (.) identifying and doing with each problem (.) alright ? 23355_32664
+*S1:	set up h@l naught and h@l one (.) and write that down even if it's in the text already (.) you know telling you to test these hypotheses write it out so you visually see it each time . 32845_40044
+*S1:	so you identify in particular h@l one which tells you what direction (.) (be)cause that direction will tell you whether you reject if it's small (.) large or what way you go . 41025_49079
+*S1:	okay ? 48660_49160
+*R1:	do you have a little piece of tape ? 48780_51544
+*S1:	mhm .
+*R1:	thanks +...
+*S1:	so &~an setting up h@l naught and h@l one . 55985_57929
+*S1:	in this example (.) four eleven (.) you're trying to see there is a significant difference in the effectiveness . 57910_63743
+*S1:	when you hear the phrase is there a difference or not (.) you're not looking for A being better than B or B being better than A you're just looking for a difference . 64915_71780
+*S1:	so (.) if the differences are all about zero on average there's really no difference between the two methods . 72520_78064
+*S1:	if the difference on average is not zero (.) then you say there is a significant difference . 79265_84833
+*S1:	so I'm looking for a two sided test . 85314_87116
+*S1:	okay ? 87177_87677
+*S2:	so +/. 89080_89580
+*S1:	this is +/.
+*S2:	+, any difference as long as it doesn't turn out to be the exact same thing ? 89160_92244
+*S1:	mm I mean what [/] what you're gonna be doing then is you're gonna seeing the differences were what ? 93045_96349
+*S1:	five negative one two (.) there's some negatives some positives and you're trying to say whether they on average are about zero (.) or whether on average they are different from zero . 96170_104904
+*S1:	mkay and you're gonna &~ches tecks [//] check that with some significance (.) level mkay ? 105645_110571
+*S1:	so you wanna set up hypotheses (.) and h@l one is the one that will gear what your region looks like (.) overall okay ? 111212_118622
+*S2:	mm &-um when is it appropriate to use a t@l test and when isn't it ? 118242_120664
+*S1:	well you have a couple different t@l tests . 121335_122876
+*S1:	all the t@l tests so far though are really geared at what type of assumption that your sample sizes are (.) small . 123357_128163
+*SS:	small .
+*S1:	mhm you do the z@l test versions where we have them (.) if your sample sizes are large (be)cause really what you're doing is falling off that t@l table (.) and going to the z@l percentiles anyway . 130065_138518
+*S1:	you're basically doing it as if it's a normal distribution overall . 138379_141764
+*S2:	mkay when is a good point to decide whether it's larger or small though ? 142485_145771
+*S1:	what was the cutoff we mentioned ? 145391_146593
+*SS:	thirty . 146414_146914
+*S1:	thirty thirty observations is the rule of thumb the book uses and so that's the rule of thumb we'll use too . 146775_151344
+*S1:	you guys can pull up a table top (.) you can sit on the floor over here (.) maybe we can move this case possibly +... 151905_157832
+*S1:	is that alright ? 160557_161277
+*S1:	just +/. 161498_161998
+*R1:	yes +/.
+*S1:	+, so it's out_of the way +/. 161639_162599
+*R1:	+, yes .
+*S1:	+, we can get more people here . 162380_163581
+*S3:	I have a question about four point nine (.) just +/. 164062_166184
+*S1:	mhm .
+*S3:	+, a small part of it &-um I figured +//. 166285_169849
+*S3:	I did the whole problem and figured out d@l bar +/. 170270_173374
+*S1:	+, mhm .
+*S3:	+, and (.) s@l sub d@l but that I think is where I had the problem I didn't +//. 174236_179302
+*S1:	+, mhm +/.
+*S3:	+, I got eighty one for that and . 179463_181124
+*S1:	mm you should have a +/. 181545_182585
+*S3:	you had +/.
+*S1:	+, whole range of values that you square here . 182165_184647
+*S1:	this is . 185309_185969
+*S3:	how do you mean ?
+*S1:	see that's a sum that means &~y . 185789_187030
+*S3:	right .
+*S1:	right . 187130_187630
+*S3:	but the sum of DI is thirty I added all those . 187791_191174
+*S1:	nope that's not the sum of DI it's the sum of these differences (.) squared across each difference you do it for each difference you take two minus three squared (.) eight minus three (.) squared . 191655_202649
+*S3:	ah oh oh I see . 202590_203510
+*S1:	ten minus three negative eight minus three and square all those . 203211_206234
+*S3:	oh that's so long . 206375_207355
+*S1:	yeah it is long but you have a cal@u +//. 207376_209038
+*S1:	is this yours ? 208718_209458
+*S3:	&-um yeah . 209379_210540
+*S1:	you have the ability to do it right in there . 210360_212242
+*S3:	I know . 211942_212462
+*S1:	+, yeah . 212563_213063
+*S1:	okay ? 213024_213524
+*S3:	+, okay . 213424_213924
+*S1:	+, and if you can +//. 213805_214565
+*S1:	you know all it means is entering these differences in a list +/. 214265_216808
+*S3:	+, okay . 216629_217129
+*S1:	+, and doing your one variable summary measures . 217330_219171
+*S3:	+, okay . 219172_219672
+*S1:	+, okay ? 219533_220033
+*S3:	+, mhm +/.
+*S1:	+, and get it that way . 219913_220934
+*S3:	+, okay . 220694_221194
+*S1:	+, and in general that number (.) is easy to be calculated or it will be so easy that the differences will come (.) very nicely . 221115_225805
+*S7:	I have +//. 225445_225985
+*S7:	I .
+*S2:	how do you do stuff on the +/.
+*S1:	mhm +/.
+*S2:	+, on a calculator .
+*S1:	what calculator do you have ? 225605_229714
+*S2:	TI eighty five .
+*S1:	mkay eighty five I'm not as familiar with overall (.) what I might wanna suggest is maybe at the end of the session I can show you a couple things . 231295_237142
+*S1:	okay ? 237162_237662
+*S1:	mhm ?
+*S7:	&-uh as far as four point nine +/. 237883_240626
+*S1:	mhm +/.
+*S7:	+, &-um for the ninety eight percent confidence interval +/. 241008_243010
+*S1:	+, right . 242910_243410
+*S7:	+, without an alpha . 243351_244411
+*S1:	you [/] &~alr you have a alpha . 245233_246394
+*S7:	we do ? 246255_246855
+*S1:	what's the ninety eight percent giving you really ? 246835_248677
+*S7:	oh true we already have +/. 248838_250400
+*S1:	yeah .
+*S7:	+, oh never mind .
+*S1:	okay . 250100_250600
+*S1:	&=laughs .
+*S7:	okay +/. 250280_250780
+*S1:	yep .
+*S7:	+, alright .
+*S10:	&-um I wanted to ask about what number was that ? 250421_257810
+*S10:	two point five . 257831_259653
+*S1:	two point five ? 259614_260534
+*S10:	yeah the answer in the book was not what I got and I wanted to make sure +//. 261136_266105
+*S10:	I wanted to see if it was wrong . 265805_266846
+*S1:	answer in the book is not guaranteed to be right . 266467_267989
+*S1:	&=laughs:S10 mhm .
+*S1:	with that many questions that they're giving answers for they may get some wrong . 267609_270914
+*S10:	yeah .
+*S1:	+, two point five is doing the test on the previous exercise data (.) that there is a higher mean response for treatment one (.) and these are &~l definitely large sample sizes seventy nine and sixty two (.) so what did we (.) do for our your [/] your test statistic in particular is that what you're looking at ? 272235_291034
+*S10:	yeah . 294387_294887
+*S1:	mhm .
+*S10:	+, mhm .
+*S1:	we are looking for a direction here it's going to be a z@l statistic . 294507_297349
+*S1:	what did you get for your z@l statistic value ? 298550_300010
+*S10:	I got negative two point nine four . 299610_301872
+*S1:	&-uh I have negative two point two [/] two (.) but I'm . 303053_306134
+*S10:	that's what it said in the back of the book .
+*S4:	that's what I got . 305935_307196
+*S1:	no that may be that's all they typed up then . 307097_309219
+*S3:	it's negative two point two [/] two (be)cause that's what I got . 309520_311422
+*S4:	that's what I got . 311283_312003
+*S1:	yep okay (.) so you might need to check whether you plugged in your sample variances correctly or your sample &~s standard deviations ? 311623_318493
+*S10:	is the &-um +//. 318373_318994
+*S10:	&~i is it the top . 321015_321955
+*S1:	what did you get for the numerator ? 321936_322977
+*S10:	for the numerator I got negative nineteen . 322697_324258
+*S1:	correct . 325301_325801
+*S10:	and then for the bottom I got six point four seven . 325962_328084
+*S1:	that should be about eight and a half . 328024_329426
+*S10:	okay . 329046_329546
+*S1:	so check the calculation on the bottom . 329807_331408
+*S1:	mhm ?
+*S4:	I have a question on those like it +//. 332751_335714
+*S4:	does it matter what order you put when it says like the [/] &~grou the different groups like the X (.) and +/. 335315_341305
+*S1:	this +/.
+*S4:	+, the Y you have to &~mi which ones you have to minus like the &~tr . 341687_344832
+*S1:	in general we +//. 344933_346054
+*S1:	if it has a one and a two label to it we'll call one group one and call that x@l bar . 346015_350963
+*S4:	okay . 350684_351184
+*S1:	+, and two group two and call it y@l bar just for consistency purposes . 351445_354310
+*S1:	but and it +//. 355012_356053
+*S1:	you just need to know +//. 355813_356854
+*S1:	and it really truly doesn't matter which way you do it (be)cause if you did your confidence interval switching (th)em around (.) instead of getting a confidence interval and going from two to eight you've got it going from negative eight to negative two . 356755_366101
+*S6:	so that doesn't matter . 365981_366881
+*S1:	it doesn't matter +/. 366782_367582
+*S6:	okay .
+*S1:	+, you make the same decision it's just that keep it in mind which direction then you're going if it's a direction you're headed . 367302_371464
+*S1:	if you're trying to say one's better than the other then you should have certain types of numbers positive or negative . 371685_376092
+*S1:	so it truly does not matter . 376714_378035
+*S1:	but if it &~d is set up (.) you know the X data is this here's group one then keep it that way . 378678_382884
+*S1:	mhm .
+*S1:	alright .
+*S7:	&-uh for two point two three &~i I really don't think there's an alpha for that one . 386385_391311
+*S1:	okay well you're sure about that huh ? 390892_392433
+*S7:	&=laughs I don't know now I'm not so sure but . 391993_394436
+*S1:	okay . 394678_395178
+*S7:	there really isn't but . 395599_396760
+*S1:	two point . 396420_396980
+*S6:	don't you just assume point o@l five is alpha ? 396601_398523
+*S1:	well there's a couple ways to go . 400285_401850
+*S1:	take the assumptions (.) and test +... 402013_404343
+*S1:	true they don't give you an alpha what do you get though let's see what the result is (0.5) oh they don't okay &-um what do you get overall for your test statistic +... 407375_420224
+*S1:	in two point two three ? 423886_425108
+*S7:	&-um <I didn't> [/] I didn't do it (be)cause I didn't know . 424748_426690
+*S1:	okay . 426290_426790
+*S6:	negative two point five seven . 426370_433700
+*S1:	mkay negative two point five seven (.) is good ? 433461_435383
+*S3:	how do &~yo +/.
+*S1:	+, mhm (.) negative two point five seven (.) is your test statistic . 434983_436324
+*S7:	+, mhm +/.
+*S1:	+, you wanna still find the p@l values you normally would (.) and then (.) point o@l five is a good rule of thumb to use in general . 436905_442344
+*S1:	what I would do though is check the answer with both one five and ten percent all three (.) because then you might say well if I make the decision that it's the same for all three of those then I pretty much know what my decision should be (.) okay ? 442615_453524
+*S1:	if your p@l value turns out to be so small that you'd reject for all those levels then go ahead and say so . 453665_458544
+*S1:	if it's in between (.) for some alphas you'd reject for some you wouldn't (.) then say you know for alpha point o@l five we would reject h@l naught however (.) if alpha were one percent we would not quite reject h@l naught (.) and then you're recording your results you're telling me you know how to do a test if alpha were given (.) +/. 458925_473624
+*S7:	+, mhm .
+*S1:	+, in an exam we generally will give you the specified alpha (be)cause in any clinical study or anything there is a determined alpha that is set ahead of time . 474485_481074
+*S1:	so you will have that given . 481094_482596
+*S3:	could I see the answer for four point nine ? 482617_485039
+*S1:	okay these I have not checked so I'm just looking (th)em over +/. 485240_488424
+*S3:	oh okay +/.
+*S1:	+, and I'll be checking &~t over in general . 488205_490527
+*S3:	&-um . 490768_491268
+*S1:	four point nine +/. 490929_493712
+*S3:	yeah .
+*S1:	+, is a confidence interval . 493372_494353
+*S3:	yeah for SD I got two point seven five . 494514_497137
+*S1:	nope (.) SD (.) I have five point eight now again I don't +//. 497278_501263
+*S1:	haven't checked these myself . 500943_501883
+*S6:	I have five point eight too . 501504_502504
+*S1:	five point eight also . 502855_503855
+*S1:	okay did you enter (th)em in l@l one ? 504316_506377
+*S1:	try entering these numbers into l@l one do you know how to do that on your +/. 506998_509640
+*S3:	no +/.
+*S1:	+, calculator ? 509240_509740
+*S1:	alright we need a little calculator session at the end of [/] of time today okay ? 510180_513402
+*S1:	(be)cause it is nice and easy to do it that way . 513143_515524
+*S3:	okay . 515364_515864
+*S3:	do I square each one separately ? 516405_518166
+*S1:	yep . 518207_518707
+*S3:	+, two minus three squared +/. 518267_519288
+*S1:	+, yep .
+*S3:	+, plus eight minus three squared ? 519228_520650
+*S1:	yep [/] yep . 520590_521591
+*S1:	and your degree +//. 522513_523233
+*S1:	you had ten observations ? 523033_523874
+*S3:	mhm .
+*S3:	yeah . 524355_524855
+*S1:	yep +/. 524756_525256
+*S3:	+, and then square root of that . 525196_526317
+*S1:	yep that is the right approach okay ? 526198_527999
+*S3:	mhm .
+*S1:	so it may be that maybe minusing@n$part a negative you did +/. 528461_530843
+*S3:	okay I just did it wrong . 530483_531284
+*S1:	+, something wrong . 530884_531624
+*S3:	+, okay . 531975_532475
+*S1:	+, okay . 532155_532655
+*S1:	good . 532695_533195
+*S4:	&-um I don't know how to do this like in two point one three I couldn't I can't figure out how to do (.) this kind of (.) part B . 532976_541342
+*S1:	two point one three ? 540942_541782
+*S4:	yeah . 541622_542122
+*S1:	okay that's the one that's a little different (.) I mentioned in a lecture a little bit . 544635_548598
+*S1:	most of the time our hypotheses in this chapter [/] chapter ten are looking for a hypothesized value of being zero (.) right +/. 549959_556444
+*S4:	mhm +/.
+*S1:	+, (be)cause you're looking for whether the two are equivalent or that they're not and maybe they're not in a certain way here's one where they actually wanted you to test something that wasn't zero . 557085_565036
+*S4:	+, yeah .
+*S1:	+, but it's still the easiest thing to do (.) alright ? 565437_567219
+*S1:	you made your confidence interval in part A ? 568502_570444
+*S4:	uhuh .
+*S1:	what did you get for a confidence interval in part A ? 570995_573357
+*S4:	&-um ten point two eight and thirteen point six four . 572877_576319
+*S1:	okay . 576160_576660
+*S1:	ten to about thirteen and a half right ? 578222_580684
+*S4:	yeah . 580384_580884
+*S1:	+, alright there's a range of what I would consider (.) plausible potential values (.) for (.) mu one minus mu two (.) hm ? 581335_590141
+*S1:	values that I think are likely to be mu one minus mu two at a ninety five percent confidence level +... 590601_595364
+*S1:	and what they're asking for is &~t for you to test the hypotheses (.) just looking at that does it indicate to you there that it might be ten as a possible value just as +//. 597105_605636
+*S1:	to get a feel for what the answer might be ? 605416_607178
+*S4:	&-um yeah . 606838_607379
+*S1:	is ten reasonable ? 608261_609101
+*S1:	take a look at ten the value ten ? 609522_611344
+*S4:	yeah . 612375_612875
+*S1:	is ten inside that interval ? 612575_613815
+*S4:	yeah . 616137_616637
+*S1:	take a look . 616538_618198
+*SUF:	no .
+*SUF:	no . 617838_618338
+*S4:	&~w well yeah it is ten point two eight . 617878_619559
+*S1:	ten'd be .
+*S4:	oh ten oh no . 619159_619859
+*S1:	that's alright that's alright . 619400_620860
+*S4:	okay .
+*S1:	ten is not a reasonable value according to the interval right ? 620620_623242
+*S4:	okay .
+*S1:	+, okay so we probably are going to what end up rejecting or accepting ? 623602_627124
+*S1:	what do we think ? 627275_628136
+*SS:	rejecting .
+*S1:	probably rejecting .
+*SS:	rejecting .
+*S1:	all it requires us to is to adjust our test statistic a little bit . 629939_633684
+*S1:	you're gonna calculate (.) or you already have calculated x@l bar and y@l bar (.) but you wanna now see whether that (.) difference in the sample means is significantly different from ten (.) okay ? 634305_644338
+*S1:	significantly higher than ten so you're gonna subtract off ten instead of subtracting off zero . 644880_648624
+*S4:	oh .
+*S1:	+, and then still divide by that standard error (.) that's your test statistic now . 649505_654336
+*S1:	and you do the test the same way you would with any other two observed test statistics . 655299_657724
+*S1:	its degrees of freedom will be the thirteen degrees of freedom (.) and you've done the test so you just adjust what you subtract off as the hypothesized value . 660245_669824
+*S2:	so to just say that (.) because ten's not in the ninety nine percent confidence interval (.) that's not enough to say that it's not ? 670505_677754
+*S1:	not quite . 677354_678194
+*S1:	yeah I wanted to look at our interval just to get a feel . 678195_680617
+*S1:	the thing is there's two things that are not quite right here to be able to do that and be our answer alone . 680959_685544
+*S1:	that is that the confidence interval when mu made was ninety five percent (.) and they want you to do the test at a one percent . 686155_691019
+*S1:	so those are different right there (.) and your [/] &~ai your part B test is not a two sided test . 691239_697024
+*S1:	your h@l one your alternative is trying to say whether mu one minus mu two is more than ten (.) so you're looking for a direction and you can't test a confidence interval confidence intervals are two sided . 697755_706981
+*S1:	there are such things as one sided confidence intervals but we don't go through those (.) in this class anyway . 707621_712184
+*S1:	so you really do need to perform the test . 713025_714947
+*S1:	the test is performed though by just adjusting your test statistic and subtracting off ten (.) when you compute it (.) and then still doing it as a t@l test that is upper tailed (.) with an alpha level of point o@l one . 715989_728004
+*S2:	for the +//. 728085_728665
+*S2:	for that t@l one you would hafta have the standard deviation divided by N minus one (.) with that one ? 728565_734553
+*S1:	the standard deviations will always have an N minus one in them . 734373_737537
+*S1:	when you +//. 737578_738218
+*S1:	but you are given the standard deviations already computed for you . 738198_741142
+*S1:	take a look at page four twenty +/. 741483_742964
+*S2:	mhm .
+*S1:	+, you don't hafta do anything with N minus one (.) as far as calculating (be)cause the s@ls are given to you . 744805_750074
+*S4:	so you just square (th)em and add (th)em ? 750155_752699
+*S1:	so yep you wanna do the same thing for how you do a t@l test here you have to get your SP +... 752319_755524
+*S1:	you have to get your SP (.) and then have one over n@l one plus one over n@l two . 756885_761030
+*S1:	so you have to get SP from your two s@ls (.) for that formula for combining the two . 762093_767620
+*S2:	the SP would be the s@l one minus s@l two ? 767841_770424
+*S1:	nope SP has the formula and (.) it's a pretty complicated one but it's about (.) averaging or pooling (.) we wanna take a look at page +... 770915_780362
+*S9:	you have to take the square of that ? 780662_782303
+*S1:	yes you have to square each of them you weight (th)em by the degrees of freedom (.) the formula's on the top of page four fifty . 783505_788671
+*S1:	for the actual formula for finding your pooled (.) weighted average estimate +... 789493_793998
+*S1:	page five +//. 793999_794579
+*S1:	<four fifty> [/] four fifty . 794159_794959
+*S2:	oh four fifty . 798595_801441
+*S1:	yep .
+*S1:	that's your formula and you know what I really +//. 801201_802884
+*S1:	as I mentioned in the lecture (.) pull out your formula sheet start working with your homework with a formula sheet then you don't hafta flip pages you've got it right next to you (.) and you start really feeling comfortable with the way the formulas are presented there (.) for your exam for next week . 802825_814344
+*S1:	they're all [/] all the formulas are there you're not gonna hafta memorize any formulas (.) all we don't do is we don't put a scenario in there and calculate the T for you and then write out the conclusion and everything . 815265_824757
+*S1:	so that's why I want you to understand the process but then have the ability to use the formulas that they've provided . 824618_829664
+*S2:	and so this one at the top S +//. 830865_833190
+*S2:	is your SP and then you've gotta (.) multiply that by the square root of . 832970_836759
+*S1:	one over n@l one . 836961_837862
+*S2:	one over okay . 837422_838143
+*S1:	that's the small sample T (.) two sample t@l test the two independent samples the only adjustment we hadta do in two thirteen (.) is that we hadta subtract off the ten instead of really subtracting off just zero . 838785_850720
+*S1:	(be)cause +/.
+*S2:	okay +/.
+*S1:	+, we were looking for a difference of ten or more . 852023_853624
+*S1:	mhm .
+*S10:	I just wanted to ask &-um I'm +//. 855965_858329
+*S10:	I still get confused between &-um independent <in B> [?] and paired . 857929_861236
+*S1:	paired ?
+*S5:	yeah me too .
+*S1:	mhm +/.
+*S10:	yeah like for two nineteen +/. 861017_864464
+*S1:	mhm +/.
+*S10:	+, <it gives us> [//] &-um it says (.) that they did a comparative study on measurements of &{l=SIC absorbic@n$adj &}l=SIC &-um capacities and recorded for a group of twenty (.) natives whatever and ten US +/. 865105_876020
+*S1:	+, mhm +/.
+*S10:	+, Bolanders [?] .
+*S10:	so how do we like differentiate I don't know ? 875821_878444
+*S1:	oh there's a couple &~give giveaways that will tell you what to do without even thinking hardly at all (.) right ? 878985_883582
+*S1:	basically every study is trying to compare two groups (.) and yes they're trying to make the groups somewhat comparable with the &~ex exception of a difference in (.) you know &~s one aspect and seeing whether that aspect is significant or not . 885335_896764
+*S1:	the thing is did they directly match and pair one to one [/] <one from this group and> [/] one from this group and put (th)em together or are they really just two separate groups . 897045_905258
+*S1:	when your sample sizes which are here ten and twenty . 906241_908624
+*S1:	twenty &-um Peruvian (.) natives and &~twe ten US subjects you can't have pairing . 909205_916557
+*S1:	there's no way you could have paired twenty over here with ten over here . 916818_919983
+*S10:	okay . 919664_920164
+*S1:	so there is a ten group of ten and an independent group of twenty (.) that I'm comparing overall . 920385_924793
+*S1:	okay +..?
+*S1:	versus +//. 925195_925695
+*S10:	so +/.
+*S1:	+, lemme and +//. 925375_926056
+*S1:	versus +... 925616_926116
+*S1:	even if your sample size is the same for example two point two three (.) on page four twenty three (.) is about six rats &~an that received a growth hormone and six control rats . 931455_940482
+*S1:	there's six and six . 940843_941883
+*S1:	could there be pairing there ? 942284_943344
+*S1:	not because of the way they gave you the summary data (.) the only way you can do a paired design (.) a paired t@l test would be that you have the ability to either calculate the differences (.) or you have the differences to work from . 943985_958064
+*S1:	so you can get d@l bar (.) and you can get the standard deviation for the differences . 958285_962443
+*S1:	when you just have (.) not the six observations for each group but the summary of x@l bar y@l bar (.) those two standard deviations you can't get differences from there you can't get SD from there you couldn't do it as a paired test . 963195_976463
+*S1:	with this setup . 977264_978044
+*S1:	and these are the two classic ways of giving data . 978988_980904
+*S1:	summarizing by giving the mean$n and standard deviation already for you (.) or (.) in the case when it is (.) paired as in section four (.) setting it up so you have person or pair or household or farm number one . 981345_995904
+*S1:	and there are the two responses for it . 996425_998769
+*S1:	they always add another row (.) to tell you what pairing number it is . 999351_1003359
+*S1:	they make them link together . 1004562_1005824
+*S1:	if you have data laid out and you say (.) look at those first two is there something they have in common ? 1006645_1011912
+*S1:	do they have to go together ? 1011793_1013154
+*S1:	they both came from person number one they hafta be compared to each_other . 1014117_1017321
+*S1:	they hafta be a paired observation . 1017663_1018944
+*S1:	versus if I had ten people here and ten people here in two different teaching methods (.) that first person over here doesn't hafta necessarily be paired up with this first person over here they just were two separate groups taught with two different methods that I'm comparing as a whole . 1020185_1031883
+*S1:	overall . 1032204_1032704
+*S1:	I didn't match them by gender or by pretest score or anything else I just +//. 1033185_1037775
+*S1:	I'm looking at the two test &~s scores for the two teaching methods overall . 1038237_1041384
+*S1:	but a_lot_of times the way the data's presented should indicate the idea along with a description of_course of the problem . 1042825_1048595
+*S1:	okay ? 1049799_1050299
+*S1:	if the sample sizes are not equal it can't be paired . 1050641_1052804
+*S1:	if all you have are just two means and two standard deviations for these two groups (.) whether they're the same sample size or not it can't be paired . 1053365_1061299
+*S1:	you can't analyze it as a paired situation . 1061361_1063364
+*S1:	if you have the actual data (.) as in even two point two one and it's listed out there and they look like they're the same number of observations (.) it doesn't guarantee it's gonna be paired . 1064745_1074798
+*S1:	you have to still take a look at the description . 1074839_1076821
+*S10:	so in that example that would be independent . 1076861_1078603
+*S1:	yep what it +//. 1080445_1081185
+*S1:	basically they'd said (.) twenty workers were included in the experiment of these ten were selected at random and trained with method one . 1081366_1088976
+*S1:	the remaining ten were trained with method two . 1089137_1091260
+*S10:	okay . 1090880_1091380
+*S1:	+, that at random means that those two groups are independent . 1091681_1094024
+*S4:	so that's how you can kind_of pick (th)em out if they're both laid out like that you can pick it out (be)cause &~w that it'll always specifies that at random if it's not paired . 1094625_1102595
+*S4:	and it'll always say paired . 1102376_1103657
+*S1:	I mean &~that that's how that independence assumption is usually meant by saying that I took the people and randomly allocated them into two groups . 1103297_1109024
+*S1:	okay that's typically how it's done . 1109615_1111482
+*S1:	or at least I went to this population of US citizens and picked a sample at random of twenty and I went to this population of Peruvian people and (.) picked &~s ten at random though they're still supposedly independent samples then . 1112065_1124944
+*S1:	okay that's how you distinguish between the two . 1125795_1127776
+*S5:	&-um on two point two three they ask for an explanation like in a sentence +/. 1128596_1135941
+*S1:	mhm +/.
+*S5:	+, how would you want it like +//. 1135961_1138002
+*S5:	&~wh what really was it looking for ? 1138243_1139584
+*S1:	two point two three ? 1139224_1139964
+*S5:	yeah . 1139584_1140084
+*S1:	+, do a test (.) state the assumptions (.) so &~the I mean there's . 1139664_1140884
+*S5:	and the assumptions are what ? 1141205_1142806
+*S1:	<the assumptions> [/] the assumptions are (.) going to be usually in the summary also . 1142406_1147853
+*S1:	the two basic components of any +//. 1148435_1150557
+*S1:	of all tests so far is that you've got random sample or samples . 1150318_1153281
+*S1:	and you've got normal distributions . 1153843_1155024
+*S1:	or you've got (.) the large sample sizes so you get the normality . 1155765_1159573
+*S1:	but those are all the ideas but you still need to be able to say them correctly . 1159775_1162701
+*S1:	rather +//. 1162923_1163423
+*S1:	you can't just say what are the assumptions random sample normal (.) no that's not enough you have to tell me what's a random sample (.) what's normally distributed what are you talking about there so you need to be able to say it in a sentence . 1163565_1174082
+*S1:	alright ? 1174183_1174683
+*S1:	in terms of the actual (.) assumptions (.) section four page four thirty one (.) paired design (.) there's the assumptions right in that blue box . 1175625_1185664
+*S1:	so maybe when you're practicing for the exam and you get your &~f you have your formula sheet to study from maybe you write that out next to that on the formula sheet so every time you go to that to look at and do you remember that assumption with it . 1187265_1196864
+*S1:	but you have small sample inferences about the mean difference assume that the differences are a random sample from a normal distribution . 1197785_1203394
+*S1:	that's what you have as an underlying assumption for the paired t@l test for the confidence interval . 1204537_1209164
+*S1:	every confidence interval along with its test that go hand in hand have the same assumptions underlying them . 1210975_1216199
+*S4:	what's assumption again ? 1216319_1217840
+*S1:	assumption is what does the data hafta be in order for this inference procedure to work ? 1218001_1222324
+*S1:	you know we [/] we talk about this ninety five percent confident (.) and we say that means if you were to repeat it over and over ninety five percent of these intervals are gonna contain the right quantity (.) well that only works if you really are taking random samples . 1222165_1234884
+*S1:	and you have normality to begin with (be)cause you're +//. 1235485_1237587
+*S1:	what are you doing in your (.) you're using a t@l distribution which comes from the fact that [/] that's what you should get when you sample from normal curves . 1237548_1244097
+*S1:	t@l curves for the test statistic . 1244458_1246220
+*S1:	so those assumptions only can help to some degree . 1246821_1249264
+*S1:	there's a little robustness . 1249435_1250535
+*S5:	for normal curve +//. 1250595_1251516
+*S5:	normal distribution you just say zero it was zero one ? 1251216_1253797
+*S1:	no it is actually normal with some mean difference (.) and some standard deviation but you don't even have to write that notation you can just say from a normal distribution . 1253978_1260582
+*S5:	okay . 1261123_1261623
+*S1:	+, and that's adequate . 1261603_1262583
+*S1:	it's not +//. 1262424_1263004
+*S1:	your differences and your data's not gonna come from a normal zero one (.) that would mean all your observations hafta be around zero . 1264105_1270097
+*S1:	no they come from some normal distribution that might be normal (.) zero one . 1270298_1273564
+*S7:	so [/] so the confidence interval again what you said was &-um if you're doing it over and over again say it's <ninety five percent> [/] ninety five percent of the time (.) this will be included in the interval or what's . 1274505_1284518
+*S1:	not the &~inter don't interpret your confidence interval level (.) with just one interval . 1284138_1288464
+*S1:	you should interpret it as being looking at many intervals . 1288865_1291668
+*S1:	it's wrong to say ninety five percent of the time the mean mu will be in this interval . 1293292_1297318
+*S1:	that is not correct . 1297779_1298700
+*S7:	okay .
+*S1:	+, (be)cause mu is either in that one interval or it's not . 1298600_1301564
+*S7:	+, mhm +/.
+*S1:	+, ninety five percent of the intervals (.) made with this method if it were repeated (.) are expected to contain mu . 1302785_1310718
+*S1:	I'm emphasizing the plural intervals +... 1311841_1313804
+*S1:	I can talk about the collection of possible intervals and what I expect for that collection . 1315485_1319052
+*S1:	I can't talk about every one interval (be)cause either it does or doesn't . 1319956_1323504
+*S1:	mkay they did have a pretty good picture back in chapter eight (.) when they first introduced confidence intervals to kind_of remind you of that idea (.) and I knew we kinda sketched the idea but it's page thirty twenty . 1325995_1336363
+*S1:	back thirty twenty +... 1336103_1336823
+*S1:	and (.) the example six on page thirty twenty two are both good ones to maybe recap that idea again . 1339765_1346275
+*S1:	but see how every one interval either does contain the parameter +/. 1346416_1349921
+*S7:	+, mhm +/.
+*S1:	+, or it misses it . 1350803_1351924
+*S7:	+, mhm +/.
+*S1:	+, you're talking about the collection of intervals if you were to repeat it many times (.) and we'd expect ninety five percent of them to be yes to be good ones . 1352545_1360397
+*S1:	the one that I got I don't have no idea which one it is . 1361259_1363662
+*S1:	mu which one it measures up to . 1363563_1364904
+*S1:	I don't know whether mu's in it or not (.) but I know that the procedure is such that ninety five percent of the intervals +... 1364545_1370372
+*S1:	made with this method in repeated samples (.) are expected to contain mu . 1371634_1375559
+*S1:	that's why I have confidence in the one I have . 1376100_1378082
+*S1:	that's how I can say it . 1378444_1379564
+*S7:	+, mkay .
+*S1:	+, alright ? 1381527_1382027
+*S3:	&-um I have sort_of a general question &~i what +//. 1381667_1385311
+*S3:	if you have a &~sma in the matching in the matched pair comparisons +/. 1386213_1389377
+*S1:	mhm +/.
+*S3:	+, if you have a small number then (.) they give us all the formulas for the t@l test +/. 1389438_1393503
+*S1:	+, right .
+*S3:	+, for everything .
+*S1:	+, right . 1393283_1393783
+*S1:	right +/. 1393584_1394084
+*S3:	+, if you have a large number they only give us (.) the &-um . 1394445_1398270
+*S1:	the t@l formula right ? 1398411_1399832
+*S1:	(0.4) .
+*S3:	yeah . 1402437_1402937
+*S1:	you can always do it as a t@l test . 1403279_1405021
+*S3:	or no that would be a Z . 1404921_1406062
+*S3:	wouldn't that be ? 1406223_1407044
+*S1:	but you could +//. 1406584_1407324
+*S1:	and you can still call it a t@l statistic if your sample size is large though you're just gonna be farther down on that t@l table . 1407145_1412495
+*S1:	in terms of percent . 1412737_1413478
+*S3:	and you're using it and you're using it different . 1413258_1415161
+*S3:	the Z .
+*S1:	you're using the Z basically anyway . 1414922_1416244
+*S1:	so you can call it a Z if you wish but you don't even have to keep it a T do it with the sixty degrees of freedom and it really is a t@l test +/. 1416385_1423634
+*S3:	but what &~i +/.
+*S1:	+, but it's it's so close to &~n a normal zero one that you're (.) basically doing the same thing . 1423715_1427500
+*S3:	what if you wanted to find a confidence interval though for something large ? 1427561_1430544
+*S1:	well again you would basically can use the z@l alpha over two number in there instead of the T one . 1430815_1435037
+*S3:	so it's all the same formulas . 1435758_1437119
+*S1:	mhm it's the same formulas though just T versus E . 1436879_1440141
+*S1:	mhm .
+*S1:	if you always do it as a t@l test which is by the way the pair design is presented . 1441582_1445344
+*S1:	it doesn't present a Z version of it really you will always be correct . 1445635_1449277
+*S1:	it's just that when you get to degrees of freedom on your t@l table +/. 1449437_1451678
+*S3:	mhm +/.
+*S1:	+, where are you gonna be ? 1451799_1452679
+*S1:	way down at the bottom . 1452559_1453480
+*S1:	possibly even at the very end +/. 1453580_1455221
+*S3:	+, mhm +/.
+*S1:	+, which is your z@l percentiles anyway IE you're doing it as a z@l test . 1455281_1458903
+*S3:	+, mhm +/.
+*S1:	+, okay ? 1458904_1459404
+*S3:	so it's +//. 1460385_1461446
+*S3:	everything's +//. 1461266_1461766
+*S3:	it +//.
+*S3:	this [/] this is not how it was for the (.) independent of A +/. 1461687_1465372
+*S1:	right they give you both versions . 1464892_1465873
+*S3:	+, so if it's large we do the [/] &-um the t@l test +/. 1465593_1470079
+*S1:	+, mhm +/.
+*S3:	+, only when we +//. 1469960_1471081
+*S3:	it [/] it comes onto alpha we're looking it up on the z@l table . 1470801_1473364
+*S1:	yeah or you can look it up on the t@l table the very last column or row +/. 1473175_1476337
+*S3:	mhm +/.
+*S1:	+, with the &~alph &-uh infinity degrees of freedom (.) is your z@l percentiles . 1476217_1479379
+*S1:	that is what that is there your computer output doesn't say T versus Z . 1479820_1484823
+*S1:	it just does it always as a t@l test . 1484783_1486444
+*S1:	no matter what the sample sizes are . 1486825_1488467
+*S1:	and it has ability to have actually t@l distributions with a hundred degrees of freedom or three hundred degrees of freedom (be)cause it can do it that way so it's very precise . 1488869_1495783
+*S3:	+, okay . 1495804_1496304
+*S1:	+, it's just that if you were doing it by yourself (.) and it was thirty hundred degrees of freedom (.) your answer as a z@l test wouldn't be hardly any different from their answer calling it a T . 1496695_1504460
+*S1:	and doing it that way . 1503980_1504820
+*S1:	okay ? 1504380_1504880
+*S1:	over here . 1504500_1505180
+*S8:	yeah &-um on two dash two +//. 1504761_1505641
+*S8:	two point two three ? 1505281_1510484
+*S1:	mhm .
+*S8:	I like (.) set everything up like I set up the &-uh T ? 1512165_1515969
+*S1:	mhm .
+*S8:	+, like tested x@l bar over y@l bar (.) over square root (.) it's two one through n@l one plus SU two over n@l two is that . 1516431_1525302
+*S2:	did we do that one ?
+*S1:	this one . 1524922_1525683
+*S8:	you [/] you +//.
+*S8:	do I need &~i is +//. 1528865_1530587
+*S8:	okay +/. 1530127_1530627
+*S1:	yep (.) mhm .
+*S8:	+, what do I compare that to then ? 1530247_1531608
+*S8:	what's statistic test like .
+*S1:	what's your degrees of freedom here going to be ? 1533092_1535014
+*S8:	is it five ? 1534634_1537338
+*S1:	it's gonna be five degrees ? 1537759_1538800
+*S1:	okay which one . 1539422_1540443
+*S5:	I didn't do the t@l test . 1540003_1540863
+*SUF:	there's two T here . 1540544_1541404
+*S8:	&-uh you &~sh <do you> [/] &~no do you not need to do one or you just . 1546110_1547592
+*S1:	&~well .
+*S5:	I did the other formulas &-um . 1547172_1548133
+*S1:	right you want +//. 1547673_1548333
+*S1:	I'm looking at the solution here and the solution here has it doing it with that t@l star that we did not cover . 1547913_1551959
+*S1:	why are they doing it with this t@l star version ? 1553001_1555204
+*S8:	right &~y &~y &~y yeah . 1555004_1555684
+*S1:	+, okay because look at those two sample standard deviations there two point two three . 1555455_1559837
+*S1:	fifty seven and sixteen (.) right are your two sample standard deviations ? 1560879_1564621
+*S8:	wait . 1566323_1566823
+*SUF:	no .
+*S1:	is that what you got ? 1566403_1567243
+*SUF:	no they're not .
+*S8:	seven point six ?
+*S1:	two point two three ? 1566863_1568904
+*SUF:	seven point six .
+*SUF:	seven .
+*S8:	sixteen point four .
+*S1:	you got &~sixt what did I say ? 1572705_1574687
+*S1:	fifty seven (.) and sixteen ? 1574627_1576329
+*S1:	is what I have written down here now and again I haven't checked these answers (.) (0.4) two point two three (.) yeah oh seven duh that's wrong . 1577652_1587564
+*S1:	alright (.) but anyway (.) &~wh there are some informal tests that you could say are these two sample standard deviations comparable enough ? 1588735_1596124
+*S8:	mm .
+*S1:	+, the thing is here we are not doing the t@l star version we're not going further and going through that (be)cause the degrees of freedom do get to be a little strange or you take the minimum of the two +/. 1596905_1605297
+*S8:	+, right .
+*S1:	+, and so on (.) so you can just treat this as a regular t@l problem . 1605258_1609384
+*S1:	however you're still going to pool (.) those two now &~d does it say . 1610365_1614269
+*S4:	will you +/. 1613910_1616232
+*S1:	yep .
+*S4:	+, will you like go through that and do this one I couldn't . 1615812_1619217
+*S1:	it's gonna be done just like you have (.) &~two nine just like you did two nineteen . 1618917_1622722
+*S1:	or just like you did two twenty . 1623283_1624484
+*S1:	in terms of what test statistic you should use here +... 1625106_1627363
+*S1:	two nineteen and two twenty have the [/] the one that we just wrote out a [/] a minute ago too (.) so I'm gonna (.) advocate that you should still take the forty one and the sixty and subtract it (.) and the denominator should have the one over six and one over six with the SP . 1629185_1643764
+*S1:	down there . 1644175_1644895
+*S1:	so you wanna pool the two s@ls (.) and get an SP (.) and use that to get your test statistic and your degrees of freedom here would be (.) ten degrees of freedom . 1645075_1653702
+*S1:	six plus six minus two . 1654764_1656104
+*S8:	then what do you compare that to like what is entered like . 1658165_1660788
+*S1:	and then you're gonna go to (.) ten degrees of freedom for your t@l distribution and find its p@l value (.) or find a cutoff value depending on +//. 1660369_1668563
+*S1:	it's a lower tailed test +/. 1668123_1669264
+*S8:	mm .
+*S1:	+, so I would find its p@l value and compare that to (.) this is one that doesn't have an alpha it doesn't have the alpha . 1670005_1675251
+*S6:	if we did it the other way already on that I mean will you count that as pass ? 1674852_1678135
+*S1:	yeah I'm gonna make a note to the GSIs +/. 1678036_1679638
+*S6:	alright .
+*S1:	+, (be)cause I'd I +//. 1679578_1680919
+*S1:	had I saw seen that [/] that one was assigned (be)cause I didn't assign these questions I might not have had that in there . 1680439_1684504
+*S8:	what's [/] what's the alpha like what do you take on the alpha ? 1684705_1686547
+*S1:	take an alpha of point o@l five if it's not given (.) and make your decision <that way> [/] that way I know you can make the decision if alpha were given at any particular level and that would be fine . 1686147_1694258
+*S2:	when is it appropriate to use (.) s@l pooled and when is it not ? 1694639_1698944
+*S1:	the only two cases we have here is when you [/] you have large samples you don't hafta pool and you do it as a z@l test . 1699105_1704973
+*S1:	if your sample sizes are small (.) then we're gonna add the assumption of common (.) population variants and pool . 1705654_1711342
+*S1:	and do it as a t@l test . 1711623_1712764
+*S1:	those are the two (.) main roads that we're &~try taking here . 1713415_1716797
+*S2:	so it should +//. 1717117_1717937
+*S2:	if it's not a large sample it always needs to be s@l pooled . 1717758_1720159
+*S1:	yep mhm . 1719919_1720479
+*S4:	and then if it is a large +/. 1720039_1722200
+*S5:	but what if +/.
+*S4:	+, population then it's just the [/] &~S the standard deviation +/. 1721960_1725262
+*S1:	+, squared +/.
+*S4:	+, over the ends . 1725203_1726103
+*S1:	over the ends mhm . 1725683_1726683
+*S5:	so (.) small is pooled ? 1726924_1728264
+*S1:	small is pooled . 1728835_1729735
+*S5:	what exactly do you do wi [//] don't understand really what you said what you do with the pooled (.) what ? 1729435_1733098
+*S1:	the pooling is just saying +//. 1732938_1734379
+*S1:	see you +//. 1734839_1735459
+*S1:	if you don't pool and you have small sample sizes (.) then that T that you're really computing is not gonna have exactly a t@l distribution . 1735240_1741624
+*S1:	its distribution is not a t@l distribution but you can approximate it being conservative and it goes through this whole (.) technique with this t@l star . 1742745_1748593
+*S1:	which works and you can still do a good test that way . 1748894_1751237
+*S1:	but rather than going through all that subtlety we have just said let's still assume common variants . 1751338_1755844
+*S1:	&~y your test is pretty robust against that assumption meaning even if the variances weren't that &~cl real good you'd still be okay to do it as a t@l test . 1756695_1763824
+*S1:	so we're just gonna be saying let's assume that the two variabilities in the two populations are the same (.) for the responses and so our two s@ls are both estimating that we pool (th)em together to get a good estimate overall . 1764205_1774960
+*S5:	so that's like how we just did six plus six is twelve minus two ? 1774781_1777444
+*S1:	yep mhm . 1777004_1777704
+*S5:	alright .
+*S1:	+, mhm +...
+*S1:	for the degrees of freedom . 1781565_1782686
+*S4:	for two point two three was the &-um alternative hypothesis (.) what was the alternative hypothesis ? 1782426_1788754
+*S1:	can you say that again thirty point what ? 1788955_1790757
+*S4:	the one we just did two point two three . 1790698_1792299
+*S1:	two point two three (.) was the . 1792240_1795504
+*S4:	is that an upper tailed ? 1795064_1795884
+*S1:	it &~depen no lower tailed +/. 1796885_1798146
+*S4:	oh (.) okay +/. 1798287_1798827
+*S1:	+, one sided lower tailed it depends though again what you call control and &~ho hormone (.) group one or group two typically the rule is to use the first one listed there as being group one . 1798547_1806639
+*S1:	and the second one being group two but if you identify it differently just say so . 1806599_1810304
+*S1:	so that we know how you're calculating your quantities . 1810685_1812707
+*S4:	+, okay . 1813208_1813708
+*S1:	+, and you want to say that the weight gain is higher if they received the hormone (.) so I'd want the group two to be higher (.) group one to be lower . 1814190_1820998
+*S4:	+, mhm .
+*S1:	+, so one minus two should be low negative . 1822161_1824864
+*S4:	+, right +/. 1824864_1825364
+*S1:	+, that's why it's a lower tailed test in thinking that through . 1825185_1827467
+*S6:	for four point thirteen +/. 1828990_1831233
+*S1:	mhm .
+*S6:	+, can you &-um explain part B ?
+*S4:	mhm I was gonna ask that too .
+*S1:	four thirteen ? 1831114_1832455
+*S6:	yeah . 1832836_1833336
+*S6:	(0.4) .
+*S1:	okay mhm +... 1833537_1836561
+*S1:	there's the little bit about (.) making your design even a little better by making sure you do some randomization . 1842335_1847299
+*S1:	this is a paired design right ? 1848120_1849541
+*S1:	(be)cause we're pairing up these plots by farm +... 1849141_1854024
+*S1:	but even in a paired design there should be some randomization perhaps . 1855626_1858698
+*S1:	if it's possible . 1858981_1859723
+*S1:	especially when you have two items &~th that are paired and one of (th)em is supposed to get one treatment and the other is supposed to get the other but they're gonna be compared as a pair (.) which of those two items gets which treatment should be randomized . 1860435_1871310
+*S1:	that's the idea . 1872132_1873032
+*S1:	so that you won't always have +//. 1873113_1874474
+*S1:	you know if [/] if your &~f farm was always set up to have a top plot and a small +//. 1874695_1877900
+*S1:	and a lower plot a north and a south one (.) don't always give the north plot strain (.) A and all the south strain B (be)cause you might have that be confounding . 1877600_1885413
+*S1:	that might be something that says the water all drained from north to south so (.) the south ones didn't do well because of the drainage problem . 1885625_1892829
+*S1:	and then that would +//. 1893090_1893930
+*S1:	you wouldn't know whether or not strain B didn't do well because of drainage or whether they didn't do well because of being strain B . 1894090_1900554
+*S1:	so you randomize . 1901235_1901895
+*S1:	so that's the idea we want you to get in there . 1903058_1904960
+*S1:	how can you randomize ? 1905983_1906863
+*S1:	here's farm or farm number one here are the two plots (.) &~s plot one plot two (.) flip a coin . 1907465_1913574
+*S1:	if it's a heads plot one gets A if it's a tails plot two gets A . 1914375_1918147
+*S1:	and that's how you can make the assignment . 1918451_1919754
+*S1:	(0.4) that's one way doing it anyway (.) and there's a couple other questions like that right where you have to kind_of think through ? 1925115_1931284
+*S1:	(0.4) .
+*S3:	can [/] &~yo can you tell me the answer for four point eleven ? 1932026_1937294
+*S3:	(0.5) .
+*S1:	okay did you get your standard deviation ? 1942065_1943505
+*S1:	what did you get for your SD ? 1944507_1945867
+*S3:	&-um two point six one . 1945407_1946768
+*S1:	that's much better . 1946488_1947509
+*S1:	and what did you get for your t@l statistic ? 1948069_1949370
+*S3:	four point five nine . 1949571_1950751
+*S1:	that's a little better too mhm . 1950631_1952172
+*S3:	so I reject . 1952313_1953033
+*S1:	and you reject . 1953454_1954154
+*S3:	okay . 1954134_1954634
+*S1:	&-uh what did you get for your t@l statistic ? 1956856_1957916
+*S3:	four point five nine . 1957677_1958537
+*S1:	four point five +//. 1959538_1960418
+*S1:	<no [/] no> [/] no [/] no [/] no . 1960058_1961059
+*S1:	not quite .
+*S3:	I had +//. 1961679_1962700
+*S3:	my d@l bar was one point thirty three +... 1963881_1968184
+*S1:	what's &~o what should be on the bottom here ? 1967864_1969404
+*S3:	oh square root of N . 1969885_1971067
+*S3:	thanks . 1971208_1971708
+*S1:	yep . 1971689_1972189
+*S7:	&-um I was confused about how to do four point one four +/. 1974515_1977761
+*S5:	yeah me too +/. 1977542_1978904
+*S7:	+, &-um first I was confused about whether or not (.) it was paired (be)cause they made it seem like +/. 1980589_1985042
+*S1:	+, right . 1985304_1985804
+*S7:	+, &~i I don't know .
+*S1:	if you read the whole problem or actually get to part C (.) and read that part C also it tells you that what they're doing here is they're taking the same data (.) and it really was paired +/. 1986245_1997544
+*S7:	mhm .
+*S1:	+, and they're saying let's pretend that data came from a situation where it was not paired . 1998065_2001630
+*S1:	so you're not using the information of putting this one with this one and comparing it directly . 2001671_2005798
+*S7:	+, mhm .
+*S1:	+, you're just comparing the two groups completely as a whole independently . 2005919_2009104
+*S1:	and it turns out that in four thirteen (.) you say you would reject h@l naught . 2010265_2015972
+*S1:	strain A is significantly higher than strain B . 2016013_2019397
+*S7:	+, mhm .
+*S1:	+, yet when you do it as an independent samples design not using that pairing aspect +... 2020299_2024704
+*S1:	you end up accepting h@l naught . 2025985_2028328
+*S1:	if you analyze it with the SP (.) and the t@l statistic for (.) independent samples you're doing the t@l test for independent samples here . 2029572_2036624
+*S5:	what did you get to be the rejection (.) zone in +/. 2038805_2042818
+*S1:	in &~wh +/.
+*S5:	+, four point one three ? 2043302_2044103
+*S1:	in one three ? 2043723_2044324
+*S5:	yeah +/.
+*S1:	+, mm they have one point eight nine five (.) reject if it's more than that (.) seven degrees of freedom (.) upper five percent +... 2045875_2054984
+*S1:	and so (.) the idea here that they're getting at (.) is that the calculations +//. 2057805_2062932
+*S1:	the data were the same . 2063433_2064534
+*S1:	however the standard errors get to be different because you didn't use the pairing aspect you didn't work with differences . 2065657_2070804
+*S1:	the reduction (.) in variability (.) helps to make the pair design better . 2071645_2077131
+*S1:	I've got a bunch of observations over here and they vary . 2077933_2079975
+*S1:	and here's another bunch of observations and they vary too . 2080677_2082979
+*S1:	now part of the reason why they vary is because they came from different farms . 2083981_2086904
+*S1:	but these came from the same set of farms so I should put them together so that I compare an apple to an apple and look at that difference due to the treatment alone (.) the same two plots from the same farm . 2087525_2098079
+*S1:	and I'm using that extra information . 2098961_2100542
+*S1:	so that if this +//. 2101144_2102024
+*S1:	if this farm +//. 2101965_2102745
+*S1:	if one farm was unusually high (.) it would probably unusually high for both strain A and strain B . 2102626_2108095
+*S1:	but the difference then the gain in the difference of those two strains would be masked coming out directly . 2108717_2113504
+*S1:	versus if you just kept (th)em as two independent sets a very large observation here does not get directly compared with a very large one here . 2114745_2121474
+*S1:	and even though +//. 2121956_2122776
+*S1:	and that +//. 2122576_2123157
+*S1:	you aren't using that aspect you're not reducing variability due to +//. 2123077_2126862
+*S1:	from farm to farm by pairing (th)em . 2126723_2128324
+*S1:	reducing variability is usually always good . 2129765_2131548
+*S1:	(be)cause that means you're then +//. 2131249_2133574
+*S1:	you're gonna able to compare things more accurately (.) and see if there's a difference or not . 2133235_2137064
+*S1:	so by pairing you reduce the variability from farm to farm (.) by comparing directly (.) and you were able to see the significant difference (.) in these two strains . 2137825_2146244
+*S1:	whereas that variability (.) among the farms (.) not comparing them with pairs (.) masked out the actual increase in strain A over &~ba strain B . 2146895_2156921
+*S1:	and so you didn't see it (.) when you &~did treated it as independent samples . 2156501_2161124
+*S1:	okay one of the pros and cons section they mentioned about pairing helps to reduce variability (.) in responses (be)cause you're comparing one item that is very like to the other the only difference is the treatment so you're getting a better idea of what the treatment effect really is . 2162235_2175384
+*S1:	whereas it's harder to measure it if you've got independent samples because there's other things that are affecting those things . 2176735_2181500
+*S1:	over there . 2181942_2182802
+*S4:	what [/] what's the t@l value for two point one five ? 2182542_2184684
+*S4:	(0.4) .
+*S1:	two point one five +..?
+*S1:	two point one five was assigned ? 2194125_2195526
+*SUF:	no . 2197169_2197669
+*S4:	no . 2198171_2198671
+*S4:	what did I do ?
+*S1:	two point one three ? 2198612_2206563
+*S1:	and two point (.) one nine +... 2206224_2207144
+*S1:	alright . 2211376_2211876
+*S3:	how did you +//. 2212437_2213297
+*S3:	I don't know if you just said this &-um for four point one three +/. 2213177_2217881
+*S1:	mhm .
+*S3:	+, to set up your &-um null hypothesis and alternate hypothenis [//] hypothesis +/. 2217561_2221204
+*S1:	+, mhm .
+*S3:	+, &-um and it's a one tailed test but it +//. 2223525_2227590
+*S3:	would you still set it up as (.) S equal to zero and then S greater than (.) zero ? 2227691_2234700
+*SUF:	zero . 2235081_2235581
+*S1:	mhm [/] mhm that's if . 2235181_2236182
+*S3:	you wouldn't do like S plus +//. 2235742_2237504
+*S3:	S &~minu s@l one minus +//. 2239627_2240507
+*S3:	you know what I'm saying ?
+*S1:	that delta when you're saying S you mean that delta thing . 2241329_2243972
+*S1:	right ?
+*S3:	uhuh +/.
+*S1:	+, okay ? 2243992_2244492
+*S1:	and that is really the difference in the means . 2244733_2247116
+*S3:	+, oh .
+*S1:	+, okay ? 2247717_2248217
+*S1:	the mean$n of the differences is the difference in the means$n . 2249179_2251722
+*S1:	what I mean there is +/. 2252023_2253364
+*S3:	+, oh I see .
+*S1:	+, if you had taken (.) and calculated the differences +/. 2253825_2256769
+*S3:	+, mhm .
+*S1:	+, for each farm and averaged those +/. 2256770_2258693
+*S3:	+, mhm .
+*S1:	+, that's called d@l bar . 2258955_2260096
+*S1:	right ?
+*S3:	+, right . 2259796_2260296
+*S1:	+, that's representing (.) what you think is the mean$n of the differences . 2260838_2264104
+*S3:	+, mhm .
+*S1:	+, if you calculated the average of the first group (.) x@l bar and calculated the average of the second group (.) y@l bar . 2265465_2272213
+*S1:	those are the (.) means separately +/. 2272795_2275618
+*S3:	+, mhm .
+*S1:	+, and if you take the difference of those means (.) you get back d@l bar . 2275599_2279523
+*S3:	+, okay . 2279384_2279884
+*S1:	+, okay ? 2279864_2280364
+*S1:	so this symbol is reserved to represent that we're in a paired situation and +/. 2280525_2285992
+*S3:	+, mhm .
+*S1:	+, it represents the mean difference . 2285592_2287674
+*S3:	okay . 2287795_2288295
+*S3:	so how do you know whether you wanna put greater than or less than zero ? 2289377_2293142
+*S1:	depends on how you calculate your differences +... 2292902_2294864
+*S1:	in general you're gonna calculate just going down . 2296605_2298547
+*S3:	mhm .
+*S1:	+, A minus B +/. 2298668_2299768
+*S3:	+, right . 2299308_2299808
+*S1:	+, if difference is defined to be A minus B +/. 2300029_2302813
+*S3:	+, mhm .
+*S1:	+, then the mean$n of my difference is I generally want to see (.) them being positive to show +/. 2303374_2308420
+*S3:	+, okay .
+*S1:	+, that A's bigger than B on average . 2308140_2310483
+*S3:	+, okay .
+*S1:	+, so just think that +/. 2310464_2311444
+*S3:	+, got it .
+*S1:	+, through mhm .
+*S6:	for seven point two three &-um can I just go over that one . 2314747_2318792
+*S1:	&~seven two three . 2318352_2318932
+*S6:	for A you would test A as being independent right ? 2319294_2323919
+*S6:	and then . 2323560_2324140
+*S7:	yeah I couldn't tell for this . 2323720_2325662
+*S6:	B is just .
+*S1:	right (.) well take a look again . 2325262_2326643
+*S6:	okay . 2326684_2327184
+*S1:	+, you have +//. 2327905_2328545
+*S1:	you're looking at two different routes (.) &~i five drivers were randomly selected from a group of ten (.) and assigned to route A . 2329126_2335674
+*S1:	and then the other five were given B so is that way of selecting or assignment gonna indicate paired or independent ? 2336015_2342724
+*S6:	independent . 2343637_2344137
+*S1:	independent mhm I had ten altogether (.) I just randomly picked five I didn't take the ten drivers and kind of analyze their driving habits and try to put two together as a pair (.) to say these guys are both are <a little> [/] a little fast on the throttle or whatever you know they didn't try to match (th)em they just picked five (.) and assigned them to one group . 2344805_2359844
+*S1:	so that's how <they're doing it> [/] they're doing it as an independent samples design . 2360125_2362808
+*S1:	small sample sizes so we'll have to get SP (.) and calculate the test statistic that way (.) an alternative design for the study would be though (.) to make the comparison more equivalent by doing some kind of pairing . 2363350_2372964
+*S6:	okay .
+*S1:	+, how would you &~compa pair (th)em (.) maybe by driving habits how many accidents they had that might indicate whether they're a reckless driver or not and you put (th)em together by (.) whether they're reckless or not reckless something like that . 2373245_2385144
+*S1:	whenever you can make the drivers (.) that's one way what would be another way (.) that would even be better ? 2385705_2391074
+*S6:	couldn't you take &-um the ten drivers and you have h@l one driver A h@l one driver (.) B ? 2390835_2393219
+*S1:	perfect exactly . 2394743_2395884
+*S1:	mhm .
+*S1:	if you have the same person driving both routes (.) then you have that same characteristics in the driver affecting both answers and the differences would be due to the routes perhaps more . 2397105_2406281
+*S1:	than just the driver differences . 2406282_2407584
+*S1:	very good .
+*S4:	on two point one nine the t@l value would that be twenty point one ? 2413969_2417493
+*S1:	mhm +...
+*S1:	two point one nine is &-um you're not calculating a test statistic here but you're doing a confidence interval . 2417053_2419657
+*S4:	yeah well don't you have to calculate the &~st test statistics to get the confidence interval ? 2419317_2424184
+*S1:	no not +//. 2424084_2424704
+*S1:	but &~y the confidence interval can be constructed by taking (.) this difference plus or minus a_couple_of these (.) and you forgot to put your SP on here (.) okay ? 2424705_2432094
+*S4:	mhm .
+*S1:	so look at +//. 2436081_2436821
+*S1:	again start getting your formula sheet out so you can . 2436702_2439104
+*S4:	I don't know where is that formula sheet when did you give it to us ? 2439455_2441476
+*S1:	do you have your packet from your &~exa old exams and the confidence intervals ? 2441016_2444919
+*S1:	no excuse_me the computer modules ? 2444659_2446941
+*S1:	it's in the back .
+*S4:	is it in the back of that big packet we have ? 2446781_2448442
+*S4:	I keep mixing it in with my papers .
+*S1:	the gold packet . 2449764_2450564
+*S1:	mhm it is back there and it's also on the web if you wanna go on there and +/. 2452445_2455189
+*S4:	okay .
+*S1:	+, print it from there you can . 2454769_2455870
+*S4:	okay it's on the web +/. 2455430_2456271
+*S1:	mhm .
+*S4:	+, and it's just called the . 2456252_2458475
+*S1:	&-um it's under (.) all the course info and I think it says formula sheets . 2458095_2461981
+*S4:	okay .
+*S1:	mhm you can print out a copy .
+*S4:	that's probably a_lot more helpful .
+*S1:	mhm [/] mhm okay . 2461742_2462462
+*S4:	how do you put into the calculator what would be . 2462042_2463624
+*S1:	okay how +//. 2470715_2471575
+*S1:	I mean for calculators +... 2471275_2472195
+*S1:	you have the ability to enter data . 2474197_2475678
+*S1:	does anyone else have a TI that they maybe want a little more review of at all ? 2475778_2479280
+*S1:	do you have a TI ? 2478900_2480121
+*S5:	I have an eighty two . 2479961_2481481
+*S1:	you have an eighty two ? 2481041_2481902
+*S8:	yeah . 2482022_2482522
+*S1:	yep have you +//. 2482122_2482922
+*S1:	do you know how to put data in (.) &~an . 2482663_2484023
+*S8:	in a list ? 2484904_2485544
+*S1:	in a list and +/. 2485224_2485904
+*S8:	yeah +/.
+*S1:	+, do all that ? 2485645_2486325
+*S1:	were you in one hundred (.) or not ? 2487287_2489270
+*S1:	no that's where we did it all too +... 2489030_2490672
+*S1:	in the eighty five you also have the ability and it's all under the (.) stat button . 2492777_2496782
+*S4:	+, okay +/. 2496703_2497203
+*S1:	+, mkay ?
+*S1:	and under stat you have calculating things and editing things . 2498125_2501209
+*S4:	+, uhuh .
+*S1:	+, so under edit (.) it says okay you're gonna edit two possible lists (.) or just one all you do is just keep those names and hit enter [/] enter (.) and you've already got some data there . 2501550_2510384
+*S4:	+, mhm .
+*S1:	+, okay you can enter your listing of (.) your differences (.) and put them in under all the x@ls . 2510935_2517420
+*S4:	wait listing of &~i . 2517040_2519162
+*S1:	let's suppose you had (.) your differences like these +... 2518742_2522184
+*S1:	&-um suppose you wanted to get the average of these five numbers . 2524305_2527348
+*S4:	okay .
+*S1:	+, okay so you can type in your eighteen (.) your twenty four (.) I'm putting them in as x@ls I'm putting on the thirty . 2527609_2537061
+*S4:	you're skipping are you skipping the Y ? 2537803_2539604
+*S1:	skipping the y@ls for now +/. 2539405_2540385
+*S4:	okay . 2539945_2540445
+*S1:	+, mhm twenty one (.) and then a thirty two . 2540046_2545273
+*S4:	how do you skip do you just push PM ? 2544833_2546595
+*S1:	yeah just down . 2546476_2547337
+*S1:	okay ? 2547217_2547717
+*SUF:	okay . 2547357_2547857
+*S1:	+, once they're entered <and if I> [?] go further I'll see that there's nothing left after that so I've just got those numbers . 2548099_2552084
+*S4:	+, okay .
+*S1:	+, then I can go back out you can go back to calculate so I'm gonna go back to stat (.) calculate (.) and there's +//. 2552615_2559081
+*S1:	there I'm getting the same two names those are the ones I wanna work with one bar . 2559441_2562884
+*S1:	I push one bar (.) there's your x@l bar (.) and there's your standard deviation . 2563865_2568733
+*S4:	+, okay . 2568934_2569434
+*S1:	+, okay ? 2569034_2569534
+*S1:	pretty nice right ? 2570697_2572680
+*S4:	yeah . 2572280_2572780
+*S1:	when you go back to stat &-um <hm [/] hm> [/] hm [/] hm [/] hm +... 2572401_2574524
+*S1:	there is +... 2579055_2579835
+*S1:	there's insert sort there's clear . 2581917_2584278
+*S1:	see the clear X and Y ? 2584278_2585679
+*S4:	mhm .
+*S1:	+, that's how you wanna press to get (th)em all back to nothing there so you can enter data at the start . 2585499_2589221
+*S4:	wait can I write +/.
+*S1:	mhm +/.
+*S4:	+, I'll write this down .
+*S1:	basically it's under stat and edit and stat and calc . 2590562_2593064
+*S4:	okay . 2592804_2593304
+*S4:	thanks .
+*S1:	so I'm looking at those two . 2594325_2595746
+*S7:	can you show me real quick . 2595306_2596467
+*S1:	mhm .
+*S1:	when you guys have it the same eighty twos (.) you wanna go under stat (.) and also do it under edit (.) so press edit (.) under stat (.) and you should have a listings there . 2596127_2606002
+*S1:	l@l one l@l two l@l three . 2606263_2607384
+*S7:	mhm [/] mhm .
+*S1:	+, pick one of those doesn't matter which one you wanna do and put your numbers in them . 2607815_2611197
+*S7:	&-uh like just for the x@ls ? 2611538_2612919
+*S1:	just for the x@ls or if you have two sets put one in one and one in the other and you can analyze both of (th)em but one at a time . 2612779_2618023
+*S7:	okay . 2618064_2618564
+*S1:	+, okay ? 2618344_2618844
+*S1:	so you put in some data maybe you wanna put in your strain a@ls or your differences if that's what +//. 2620005_2624152
+*S1:	if you've calculated your differences . 2623792_2625053
+*S7:	I already +//. 2625595_2626175
+*S1:	okay +/. 2626336_2626836
+*S7:	+, &~w what am I trying to find out here ? 2627158_2628519
+*S1:	this is a pair design if it's a pair design you can enter your differences . 2628480_2631204
+*S7:	mhm .
+*S1:	+, and if you put those in one of your lists (.) you can have the list do (.) your x@l bar and your . 2631885_2637333
+*S4:	wait it's under stat &~i &~i &~we I went to okay . 2637113_2639997
+*S4:	here's stat .
+*S1:	mhm then you always have to hit enter [/] enter to just say yes those are the two variable names . 2639697_2644724
+*S4:	oh +/.
+*S1:	+, or just down [/] down yeah there you go and now you can enter data . 2645165_2648970
+*S3:	then what do you do ? 2648550_2649491
+*S3:	if you just fill in &~L L . 2649031_2650733
+*S1:	if you fill in your numbers +/. 2650714_2651835
+*S3:	mhm .
+*S1:	+, then you wanna go back to stat (.) and go over to calculate and say I wanna calculate some things . 2652137_2657144
+*S3:	+, mhm .
+*S1:	+, the main thing that you wanna do is one bar (.) so go over to calculate . 2658266_2661642
+*S3:	how do I .
+*S1:	the &~ef left and right arrows will get you moving back and forth (.) and there's one variable statistics (.) and then you specify at the end of that either l@l one or whatever column it's in (.) it will automatically do it on l@l one if you don't tell it +/. 2663845_2675901
+*S3:	mhm .
+*S1:	+, otherwise you hafta have one bar and then put second function . 2676122_2678444
+*S3:	+, mhm .
+*S1:	+, and put in that one .
+*S4:	how do you make it skip ? 2678925_2680005
+*S4:	like I can't make it skip . 2679926_2681227
+*S1:	just go down . 2681288_2682429
+*S4:	it doesn't . 2682049_2682589
+*S1:	oh because you cleared out the one already it [/] it only +//. 2684252_2686495
+*S1:	always just needs to be the one there (.) to hold a place but it doesn't hafta be a number . 2686335_2690080
+*S1:	that's part of your data . 2690381_2691522
+*S1:	you wanna always enter x@ls . 2691283_2693024
+*S4:	&~i if [/] if I'm doing one list I'll always enter the x@ls and then +/. 2694585_2697989
+*S1:	just yep mhm . 2697569_2698289
+*S4:	+, and then I go . 2697849_2698509
+*S1:	mhm then down .
+*S4:	then just down .
+*S1:	yep there you go . 2698049_2702615
+*S4:	oh okay . 2702175_2702775
+*S7:	so +/.
+*S1:	mhm .
+*S7:	+, what is this doing here ? 2702896_2703977
+*S1:	now what that says is that you're gonna call up to do &~s summary measures +/. 2703817_2706600
+*S7:	mhm .
+*S1:	+, if you want it on l@l one (.) you can just hit enter . 2706922_2709304
+*S7:	+, mhm .
+*S1:	+, if you want it on l@l two or something else you have to do second function and specify l@l two behind it . 2709585_2714250
+*S7:	+, oh . 2713791_2714291
+*S1:	+, you can put in l@l one just to show you what that looks like and that's what it should look like depending on which column you have . 2714491_2719077
+*S7:	okay then just hit enter ? 2718998_2720199
+*S1:	hit enter (.) and it will give you x@l bar and give you S . 2719799_2723624
+*S7:	wow . 2723184_2723684
+*S1:	+, right there for you . 2724275_2725296
+*S1:	okay ? 2725517_2726017
+*S7:	+, neat .
+*S7:	okay .
+*S1:	+, you don't hafta do all that calculation by hand . 2726378_2728160
+*S4:	wait I [/] I just +//. 2727880_2728621
+*S4:	I lost it again . 2728421_2729422
+*S1:	mhm .
+*S4:	like okay I don't even know where I am anymore . 2729202_2731385
+*S4:	okay there stat enter [/] enter (.) . 2731806_2734269
+*S1:	okay (.) if you need to just do quit . 2734089_2737994
+*S1:	and quit out and try it again okay ? 2738355_2740438
+*S1:	edit (.) just go down [/] down (.) you've got some numbers in there (.) okay you put three numbers in so far . 2741080_2748973
+*S4:	yeah . 2749034_2749534
+*S1:	+, okay and you put one more once you've entered the last number (.) go back (.) you can either (.) just start out again at stat (.) and then you want calc . 2749705_2757810
+*S4:	mkay (.) calc .
+*S1:	and whenever you get to this screen +/. 2757931_2760232
+*S4:	yeah .
+*S1:	+, you want this thing (be)cause you can give different names to variables and you can keep (th)em saved (.) just go down two with the down arrow key . 2765335_2769980
+*S4:	one two .
+*S1:	mhm +...
+*S1:	and then you want to specify number one f@l one . 2769580_2776869
+*S1:	one variable summary measures +... 2776690_2777951
+*S1:	which is calc . 2777871_2780454
+*S4:	oh okay +/.
+*S1:	+, mhm +/.
+*S4:	+, okay +/.
+*S1:	+, put one bar mhm .
+*S1:	&=start_simultaneous_conversation_one .
+*S1:	okay ?
+*S4:	thank you .
+*S1:	and again we're +//. 2790335_2791776
+*S1:	you know we're not +//. 2791416_2792197
+*S1:	with homework you have the time to be able to calculate these things . 2791757_2793979
+*S4:	mhm .
+*S1:	+, on an exam I'm not gonna have (.) a list of twenty numbers so that someone who doesn't have the ability to do it with a calculator is gonna hafta sit there and do +/. 2794100_2800368
+*S4:	+, right .
+*S1:	+, all these squared things . 2800489_2801550
+*S8:	which [/] &~on which one is standard deviation ? 2801310_2802711
+*S1:	you wanna use S (be)cause it's +/. 2803293_2804894
+*S8:	just +/.
+*S1:	+, always gonna be a set of data . 2804595_2805615
+*S8:	like SX ? 2806277_2807718
+*S1:	yes mhm .
+*S8:	okay .
+*S1:	+, mhm .
+*S3:	matched pair for these matched pair &-um +... 2807258_2809841
+*S3:	when we have +//. 2810924_2811784
+*S3:	it says we have sixteen different plots but there's eight pairs so we use eight as the number right ? 2811925_2816531
+*S3:	&=end_simultaneous_conversation_one .
+*S9:	so do you know like for your &-um large samples (.) when you use like the z@l test and then you have table three (.) .
+*S7:	table (.) what do you mean like with the (.) Z chart ?
+*S9:	yeah .
+*S7:	yeah .
+*S9:	like this thing .
+*S9:	and then for the small ones (.) you can use the T and then do you use this one .
+*S7:	right the T table .
+*S9:	okay and (.) okay .
+*S7:	and then (.) and small is supposed to be under thirty .
+*S7:	and you just use this .
+*S7:	&=end_simultaneous_conversation_two .
+*S1:	correct good and that's a common (.) error that's done . 2816131_2818934
+*S1:	in pair design (.) you always have pairing right ? 2819515_2822618
+*S1:	and even though I had eight farms with sixteen plots (.) eight is still the number I use as my N . 2823040_2829208
+*S4:	as your N ? 2828808_2829608
+*S1:	because you're now really not looking at sixteen numbers you're gonna look at eight differences only . 2829449_2833654
+*S1:	so those are the number of observations you have . 2833875_2836098
+*S9:	so like how many pairs we have . 2835918_2837500
+*S1:	how many pairs exactly correct correct . 2837080_2838802
+*S4:	&-um (.) a question I don't know how +//.
+*S4:	where to go look like if I wanna get a tutor like is there any way or is it . 2838703_2844471
+*S1:	well I saw a card out there with a sign right outside my door +/. 2844011_2846394
+*S4:	okay .
+*S1:	+, you might take a look at that otherwise some people advertise and if you +//. 2846455_2850558
+*S1:	&~i my head GSI has some names and I've been forwarding people who ask about a tutor to her and she (.) gets them in contact and . 2851579_2857223
+*S4:	who's your head GSI ? 2857084_2857984
+*S1:	her name is Kim_Oanh (.) but you can email me and I'll forward it to her too . 2858085_2861989
+*S4:	oh thank you so much . 2861609_2864292
+*S1:	mhm .
+*S7:	&-um I'm gonna go home and try and get this done so . 2864534_2867096
+*S1:	okay where +//. 2866717_2867397
+*S1:	do you have the top one though so I can just (.) make a note have you let your [/] your GSI know at all what happened yet or not ? 2867478_2872944
+*S7:	I haven't (be)cause I was hoping I would just be able to get it done +/. 2872685_2874927
+*S1:	get it done +/.
+*S7:	+, get it done but +/. 2874527_2875468
+*S1:	+, mhm .
+*S7:	+, I still might (.) I have (.) a few hours before my next class . 2876009_2879894
+*S1:	you have a funny story don't you ? 2880456_2882097
+*S7:	oh God .
+*S1:	share it with them so they know what it is . 2882659_2884200
+*S1:	&=laughs .
+*S4:	I have many bad stories about my stat homework .
+*S7:	so ridiculous . 2885042_2886464
+*S7:	<no [/] no> [/] no [/] no this is so funny I went to visit my dad in Pennsylvania which is like a six hour drive away (.) brought all +//. 2886925_2892256
+*S7:	first of all I'm the biggest nerd anyway &=laughs:S1 because I brought all of my stuff right ? 2891997_2895564
+*S7:	so I had my backpack full with like all the stuff that I need all of my stat stuff all the stuff for these tests that I had this week (.) I get about halfway home about three hours into the drive and I'm like oh_my_god I left my entire backpack . 2895345_2907861
+*SUF:	on top of the car .
+*S7:	&~th no I left it at my dad's . 2908463_2909844
+*S7:	I'm like +/. 2910445_2911606
+*SUF:	oh . 2911307_2911807
+*S7:	+, oh_my_god +/.
+*S7:	+, so I stopped I got off at an exit +//. 2912028_2913691
+*S7:	I didn't tell you this part I got off at an exit called him from a pay phone and he was laughing at me he's like I can't believe you left this here you must be freaking out . 2913391_2920404
+*S7:	I'm like mhm . 2919964_2920604
+*S7:	&=laughs:S8 so he [/] he airmailed my backpack to me (.) I got it yesterday afternoon but like (.) I was already way behind in this and in &-uh all my other classes that I have tests in so +/. 2921425_2931599
+*SUF:	+, oh +/.
+*S7:	+, whatever . 2931219_2931719
+*SUF:	&~jee .
+*S4:	listen to my story I'm still behind I . 2933102_2935264
+*S7:	so funny .
+*S4:	got this stomach infection I hadta go to the &~ho emergency room (.) like this was like three weeks ago . 2935145_2939770
+*S4:	I'm still trying to catch up I missed an exam and I had a paper due and I got behind in stats I'm still like behind on my stats like trying to catch up . 2939831_2946700
+*S1:	oh life .
+*S4:	but my GSI's like really nice &=laughs . 2946360_2947461
+*S4:	then I still have to do this make up test <it's just one thing> [/] it's just one thing after another . 2947041_2949844
+*S1:	we're never prepared are we ? 2949775_2952236
+*SUF:	college'll do it to you . 2951816_2952856
+*S7:	thank you . 2952437_2953057
+*S1:	I gotta go teach eleven but thank you . 2952617_2955478
+*SS:	thank you . 2955379_2956139
+*S1:	mhm .
+*S7:	should I .
+*S4:	oh I have a question . 2956560_2957500
+*S1:	yes . 2957560_2958060
+*S1:	&=start_simultaneous_conversation_one .
+*S4:	&-um I have to +//. 2958161_2959041
+*S4:	and then I have to go away this weekend what should I do ? 2958621_2961343
+*S4:	I have to leave tomorrow morning so what should I do ? 2961063_2963404
+*S4:	I wanna +//. 2963124_2963644
+*S4:	I'm going on a plane and I wanna do a bunch of practice for stats +/. 2963905_2966848
+*S1:	mhm .
+*S4:	+, so what [/] &~sh what would you recommend ? 2966729_2968150
+*S1:	well I would look at the exam two that's in the back +/. 2968050_2970253
+*S4:	okay .
+*S1:	+, of your book &~a &~an of the packet . 2970454_2972516
+*S4:	of that model ?
+*S1:	exactly &-um we are going through tentatively section six of chapter eleven (.) okay ? 2972497_2978324
+*S1:	in terms of homework and so I'll be finishing that (.) topic on Friday . 2978245_2979926
+*S4:	okay +/.
+*S1:	+, mhm .
+*S4:	+, sections +/.
+*S1:	+, &~se eleven +//.
+*S1:	&~se chapter eleven one through six .
+*S4:	+, okay .
+*S1:	+, mhm .
+*S4:	is that gonna be on the exam ?
+*S1:	yep mhm [/] mhm +...
+*S1:	okay what do I need to sign so I can go teach ?
+*S1:	&=end_simultaneous_conversation_one .
+*S3:	to find like the p@l value on that (.) do we just use this ?
+*S7:	you use your observed value that you got from the test statistic +/. 2979567_2981188
+*S3:	right .
+*S7:	+, and then you look that up <in the> [/] in the table . 2980888_2983251
+*S3:	the t@l table or . 2982911_2985835
+*S7:	it depends on which test you did if you did the +/. 2987438_2989560
+*S3:	okay .
+*S7:	+, the t@l test +/. 2989180_2990081
+*S3:	+, t@l test use the +/. 2989781_2990682
+*S7:	+, then you look it up in the t@l table . 2990502_2991883
+*S3:	+, okay +/. 2991844_2992344
+*S7:	+, the observed value that you got . 2992465_2994607
+*S3:	alright .
+*S3:	&=end_simultaneous_conversation_two .
+*S3:	so x@l bar is our d@l bar ? 2994207_2995308
+*S3:	oops sorry .
+*S3:	so if .
+*S1:	x@l bar is d@l bar if there were differences correct . 3004661_3006764
+*S1:	good .
+*S3:	okay SX equals &=recordingrelated_conversation . 3006584_3007224
+*S7:	&-um so if I for some reason can't turn it &~sh should I still email her or just . 3035827_3039655
+*S1:	well I wrote on the top but I would email her and let her know anyway just so it's &~a aware hi Kim . 3039516_3043244
+*S11:	this one's eight nine and twelve and &~i I actually +//. 3049426_3051469
+*S11:	but I'm doing chapters three and eleven this time +/. 3051229_3053091
+*S1:	mhm +/.
+*S11:	+, and &~it [/] it doesn't even have the same chapters that I'm doing . 3052872_3055215
+*S1:	okay (.) I [/] I wrote you an email back and when it says homework eight it doesn't mean chapter eight . 3054815_3060764
+*S11:	&-uh I understand &~i I looked into this edition and it doesn't have +/. 3061885_3065770
+*S1:	<okay [/] okay> [/] okay [/] okay .
+*S11:	+, the same chapters . 3065550_3066211
+*S1:	well you can look on my computer (be)cause basically you just have to get into the server from last (.) semester and I still don't +//. 3065871_3071839
+*S1:	will not guarantee that all the problems are there (be)cause you know . 3071620_3074203
+*S11:	I [/] I think I looked +//. 3073943_3074884
+*S11:	though +//.
+*S11:	but &~i I was working here yesterday but I couldn't +//. 3074685_3077108
+*S11:	somehow there's &~n not homework solutions ten (.) in the server +... 3077649_3082616
+*S11:	or where they might be ?
+*S11:	I couldn't find the solutions . 3084720_3086001
+*S3:	can I check one answer ? 3085741_3086702
+*S1:	mhm .
+*S3:	+, when +//.
+*S3:	do you have time to check .
+*S1:	I have to go teach at eleven and I'm already a little late I'm sorry . 3091005_3096496
+*S3:	okay never mind .
+*S1:	&-um . 3096236_3096736
+*S11:	could I find you sometime later at maybe &~t around &-uh +//.
+*S11:	between two thirty and three ? 3096397_3098300
+*S1:	I'm here two thirty to three . 3097960_3099763
+*S1:	okay ?
+*S11:	alright .
+*S1:	+, and see if you can find it here (.) or look on a different (.) disk that maybe I have and if you +//. 3102425_3106710
+*S1:	but &-um you know I only have what I have and otherwise you'll have to type up some solutions (.) okay ? 3106971_3111637
+*S11:	+, okay +/.
+*S1:	+, okay alrighty I'll leave this here in case you wanna come back but I'll be back between two and three . 3111237_3115282
+*S11:	+, okay thank you . 3115223_3116284
+*S1:	+, okay . 3115864_3116364
+*S1:	yep . 3116144_3116644
+@End

@@ -1,0 +1,2854 @@
+@UTF8
+@PID:	11312/a-00065681-1
+@Begin
+@Languages:	eng
+@Participants:	S1 Teacher, S2 Student, S3 Student, S4 Student, S5 Student, S6 Student, S7 Student, S8 Student, S9 Student, SUM Student, S10 Student, S11 Student, S12 Student, S13 Student, S14 Student, S15 Student, S16 Student, S17 Student, S18 Student, S19 Student, S20 Student, S21 Student, SUF Student, S22 Student, S23 Student
+@Options:	CA
+@ID:	eng|MICASE|S1|27;|male|NRN||Teacher|JG||
+@ID:	eng|MICASE|S2|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S3|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S4|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S5|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S6|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S7|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S8|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S9|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|SUM|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S10|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S11|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S12|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S13|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S14||male|NS||Student|SG||
+@ID:	eng|MICASE|S15|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S16|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S17|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S18|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S19|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S20|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S21|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|SUF|20;|female|NS||Student|SU||
+@ID:	eng|MICASE|S22|20;|male|NS||Student|SU||
+@ID:	eng|MICASE|S23|20;|male|NRN||Student|SU||
+@Media:	ofc195su116, audio
+@Date:	12-OCT-2000
+@Situation:	Conference Room, Dow Building
+*S1:	&=multiple_background_conversations_next_26:34 so (.) who came here first ? 1615_3237
+*S1:	I don't know &-um you wanna start (.) do you have a question ? 2957_7024
+*S1:	specific question ? 7366_8066
+*S2:	no I'm fine you can .
+*S1:	okay .
+*S2:	<start with them> [?] I got here late . 8348_9669
+*S2:	xxx they were waiting .
+*S1:	&-um: specific questions ? 9670_11954
+*S1:	you have a specific question ?
+*S3:	&-um everyone +/. 16856_17497
+*S1:	okay +/.
+*S3:	+, else was here first . 18800_21403
+*S1:	Robin [?] ?
+*S4:	yeah (.) I have a question (.) xxx . 21745_23367
+*S1:	okay .
+*S4:	this (.) right here I'm not sure +//. 23247_26171
+*S4:	I don't understand why we use this (.) this &-um . 25832_27293
+*S1:	oh [/] oh (.) okay so this is (.) . 26833_27734
+*S4:	shape factor . 27314_27914
+*S1:	xxx you use the shape factor when you don't know like when you have two dimensional heat transfer right ? 28775_33341
+*S4:	okay . 33282_33782
+*S1:	which is the case here because you know like heat [?] is going this way (.) it's radially going out +/. 33603_38350
+*S4:	right +/.
+*S1:	+, and then it's it going off . 38110_39191
+*S1:	okay ? 39232_39732
+*S1:	it's going to the surface here . 39473_40934
+*S4:	+, mhm +/.
+*S1:	+, now you can't model this as a one dimensional heat transfer you know like the [/] &-um the sort that we learned before so you (.) take care of (.) the heat transferred from the surface of the tube (.) to the surface of the (.) soil or solid or whatever here it [/] it is +/. 41435_55884
+*S4:	+, mhm +/.
+*S1:	+, &-um by the shape factor (.) okay ? 56485_60389
+*S4:	but if that's +//.
+*S4:	this shape factor is it says it's for (.) hollow &~cyl cylinder . 60009_62232
+*S4:	+, and that's why I don't understand why we use that . 61952_65937
+*S1:	oh is this for the hollow cylinder ? 65597_66798
+*S1:	okay . 67259_67759
+*S1:	I thought you were talking about this .
+*S1:	is this the same as this ? 68401_69882
+*S4:	yeah .
+*S1:	because this is for (.) no this is for buried [/] buried cylinder . 72435_77099
+*S1:	for a hollow cylinder . 77980_79361
+*S4:	it's the same thing except you have r@l two (.) except xxx . 80042_82264
+*S1:	right so this is for a buried maybe it's not a hollow cylinder (be)cause this H is (.) this H actually &=audio_disturbance if you have something like this ? 82575_93244
+*S1:	this shape factor takes care of the heat transfer from the surface to here . 95315_98637
+*S4:	okay +/.
+*S1:	+, okay ? 98917_99417
+*S1:	so what you do is you say (.) the formula is like this (.) the heat transferred from here to here (.) is just K of this material here +/. 99478_108024
+*S4:	+, uhuh +/.
+*S1:	+, times the S shape factor that you have for this geometry which is this thing (.) times <the delta t@l> [/] the delta t@l would be from the surface to the surface . 109775_117119
+*S4:	+, okay +/.
+*S1:	+, okay ? 117440_117940
+*S1:	so this shape factor only takes care of &-um this region (.) from this surface to this surface . 118981_124224
+*S1:	okay ? 124955_125455
+*S1:	that's all it does . 125215_126095
+*S1:	now for the rest of it if you wanna go from here to here you have to worry about the other resistances that you have for example . 126616_131419
+*S4:	<this example> [?] here ? 131240_132240
+*S1:	right . 131840_132340
+*S1:	this is like the internal resistance (.) the convection resistance inside the pipe and this is for the thickness of the pipe itself . 132080_137824
+*S1:	and then (.) from here to here the shape factor takes care of it . 137925_141230
+*S1:	and you need to +//. 140890_141791
+*S1:	if you want to add the resistances you have to convert the shape factor into a resistance first which is one over KS just like this . 141772_147903
+*S1:	okay ? 147504_148004
+*S1:	so this is the shape factor (.) this is the Q for it (.) and this is the resistance for it . 149145_153811
+*S1:	and it takes care of heat [?] transfer from here to here . 153351_161121
+*S1:	okay ?
+*S4:	then [?] whenever you have a cylinder you [/] &~j you just use A (.) the log mean .
+*S1:	log mean yeah .
+*S1:	if you have like multiple layers of some . 161642_163544
+*S4:	what if you what if like this (.) thickness is really [/] really (.) small ?
+*S4:	can you just use the .
+*S1:	<if it's> [/] if it's a very small thickness and if the material is very conductive (.) then you can probably say that the resistance is very small because this is (.) this delta r@l is really (.) small and this K is very big so this resistance is very small you neglect it in favor of the other one . 168065_182864
+*S4:	so usually when you have thick (.) I mean thin (.) layer you can tell you can say that . 187055_190097
+*S1:	the resistance is very small it hasta be very conductive too . 189697_192779
+*S1:	you can't really say only by (.) the delta r@l because if this thing is very small too then +/. 192639_197063
+*S4:	okay +/.
+*S1:	+, it might not necessarily give H xxx right ? 197384_198644
+*S4:	+, uhuh [?] +/.
+*S1:	+, so &~i if delta r@l is very small and it's very conductive then you can probably say the resistance is very small so it's all the uniform temperature throughout the thickness of the tube (.) right ? 199645_206935
+*S4:	so there's &~jus just one more question xxx one more question like +/.
+*S1:	mhm +/.
+*S4:	+, if you if we have (.) problems that we did like at the beginning of [/] &~cla of the year +/. 206535_212984
+*S1:	+, right +/.
+*S4:	+, and have h@ls in (th)em (.) like can we expect that (.) he's gonna give us like <another one> [?] xxx . 221165_223911
+*S1:	yeah [/] yeah you should +/. 223491_224372
+*S4:	so we gotta combine all +/.
+*S1:	+, be able to combine right . 224112_225174
+*S1:	actually let me draw a picture for you think about this case (.) do you have an extra sheet of paper <I can> [?] use ? 224975_229324
+*S1:	okay so think about this case let's say you have a box (.) sort_of like a box here (.) and then there's a (.) pipe in it . 231355_239080
+*S1:	okay ?
+*S4:	okay .
+*S1:	now there's another box here (.) and there's another pipe in it . 239580_244483
+*S1:	okay ?
+*S4:	uhuh +/.
+*S1:	+, you know the dimensions . 244904_245724
+*S1:	here and here (.) fluid is (.) flowing like let's say with a velocity of (.) ten meters per second (.) and temperature is given +/. 246395_254443
+*S4:	+, uhuh +/.
+*S1:	+, for the fluid inside . 254843_255924
+*S1:	here (.) another fluid is flowing with a velocity of let's say two meters per second (.) another temperature this is t@l one this is t@l two is given . 256235_262899
+*S1:	and for &~h here (.) the heat transfer coefficient is given . 263140_266682
+*S1:	okay ? 267283_267783
+*S1:	for (.) between the two . 268044_269224
+*S1:	so we have a heat transfer coefficient for the fluid that's here (.) and the velocities of these . 269625_273389
+*S1:	now they say (.) calculate the rate of heat transfer from this to this . 273350_276293
+*S1:	okay ? 277255_277755
+*S1:	so you have one resistance for the H here (.) which you have to calculate from . 277856_281941
+*S4:	is this solid right here ?
+*S1:	yeah this is solid right here . 281641_284404
+*S4:	is this &~materi okay .
+*S1:	+, so (.) you have one resistance here which you can calculate from the Nusselt number . 284765_288469
+*S4:	+, okay +/.
+*S1:	+, you have the Nusselt number you get the H you calculate the resistance here . 288530_291413
+*S1:	then you have (.) probably like (.) <you might> [/] you might wanna think about the thickness too but let's not worry about that . 291414_295980
+*S1:	then from here from to here you have a shape factor which is given here . 295921_298984
+*S4:	+, okay +/.
+*S1:	+, it's this case right ? 299175_300335
+*S1:	so you use this shape factor for the resistance from here to here . 300416_303097
+*S4:	+, okay +/.
+*S1:	+, then from here to here you have an H (.) so it's one over HA area being this (.) and then again from here to here another shape factor from here to here (.) another H . 303418_312584
+*S4:	Nusselt number (.) and would the Nusselt number be the same for these two or xxx . 313035_317257
+*S1:	no because the velocities are different . 316858_318118
+*S4:	okay .
+*S4:	I mean &~w .
+*S1:	the velocities are different so you have to first check if they're in the same regime you might be able to use the same formula for them (.) if the &~re regime is the same xxx . 319460_326024
+*S4:	I mean they they only give you like a Nusselt number of (.) I don't know whatever (.) ten . 326815_330897
+*S1:	oh okay . 330458_331018
+*S1:	if they just give you a Nusselt number a value for Nusselt number then you <can say> [?] . 330618_333940
+*S4:	and then you have to find the h@ls in here (.) I mean do you use the same Nusselt number (.) to find the h@ls in there ? 333500_338303
+*S1:	yeah if they give you (.) one less . 337904_339204
+*S4:	<and so I> [?] (.) just check with [?] the &~formu formula I tried to use right ?
+*S1:	&-um yeah but they [/] they probably won't give you a number for Nusselt number you know they won't say like Nusselt number is ten . 341625_347174
+*S4:	okay .
+*S1:	they just give you a velocity and you should be able to calculate the Nusselt number yourself (.) using the formulas for [/] for <inside the pipe> [?] +/. 347415_352864
+*S4:	right +/.
+*S1:	+, right ?
+*S4:	okay .
+*S1:	okay ?
+*S4:	okay .
+*S1:	great .
+*S4:	thank you .
+*S1:	okay .
+*S1:	next .
+*S1:	do you have a question ? 364485_365205
+*S3:	I'll [/] I'll go after them . 365046_366427
+*S1:	okay . 366548_367048
+*S5:	alright I just had a few &-uh conceptual things here [?] . 366888_371835
+*S1:	alright [?] +/.
+*S5:	+, &-uh first off (.) I know we have equations for +//. 371856_375360
+*S5:	to find NF (.) do you &~thin exam +//.
+*S5:	we can copy +//. 375361_376241
+*S5:	just use the charts right ?
+*S1:	yes if it's +//. 379265_380085
+*S1:	if it falls in the chart if it's falls in this range +/. 379805_382328
+*S5:	mhm +/.
+*S1:	+, use the chart it's easier . 382629_383990
+*S5:	+, okay +/.
+*S1:	+, okay ?
+*S5:	okay great .
+*S5:	&-um .
+*S1:	do you have a (.) hyperbolic tangent on your calculator ? 384852_387455
+*S5:	yeah . 387756_388256
+*S1:	you do ? 388157_388777
+*S1:	okay (.) cool . 388357_388937
+*S5:	yeah so (.) &~a another thing <I was confused on> [?] is that I know (.) you talked about this before and I don't +//. 388537_393703
+*S5:	I wanna make sure I have it right (.) now if you &-um +//. 396286_398929
+*S5:	because the one equation for &-um case two +/. 398469_403776
+*S1:	okay +/.
+*S5:	+, N NF it's [/] it's just this huge equation +/. 403376_406961
+*S1:	+, mhm +/.
+*S5:	+, and I know you said before <you could> [/] you could probably just use this +/. 407202_409344
+*S1:	+, yeah +/.
+*S5:	+, and just use LC instead ? 409955_412238
+*S1:	correct . 412600_413100
+*S5:	okay so you can use that .
+*S1:	as long as the thickness is not very big . 412881_415084
+*S5:	okay .
+*S1:	okay ?
+*S1:	as long as the thickness of the pipe is not really big you can use LC because &-um as we said before (0.4) what LC does is that they say we [/] we [/] we (.) okay we saw the case that this was insulated right ? 416285_433684
+*S5:	yeah .
+*S1:	and that's case one . 434545_435646
+*S1:	if it's not really insulated (.) we correct the length by saying we cut this in half add half of it to this side add half of it to this side (.) so this is just a little bit longer (.) right ? 435767_444264
+*S5:	mhm .
+*S1:	so if this thickness is not very big now (.) this correction won't make too much of an error . 445065_450311
+*S5:	yeah .
+*S1:	right ? 450492_450992
+*S1:	in the (.) actual case . 451093_452634
+*S1:	but if this thickness is big you need to use the formula for case two which is the exact formula for +/. 453136_457962
+*S5:	okay +/.
+*S1:	+, a noninsulated tip [?] right ? 458082_459764
+*S5:	&-um and then &-uh oh for semiinfinite &-um +... 464085_467990
+*S5:	so (.) I was just &-uh curious is [/] &~tha is this exponential is that (.) all of this <or is it just EXP of this> [?] ? 467530_476224
+*S1:	no [/] no error function (.) no exponential +//. 479925_482891
+*S1:	see it's (.) error function of this minus exponential of this (.) times +/. 483273_487462
+*S5:	times +/.
+*S1:	+, error function of this . 487303_488204
+*S5:	okay okay .
+*S1:	yeah .
+*S5:	I was thinking xxx +/.
+*S1:	right +/.
+*S5:	+, now xxx how you keep track of this right I mean this is pretty big . 498355_502638
+*S5:	&=laughs .
+*S1:	this if you know the surface temperature . 502258_503539
+*S5:	&~y yeah if you know .
+*S1:	yeah if you know the surface temperature you can use this [/] this is probably in terms of H so you know the heat transfer coefficient outside and the temperature outside . 503359_509444
+*S1:	okay ? 509504_510004
+*S5:	well this is saying it's (.) t@l one <and then this> [?] xxx is t@l one ? 513665_515668
+*S1:	yeah t@l one is in the fluid (.) it's not the surface temperature right ? 515248_517692
+*S5:	yeah (.) so (.) you can use this chart when you have fluid temperature ? 517352_518734
+*S1:	right . 518495_518995
+*S1:	xxx .
+*S5:	and then surface temperature (.) surface temperature it's just this term right here you know that (.) (be)cause this is just [/] just (.) to deal with the fluid ? 518595_523704
+*S5:	+, I thought mm (.) (be)cause you're (.) it looks like from the (.) xxx surface temperature .
+*S1:	oh it looks like the surface +//.
+*S1:	oh you mean this [/] this (.) part is the same as what the equation [?] you had +//. 525895_534743
+*S1:	you know the surface temperature ? 540275_541115
+*S5:	yeah but I [/] I &~j if I read the notes right it's just you need to know that this term is . 541335_548460
+*S1:	yes (.) correct [/] correct .
+*S5:	and then +/.
+*S1:	+, so if you solve this part xxx it's [/] it's the surface temperature . 548020_552563
+*S5:	if you know the surface temperature .
+*S5:	and then you use <the card> [?] if you don't know it .
+*S5:	or this big chain . 552823_553884
+*S1:	actually you know what this is for the general case yeah this [/] this deals with the fluid this is for the surface temperature correct . 556225_567982
+*S5:	okay +/.
+*S1:	+, yeah exactly .
+*S5:	okay &-um I think that was basically it +/. 567682_569063
+*S1:	okay +/.
+*S5:	+, if I think of something else &=laughs I guess xxx .
+*S4:	so when do we use this equation then ? 568623_569724
+*S1:	which one ? 569304_569964
+*S4:	only if you know the surface temperature ? 571436_574618
+*S1:	&-um see if it's (.) only +//. 574378_575138
+*S1:	if [/] if you know the surface temperature it's only the first term that you need to (.) deal with (.) okay ? 574738_577740
+*S1:	<if you> [/] &~ne if you know the surface temperature and that's in your notes . 577420_579961
+*S4:	it's right here ?
+*S1:	that's in your lecture notes . 579841_580962
+*S1:	right yeah (.) that's the only term that you need to worry about if you know the surface temperature . 580782_584404
+*S1:	if you don't know the surface temperature you can either use this whole thing or use the chart . 584685_588257
+*S1:	which I would say use the chart it's easier (.) &=laughs <you know> [?] don't &=laughs those exponentials and xxx . 587937_590244
+*S1:	yes .
+*S4:	okay (.) and so (.) what +//.
+*S4:	I mean like you use this if you know the (.) &~s the surface temperature xxx <now where does TS come from> [?] ?
+*S1:	&-um t@l one would be TS then . 614285_615587
+*S4:	but I thought this was [?] TS xxx .
+*S1:	no &~tha that if [/] if you know this +//.
+*S1:	if you know the +//.
+*S1:	see that's the case that +//. 615528_620280
+*S1:	because it's the same if the formula <will be> [/] &~di will be different you will have TS here then (.) because it's as if the H is (.) extremely large so that these terms drop out (.) correct ? 621655_631924
+*S4:	okay .
+*S1:	if the X is &~ex extremely large (.) or the H (.) the exponential of (.) this minus this thing you know like +/. 632785_639176
+*S1:	+, this thing [?] drops out right . 638896_640458
+*S1:	and then you will &-um have only this term right ? 640639_643984
+*S1:	and that means if the H is very [/] very big (.) the surface temperature is the same as t@l one . 645185_650572
+*S1:	so you can put your surface temperature here . 650393_652175
+*S1:	but I would say use the (.) &~th the lecture notes (be)cause (.) it was derived for you in the lecture notes (.) <in here> [?] . 652076_658184
+*S1:	(0.4) .
+*S4:	so &~surfa &~temp surface temperature would be t@l one right ? 663445_667150
+*S1:	surface temperature would be t@l one yes . 667050_669974
+*S4:	and then you would just solve it <for the H> [?] .
+*S1:	you use +//.
+*S1:	right &~di did he (.) t@l infinity well he gave you the big one again right ? 669594_676504
+*S1:	he gave you the big equation ? 680348_687278
+*S5:	in his .
+*S1:	&-uh [/] &~wi &-uh: .
+*S5:	on his exam notes (.) he does <have the small> [?] xxx .
+*S1:	does it ?
+*S5:	yeah +/.
+*S1:	okay +/. 687499_687999
+*S5:	+, yes the two xxx .
+*S1:	which is which ? 687579_688419
+*S1:	which is TS over that (.) right ? 688380_689761
+*S1:	TS minus TS [?] . 689602_691744
+*S5:	TS [?] +/.
+*S1:	+, yeah .
+*S5:	yeah and he [/] he showed the (.) <cases about> [?] .
+*S1:	right . 698495_698995
+*S1:	so he just switched the TS to t@l one over the (.) . 699095_700816
+*S5:	yeah .
+*S1:	right ? 700396_700896
+*S1:	so if you know the surface temperature you can use that xxx . 700496_702697
+*S5:	but (.) &~th and then wouldn't you use this part [?] if you know H ? 702718_704418
+*S1:	yes .
+*S5:	okay . 703938_704438
+*S5:	this one (.) you can use if it you don't know H ? 704018_705459
+*S1:	no if you don't know H how do you use this one ? 704979_713204
+*S5:	I don't +//. 712764_713284
+*S5:	I don't know why would you use this one ? 715306_717769
+*S5:	why xxx .
+*S1:	no if you don't know H (.) and you don't know the surface temperature you can't do anything . 717329_719993
+*S1:	you need to know either H or the surface temperature . 720755_722997
+*S1:	if you know the surface temperature use this part (.) or use that equation in the notes . 723118_727404
+*S1:	if you know H you can either use this equation which is very big or use charts . 727625_730450
+*S5:	so if you don't know H you can still <use this> [?] xxx . 730091_734479
+*S1:	if you don't know H and you don't know surface temperature you can't do anything . 734079_736784
+*S5:	no but I said if [/] if you know the surface temperature (.) and you don't know H you can <do the same> [?] ?
+*S1:	you don't know surface temperature but +//. 741345_742886
+*S1:	and you know H ? 742506_743747
+*S5:	no you know the surface temperature but you don't know H . 746031_747913
+*S1:	you know the surface temperature and you don't know H you can use only this part . 747433_749596
+*S5:	yeah +/.
+*S1:	+, or that equation . 749316_750156
+*S5:	and that's not as accurate (.) right ? 749957_752520
+*S1:	<it is> [/] it is very accurate . 752120_753060
+*S1:	+, if you know the surface temperature it's [/] it's very accurate using this . 753001_755684
+*S5:	+, okay +/.
+*S1:	+, xxx .
+*S4:	how're you gonna find these [?] ? 757906_759809
+*S4:	I mean how are you gonna solve for T if you don't know H ? 759469_761131
+*S1:	no [/] no (.) if they give it to you . 760671_762193
+*S1:	if they give you like the surface +//. 761974_763276
+*S1:	they say like you have a semiinfinite solid initially at this (.) temperature at (.) like t@l naught . 763136_767104
+*S1:	and then at time T equals zero you set the surface temperature to be TS and you keep it at TS (.) how the heat (.) diffuses in (.) then you know TS right ? 767765_775114
+*S1:	you know the surface temperature . 775175_776236
+*S4:	yeah but that's +/. 776016_776696
+*S1:	+, then you use that formula . 776477_777457
+*S4:	that's gonna be (.) t@l one right ? 777218_778198
+*S4:	TS is going to t@l one . 779621_782384
+*S1:	right yeah +/. 781944_782544
+*S4:	<I mean> [?] you don't know +/.
+*S1:	+, you switch +//. 782265_782925
+*S1:	yeah . 782986_783486
+*S1:	you don't know . 784187_784928
+*S4:	what do you +//.
+*S4:	what do you have <for your> [/] for your T ? 784568_785949
+*S1:	for your what ? 785469_786109
+*S4:	the T . 785729_786430
+*S1:	T is what you wanna solve for . 785970_787311
+*S4:	yeah but you don't know . 787071_788372
+*S1:	like it's a &~temp . 788213_789574
+*S4:	if you don't know H (.) you said you [/] &~kno you don't know H <you have to use> [?] . 789134_794741
+*S1:	no [/] no if you don't know H you don't use +//. 795022_797204
+*S1:	see if you know (.) if you know the surface temperature you don't worry about these parts . 797065_800509
+*S1:	you only (.) use the first (.) you [/] &~on you only (.) use the first . 800329_801991
+*S4:	oh okay (.) alright just this one right here ? 801671_802952
+*S1:	term right . 802532_803133
+*S4:	alright +/.
+*S1:	+, okay ? 802753_803253
+*S4:	yeah .
+*S5:	oh just &-uh one quick +//. 802833_803553
+*S5:	I know you use alpha in this equation &-uh is rho a solid ? 803233_810463
+*S5:	is the K a solid ?
+*S1:	yes . 813945_814445
+*S5:	&~the these are all for solids ? 815107_816187
+*S1:	for (.) &~w whichever material you're talking about but +//. 816108_818651
+*S1:	right in these equations it's for solid . 818692_820655
+*S5:	okay .
+*S1:	in Prandtl it's for liquid (.) . 820956_822478
+*S5:	oh (.) yeah .
+*S1:	for fluid right ? 822659_823840
+*S5:	yeah [/] yeah .
+*S1:	okay .
+*S1:	so in this one is just everything is for solid . 824462_826604
+*S5:	okay +/.
+*S1:	+, alpha is for the same material like all of them are for same material . 826755_829376
+*S1:	okay ? 830037_830537
+*S1:	I mean all everything actually Reynolds (.) Prandtl Nusselt everything is for the same material except for Biot . 830637_835881
+*S5:	yeah (.) okay .
+*S1:	in Biot (.) H is for fluid &-uh K is for solid (.) okay . 836061_839704
+*S3:	well &-um temperature is +//. 842795_845436
+*S3:	I'm getting confused about this . 845017_847118
+*S1:	uhuh +/.
+*S3:	+, for the (.) this one we're supposed to use the bulk temperature so is that a +//. 847238_850541
+*S3:	the average of the two temperatures ? 850101_851842
+*S1:	no [/] no you have (.) two different cases . 852162_853883
+*S3:	okay +/. 853784_854284
+*S1:	+, for the first +//. 853884_854924
+*S1:	for the (.) cooling cycle you need to (.) do your you know like you (.) for this cooling cycle you need to xxx your properties at this temperature and do your calculations based on this temperature and those cool [?] properties +/. 854845_865739
+*S3:	+, okay +/.
+*S1:	+, and get an H . 865980_866841
+*S3:	+, okay +/.
+*S1:	+, that's H for the +//. 866361_868363
+*S1:	&~c cooling cycle . 868284_869124
+*S3:	+, okay +/.
+*S1:	+, and then for the heating cycle you have +//. 869265_870867
+*S1:	you do the same thing (.) so you have two different h@ls one is +/. 870767_873011
+*S3:	+, okay +/.
+*S1:	+, for the cooling cycle (.) one is for heating . 872551_873832
+*S4:	if you know H you don't know xxx . 873532_875415
+*S1:	mhm .
+*S3:	okay so then when we (.) do the (.) plot of it we're gonna have (.) . 875155_880544
+*S1:	for each (.) for [/] for the five (.) first five seconds you use the H for +/. 881645_884890
+*S3:	oh okay +/.
+*S1:	+, the heating for the &~s next five seconds you (.) use the H for cooling . 885211_888477
+*S3:	+, okay +/. 888598_889098
+*S1:	+, okay ? 889139_889639
+*S1:	and then again repeat (.) alternate between them (.) right ? 889420_891924
+*S3:	okay . 891664_892164
+*S3:	&-um and then (.) assuming (.) can we (.) check the Biot number or if we have two different h@ls ? 892965_902798
+*S1:	you have to check the Biot number for both cases (.) and see if it's . 902338_905541
+*S3:	okay &~i it has to work for both cases +/. 905141_906743
+*S1:	yes +/. 906543_907043
+*S3:	+, in_order_to use that ? 906744_907744
+*S3:	okay .
+*S1:	yes yes if it works for only one case then lumped key [?] capacity is (.) valid for that cycle and then (.) you can't do lumped key [?] capacity for the other cycle because it's +/. 909145_916620
+*S3:	okay +/.
+*S1:	+, not valid .
+*S3:	+, okay +/.
+*S1:	+, so you have to make sure it's valid for both cycles so +/. 916261_918324
+*S3:	+, okay +/.
+*S1:	+, xxx .
+*S3:	and then (.) we want (.) we wanna graph the temperature naught (.) the Theta over theta naught right ? 920365_927174
+*S1:	no you wanna (.) plot the [/] the temperature itself . 926794_928576
+*S3:	okay . 928657_929157
+*S6:	and <is this> [/] is this (.) equal Theta over theta naught or is this just Theta ? 929037_932662
+*S1:	no that's Theta over +//. 932342_934464
+*S1:	well it &~depen depends on how you define your Theta . 934395_936216
+*S1:	sometimes Theta is . 936296_937397
+*S6:	oh okay (be)cause I know I saw it written as Theta equals this but +/. 936937_938698
+*S1:	right +/.
+*S6:	+, then I thought that was . 938378_940399
+*S1:	yeah (.) because &~som usually how they define Theta is (.) a nondimensionalized thing so it's actually this whole thing is +/. 939959_946264
+*S6:	okay +/.
+*S1:	+, &~thay Theta . 945904_946404
+*S6:	+, right +/.
+*S1:	+, but I remember in the book (.) where was that ? 946865_950049
+*S1:	there was an equation that was Theta over theta naught remember that ? 949769_953133
+*S6:	+, &-uh I don't know +/. 952753_954415
+*S1:	+, &-um for the fin . 954095_954936
+*S6:	oh okay . 955297_955877
+*S1:	for the fin .
+*S1:	it was Theta over theta naught that [/] that was how they defined it which is not very good they usually don't dimensionalize it so . 956018_960744
+*S6:	okay so we wanna actually solve it for T ? 960595_967379
+*S1:	yes . 966919_967419
+*S6:	okay . 967139_967639
+*S1:	correct .
+*S6:	and then (.) on the third one +/. 967420_969801
+*S1:	uhuh +/.
+*S6:	+, I was confused about temperature again .
+*S6:	because +/. 969781_970281
+*S1:	+, okay +/.
+*S6:	+, they give us this temperature (.) but +/. 970082_974324
+*S1:	+, mhm +/.
+*S6:	+, xxx the film temperature +/.
+*S1:	+, mhm +/.
+*S6:	+, and we don't know what the temperature of the wall would be . 977045_982072
+*S1:	+, right +/.
+*S6:	+, so (.) are you supposed to use (.) conduction through it ? 981753_986520
+*S6:	or you don't .
+*S1:	&-um (.) you don't know the &~k material +/. 986100_987862
+*S6:	yeah +/.
+*S1:	+, right ?
+*S1:	you don't know the K +/.
+*S6:	+, yeah +/.
+*S1:	+, you don't know the thickness +/.
+*S6:	+, yeah +/.
+*S1:	+, you don't xxx okay so (.) we want to +//. 987783_989264
+*S1:	we want the temperature at xxx at this location right ? 990475_995740
+*S6:	yeah . 995400_995900
+*S1:	so (.) let's say if we knew that temperature if you could evaluate the film temperature (.) and you could do all our xxx calculations right ? 995520_1000364
+*S6:	yeah . 1000004_1000504
+*S1:	so what if guess on (.) guess just the temperature for the walls (.) evaluate our film temperature (.) and get our physical properties (.) and then calculate an H (.) okay ? 1000625_1010860
+*S6:	okay . 1010901_1011401
+*S1:	and because we know we can calculate Nusselt numbers +/. 1011522_1013844
+*S6:	mhm +/.
+*S1:	+, we know our physical properties and &~ca calculate an H for here and then from H and Q (.) I know Q and I know H (.) I can calculate then the temperature of the wall . 1015708_1022538
+*S1:	right ? 1022138_1022638
+*S6:	yeah .
+*S1:	because it's +/. 1023801_1024602
+*S6:	xxx it [?] +/.
+*S1:	+, like Q is equal to H times delta t@l . 1024282_1026364
+*S6:	delta t@l okay .
+*S1:	okay ?
+*S1:	so first guess (.) first just guess a (.) wall temperature in_order_to evaluate your physical properties and then just (.) don't worry about that (.) guessing (.) okay ? 1028425_1037078
+*S1:	just first guess one (.) get your physical properties (.) okay ? 1037820_1040804
+*S1:	and then calculate your H (.) and then calculate your temperature of the wall (.) of the plate . 1041265_1044729
+*S6:	this won't be run ?
+*S6:	you don't hafta iterate ? 1044349_1047172
+*S1:	&~y then you will have to iterate (.) well yeah (.) then once you +/. 1049055_1051518
+*S6:	oh [/] oh then (.) okay +/.
+*S3:	+, yeah (.) but then +/.
+*S1:	+, get that then you put it back into <&-uh here> [?] and then xxx . 1051238_1053441
+*S6:	then you have to &~re . 1053201_1054462
+*S3:	review your physical properties ? 1054122_1055644
+*S3:	find your properties . 1055344_1056004
+*S1:	yes . 1057947_1058447
+*S6:	okay .
+*S3:	okay . 1058147_1058647
+*S1:	but if you're smart enough <you can> [/] you can guess a value which is (.) close . 1058728_1063833
+*S6:	okay +/.
+*S1:	+, because (.) you don't you probably don't wanna guess a value of the (.) &~w &~w &~w wall temperature to be I don't know like +//. 1064594_1069499
+*S1:	if this is twenty five (.) and heat is being added to this thing (.) you know that it's probably gonna be (.) greater than (.) twenty five +/. 1069485_1076075
+*S6:	+, uhuh +/.
+*S1:	+, for sure right ? 1075815_1076816
+*S6:	right . 1077037_1077537
+*S1:	don't guess like zero . 1077197_1078258
+*S1:	&=laughs okay ?
+*S6:	uhuh okay . 1078019_1079100
+*S4:	alright (.) so &-um . 1080182_1081544
+*S6:	yeah (.) okay .
+*S3:	okay . 1081124_1081624
+*S1:	it should get you there in two iterations or something . 1083165_1085392
+*S1:	it shouldn't take +/. 1085494_1086295
+*S3:	okay +/.
+*S1:	+, <eight million years> [?] .
+*S3:	alright .
+*S6:	thank you .
+*S3:	okay .
+*S3:	thank you . 1086638_1087319
+*S1:	and one more thing (.) one more thing you can do (.) guess &-um in_order_to make the first iteration easy (.) guess something that makes the film temperature (.) a temperature that you don't need to interpolate for . 1088705_1100933
+*S3:	okay .
+*S1:	okay ? 1100493_1100993
+*S6:	right (.) <one that's> [?] on the table ?
+*S1:	so you just <read them first time> [?] . 1100593_1102974
+*S6:	okay +/.
+*S1:	+, right .
+*S1:	okay ?
+*S1:	&=laughs tips right ? 1106125_1106966
+*S1:	tips .
+*S1:	&=laughs .
+*S7:	this I am [?] still doing this . 1106767_1108732
+*S1:	okay .
+*S7:	&=laughs and I did (.) I finally did this <but I haven't been> [?] able to correct it . 1118842_1124850
+*S1:	okay +/.
+*S7:	+, I mean xxx [/] xxx .
+*S7:	I mean I've done it <four times and then> [?] .
+*S1:	&~thi this is correct . 1126833_1127874
+*S7:	it's cool ?
+*S7:	okay .
+*S1:	I think it's correct . 1129415_1130616
+*S1:	&-um I don't remember the exact final answer but (.) this looks right . 1131778_1134342
+*S7:	if this &~is if this what you +//. 1133982_1135063
+*S7:	this is right you know I just I mean I don't think I messed it up . 1134783_1138508
+*S1:	okay . 1138048_1138548
+*S7:	you know ? 1139170_1140071
+*S1:	lemme just make sure this is right then . 1140512_1142454
+*S1:	(0.5) t@l naught and then minus yeah this is right . 1150926_1154128
+*S7:	okay cool .
+*S8:	<should be right now> [?] . 1153828_1155509
+*S8:	plus [?] (.) question one I did it +//. 1155109_1156569
+*S8:	I think an easier way . 1156970_1157970
+*S8:	you said you +//. 1157631_1158431
+*S8:	we should use like a (.) homogeneous anaparticular@n$adj [?] solution <and combine them> [?] .
+*S1:	right right +/.
+*S8:	+, I think it was easier just to do (.) what'd I do ? 1158131_1162354
+*S8:	well I [/] I scratched it out but (.) in general (.) I just like +//.
+*S8:	you have DTDT equals some xxx constant with like this T in front of it +/.
+*S1:	+, right +/.
+*S8:	+, minus t@l can't you just move the whole thing .
+*S1:	minus it's +//. 1174065_1174985
+*S1:	&~th you have a constant multiplied by T through [?] right ? 1174965_1176966
+*S1:	it's like some [/] some other constant ? 1177847_1178848
+*S8:	it's like xxx . 1178548_1179128
+*S1:	right (.) yeah (.) okay . 1178708_1179388
+*S8:	so you move that down here (.) . 1178968_1179868
+*S1:	yes . 1179448_1179948
+*S8:	and this integrates relative to that and you have like a natural log xxx . 1179568_1186193
+*S1:	&-uh that's not then the homogeneous solution (.) right ? 1185893_1188334
+*S1:	that's [/] that's solving &~al everything all together +/. 1188435_1190878
+*S8:	right ?
+*S1:	+, right because you're . 1190818_1192800
+*S8:	is there anything wrong with that ? 1192521_1193982
+*S1:	no [/] no +/. 1193562_1194102
+*S8:	oh +/.
+*S1:	+, nothing's wrong with that . 1193662_1194723
+*S1:	it just your constant will be really big and the math is a little bit too involved . 1194604_1197608
+*S8:	yeah like my constant was (.) like that with +/. 1197348_1201113
+*S1:	yeah +/.
+*S8:	+, t@l naught at the end . 1200713_1201694
+*S1:	right +/. 1201354_1201854
+*S8:	so +/. 1201614_1202114
+*S1:	+, as long as you make sure you don't make a math mistake &=laughs:S8 the method is right . 1201955_1205719
+*S8:	+, okay +/. 1205660_1206160
+*S1:	+, but the math is really involved so (.) . 1206341_1208283
+*S8:	yeah just don't make a mistake . 1207883_1209004
+*S1:	solving [/] solving the homogeneous part and then adding the particular solution is easier . 1208864_1212189
+*S8:	okay maybe if I have time this weekend I'll do that . 1211829_1215694
+*S1:	okay great . 1215334_1216114
+*S8:	okay ?
+*S8:	fine .
+*S8:	&=laughs .
+*S9:	<I have a> [?] question xxx . 1221640_1225746
+*S1:	right .
+*S9:	&-um this is correct right ? 1226487_1227388
+*S9:	to find a particular solution ? 1227008_1228269
+*S1:	yes . 1228050_1228550
+*S9:	you say that it's xxx and then (.) xxx and then you solve it ? 1228150_1229651
+*S1:	yes [/] yes I think I saw this yesterday yeah . 1229191_1230612
+*S9:	okay (.) but then the final +//. 1230213_1231934
+*S9:	<this is> [?] probably +//.
+*S9:	I'm hoping that it's right like you just solve for C (.) c@l one (.) xxx . 1234375_1239362
+*S1:	xxx once you +/. 1238962_1239622
+*S9:	okay +/.
+*S1:	+, plug that back in (.) then you solve for your +//. 1239503_1242447
+*S1:	first you plug your &-um particular solution in and then you solve for your constant by using the xxx . 1242387_1247374
+*S9:	okay I put the both both parts y@l sub c@l and y@l sub xxx . 1249489_1254337
+*S1:	yes [/] yes . 1253937_1254737
+*S9:	okay and then you solve for c@l one . 1254338_1255379
+*S1:	correct . 1255059_1255559
+*S9:	okay . 1255239_1255739
+*S1:	and yeah (.) &~shou I mean your +/. 1255319_1256080
+*S9:	okay +/.
+*S1:	+, method is right . 1255680_1256340
+*S9:	+, okay +/. 1255941_1256441
+*S1:	+, as long as you don't make a math mistake . 1256021_1257402
+*S9:	okay thanks . 1257123_1257703
+*S8:	I just have xxx question in two now (.) with what you said and that (.) what I did was I just (.) what'd I do ? 1258525_1265293
+*S8:	I first (.) I got all the properties +//. 1265013_1266835
+*S8:	I can just write on this .
+*S8:	I got all this and I calculated a Reynolds number and from that you can use this correlation to get the Reynolds +//. 1267497_1273484
+*S8:	or the Nusselt number . 1273665_1274646
+*S1:	correct +/. 1274607_1275107
+*S8:	+, and you can get H from that and then calculate the Biot number and then figure out +//. 1275749_1279475
+*S8:	say its like lumped key [?] capacity (.) so you can +/. 1279376_1281439
+*S1:	+, uhuh +/.
+*S8:	+, you can use this equation here +/. 1281219_1282701
+*S1:	+, right +/. 1282622_1283122
+*S8:	+, all these constants +//. 1282983_1283723
+*S8:	I don't know if that's the right equation but (.) these constants here that <I know there's a> [/] &~s I know there's a [/] &~s a [/] a (.) heat capacity and a density . 1284725_1290932
+*S1:	+, right +/. 1290953_1291453
+*S8:	+, that's up the steel wire though right ? 1291254_1293476
+*S1:	correct . 1293637_1294137
+*S1:	you're talking about the solid . 1294138_1295279
+*S1:	you're talking about the temperature's trajectory of the solid right ? 1295379_1298103
+*S8:	the solid that's why that's why I use (.) . 1297843_1298984
+*S1:	everything is for solid . 1298564_1299384
+*S8:	it's +//.
+*S8:	everything is for the solid except for H . 1299325_1303630
+*S1:	for H .
+*S1:	exactly . 1303150_1303650
+*S1:	H is for fluid around it (.) everything else is for solid . 1303310_1305713
+*S8:	okay and (.) that's [/] that's a <pretty small T let's see> [?] does it matter that the air's going this way or this way ? 1305854_1311922
+*S8:	does it . 1311622_1312262
+*S1:	no . 1312003_1312503
+*S1:	doesn't matter . 1312403_1313224
+*S8:	I &~did I didn't think so . 1312864_1313824
+*S1:	no (.) it doesn't matter . 1313585_1315186
+*S1:	it's just flow (.) past a cylinder +/. 1315327_1317850
+*S8:	right +/. 1317751_1318251
+*S1:	+, perpendicular to the axis of the cylinder . 1318192_1319753
+*S2:	okay well (.) I don't know like but my plot was something like that I don't know if that's . 1319474_1324981
+*S1:	okay you're I know what you're doing probably . 1324762_1326223
+*S1:	oh wait . 1326144_1326884
+*S2:	this is time .
+*S1:	no it's not (.) <it should> [/] &~s it should start going off really fast +/. 1330425_1334790
+*S2:	fast +/. 1334391_1334891
+*S1:	+, because &-um you'll &~pro what kind of degeneration are you putting in ? 1334611_1339137
+*S1:	how much of the degeneration <are you putting in> [?] the q@l dot ? 1339158_1343564
+*S1:	&-um oh wait that's for the okay second one no never mind . 1345445_1348509
+*S1:	&-um that's the H is v@l point which one is for the (.) heating one ? 1348811_1355059
+*S1:	+, this is for heating cycle (.) this is for cooling cycle ? 1355881_1357803
+*S2:	this is for the heating cycle . 1357424_1358464
+*S1:	this is for heating cycle +/. 1359246_1360307
+*S2:	yeah +/.
+*S1:	+, okay . 1360628_1361128
+*S2:	so H is like forty two .
+*S1:	H is pretty big and then you don't have much of internal resistance so it should go up very fast . 1362170_1367056
+*S2:	oh +/.
+*S1:	+, yeah (.) so you &~pro and it should go [/] &~u go up exponentially too because you know the solution is exponential +/. 1367598_1372604
+*S2:	+, yeah (.) okay +/.
+*S1:	+, right ?
+*S1:	so you're probably <making it> [?] . 1373466_1376212
+*S2:	I &~sh I &~sh probably shoulda <got one of these> [?] .
+*S1:	you're probably <the way> [/] the way you plugged the formula in xxx . 1375752_1378840
+*S2:	<this is> [/] <this is> [/] this is this is the thing that's bad . 1378380_1380224
+*S1:	uhuh +/.
+*S2:	+, so this is something that's (.) xxx then this is xxx .
+*S1:	&-uh probably you're just plugging in the formula wrong because (.) everything is right here . 1387625_1391152
+*S1:	&-um I mean you're +//. 1391815_1392716
+*S1:	you have the right formula <to combine that> [?] so you should be able to . 1392557_1396224
+*S2:	use the sample [?] xxx +/.
+*S1:	okay +/.
+*S2:	+, and (.) I'll worry about xxx .
+*S1:	minus (.) what do you have ? 1403996_1405577
+*S1:	&~min .
+*S2:	I don't even know if that's the formula <or not> [?] . 1405217_1406678
+*S1:	well okay just to make sure you put the right formula . 1406238_1407639
+*S1:	it's HA over rho CPV (.) times T . 1407439_1409120
+*S2:	it's .
+*S1:	HA over rho CPV times T . 1408640_1410481
+*S1:	the whole thing times T . 1410041_1415584
+*S1:	right +/.
+*S1:	+, right the whole quantity . 1417616_1420838
+*S2:	okay . 1422039_1422539
+*S1:	so +/.
+*S2:	+, xxx and A is the surface area xxx . 1422319_1423399
+*S1:	yeah . 1423020_1423520
+*S1:	A is the surface area of both [?] V is the volume of the sphere . 1423100_1424760
+*S2:	do you consider this a long +/.
+*S1:	of the (.) long [?] +/.
+*S2:	+, a long cylinder ? 1424461_1425101
+*S2:	(be)cause like you figured out surface area . 1425742_1428623
+*S1:	doesn't matter . 1428423_1429204
+*S2:	it doesn't matter about the edges ? 1428884_1430044
+*S1:	oh <you can> [/] you can put it in but it's the same thing . 1430145_1432467
+*S1:	like it gives you (.) it gives you pretty much the same answer +/. 1432728_1435271
+*S2:	okay +/.
+*S1:	+, if you just worry about the outside surface area and neglect the two edges (.) the two ends (.) that's fine . 1435052_1440899
+*S2:	xxx okay <I won't worry about it> [?] .
+*S1:	you can +//. 1440840_1441440
+*S1:	I mean +//. 1441281_1441821
+*S1:	it's just a formula right ? 1441982_1443283
+*S1:	you can just calculate it and +/. 1442963_1444324
+*SUM:	yeah +/.
+*S1:	+, assign a cell to it and (.) . 1444185_1445632
+*S2:	yeah okay . 1445213_1445995
+*S1:	okay ? 1445878_1446378
+*S2:	xxx okay (.) that's (.) all . 1445999_1446963
+*S10:	xxx .
+*S1:	those are the surface area of the fin . 1460995_1463016
+*S10:	they are ?
+*S10:	then what is the face area of the fin ? 1463196_1466638
+*S1:	that's the crosssectional area (.) perpendicular to the direction of heat transfer . 1466198_1469960
+*S10:	so when (.) so [/] so when is <&~sh he> [?] using this ? 1469861_1472682
+*S1:	when you say Q is minus KA DTDX (.) that A is the crosssectional area . 1476135_1481438
+*S1:	perpendicular to the direction of heat transfer .
+*S10:	but he's not using that in here . 1481118_1482819
+*S1:	&-um no . 1482559_1483119
+*S1:	probably (.) might be an M . 1482719_1490324
+*S10:	<is it &-um> [?] in [/] in the C like this is like the same equation but except this is HA and this is CA [?] . 1495149_1502801
+*S1:	it's AF it's the same thing . 1502361_1503462
+*S1:	oh K (.) no oh okay you know what he's doing ? 1503143_1504304
+*S1:	he's (.) doing the +//. 1503924_1504604
+*S1:	well okay (.) he's &-um okay he's &~doin what he's doing he's saying like the heat transfer is the same (.) all the heat transfer that is here +/. 1505756_1514523
+*S10:	mhm [/] mhm +/.
+*S1:	+, comes from the base of the fin right ? 1514684_1516204
+*S1:	so (.) this if this is conduction then this would be the (.) crosssectional area of +//. 1516525_1521993
+*S1:	perpendicular to the direction of the fin . 1521553_1523415
+*S10:	so [/] so I but I can use either one of these equations [?] .
+*S1:	yes actually this is easier . 1522995_1527140
+*S1:	this is much easier . 1527281_1528282
+*S1:	as long as you know the efficiency of the fin . 1528083_1529684
+*S10:	yeah xxx <but I just wanna make> [?] sure this I know what <this is> [/] this is crosssectional ? 1532815_1534556
+*S1:	yeah crosssectional because whenever you talk about conduction it's minus k@l times A DTDX right ? 1534636_1538719
+*S1:	and that A is the area (.) perpendicular to the direction of heat transfer right ? 1538639_1542842
+*S10:	mhm .
+*S1:	alright [?] ?
+*S1:	so that [/] that's the area that [/] that's how it comes in the picture . 1544143_1546704
+*S10:	&-uh so +/. 1550849_1552130
+*S1:	mhm +/.
+*S10:	+, but then (.) should this (.) part this part is part of the (.) efficiency (.) so what happened to this <Biot number> [?] ? 1551730_1559261
+*S1:	well you had the temperature profile and you took a derivative of it . 1558901_1561344
+*S1:	right ? 1563275_1563775
+*S10:	well &~w wait the Biot number (.) is less than xxx .
+*S1:	and that's how this &-um that's how they did this because that's not +//. 1565637_1569460
+*S1:	see they have this formula for the temperature profile they take the derivative of it and they get this . 1569480_1573683
+*S1:	okay ? 1573524_1574024
+*S1:	and since this AM is not the same as this (.) AF and since this K is not the same as this H you don't expect (.) to have all the terms here like [?] they just cancel out . 1577687_1586074
+*S10:	<that's what you use for this cycle> [?] ? 2022907_2029172
+*S1:	right . 2187507_2188007
+*S10:	so using this would probably <use them here> [?] ? 2189385_3009145
+*S1:	that'll be easier right . 3040885_3041407
+*S10:	okay . 3346575_3347075
+*S1:	yeah &=transcript_aborted_at_26:34:_POOR_SOUND_QUALITY_LAST_42_MIN &=begin_second_tape:_RECORDED_10/25/00 . 3422597_3423097
+*S1:	alright . 3440496_3440996
+*S1:	(o)kay so (.) let's go on with your questions . 3512046_3512546
+*S1:	you came first +/. 4145245_4146065
+*S11:	go ahead +/.
+*S1:	+, right ? 4145906_4146406
+*S12:	yeah +/. 4146667_4147167
+*S1:	okay +/. 4147308_4147808
+*S12:	+, okay (.) I wanna talk about number three . 4148049_4149470
+*S1:	okay . 4150332_4150832
+*S12:	I think I know how to do it but (.) like I didn't +//. 4151033_4153856
+*S12:	I'm not sure I'm like setting it up right +/. 4153716_4155739
+*S1:	mhm +/.
+*S12:	+, we can do spreadsheets for both parts right ? 4157301_4159584
+*S1:	yes . 4159344_4159844
+*S12:	it's easier to do it that way . 4160566_4164991
+*S1:	correct . 4164872_4165372
+*S12:	so I was thinking (.) you wanna guess this temperature right ? 4165152_4169217
+*S1:	yes . 4168837_4169337
+*S12:	calculate the . 4168897_4169598
+*S1:	why do you wanna guess the temperature ? 4169238_4170379
+*S12:	so you can calculate you wanna calculate you don't know the H (.) the heat transfer coefficient xxx here . 4170099_4174304
+*S1:	right okay . 4173884_4174504
+*S12:	right ? 4174655_4175155
+*S1:	correct . 4175135_4175635
+*S12:	so (.) you wanna guess that so you can calculate GF to evaluate the properties (.) to (.) you know do the Nusselt stuff to calculate h@l all ? 4176376_4185682
+*S12:	or am I doing this wrong ? 4185542_4186743
+*S1:	no that [/] that's correct . 4186503_4187523
+*S12:	okay +/.
+*S1:	+, you need the Grashoff number too right ? 4187564_4189124
+*S1:	yeah Grashoff and Prandtl .
+*S12:	yeah &~a and Grashoff and Prandtl . 4189335_4190636
+*S1:	okay . 4190997_4191497
+*S12:	okay (.) and then you wanna calculate (.) the (.) Q through here so then you can go back and recalculate this (.) . 4191457_4197943
+*S1:	correct . 4197783_4198283
+*S12:	to make sure it's right . 4198123_4199144
+*S1:	yes . 4198844_4199344
+*S12:	so (.) but the question I was having is (.) you can either calculate Q like this (.) like being convected from this (.) or Q through here right ? 4199345_4208016
+*S12:	they'll be the same thing . 4207716_4208957
+*S1:	do you think they'll be the same thing ? 4209258_4210739
+*S12:	won't they ? 4211301_4211981
+*S1:	well I'm just asking . 4212863_4213784
+*S12:	yes . 4213744_4214244
+*S1:	yes (.) it's steady state . 4214325_4215666
+*S12:	(be)cause it's steady state . 4215426_4216447
+*S1:	right yeah . 4216047_4217549
+*S12:	okay . 4217510_4218010
+*S1:	okay so it doesn't matter if you . 4217730_4219192
+*S12:	if you calculate it either way . 4219373_4220814
+*S1:	right . 4220775_4221275
+*S1:	and the other thing is (.) you don't actually need this temperature do you ? 4221376_4225962
+*S12:	you don't yeah no . 4225863_4226663
+*S1:	right you can jump from &~h . 4226203_4227384
+*S12:	and on the second part you don't need the temperature on the inside of the insulation . 4227025_4230831
+*S1:	inside of the insulation no you don't need it +/. 4230591_4232674
+*S12:	no you don't .
+*S12:	yeah +/.
+*S1:	+, because you can jump +/. 4232254_4233215
+*S12:	+, yeah +/.
+*S1:	+, from the inside of the room to the outside +/. 4232955_4234818
+*S12:	+, &~t yeah +/.
+*S1:	+, of the insulation right ? 4234659_4235920
+*S12:	okay (.) so I understand that (.) so I kinda +//. 4235600_4238164
+*S12:	yeah it's just setting it up that kind of confuses me (.) like what . 4238355_4242400
+*S1:	what to guess first and how to proceed you mean ? 4242781_4245344
+*S12:	&~ye well I kind of (.) made just like a reason that it would be closer you know to this obviously than this and (.) I kind of been [?] more confused on the second part how (.) it's the same (.) it's the same idea for the second part right ? 4245455_4258624
+*S1:	yes . 4258304_4258804
+*S12:	except you're gonna guess three temperatures . 4258725_4260707
+*S1:	which are (.) which temperatures ? 4261208_4262769
+*S12:	the temperature +//. 4263010_4263671
+*S12:	like &~th if this is the inside of the insulation the temperature on the inside of the insulation inside of the window and the outside of the window . 4263711_4269098
+*S1:	so outside of the insulation you mean . 4269319_4271161
+*S1:	not inside of the insulation . 4271081_4272222
+*S12:	yeah (.) yeah (.) sorry . 4272183_4273003
+*S1:	okay (.) right (.) yeah . 4273405_4274806
+*S12:	in between the space . 4274386_4275428
+*S1:	correct +/. 4275348_4275848
+*S12:	okay +/. 4275669_4276169
+*S1:	+, so but these three temperatures are all related right ? 4276731_4279957
+*S1:	it [/] &~th it's not that there's three independent temperatures you you +/. 4280198_4283684
+*S12:	+, no +/.
+*S1:	+, guess them independently first (.) but then they're all related &~t through the Q because at steady state the Q is the same that goes through (.) all of them right ? 4283425_4291175
+*S12:	mhm .
+*S1:	so (.) you guess the three temperatures but (.) what you can calculate all three in one step (.) right ? 4291597_4297004
+*S1:	in each step of your iteration you can calculate all three different temperatures . 4297705_4301109
+*S1:	because if you know the Q (.) right ? 4301691_4303974
+*S1:	you can jump from (.) the inside of the room to the outside of the &-um plastic (.) and calculate this temperature . 4303774_4310144
+*S1:	and the with the same Q you can jump from here to here (.) you know to the inside of the window and calculate the temperature of the inside of the window with the same Q you can (.) jump from the inside of the room to the outside of the window (.) so all three temperatures can be +/. 4310365_4322021
+*S12:	dependent on this thing (.) here .
+*S12:	yeah .
+*S1:	+, calculated in each iteration step . 4321621_4323803
+*S1:	right ? 4323704_4324204
+*S1:	and then you (.) then the new (.) three temperatures that you calculate are [/] are your next guesses . 4324785_4329611
+*S1:	you put (th)em in (.) into your next step of iteration . 4329772_4331874
+*S12:	yeah . 4331815_4332315
+*S1:	right ? 4333077_4333577
+*S12:	yes . 4335020_4335520
+*S1:	so it's basically the same thing as part A it's just like three different temperatures that you have to guess . 4335100_4338864
+*S1:	and as long as you guess them (.) you know like physically they're close to (.) what they're really going to be . 4338865_4344692
+*S12:	it should be a good iteration and you +/. 4344793_4347816
+*S1:	yeah +/.
+*S12:	+, don't have to do it +/.
+*S1:	+, it's like in +/.
+*S12:	+, that many times .
+*S1:	no I think it should converge in like . 4347517_4349539
+*S12:	couldn't you +/.
+*S1:	four +/. 4349900_4350400
+*S12:	+, can you do a circular reference ? 4350221_4351742
+*S12:	or is it . 4352003_4353484
+*S1:	yes .
+*S12:	better to do . 4353926_4354767
+*S1:	&-um circular reference . 4354347_4355728
+*S12:	you know what I'm saying like +/. 4356150_4357652
+*S1:	&~i &~di do +/.
+*S12:	+, can't recalculate it and then have the first cell that you guessed reference that last one ? 4357292_4361820
+*S1:	yes you can do that yeah . 4362402_4363863
+*S12:	okay . 4363444_4363944
+*S1:	right so (.) like you calculate the temperatures and then the temperatures that you calculate here you say these cells are +/. 4364375_4369940
+*S12:	xxx yes +/.
+*S1:	+, these temperatures right ? 4369620_4370981
+*S1:	but don't do the same &~ce cells go down . 4370901_4373323
+*S1:	you know what I mean ? 4373283_4374164
+*S1:	like don't do +//. 4374204_4375044
+*S1:	like if you guess the three &~tha temperatures and you put (th)em here (.) don't say that these three (.) are (.) put into this cell again . 4374895_4382640
+*S1:	put (th)em in [/] in the next (.) row . 4383120_4385782
+*S1:	you know what I mean ? 4386242_4387083
+*S12:	no I have no idea . 4386963_4387723
+*S1:	okay . 4387944_4388444
+*S1:	you guess +//. 4388984_4389604
+*S1:	you have three cells for the temperatures right ? 4389405_4391527
+*S1:	one . 4391488_4391988
+*S12:	mhm .
+*S1:	two three . 4391688_4392388
+*S1:	so this is like t@l one t@l two T t@l three and then you go on and you calculate these three . 4393090_4397996
+*S1:	okay ? 4398237_4398737
+*S12:	mhm .
+*S1:	don't put these three in the same cells put (th)em in the next row . 4398938_4401921
+*S1:	put (th)em here (.) and then (.) go on . 4402923_4404404
+*S12:	oh: (.) I see what you're saying and then do (.) redo that . 4404045_4406509
+*S1:	yeah because this way you know like you're referencing something to [/] to itself it's not good because (.) sometimes Excel (.) gets confused . 4406089_4412081
+*S1:	&=laughs .
+*S12:	oh I see what you're saying . 4412242_4413384
+*S1:	okay ? 4413004_4413504
+*S12:	&-um okay then the only other (.) thing that (.) I have a question on (.) for the second part (.) is (.) do we do I wanna like go about it with the same steps like first calculate (.) this H (.) to calculate (.) you know (.) see &~i it doesn't make as much sense to me there I guess . 4413605_4432884
+*S1:	why ? 4433525_4434025
+*S1:	tell me what your thought process is . 4433705_4435588
+*S12:	well (be)cause I know that you [/] you don't +//. 4435268_4437111
+*S12:	for the second part you don't need this H +//. 4436871_4438814
+*S12:	you need this H and you need this H right ? 4438474_4440718
+*S1:	correct . 4440979_4441479
+*S12:	to calculate (.) the Q . 4441600_4443303
+*S1:	yes . 4443584_4444084
+*S12:	(0.7) so would you calculate like (.) I know you said &~y that you guess all three at the same time and then you &~qui (0.4) I'm not (.) it's not making as much <sense to me> [?] . 4450145_4461460
+*S1:	<if you> [/] if you guess the three temperatures right ? 4461521_4463804
+*S12:	yes . 4463524_4464024
+*S1:	can you calculate all the h@ls that you need ? 4463845_4465987
+*S12:	yes . 4466569_4467069
+*S1:	yes . 4467350_4467850
+*S1:	so what's the problem ? 4467731_4468652
+*S12:	oh okay . 4469214_4469874
+*S12:	I see what you're saying . 4470776_4472939
+*S12:	it's &~ju but I'm just (.) yeah yeah . 4472619_4474442
+*S1:	you don't understand what ? 4474743_4476004
+*S12:	no I just don't understand like what &~sh I should go about doing first . 4475865_4479429
+*S1:	you just guess three temperatures you know all your h@ls right ? 4481973_4485097
+*S1:	if you guess the three temperatures (.) okay ? 4486600_4488341
+*S12:	then you do know the h@ls . 4488162_4489083
+*S12:	oh okay I see what you're saying . 4489344_4490344
+*S1:	yeah you know the h@ls so [/] so you can calculate the Q +/. 4490115_4492836
+*S12:	yeah +/.
+*S1:	+, and (.) by knowing Q you can &~cal recalculate the temperatures that you guessed (.) and put (th)em back into the next step . 4492877_4498881
+*S12:	+, yeah +/. 4499561_4500061
+*S1:	+, right ? 4499642_4500142
+*S12:	yes [/] yes (.) okay . 4499842_4501202
+*S1:	does that make sense ? 4501263_4504084
+*S12:	yeah no it makes sense I just (.) you know I'm thinking (.) like doing (.) I'm &~th still thinking about it like one at a time like do this one (.) and then calculate this to recalculate that <but then> [?] you should just do it all at once . 4504075_4515383
+*S1:	<no [/] no> [/] no [/] no [/] no . 4514963_4515643
+*S1:	no [/] no . 4515223_4515763
+*S1:	calculate one at a time you know why ? 4515303_4517044
+*S1:	because (.) the Q that's going in here depends on this H right ? 4517275_4521918
+*S12:	mhm .
+*S1:	right ? 4523259_4523759
+*S1:	you can't just jump from here to here because (.) first of all &-um if you . 4523499_4529743
+*S12:	(be)cause all of the three temperatures depend on each_other . 4529303_4531204
+*S1:	yeah (.) they all depend on each_other +/. 4531375_4532855
+*S12:	so everything +/.
+*S1:	+, so you [/] &~kn you need to know this H (.) right ? 4532675_4535017
+*S1:	so you can't really guess just one temperature (.) . 4535117_4536978
+*S12:	okay . 4538479_4538979
+*S1:	okay ? 4538619_4539119
+*S12:	but it makes sense if I do that for the first part . 4539120_4541461
+*S1:	yes (.) because (.) for the first part you can jump from the inside of the room to here right away . 4542122_4546444
+*S1:	but (.) in the second part if you want to jump from the inside of the room to the outside of the window (.) on your way there's an H that you don't know so you can't calculate a resistance for this part . 4546605_4555078
+*S1:	unless you know these temperatures &~wh which you guess . 4555299_4557762
+*S12:	okay . 4557763_4558263
+*S1:	okay ? 4558064_4558564
+*S12:	mhm .
+*S1:	so just start [/] start working on it [/] it'll make more sense to you (.) once you start . 4559745_4563550
+*S12:	I [/] I mean I do I have a spreadsheet set up for the first part . 4563270_4566113
+*S1:	no [/] no on +//. 4565914_4566694
+*S1:	for on for the second part I mean . 4566294_4568016
+*S12:	oh yeah +/.
+*S1:	+, okay ? 4567937_4568437
+*S11:	okay I have &-um xxx . 4568017_4568697
+*S1:	that was all ? 4568257_4573764
+*S1:	you should stay . 4574285_4575066
+*S1:	&=laughs &=laughs:S11 .
+*S12:	what ? 4574846_4575346
+*S1:	you should stay . 4576752_4577533
+*S12:	yep .
+*S1:	we need (.) words here . 4578137_4579821
+*S1:	&=laughs:S12 okay . 4579702_4580202
+*S12:	unless you use <we use> [/] we use bad words .
+*S11:	&-uh for the first one &-um I know it's like flow through a pipe but (.) you need to know what regime you're in don't you ? 4584485_4591393
+*S1:	yes . 4591394_4591894
+*S11:	you need to +//. 4591754_4592515
+*S11:	so (.) to do that you need to calculate your Reynolds number ? 4592435_4595239
+*S1:	correct . 4595239_4595739
+*S11:	&-um <do you> [/] do you need a rho ? 4596060_4598924
+*S11:	or . 4598884_4599384
+*S1:	you need a rho for what ? 4600365_4602205
+*S11:	a density &~o of (.) rho of the oil flowing through the pipe ? 4603587_4611892
+*S1:	hm [/] hm [/] hm [/] hm .
+*S11:	is there a way to get around that ? 4611733_4612753
+*S1:	did we not give it to you ? 4612813_4614634
+*S1:	okay we didn't give it to you okay but &-um what is rho v@l ? 4614725_4620734
+*S11:	oh &-um if you have (.) mass xxx Q [?] oh it's just mass ? 4622855_4630240
+*S11:	rho times V . 4631261_4632781
+*S1:	no V meaning velocity . 4633843_4635764
+*S11:	oh the velocity ? 4635624_4636264
+*S1:	yeah . 4636404_4636904
+*S11:	oh KG per area . 4641648_4642769
+*S1:	right . 4642349_4642849
+*S11:	so you can multiply that by (.) . 4643550_4647375
+*S1:	it's kilogram per second per area right ? 4646915_4649198
+*S11:	yeah . 4648958_4649458
+*S1:	so it's like a mass flux . 4651001_4652443
+*S1:	correct ? 4653124_4653624
+*S11:	okay .
+*S1:	right ? 4654815_4655315
+*S11:	so yeah . 4655035_4655895
+*S1:	so the mass flux so it means &~tha &~i if you know the mass flow rate (.) and you know the area you can calculate that (.) right ? 4656016_4662320
+*S11:	oh yeah that's right okay . 4662281_4663561
+*S1:	okay ? 4663402_4663902
+*S11:	you can just divide &-uh .
+*S1:	and do you know (.) those parameters ? 4663602_4667124
+*S11:	yeah <I can> [/] I can play around with the units and <figure that out> [?] . 4669315_4673418
+*S11:	+, but I <just wasn't taking it> [?] .
+*S1:	see that's +//. 4672978_4673638
+*S1:	yeah (.) so that's [/] that's the mass flux going in here . 4673598_4676680
+*S11:	mhm +/.
+*S1:	+, so you know the mass flow rate +/. 4676781_4678241
+*S11:	+, mhm +/.
+*S1:	+, and you know this area . 4678262_4679362
+*S1:	if you divide this mass flow rate by the area you get the mass flux . 4679302_4682204
+*S1:	so that's +/. 4682024_4682764
+*S11:	+, xxx okay +/.
+*S1:	+, rho v@l . 4683665_4684665
+*S11:	alright okay .
+*S1:	all together .
+*S11:	okay . 4684185_4684685
+*S1:	okay ? 4685307_4685807
+*S11:	&-um for the second one I thought I knew how to do it but (.) there's nothing that we applied (.) like that we learned (.) recently right ? 4685908_4693057
+*S11:	there's no natural convection or anything ? 4692738_4694580
+*S1:	no there's no natural +/. 4696323_4697283
+*S11:	okay +/.
+*S1:	+, convection . 4697084_4697584
+*S11:	and then can you assume that the (.) ice is (.) zero degrees or the bulk of ice ? 4697845_4703812
+*S1:	yes [/] yes that's zero . 4703532_4705214
+*S11:	are they okay so delta t@l would just be ten degrees . 4704894_4706155
+*S1:	well actually <you're only> [/] you're only worrying about the surface of the ice right ? 4706136_4710061
+*S11:	mhm .
+*S1:	and the surface &~eye of the ice which +//. 4710762_4712704
+*S1:	&~i it's melting right ? 4712985_4714187
+*S11:	mhm .
+*S1:	so it hasta be at zero . 4714208_4715571
+*S11:	oh it hasta be zero degrees okay . 4715291_4717556
+*S1:	right ? 4717237_4717737
+*S1:	and the other thing is though (.) did you +//. 4717337_4720264
+*S1:	okay so (.) your solution scheme is right (.) but (.) once you start doing it you'll realize that there are some other things that you need to worry about . 4721335_4730000
+*S11:	alright [?] +/. 4729680_4730180
+*S1:	+, your solution scheme is right but you haven't done it right . 4732562_4735004
+*S11:	no not yet . 4734744_4735724
+*S1:	okay so (.) so you want . 4735715_4738756
+*S11:	should I go ahead and try it first ? 4738457_4739617
+*S1:	yes +/. 4739637_4740137
+*S11:	okay +/.
+*S1:	+, you want to model it as +//. 4739938_4741398
+*S1:	well okay if [/] if you have questions ask it . 4741079_4743520
+*S11:	okay . 4743200_4743700
+*S11:	well <I haven't> [/] I haven't tried it yet so I don't know if I . 4743540_4749324
+*S1:	okay so &-um your +//. 4748864_4749684
+*S1:	you want to model this as a flow over flat plate right ? 4750505_4753608
+*S11:	mhm +/.
+*S1:	+, okay that's fine (.) that's fine . 4753649_4756252
+*S11:	okay alright . 4755832_4756412
+*S1:	just go ahead and do it and [/] and you'll probably &~a &~ha have some more questions then . 4756793_4759717
+*S11:	oh alright okay (.) and then (.) I haven't really tried number three yet so . 4759297_4761800
+*S1:	okay . 4765435_4765935
+*S11:	okay thank you . 4766616_4767896
+*S1:	sure +... 4767516_4768016
+*S1:	&-um this one was Regina's right ? 4769518_4772721
+*S1:	I think she left +/. 4773121_4774062
+*S11:	yeah +/.
+*S1:	+, it here . 4773862_4774482
+*S13:	okay I think I was +/. 4774363_4775223
+*S1:	hey Brandon +/. 4776164_4776844
+*S13:	+, kinda listening in (.) what you were talking about (.) I was looking for rho as well (.) so you take (.) you said rho velocity equals &-uh the +... 4777505_4785655
+*S13:	the mass flux . 4788320_4789561
+*S1:	yeah (.) check out (.) check +/. 4790363_4792144
+*S13:	mass flow [?] xxx +/.
+*S1:	+, the units and see what it gives you +/. 4791825_4793637
+*S1:	+, rho velocity . 4793701_4794383
+*S1:	(0.18) .
+*S13:	so it's (.) kilograms per meters squared per second ? 4816345_4818026
+*S1:	yeah (.) so it's kilograms per meters squared per second it means that it's like a mass flux right ? 4817767_4823174
+*S13:	mhm .
+*S1:	because flux is (.) quantity per unit time per unit area . 4823274_4827059
+*S13:	mhm +/.
+*S1:	+, right ? 4827601_4828101
+*S1:	so that's a mass flux going into the tube . 4828161_4830664
+*S13:	+, mhm +/.
+*S1:	+, so (.) if you can calculate the mass flux somehow (.) okay you can get around (.) you know like calculating rho v@l (.) calculating rho individually and multiplying it by V (.) now you know the mass flow rate in here right ? 4831565_4843662
+*S1:	the total mass flow rate . 4844063_4845324
+*S13:	yeah (.) mhm . 4844904_4845484
+*S1:	and you know the area that it's going through +/. 4845345_4847287
+*S13:	mhm +/.
+*S1:	+, right ? 4847367_4847867
+*S1:	the perpendicular to the flow . 4847968_4849870
+*S1:	&-um so you can calculate the mass flux right ? 4850372_4854737
+*S13:	mhm +/.
+*S1:	just like +/. 4856620_4857281
+*S13:	+, so then you calculate the mass flux and then (.) do you know the xxx . 4856941_4859684
+*S1:	well rho v@l itself is +/. 4861755_4863696
+*S13:	yeah +/.
+*S1:	+, the mass flux . 4865017_4865837
+*S13:	+, mhm +/.
+*S1:	+, so you don't know the &~ve you don't need to know the velocity do you ? 4865918_4868539
+*S13:	mm +...
+*S13:	no (.) but . 4868120_4868720
+*S1:	because rho v@l is the mass flux and you calculated the mass flux why would you need the velocity ? 4875375_4879477
+*S1:	right ? 4881079_4881579
+*S13:	mhm .
+*S1:	you know the rho v@l (.) so +/. 4882380_4883860
+*S13:	okay +/.
+*S1:	+, and that's all you need I mean you put it +//. 4883901_4885641
+*S1:	you say rho v@l and then you'd multiply it by D divided by the viscosity gives you Reynolds number . 4885622_4889984
+*S1:	right ? 4890775_4891275
+*S13:	+, okay +/.
+*S1:	+, mhm .
+*S14:	I need to talk to the &-uh advisor himself . 4892698_4896102
+*S14:	&=laughs .
+*S1:	what's going on ? 4898286_4899066
+*S14:	when you done man ? 4898606_4899527
+*S1:	huh ? 4899347_4899847
+*S14:	how [/] how long you gonna be here ? 4900188_4902391
+*S1:	I'm gonna be here until one thirty . 4902131_4904854
+*S14:	ah .
+*S1:	why ? 4906555_4907055
+*S14:	I was just gonna see if you wanted to go eat . 4906615_4908777
+*S14:	I hate +/. 4909278_4909798
+*S1:	oh +/.
+*S14:	+, eating by myself . 4909659_4910800
+*S1:	you do ? 4910440_4911000
+*S1:	I have office hours I can't . 4911501_4913063
+*S14:	I guess so . 4912803_4914084
+*S1:	can't leave this room . 4913624_4914905
+*S14:	you can't leave ? 4914686_4915506
+*S14:	come on . 4915347_4916007
+*S1:	no &=laughs . 4916028_4916528
+*S14:	alright . 4916228_4916728
+*S1:	okay . 4920193_4920693
+*S14:	have fun . 4920454_4921354
+*S1:	have fun (.) bon_appetit . 4921225_4922426
+*S13:	(o)kay what [/] what Reynolds numbers am I [/] &~looki I mean (.) I found +//. 4922547_4927594
+*S13:	I mean like the only ones I &~s ever saw were like (.) these I mean (.) these ones . 4927454_4932561
+*S1:	the Reynolds numbers ? 4933363_4934464
+*S1:	what [/] what do you mean like the formula for Reynolds number ? 4935255_4938480
+*S13:	like is it just like a regular Reynolds number ? 4938301_4941626
+*S1:	yeah +/. 4941586_4942086
+*S13:	okay +/.
+*S1:	+, it's flow in a pipe . 4942067_4943048
+*S13:	okay . 4942969_4943469
+*S1:	so it's just rho VD . 4944592_4945753
+*S13:	(o)kay .
+*S1:	over mu +... 4946014_4946594
+*S13:	and that's for the (.) I mean you're using +//. 4949395_4952018
+*S13:	I guess this +//. 4951718_4952659
+*S13:	like it has a like a film temperature or a bulk temperature . 4952520_4955083
+*S1:	it's a bulk temperature +/. 4955464_4956345
+*S13:	yeah +/.
+*S1:	+, in the (.) in the . 4956346_4957707
+*S13:	in the pipe . 4957307_4958128
+*S1:	pipe &-um you don't need to worry about the film temperature it's all +/. 4958049_4961373
+*S13:	yeah +/.
+*S1:	+, bulk temperatures . 4961093_4961854
+*S1:	so that's the average bulk temperature that you need and we assume that (.) the physical properties are constant throughout the pipe +/. 4962235_4967787
+*S13:	+, mhm +/.
+*S1:	+, and we just put those values in (.) okay ? 4968330_4970293
+*S13:	okay . 4969914_4970414
+*S1:	(0.6) so (.) okay . 4978816_4979416
+*S1:	(0.5) .
+*S13:	I think I was using the wrong [?] xxx .
+*S1:	hi Scott . 4979176_4979756
+*S15:	hey Ali .
+*S1:	how's it going ? 4979937_4981378
+*S15:	pretty good . 4981358_4984560
+*S15:	how're you ?
+*S1:	good . 4986282_4986782
+*S1:	(0.14) okay (.) I'll get to Scott and then (.) get back to you okay ? 5002335_5005457
+*S1:	(0.4) most of this is yours (.) I think I forgot mine . 5008179_5011421
+*S15:	okay . 5011121_5011621
+*S1:	so what's up ? 5015464_5016384
+*S15:	&-uh for the first two I'm checking if I did it right (.) . 5016665_5020070
+*S1:	okay . 5020672_5021172
+*S15:	and the third one I was gonna (.) ask for some advice . 5020973_5023857
+*S1:	mhm +/.
+*S15:	+, &-um let's see . 5025441_5027704
+*S15:	so the first one I'm considering (.) what'd I do ? 5029045_5033210
+*S15:	what page ?
+*S15:	trying to think of my setup . 5035014_5036195
+*S15:	oh I find Reynolds because it's a flow (.) so it +... 5038339_5041944
+*S15:	so then you can find &{l=SIC Nusslet &}l=SIC (.) and know what H &~i or (.) Nusselt number what equation to use . 5044805_5050615
+*S1:	okay (.) mhm . 5050817_5052599
+*S15:	and so then you can find an H . 5052640_5054543
+*S1:	yes . 5054584_5055084
+*S15:	so then (.) you just set the Q equations equal to each_other (.) . 5056265_5060367
+*S1:	&-um the Q equations being . 5060888_5062889
+*S15:	&-um you know (.) you know this equals that and it also equals (.) m@l sub p@l . 5062889_5068053
+*S1:	&-um m@l dot CT (.) well +//. 5067633_5068933
+*S15:	see the delta t@l is &~d different . 5071055_5072316
+*S1:	okay yeah what delta t@l are you using here and what delta t@l are you using here ? 5072396_5075620
+*S15:	okay that's (.) this one's the fluid (.) delta temp +//. 5075220_5078004
+*S15:	like from (.) the wall to the center (.) right ? 5078004_5082330
+*S15:	and then (.) .
+*S1:	to the to the bulk . 5082911_5083832
+*S15:	yeah to the bulk yeah . 5084153_5085314
+*S1:	correct +/. 5084894_5085394
+*S15:	+, so then &-uh and then this is from inlet to outlet . 5085395_5088439
+*S1:	exactly . 5088581_5089081
+*S15:	okay . 5089041_5089541
+*S1:	okay great . 5089542_5090343
+*S15:	yeah I [/] I suppose I should (.) define that a little better [/] &=laughs better but (.) yeah I put that in there . 5091025_5095853
+*S15:	okay . 5095674_5096174
+*S1:	okay so delta t@l two (.) is . 5096305_5100627
+*S15:	is the (.) inlet <to outlet> [?] . 5101288_5102688
+*S1:	so this is your t@l out ? 5102449_5103729
+*S1:	seventy four ? 5105551_5106351
+*S15:	yeah . 5106491_5106991
+*S1:	I think it's a little bit (.) low . 5107132_5109033
+*S15:	oh yeah ? 5109373_5110414
+*S1:	I'm not sure but I think +/. 5110034_5111594
+*S1:	+, because you know I &-um . 5111655_5112996
+*S15:	it can't go much higher though (be)cause it's only seventy seven . 5113778_5116161
+*S1:	well (.) this seventy seven is supposed to be the average (.) somehow (.) you know like (.) the average of the bulk temperature . 5116562_5123531
+*S15:	oh +/. 5124273_5124773
+*S1:	+, so it should +/. 5124713_5125974
+*S15:	+, oh +/.
+*S1:	+, be (.) so your outlet should be (.) around ninety degrees Celsius or so . 5126055_5130861
+*S1:	so just check your calculations it's (.) your method is right . 5131462_5134305
+*S15:	+, okay +/. 5134046_5134546
+*S1:	+, but just check your calculations and see if you &-um did everything right . 5134587_5138712
+*S1:	this should be +/. 5139093_5140034
+*S15:	+, so +/. 5139694_5140194
+*S1:	+, fine +...
+*S15:	oh because (.) like when I take a delta t@l (.) of &-uh when I have a like (.) this delta t@l (.) is that from ninety eight (.) not to seventy seven (be)cause that's bulk ? 5142775_5154830
+*S15:	is that where I'm doing it wrong ? 5155472_5156793
+*S1:	no I think that's right . 5156753_5157954
+*S1:	okay +/. 5158365_5158865
+*S1:	+, so because it's [/] it's to the average bulk temperature . 5158526_5160868
+*S15:	okay it is to that [?] . 5160849_5161890
+*S1:	so ninety eight (.) is your wall +/. 5161530_5163572
+*S15:	wall +/. 5163192_5163692
+*S1:	+, temperature right ? 5163292_5164173
+*S1:	so ninety eight to seventy seven is this one +/. 5164233_5166836
+*S15:	+, mhm +/.
+*S1:	+, and then this one is inlet to outlet . 5167678_5169580
+*S1:	inlet +/. 5170963_5171463
+*S15:	+, okay +/.
+*S1:	+, being sixty . 5171383_5172464
+*S1:	it should be fine then (.) I don't know . 5173925_5176728
+*S1:	the final answer +//. 5177250_5178230
+*S15:	I'll [/] I'll just look it over .
+*S1:	yeah your method is right and I don't know the final answer but it should be around ninety degrees Celsius because &-um that's why we gave you this average . 5178471_5186162
+*S15:	oh +/. 5187024_5187524
+*S1:	+, okay because the physical properties hafta be at the average bulk temperature right ? 5187855_5191377
+*S15:	mhm .
+*S1:	and we give it to you at seventy seven so it should be (.) around ninety . 5191417_5195119
+*S15:	okay +/.
+*S1:	+, or eighty nine or something . 5194799_5198682
+*S1:	so (.) yeah but +/. 5199302_5200543
+*S15:	+, oh okay +/.
+*S1:	+, your method is right . 5200163_5201163
+*S15:	okay . 5201124_5201624
+*S1:	okay now the second one . 5201304_5202904
+*S15:	okay and then . 5202935_5204015
+*S16:	I'm gonna listen in and &=laughs .
+*S15:	yeah (.) &=laughs &-um &=laughs:S1 for the second one &-um I found a film temperature (.) and then evaluated a bunch of physical properties +/. 5205357_5212924
+*S1:	okay +/. 5213244_5213744
+*S15:	+, and I also set &-um I set my mass rate equal to rho LW DD DT . 5213865_5220894
+*S1:	&-um rho LW okay &-um LW DT right yeah correct . 5221336_5227744
+*S15:	okay +/. 5227564_5228064
+*S1:	+, mhm +/.
+*S1:	+, rho is for ? 5228785_5229465
+*S15:	&-um the ice . 5230387_5231267
+*S1:	correct . 5231208_5231708
+*S15:	yeah . 5231569_5232069
+*S1:	okay . 5232109_5232609
+*S15:	okay so then I [/] &-um I said okay I &~foun first I have to find a Reynolds number to do (.) figure out what region I'm in . 5232910_5239339
+*S1:	right [?] +/.
+*S15:	+, and I did have one question because &-um I +//. 5239440_5243084
+*S15:	it said it'd be over the entire system . 5242935_5244856
+*S1:	+, correct +/. 5245176_5245676
+*S15:	+, so you'd use (.) but &-um I took the mean length and I'm not sure if that's what it +//. 5245436_5250800
+*S15:	you're supposed to do . 5250480_5251520
+*S1:	mean length between where and where ? 5251320_5253361
+*S15:	because I +//. 5253722_5255063
+*S15:	because it's not square . 5254583_5255703
+*S15:	so I wasn't sure . 5256704_5257684
+*S15:	so I said (.) it's gonna be the average of these two . 5257445_5260288
+*S15:	that's what l@l would be (.) because it's point five (.) kilometers by +/. 5260389_5265375
+*S1:	but +/.
+*S15:	+, one kilometer ? 5265135_5265695
+*S1:	no but when we were talking about flow over a flat plate (.) the L that we're using is just (.) in the direction of flow . 5266677_5272744
+*S1:	we don't care how wide it is right ? 5272685_5274827
+*S15:	oh really ? 5274548_5275108
+*S1:	yeah we only (.) care how long it is . 5275008_5277371
+*S1:	so the L should be the length (.) always . 5277512_5280015
+*S15:	oh (.) oh it's always length . 5279896_5281498
+*S1:	yeah (.) if you're modeling it as a flow over flat plate . 5281539_5285163
+*S15:	okay . 5285124_5285624
+*S15:	well then I can change that but (.) I don't think it will change it that much so then I just found (.) I found that <as in> [?] turbulent and I think it'd still be if I used a thousand . 5285535_5293640
+*S1:	yeah because it's even higher right ? 5294341_5296061
+*S15:	yeah oh yeah &=laughs . 5296322_5297102
+*S1:	because L is even higher +/. 5296742_5298063
+*S15:	yeah &=laughs +/.
+*S1:	+, right ? 5298083_5298583
+*S1:	so it's &~t +/. 5298303_5298963
+*S15:	+, okay +/.
+*S1:	+, just say it's still turbulent . 5299024_5300224
+*S15:	okay . 5300084_5300584
+*S15:	so then I could find an equation for Nusselt . 5300385_5302227
+*S1:	correct +/. 5303009_5303509
+*S15:	+, and (.) I got P at +//. 5303670_5305452
+*S15:	&{l=SIC Prandalt &}l=SIC from there (.) +/. 5305292_5306433
+*S1:	+, mhm +/.
+*S15:	+, I have (.) that (.) so then I can find an H . 5306995_5309858
+*S1:	okay (.) and is this an average H or a local H ? 5310260_5313864
+*S15:	it'd be average . 5314975_5316015
+*S1:	okay . 5316376_5316876
+*S15:	I think (.) the equation &=looking_in_book xxx that's a good question . 5316657_5321683
+*S15:	&-uh yeah page <two forty nine> [?] .
+*S15:	(0.4) <oh yeah> [?] (0.4) both parallel looks like Nusselt (0.4) I don't know yeah I [/] I'll just used this (.) it said for turbulent region (.) yeah and this is for REL okay so yeah it should work . 5339245_5346378
+*S1:	right . 5346519_5347019
+*S1:	now (.) that thing +//. 5347240_5349644
+*S1:	you remember we talked about this in the class (.) that this is for the case where (.) all of your heat transfer is occurring in the turbulent regime . 5349605_5357176
+*S15:	oh (.) oh so I should do a laminar xxx . 5357497_5358798
+*S1:	so that's [/] that's what they say like the completely turbulent (.) region . 5358498_5362724
+*S15:	oh +/.
+*S1:	+, so this is a (.) &~fo only for the case where all the heat transfer is occurring in the turbulent regime . 5363245_5367634
+*S15:	+, mhm +/.
+*S1:	+, now in this problem part of it is in the (.) laminar regime right ? 5367816_5371584
+*S15:	+, oh +/.
+*S1:	+, now (.) the way that you wanna go (.) about this is (.) you need to calculate a (.) you need to calculate an average H (.) for the whole thing . 5372145_5385814
+*S15:	okay so . 5385614_5386214
+*S1:	okay . 5386194_5386694
+*S15:	do you (.) kinda (.) do you use like a what a <level ruler or covar@n> [?] or like because &~y you know a set length's gonna be in laminar and a set's gonna be in turbulent (.) . 5387515_5394887
+*S1:	yes . 5394848_5395348
+*S15:	so then you take the average (.) like they're weighted (.) or something or xxx . 5394968_5398694
+*S1:	&-um you (.) okay but considering the turbulent (.) how do you want to consider the turbulent part say that &-um tell me how you want to consider the turbulent part . 5398575_5408328
+*S1:	+, do you want to put +//. 5408188_5409169
+*S1:	what kind of L do you wanna put in there and what kind of (.) Reynolds number do you wanna put in there ? 5408949_5412954
+*S15:	oh (.) obviously you couldn't [?] (.) your L would be (.) if I remember right it's the entire region isn't it ? 5413136_5418890
+*S15:	when you calculate (.) Reynolds ? 5419112_5420254
+*S1:	yes okay lemme (.) give you a hint (.) you work on this (.) because it's not (.) you can't really see it (.) unless you start working on it mathematically . 5420715_5428304
+*S15:	get [?] another sheet here &=laughs &=taking_out_sheet_of_paper . 5428265_5429325
+*S1:	&-uh yeah just +/. 5429727_5431048
+*S1:	+, is this +//. 5432550_5433151
+*S1:	were you gonna turn this in ? 5432951_5434152
+*S15:	yeah oh well I can find some more paper . 5433852_5435954
+*S1:	here (.) just <take this one off> [?] &=laughs:S15 &=pause_while_removing_paper okay (.) so (.) &~wha the [/] &~f the way we calculate the average heat transfer coefficient is we just (.) integrate it over the whole thing over the whole length right ? 5441545_5452214
+*S1:	so we say h@l average (.) is just (.) one over length (.) okay the integral (.) from zero to L (.) of h@l local DX . 5452415_5461769
+*S1:	okay ? 5462732_5463232
+*S1:	this is +/. 5462952_5463572
+*S15:	oh +/.
+*S1:	+, how we calculate the average right ? 5463172_5464754
+*S1:	and we have to &~mul &~di divide this by L because we're multiplying it by a dimension here (.) like [?] in the integral . 5465375_5470342
+*S15:	+, mhm +/.
+*S1:	+, H is varying with X so we [/] &~inte we integrate it from zero to L (.) over X and then we divide by L to get a right dimension (.) right ? 5471164_5477994
+*S15:	mhm .
+*S1:	now (.) the way we wanna do it here we want to break this (.) because we have two different equations for &~i local heat transfer +/. 5478575_5485332
+*S15:	yeah +/.
+*S1:	+, coefficient in the +/. 5485153_5486154
+*S15:	+, yeah +/.
+*S1:	+, laminar and turbulent regime (.) so we say H average is just one over L (.) and then we (.) <do the> [/] do the laminar part separately (.) XC being x@l critical . 5485935_5496251
+*S15:	okay and you find that . 5496252_5497393
+*S1:	that's where +//. 5497434_5498334
+*S1:	yes (.) that's where it becomes turbulent right ? 5498715_5501518
+*S15:	mhm +/.
+*S1:	+, so HAX for laminar (.) DX (.) from zero to XC (.) plus (.) from XC to the L +/. 5502220_5511413
+*S15:	+, yeah +/. 5511114_5511614
+*S1:	+, HX for turbulence (.) DX okay ? 5513035_5516216
+*S15:	+, okay +/. 5516117_5516617
+*S1:	+, now (.) you don't really need to do this (.) plus (.) you don't know the (.) local heat transfer coefficient for the turbulent right ? 5516917_5524322
+*S1:	they don't give it to you they just give you the (.) average one right ? 5524422_5527804
+*S15:	yeah . 5528795_5529295
+*S1:	this one is (.) the laminar one is just (.) point thirty [/] thirty two (.) Reynolds to the one half (.) Prandtl to the one thirds +/. 5529015_5537101
+*S15:	mhm +/.
+*S1:	+, right ? 5537561_5538061
+*S1:	but this one you don't know . 5538082_5539462
+*S1:	you don't know the local one they just give you the average one right ? 5539503_5541864
+*S15:	yeah yeah . 5541484_5542124
+*S1:	okay but you know (.) first of all this thing you know when you integrate it what kind of &-um what kind_of a constant it gives you here because it's done for you right ? 5542095_5549500
+*S15:	mhm +/.
+*S1:	+, correct ? 5550221_5550721
+*S1:	the [/] the laminar part it just gives you point six [/] six four (.) right ? 5550601_5554344
+*S15:	oh yeah [/] yeah . 5554084_5555404
+*S1:	so this one you're all set (.) you [/] &~jus you know this point six [/] six four Reynolds (.) to the one half and this Reynolds is at XC (.) +/. 5555265_5562879
+*S15:	mhm +/.
+*S1:	+, Prandtl (.) to the one thirds +/. 5563601_5565604
+*S15:	+, mhm +/.
+*S1:	+, and Reynolds at XC you know what it is it's just five times ten to the fifth right ? 5566545_5570793
+*S15:	oh yeah [/] yeah . 5570473_5571855
+*S1:	because that's where it becomes turbulent +/. 5572057_5573659
+*S15:	yes xxx +/. 5573700_5574200
+*S1:	+, right ?
+*S1:	so you know <this part> [/] this part is +//. 5574141_5575924
+*S1:	you're all set .
+*S15:	+, mhm +/.
+*S1:	+, now on this part (.) you [/] you don't know this HX you don't know the +/. 5576865_5582694
+*S15:	+, constant [?] +/.
+*S1:	+, &-um local heat transfer coefficient +/. 5583396_5585319
+*S15:	+, yeah +/.
+*S1:	+, for the turbulent part but you know (.) if you +/. 5585260_5588424
+*S15:	+, oh +/.
+*S1:	+, if you calculate it from zero to LHX turbulent (.) DX (.) it gives you point oh [: zero] thirty six [/] six Reynolds to the point eighths Prandtl to the (.) one thirds right ? 5590305_5603494
+*S15:	mhm .
+*S1:	so what will happen if you calculate from XC to L ? 5604035_5607239
+*S1:	just think about it's very easy (.) you can find . 5608803_5611407
+*S15:	&-um it would it'd be half wouldn't it ?
+*S15:	or am I thinking it wrong ? 5611588_5613731
+*S1:	no +/. 5613592_5614092
+*S15:	wait XC +/.
+*S1:	+, the only thing is (.) . 5614373_5615334
+*S15:	oh [/] oh [/] oh . 5614934_5615554
+*S1:	you know (.) you [/] &~d you have to (.) you hafta think about how X comes into picture in an in (.) heat transfer coefficient it's only through Reynolds right ? 5615515_5623805
+*S15:	oh +/. 5623526_5624026
+*S1:	+, so if you integrate it from zero to L (.) you will have Reynolds to the point eight . 5624908_5630114
+*S15:	+, mhm +/.
+*S1:	+, if you have +//. 5631015_5631775
+*S1:	if you calculate it from XC to L (.) &~wha what kind_of a (.) Reynolds number will you get ? 5631575_5638225
+*S1:	I mean (.) what will be the (.) form of this ? 5638105_5641089
+*S1:	the constant will be the same . 5640770_5642211
+*S15:	+, oh okay +/. 5641931_5642471
+*S1:	+, because you know when you integrate it [/] it gives you this . 5642212_5644314
+*S1:	but then the Reynolds number (.) will take a (.) different form just think about it (.) for a second and &~se . 5644295_5649082
+*S15:	oh I would think (.) just to the one or is that ? 5648762_5652086
+*S15:	xxx .
+*S1:	&-uh the power &~shou probably shouldn't change because . 5651687_5654029
+*S15:	wait the power doesn't +//. 5653850_5655932
+*S15:	this [/] this is only changing ? 5655593_5656834
+*S15:	or the &~pow . 5656494_5657034
+*S1:	no the +//. 5656594_5657134
+*S1:	even this is not changing the form of it is changing just [/] just how you (.) calculate it . 5656925_5661527
+*S1:	&-um think about how &~y <when you> [/] when you integrate this you say that's the integral of this and then evaluate them at the two limits (.) right ? 5661428_5668052
+*S15:	mm +/.
+*S1:	+, and you get this (.) correct ? 5668793_5670934
+*S15:	yeah . 5670854_5671354
+*S1:	because lower limit is zero . 5671175_5672616
+*S1:	if the lower limit is not zero (.) what would you get ? 5673758_5676622
+*S1:	think about it a little bit I [/] I'll +/. 5677023_5678404
+*S15:	okay [/] okay +/. 5678145_5678765
+*S1:	+, get back to you okay ? 5678345_5679346
+*S1:	and <do you> [/] do you have questions about the third one too ? 5679767_5682090
+*S15:	yeah &-um +/. 5682591_5684273
+*S1:	okay let's [/] let's +/. 5684314_5685274
+*S15:	+, well I &~gue we all have a question on the same thing for part three +/. 5686095_5688076
+*S16:	+, yeah +/.
+*S15:	+, so (.) . 5687956_5688456
+*S1:	for +//. 5687996_5688496
+*S15:	if you want to [?] +/.
+*S1:	+, on the third one ? 5688057_5688797
+*S16:	third one yeah . 5688357_5689277
+*S15:	yeah . 5689057_5689557
+*S1:	okay then let's get +/. 5689137_5690478
+*S15:	okay +/.
+*S1:	+, to all of you together . 5690898_5691939
+*S15:	&-um . 5693340_5693840
+*S1:	hi Sarah . 5693400_5694060
+*S17:	hi Ali .
+*S15:	okay so the . 5693660_5694280
+*S1:	Rosabel you procrastinated (un)til Wednesday . 5697843_5700084
+*S1:	&=laughs it's the first time . 5701815_5702795
+*S15:	so +/. 5705778_5706278
+*S1:	+, okay .
+*S18:	<do you &~h> [?] do you wanna sit ? 5705978_5709060
+*S1:	yeah +/. 5708780_5709280
+*S18:	okay +/.
+*S1:	+, I'll sit .
+*S1:	okay . 5708940_5709440
+*S15:	so the first part's pretty easy I &~th &~ess you just add up resistances right ? 5709641_5714924
+*S1:	you add up resistances from where to where ? 5715865_5718949
+*S15:	you assume you start somewhere under [?] rho (.) and you're given an H for the air (.) and you're given a K for the glass . 5719490_5725698
+*S1:	mhm +/.
+*S15:	+, and you know the (.) inside and outside temperatures . 5726901_5729804
+*S15:	so you have everything . 5731907_5733568
+*S1:	&-um (.) okay (.) just one thing though . 5733449_5734469
+*S1:	if you're putting +//. 5735231_5736152
+*S1:	what +//. 5736032_5736532
+*S1:	&-um okay if you're putting (.) the resistance for (.) inside and then the glass +/. 5736753_5741279
+*S15:	mhm +/.
+*S1:	+, what kind of delta t@l will you put in here ? 5742401_5744904
+*S15:	it'd be (.) sixty five minus zero right ? 5746935_5749797
+*S1:	if you want to put sixty five minus zero you have to go from (.) inside all the way to the outside . 5749818_5754661
+*S1:	you're going only to the surface of the glass right ? 5755102_5757424
+*S15:	oh [/] oh yeah I'm only going to the surface (.) okay . 5757104_5758424
+*S15:	&=laughs .
+*S1:	so this temperature difference will be the &~f from the surface of the glass to the (.) inside of the room +/. 5759145_5763911
+*S15:	okay +/. 5763571_5764071
+*S1:	+, and you don't know that . 5764152_5765193
+*S1:	you don't know the surface +/. 5765113_5766014
+*S15:	+, you don't know that [?] &=laughs +/.
+*S1:	+, of the glass temperature correct ? 5765795_5766976
+*S1:	okay so . 5766636_5767216
+*S16:	surface of the glass on the outside ? 5766756_5769619
+*S1:	yes . 5770602_5771102
+*S16:	mkay +/.
+*S1:	+, correct . 5771723_5772223
+*S16:	so your +/. 5771964_5772504
+*S15:	can you +/.
+*S16:	+, H is of the (.) your H is of the room right ? 5773727_5776932
+*S1:	+, yes +/. 5776652_5777152
+*S16:	+, it's not of the gap ? 5776853_5778355
+*S16:	okay . 5778035_5778535
+*S1:	no . 5779197_5779697
+*S1:	which gap ? 5779538_5780238
+*S16:	after you put the [?] in the +/. 5779919_5781080
+*S15:	with the film <in it> [?] +/. 5780640_5782202
+*S16:	+, &=laughs plastic insulation . 5781782_5782482
+*S1:	oh no [/] no [/] no . 5782724_5783484
+*S16:	okay .
+*S1:	first it's like (.) right and we're [/] we're only talking about part A &~yo we haven't put the plastic insulation yet . 5783255_5788558
+*S1:	okay ?
+*S16:	okay . 5788518_5789018
+*S1:	so &-um &~th doing [/] doing it the same way <you can> [/] you can talk about this (.) you can say that Q is delta two over R . 5789719_5797644
+*S1:	R being this but then delta t@l is from the inside of the room to the outside surface of the (.) window . 5797585_5802193
+*S1:	the temperature of which we don't know . 5802795_5804497
+*S16:	okay +/. 5804358_5804858
+*S1:	+, so we can't use this right away now +/. 5805420_5807564
+*S15:	+, okay yeah +/.
+*S1:	+, okay ? 5807364_5807864
+*S1:	but (.) let's say if we wanted to go from the inside of the room all the way to the outside . 5808145_5813131
+*SUM:	+, yeah +/.
+*S1:	+, so we [/] &~wan we wanted to put the delta t@l that you put in here what kind &~o what modifications +/. 5814293_5818298
+*S15:	+, oh +/.
+*S1:	+, do we have to put in here ? 5818559_5819759
+*S15:	you just have to (.) add a (.) natural convection <to it> [?] . 5819600_5821902
+*S15:	okay .
+*S1:	right you have to add the natural convection right ? 5821442_5823404
+*S16:	mhm +/.
+*S1:	+, and natural convection itself (.) depends on the temperature of the window . 5823925_5827831
+*S15:	+, mm +/.
+*S1:	+, right ? 5828833_5829333
+*S15:	yeah .
+*S1:	because it it's it depends on the delta t@l that you have (.) between the vertical plate and the bulk right ? 5830235_5836204
+*S15:	yeah .
+*S16:	mhm +/.
+*S1:	+, so (.) not knowing that temperature you can't really do anything (.) right now . 5836665_5840729
+*S1:	okay ? 5841010_5841510
+*S1:	so (.) but let's say if we guess that temperature (.) let's see where we can go . 5841892_5846076
+*S1:	if we +/. 5846097_5846717
+*S15:	+, oh +/.
+*S1:	+, guess this outside temperature we can get this H right ? 5846418_5849301
+*S1:	and then we can calculate the Q going from here to here . 5849382_5851884
+*S1:	right ? 5853315_5853815
+*S16:	okay .
+*S15:	mhm .
+*S1:	we can calculate the Q . 5854195_5855476
+*S1:	now (.) once we calculate the Q (.) we can say (.) that same Q goes from the inside (.) to the right surface (.) through the outside of this (.) which is this formula . 5855756_5867044
+*S16:	mhm +/.
+*S1:	+, and then recalculate that temperature . 5867785_5869466
+*S16:	right and check your T and if it's not the same T then you do it all over again . 5869407_5873572
+*S1:	yeah . 5873432_5873932
+*S1:	put that (.) &~che if you get +//. 5873833_5875374
+*S1:	you get a new &~tem &-uh you get a new temperature for the outside of the glass right ? 5875195_5878339
+*S1:	with that new temperature calculate the heat transfer coefficient here again (.) do the same thing again . 5878239_5882564
+*S16:	so <the first> [/] the first Q you calculate is just from the outside glass (.) to the outside (.) air (.) from like here to here using natural convection ? 5882605_5890415
+*S1:	<you can do that> [/] you can do that if you want you can jump from here to here <you can> [/] you can do whichever you want because the Q is the same . 5890876_5895983
+*S16:	right +/.
+*S1:	+, they're all in series right ? 5895843_5897144
+*S16:	right . 5896744_5897244
+*S1:	so you have the same Q you can either go from here to here you +//. 5897345_5899988
+*S1:	or you can go from here to here . 5899669_5901170
+*S16:	right but the H you calculate from natural convection is just from here (.) to here right ? 5900831_5906119
+*S1:	right (.) . 5906120_5906620
+*S15:	yeah .
+*S16:	okay .
+*S1:	correct it's the natural convection from a +//. 5906941_5908864
+*S1:	for an outside wall . 5908384_5909164
+*S1:	okay ? 5916617_5917117
+*S16:	okay .
+*S15:	okay (0.4) .
+*S16:	&-um so (.) for part B (.) do you treat (.) if you have air that's like (.) in the gap (.) and +/. 5916818_5925884
+*S1:	yes +/. 5925804_5926304
+*S16:	+, do you treat that as like an (.) I don't know would that be characterized by a K like an insulating material or would it be still have an H ? 5925885_5934136
+*S1:	no you won't have an H . 5933877_5935338
+*S1:	+, when you have air in between two different &-um like between two different plates +/. 5935139_5939204
+*S16:	+, uhuh +/.
+*S1:	+, and they have different temperatures you know that air starts moving right ? 5939765_5942748
+*S16:	right . 5942469_5942969
+*S1:	it starts circulating probably . 5943190_5944831
+*S16:	okay +/. 5944732_5945232
+*S1:	+, going down on the cold side going up on the (.) hot side right ? 5945073_5948517
+*S16:	okay .
+*S15:	so (.) but the only thing we were wondering is that it gives you a characteristic width (.) of +/. 5948277_5952803
+*S1:	yes +/. 5952584_5953084
+*S15:	+, that air . 5952784_5953364
+*S15:	so (.) it seems like if there was an H (.) you know does that matter how wide it is ? 5953445_5958771
+*S15:	it seems like it would (.) <make a> [?] . 5958511_5960293
+*S1:	it does . 5959833_5960453
+*S1:	yeah . 5960494_5960994
+*S15:	okay . 5960794_5961294
+*S1:	so that characteristic . 5961175_5962196
+*S15:	but it seems hard to figure out (.) how . 5962397_5963437
+*S1:	well because . 5963278_5963978
+*S16:	oh that's how you get your (.) that's [/] that's like the air between two plates then ? 5964079_5968764
+*S1:	exactly . 5968535_5969035
+*S1:	yeah . 5969295_5969795
+*S16:	okay +/. 5969415_5969915
+*S1:	+, because you have these two plates at two different temperatures so air starts rising on the (.) &~col on the hot side and then (.) going down on the cold side so it'll start circulating like this . 5969896_5978142
+*S15:	mhm oh okay . 5977923_5978823
+*S1:	so it's like the same thing that you had +/. 5978803_5980544
+*S16:	right +/.
+*S1:	+, with an enclosed &-um compartment that you had you know like air in (.) . 5980395_5985118
+*S15:	oh okay .
+*S1:	and it was circulating so your characteristic dimension would be the (.) gap dimension . 5985398_5989281
+*S15:	oh okay . 5989401_5990421
+*S15:	oh yeah .
+*S1:	okay ? 5990342_5990842
+*S16:	and then (.) the length is how (.) tall the window (.) is ? 5990782_5994184
+*S1:	yes . 5994084_5994584
+*S16:	oh I forgot xxx .
+*S1:	so &~thi this part (.) you know the gap part is exactly the same as (.) what he &-um solved for you in the lecture . 5997365_6004095
+*S16:	right +/.
+*S1:	Professor Thompson +/. 6004797_6005657
+*S16:	+, where he had his delta characteristic . 6005538_6007440
+*S1:	right the delta characteristic right ? 6007421_6009243
+*S1:	we called it delta xxx . 6008944_6009864
+*S15:	oh okay .
+*S1:	okay so you have that thing too it's just like a (.) whatever I mean the [/] &~gra the normal gap that you would have and you have air circulating in it (.) that part +/. 6010755_6018881
+*S16:	mkay +/.
+*S1:	+, right ? 6018801_6019301
+*S16:	mhm .
+*S1:	so you can calculate that too &-um . 6019682_6021723
+*S16:	so once again you don't know (.) so once again you have to do natural convection (.) again get the Q (.) (be)cause you still don't know the temperature . 6023625_6030293
+*S1:	right you +//. 6030774_6031775
+*S1:	there are several things that you don't know in part B (.) let's draw a picture first . 6031555_6035360
+*S15:	do you wanna piece of paper ?
+*S15:	&=laughs .
+*S1:	yeah I'm writing on the newspaper (.) okay . 6036022_6038104
+*S1:	&-um let's draw a picture this is the window (.) and this is the (.) plastic okay ? 6039465_6045254
+*S1:	so we have this fan here (.) we know H here (.) now we know +//. 6045675_6051404
+*S1:	<we don't know this temperature> [/] we don't know this temperature we don't know this temperature &=laughs we don't know this temperature <we don't know this H> [/] we don't know this H . 6051205_6057633
+*S16:	right &=laughs . 6057193_6057693
+*S1:	right ? 6058575_6059075
+*S1:	so we don't know anything . 6059095_6060076
+*S1:	but let's say (.) first of all do we need this temperature or not ? 6060838_6064242
+*S1:	this one (.) inside of the plastic . 6064302_6066284
+*S15:	I don't think so . 6068645_6070067
+*S16:	unhunh .
+*S1:	we really don't need it . 6069607_6070909
+*S1:	the temperatures that we need are these ones because we need them for the natural convection (.) right ? 6070689_6074776
+*S1:	so (.) we need this [/] this and this . 6075599_6078383
+*S16:	right . 6078123_6078623
+*S1:	so (.) there are three different temperatures that we don't know but let's [/] let's (.) see if we guess them (.) okay (.) let's see <if we> [/] if we guess the three temperatures can we calculate them all at +//. 6079265_6090319
+*S1:	all in one iteration step or not ? 6090240_6092242
+*S1:	okay ? 6092563_6093063
+*S16:	okay . 6093464_6093964
+*S1:	so let's say we call this t@l one we call this t@l two and we call this t@l three right ? 6094405_6098110
+*S15:	mhm .
+*S16:	okay .
+*S1:	if we know these temperatures we can calculate this H and this H right ? 6098551_6102277
+*S15:	mhm .
+*S1:	because they're just natural convection they only depend on the delta t@l and the characteristics here and the +/. 6102398_6107084
+*S16:	right +/.
+*S1:	+, you know like the (.) you know the dimensions you can calculate the physical properties if you know the temperatures . 6107125_6111291
+*S1:	so you +/. 6111552_6112172
+*S16:	+, right [?] +/.
+*S1:	+, guess these three let's say +/. 6111793_6113395
+*S16:	+, uhuh +/.
+*S1:	+, and then you calculate <this H> [/] this H . 6113656_6116359
+*S1:	now knowing the h@ls can you calculate the Q ? 6116501_6119124
+*S16:	mhm .
+*S1:	yes because you know this temperature in (.) and you know this temperature out . 6120265_6124491
+*S1:	+, so you can go &~al from here to here +/. 6124652_6126455
+*S16:	+, okay [?] +/.
+*S1:	+, or you can go from here to here or from here to here whatever +/. 6126235_6129019
+*S16:	+, right +/.
+*S1:	+, you wanna do . 6128800_6129620
+*S1:	you can calculate them +/. 6129501_6130823
+*S16:	+, right +/. 6130924_6131424
+*S1:	+, okay ? 6131184_6131684
+*S1:	so (.) in the first step if you guess (.) t@l one t@l two t@l three (.) you can then go and calculate them (.) all of them . 6132305_6141799
+*S1:	right ? 6141800_6142300
+*S16:	+, right +/. 6142100_6142600
+*S1:	+, t@l one t@l two t@l three then just repeat them . 6142681_6144964
+*S16:	right . 6144544_6145044
+*S15:	mhm .
+*S1:	so it's exactly the same thing as part A it's just like &~th three different things that you don't know and you &~gue guess all of them at once (.) and calculate all of them in one step . 6145765_6153161
+*S15:	okay . 6153082_6153582
+*S1:	okay ? 6154124_6154624
+*S1:	and using a spreadsheet is much easier because you just put the formulas in you can say okay whatever H you calculated for here (.) put it in this formula for you know like resistances in series (.) go from here to here calculate this go from here to here calculate this go from here to here (.) calculate this +/. 6154725_6168724
+*S16:	mhm +/.
+*S1:	+, and once you get these three put (th)em in the next row (.) t@l one t@l two t@l three that you just calculated do the same thing until they converge . 6168985_6175613
+*S15:	oh okay . 6175634_6176174
+*S16:	okay . 6175754_6176254
+*S1:	okay ? 6175834_6176334
+*S15:	&=laughs &=laughs:S1 .
+*S16:	yeah .
+*S15:	oh yeah &=laughs . 6175914_6176454
+*S1:	you're happy now . 6176114_6176915
+*S16:	no . 6176715_6177215
+*S1:	you're not happy now ? 6181001_6184104
+*S16:	it's okay (.) that's good . 6185755_6186975
+*S1:	well you started late you're not gonna be finished by Christmas . 6186575_6189157
+*S1:	&=laughs .
+*S15:	alright cool .
+*S16:	thank you Ali . 6189057_6194881
+*S1:	sure (.) no problem . 6194441_6195522
+*S1:	so did you think about that ? 6195262_6196522
+*S15:	well I was trying to think about both at one +/. 6196202_6198904
+*S16:	wait +/.
+*S15:	+, time +/.
+*S1:	+, okay right okay +/. 6200175_6201435
+*S15:	+, but I [/] I just stalled .
+*S1:	think about that one . 6201416_6202496
+*S15:	did you think about it Rosabel ? 6202837_6203998
+*S15:	&=laughs .
+*S16:	I didn't hear that much of what he was saying . 6204419_6206220
+*S16:	this is this and this is +/. 6206701_6209683
+*S15:	so what +/. 6209483_6210183
+*S16:	+, oh this is (.) so it would just be (.) yeah it would just be Reynolds at l@l point eight minus Reynolds at XC point eight . 6212166_6220678
+*S15:	+, oh +/. 6220558_6221058
+*S16:	+, (be)cause you're just +/. 6220598_6221679
+*S1:	+, wow +/. 6221279_6221779
+*S16:	+, integrating .
+*S1:	awesome . 6221340_6221840
+*S16:	right ?
+*S1:	yes . 6221520_6222020
+*S16:	(be)cause the zero term drops out . 6221620_6224724
+*S15:	oh so it's this (.) just this equation .
+*S1:	exactly +/. 6225935_6226435
+*S15:	+, oh duh . 6226375_6226995
+*S15:	&=laughs .
+*S1:	that's [/] that's great . 6227937_6229117
+*S1:	that's great it's not very obvious (.) where you say duh (.) it's not very obvious . 6228898_6233221
+*S1:	&=laughs great [/] great . 6234563_6236024
+*S15:	I see .
+*S15:	xxx cool (.) so yeah that just equals (.) .
+*S1:	so we'll just rearrange it . 6240645_6242067
+*S15:	oh yeah so yeah just to make +//. 6241647_6245014
+*S15:	yes it's <RE at point eight> [?] .
+*S1:	so did you come first or did Renna ? 6245035_6246958
+*S1:	well Renna is busy now &=laughs so I don't (.) <think that's> [?] . 6246779_6249344
+*S18:	I [/] &~h I heard what you were just saying .
+*S18:	I totally (.) understood I was over here but I understand except (.) why was there only two (.) three &~T &+thr or three t@ls unknown ? 6254327_6259874
+*S1:	&-uh no there're four t@ls unknown but there're +/. 6259514_6261576
+*S18:	there is four . 6261277_6261957
+*S18:	okay .
+*S1:	+, three that you need . 6261557_6262718
+*S1:	because this T where's inside ? 6263019_6265242
+*S1:	this is h@l inside right ? 6265883_6267064
+*S1:	yeah this T you really don't need +/. 6267115_6268876
+*S18:	+, no +/.
+*S1:	+, because you [/] &~kno you need these t@ls to calculate your natural convection (.) coefficient right ? 6269536_6274660
+*S18:	yeah .
+*S1:	because it depends on delta t@ls . 6274840_6276421
+*S1:	but this [/] &~natur this convection &-uh coefficient you already have it so you don't even need this T . 6276661_6281824
+*S1:	right ? 6282435_6282935
+*S18:	okay yeah [/] yeah . 6282675_6284436
+*S1:	so (.) you +//. 6284016_6285417
+*S1:	there're four t@ls that [/] that're unknown but you that +//. 6285217_6287939
+*S1:	there's one of them that is of no use so we just like disregard that one we guess these three +... 6287859_6292022
+*S1:	okay ? 6294184_6294684
+*S18:	okay . 6294384_6294884
+*S1:	and once you guess them you can calculate the h@ls <here and> [/] here and calculate the q@ls and then recalculate the t@ls from the q@ls right ? 6295425_6302315
+*S18:	okay is this one just gonna be &-um <&~H &+al> [?] that'll just be natural convection (.) <with a> [?] +/. 6301975_6307983
+*S1:	yes +/. 6307503_6308003
+*S18:	+, vertical plate . 6307744_6308604
+*S1:	for vertical plate (.) this one is natural convection (.) inside a gap [?] . 6308325_6311430
+*S18:	but (.) yeah (.) but the reason you have to do all that is (be)cause you need these two . 6310990_6316281
+*S1:	yes . 6315901_6316401
+*S18:	yeah .
+*S1:	correct . 6316061_6316561
+*S18:	okay .
+*S1:	okay ? 6316262_6316762
+*S18:	yeah I have one other question .
+*S1:	sure (.) mhm . 6316622_6317844
+*S18:	&-um (.) on the second problem (.) I was wondering (.) for (.) if that's an okay equation circuit for that kinda <it's Prandtl> [?] . 6320485_6328095
+*S18:	that's where I went off of is this (.) and I got to (.) there . 6327876_6333643
+*S1:	&-um lemme see what exactly you did you're saying energy over time is (.) Q over A +/. 6336005_6343735
+*SUM:	thanks Ali +/.
+*S1:	+, Q is &~on sure . 6343536_6344817
+*S1:	we'll see you in the lecture . 6345238_6346179
+*S1:	&-um is this Q ? 6346700_6348542
+*S1:	what is this Q ? 6348903_6349924
+*S1:	oh okay so if you say (.) let's see (.) okay so this Q looks like it's a flux right ? 6351685_6359575
+*S18:	yeah . 6360236_6360736
+*S1:	okay so if you divide that flux by area again . 6361238_6363700
+*S18:	yeah so I don't want that there if I &~ha say Q is like that . 6363741_6366624
+*S18:	yeah .
+*S1:	so you don't wanna do this . 6369925_6371126
+*S1:	now . 6370867_6371367
+*S18:	I didn't really mean that . 6371127_6372670
+*S18:	&=laughs .
+*S1:	okay . 6372370_6372870
+*S18:	(be)cause I haven't <written it yet> [?] . 6372471_6373792
+*S1:	so (.) and you're saying like energy over time right ? 6374074_6377461
+*S18:	mhm .
+*S1:	will be Q . 6378124_6378884
+*S1:	if this Q is the flux (.) then you need energy over area over time (.) to have the flux (.) right ? 6379505_6386484
+*S18:	okay .
+*S1:	correct ?
+*S18:	yeah .
+*S1:	okay so but let's (.) &~i &~wha <these are just> [/] &-um these are just dimensions that we want to &-um lemme just (.) alright ? 6388895_6396019
+*S1:	these are just &-um dimensions that you want to correct but let's see what your solution scheme is (.) what you want to do &~l next . 6397160_6403864
+*S1:	&-um let's say you correct this +/. 6404485_6406067
+*S18:	okay +/. 6405687_6406187
+*S1:	+, dimensionwise right ? 6406168_6407409
+*S1:	you want to say that &-um okay explain to me what you're doing here &-um +... 6407811_6414342
+*S1:	okay you're &~s here well (.) alright here you're saying that the energy that you're &-um giving to the system (.) will (.) go into melting the ice . 6419075_6429204
+*S18:	+, mhm +/.
+*S1:	+, and melting the ice will (.) be like (.) okay melting the ice will cause it to (.) shrink right ? 6429645_6437375
+*S18:	yeah . 6437136_6437636
+*S1:	okay (.) that's correct . 6437837_6439358
+*S1:	where do you want to get this E from though ? 6439319_6441361
+*S1:	you wanna get it from here . 6442363_6443624
+*S1:	&-um (0.4) okay why are you &~c worrying about this conduction in the ice ? 6445145_6453237
+*S1:	+, let's look at the picture draw me a picture of this . 6455942_6458124
+*S18:	I guess you should .
+*S18:	(0.14) yeah since this is melting this would be at (.) zero degrees . 6472835_6475977
+*S18:	so [?] water <is at> [?] (.) so this is gonna have (.) xxx . 6478499_6484644
+*S1:	okay yeah . 6484904_6485684
+*S1:	so (.) you're saying that (.) okay &~dra show me where the conduction is from (.) where from where to where . 6485785_6491232
+*S18:	I guess it wouldn't because (.) as soon as &-um the energy would just have to pass through (.) the water's resistance (.) I guess to get in there ? 6490832_6499524
+*S1:	yeah (.) the energy goes through the +//. 6500115_6501936
+*S1:	yeah through resistance for the convection and then gets to the surface and that's +/. 6501916_6505299
+*S18:	yeah and that's +//. 6504939_6505619
+*S1:	+, all we worry about . 6505359_6506380
+*S18:	yeah okay yeah . 6506100_6507081
+*S1:	right ? 6506741_6507241
+*S1:	so we don't really need +/. 6506981_6508202
+*S18:	unhunh [/] unhunh +/.
+*S1:	+, that conduction right ? 6507882_6509102
+*S1:	okay (.) so that's fine . 6509263_6511164
+*S1:	now (.) so you say (.) the only (.) thing that we need here is just like the H of water (.) times the area of_course to get the total Q not the flux +/. 6511985_6522278
+*S18:	+, mhm +/.
+*S1:	+, and then we can relate that to the energy that is (.) used for melting the ice . 6522479_6526503
+*S1:	okay . 6526564_6527064
+*S1:	the solution scheme is absolutely correct (.) the only thing is how do you get this H then ? 6527085_6531714
+*S1:	H for water ? 6531835_6532515
+*S18:	yeah I wasn't sure because I know that they're traveling together so I thought (.) maybe . 6532476_6536564
+*S1:	they're not traveling together the [/] the [/] &-um the ice is being towed . 6537315_6542298
+*S1:	so the ice is traveling at the (.) speed that we gave you (.) but water is stagnant +... 6542979_6547182
+*S1:	okay ? 6548143_6548643
+*S1:	so there's &~i the [/] the ice is traveling in stagnant water . 6550745_6553771
+*S1:	so what does that look like (.) in terms of what you've learned before ? 6555997_6559184
+*S18:	I would (0.15) hm (.) I wanna say natural convection (.) but I don't think that [/] that's it . 6562925_6583945
+*S18:	&=laughs .
+*S1:	natural convection is &-um okay natural convection is when the (.) if this thing were (.) &-um +/. 6583925_6589275
+*S18:	were still +/. 6589317_6590117
+*S1:	+, stagnant too right ? 6590279_6591540
+*S18:	but it's not . 6591602_6592683
+*S1:	it's not it's moving . 6592363_6593124
+*S1:	(0.6) so if you have a plate that is moving in the (.) water (.) if you start moving with the plate (.) what will you see ? 6598725_6604948
+*S1:	from the observer's (.) point of view ? 6607551_6609592
+*S1:	you know like the observer's moving <with the> [/] with the plate . 6609692_6612714
+*S1:	okay ? 6612914_6613414
+*S1:	so from the observer's point of view the plate is stagnant now . 6613855_6616858
+*S1:	correct ? 6617580_6618080
+*S1:	if it's moving with the same speed +/. 6618221_6620042
+*S18:	yeah +/.
+*S1:	+, as the (.) plate . 6619803_6620743
+*S18:	so then the water would be moving if [?] +/. 6620504_6621745
+*S1:	right +/. 6622026_6622526
+*S18:	+, you were at that point .
+*S1:	what does that look like then ? 6622587_6623868
+*S18:	then that looks like flow (.) past a (.) flat plate . 6623548_6626872
+*S1:	exactly . 6626752_6627252
+*S1:	exactly . 6627954_6628454
+*S1:	so it looks like flow over [/] over a flat plate . 6629055_6631357
+*S18:	yeah +/. 6631178_6631678
+*S1:	+, so and +/. 6631679_6632399
+*S18:	+, okay +/.
+*S1:	+, and you know some Nusselt number equation for that and you can get the H right ? 6631959_6635043
+*S18:	+, okay yeah +/. 6634683_6635283
+*S1:	+, okay ? 6634863_6635363
+*S18:	thanks Ali . 6634963_6635724
+*S1:	sure .
+*S18:	hey I did have that down . 6635624_6636665
+*S18:	&=laughs .
+*S1:	&=laughs okay then why don't +//. 6636305_6640931
+*S1:	why didn't you tell me ? 6643615_6644616
+*S1:	&=laughs .
+*S18:	&-um (be)cause I wasn't sure . 6644216_6646660
+*S18:	&=laughs .
+*S1:	okay . 6646761_6647261
+*S18:	(be)cause &~i yeah (.) I knew that only one of (th)em was moving and I thought but +/. 6647002_6651871
+*S1:	mhm +/.
+*S18:	+, I didn't know which one xxx mattered [?] . 6651612_6652553
+*S18:	&=laughs .
+*S1:	(be)cause it doesn't matter your reference frame is &-um this &~th you know like the physics of the problem doesn't depend on the &~refer reference frame that you choose . 6653295_6661087
+*S18:	unhunh +/.
+*S1:	+, so you say okay my &~referen reference frame is moving with the (.) iceberg now . 6661108_6665474
+*S1:	so it's as if the iceberg is stagnant and the water is flowing past (.) the iceberg right ? 6666015_6670600
+*S18:	okay yeah . 6670301_6671482
+*S1:	okay ? 6671082_6671582
+*S18:	alright . 6671182_6671682
+*S1:	that was all ? 6672484_6673264
+*S18:	mhm .
+*S1:	okay (.) great . 6673665_6674526
+*S18:	thank you . 6674306_6674926
+*S1:	mhm .
+*S19:	don't worry Ali I don't have questions . 6677050_6680414
+*S1:	you don't ? 6680575_6681155
+*S19:	I just came to try and do homework . 6680995_6682757
+*S19:	&=laughs .
+*S1:	okay . 6682698_6683198
+*S1:	you just like this place huh ? 6683740_6685262
+*S1:	&=laughs:S19 Ravi .
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S1:	oh you're doing separations ? 6688668_6689508
+*S1:	&=laughs okay your GSI is actually here . 6691012_6693074
+*S1:	okay Brandon how are you doing ? 6694505_6695426
+*S13:	I think I'm doing alright [?] now xxx what you're trying to do here (.) or . 6695087_6697714
+*S1:	&-um you get the Reynolds number and see if it's laminar and then you're saying you have a Nusselt number equation yup that's fine . 6704815_6710989
+*S13:	okay . 6710830_6711330
+*S1:	mhm .
+*S13:	thank you . 6711171_6712573
+*S1:	sure (0.5) . 6712314_6712814
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S1:	what ?
+*S1:	that's &-um they're just recording this for (.) some study . 6721495_6725000
+*S1:	it's a project for the language &~insti institute (.) and . 6725001_6728305
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S1:	no that's just (.) it's not a big deal . 6729368_6731290
+*S21:	do you have (.) do you have the &-uh (.) assignment sheet (.) for today's homework ? 6730891_6733394
+*S19:	yeah .
+*S21:	can I borrow it for a sec ?
+*S19:	mhm .
+*S21:	I gave mine away (.) but I have to give xxx week (.) to the graders . 6738305_6749753
+*S19:	Connor I'd rather get an ass kicking than help you out .
+*SUF:	yeah .
+*S21:	yeah (.) I know +...
+*S21:	that might just be the case if you don't just give me that paper .
+*S21:	&=laughs:S19 thank you . 6749873_6752094
+*S19:	you're horrible .
+*S19:	&=laughs .
+*S21:	&=laughs I'll be right back .
+*S1:	Elise you're working on heat and mass right ? 6758935_6760558
+*S1:	&=laughs:S19 not separations ? 6760681_6761341
+*S1:	&=laughs .
+*S19:	Ravi you got half an hour . 6763310_6764693
+*S19:	go [/] go . 6764314_6764914
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S19:	dude I worked on that homework yesterday from like six o'clock until like midnight . 6771015_6775358
+*S19:	like &~draw with my ruler like drawing little lines (.) I was just +//. 6776039_6781623
+*S19:	yeah . 6781364_6781864
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S19:	I like I graphed it over and over again I was just like I can't make this look neat this is something [?] xxx . 6783885_6788551
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S19:	it's like the most inaccurate method (.) to determine anything . 6788412_6795202
+*S1:	&~wha what method is that ? 6795623_6796804
+*S19:	it's &-um we're [/] we're doing multistage batch distillation (.) +/. 6796815_6799856
+*S1:	right +/. 6800217_6800717
+*S19:	+, and so we're finding like (.) how much distillate we can get at a certain &=s21_returns_homework_sheet thank you (.) . 6800677_6806121
+*S21:	thanks . 6806582_6807082
+*S19:	at a certain &-um mole fraction a certain purity +/. 6806722_6809704
+*S1:	right +/. 6809704_6810204
+*S19:	+, and stuff (.) and they want us to compare the amounts that we can get at constant reflux ratio and constant distillate composition . 6810225_6815832
+*S1:	+, okay +/. 6816995_6817495
+*S19:	+, &~ho so for like both of those methods (.) it's almost kinda like guess and check like you gotta draw a bunch of different operating lines +/. 6817175_6823163
+*S1:	+, right right . 6823004_6823684
+*S1:	uhuh +/.
+*S19:	+, and stuff (.) and then you've gotta calculate the integrals (.) like the areas under the curves of like (.) xxx . 6824545_6829511
+*S1:	&~wh of which curves ? 6829511_6830452
+*S19:	&-um what you have is (.) you graph one over XD minus XW where this is the mole fraction of the distillate +/. 6831073_6839004
+*S1:	right +/. 6839044_6839544
+*S19:	+, and this is (.) mole fraction left in the liquid <of the plume> [?] +/. 6840365_6842286
+*S1:	+, right +/. 6842147_6842647
+*S19:	+, which is XW and you're gonna end up with graphs that look like that kinda +/. 6842327_6845511
+*S1:	+, okay +/. 6845251_6845751
+*S19:	+, and then you have to go from like certain values (.) you know that you determine +/. 6846393_6849997
+*S1:	+, yeah +/. 6850178_6850678
+*S19:	+, from another graph (.) and calculate this area but like we don't know how to do that (.) on Excel so we use +//. 6850538_6855484
+*S19:	we've been using like the trapezoidal rule some people are using the midpoint rule . 6855065_6858794
+*S1:	&-um trapezoidal is always better (.) it's +/. 6858716_6861262
+*S19:	yeah +/.
+*S1:	+, always the best . 6860902_6861663
+*S19:	I use the trapezoidal . 6861303_6861944
+*S19:	but then like I mean (.) I like hadta estimate (be)cause I didn't wanna just use like the values that we had (be)cause that'd only be like two or three values (.) so I like estimated points on the graph you know (.) it's just like (.) you know everyone's values are gonna like (.) range all over the place . 6862445_6876424
+*S1:	but you know (.) when you integrate (.) you don't really introduce much error . 6876465_6880511
+*S1:	you know that ? 6880752_6881493
+*S19:	really ? 6881193_6881693
+*S1:	+, yeah (.) if you integrate (.) if you have like a little bit of error for these things it usually doesn't matter . 6881474_6886823
+*S19:	+, oh +/. 6886623_6887123
+*S1:	+, you know like integration is the (.) one with the least &-um round off error (.) is the you know like operation with the least round off error . 6887545_6894694
+*S19:	+, really +/. 6894835_6895335
+*S1:	+, yeah (.) so it shouldn't be the (.) I mean as long as your points are (.) pretty close you know . 6895316_6901624
+*S19:	well there was another one too we hadta graph (.) okay this is the Y equals X line this is the equilibrium line (.) . 6901575_6907719
+*S1:	correct . 6907599_6908099
+*S19:	we hadta graph lines of constant reflux ratio so line of constant slope (.) at different XDs +/. 6908000_6914284
+*S1:	uhuh +/.
+*S19:	+, so like we'd start over here and (.) you know pretend those are parallel somehow (.) right . 6915065_6920651
+*S1:	+, oh right [/] right okay +/. 6920312_6921272
+*S19:	+, well (.) I mean these are so close together +/. 6921553_6924276
+*S1:	+, right +/. 6924738_6925238
+*S19:	+, and stuff and then you've gotta estimate these points right here and then like step off a certain number of stages and estimate +/. 6924938_6929844
+*S1:	+, correct +/. 6929524_6930024
+*S19:	+, these points right here (.) . 6929695_6931275
+*S1:	right right [/] right . 6930875_6931716
+*S19:	and then like (.) but to [/] to generate a graph (.) that's &-um that looks like this so we have points on this side and on this side (.) you have to draw a line starting almost at one . 6931496_6942244
+*S1:	yeah [/] yeah +/. 6942004_6942664
+*S19:	+, and then once you get up here it's like (.) how could +//. 6943165_6945868
+*S19:	how can you xxx +/. 6945488_6946248
+*S1:	+, right [/] right I know +/. 6945969_6946969
+*S19:	+, stages [?] .
+*S1:	+, yeah (.) right but +/. 6946910_6948491
+*S19:	+, so that's why <it was> [/] it was like (.) frustrating (be)cause it's like you tried so hard to do it perfectly (.) and you're just like ugh (.) anyways . 6948051_6954079
+*S1:	that's engineering . 6953739_6954380
+*S19:	yeah &-um it kinda makes you wonder . 6958095_6966200
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S1:	okay . 6966401_6966901
+*S1:	good .
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S19:	hm ?
+*S20:	xxx .
+%com:	utterance omitted per speaker's request
+*S19:	for [/] &~whi for which one ?
+*S1:	let's see what you have . 6966721_6971904
+*S1:	what're you listening to ? 6972665_6973605
+*S22:	&-uh I don't even know actually (.) WCBN .
+*S1:	oh +/.
+*S22:	+, I don't know if you know that station . 6973205_6975888
+*S22:	they play some good music +/.
+*S1:	+, WCBN +/.
+*S22:	+, on Sundays &-uh good Middle Eastern music . 6977271_6982437
+*S1:	+, oh +/.
+*S22:	+, &-uh hold on xxx alright let me &-uh reorganize here .
+*S1:	okay .
+*S22:	<I gotta find everything> [?] . 6982277_6983498
+*S22:	(0.14) alright .
+*S1:	mhm +/.
+*S22:	+, I'm not sure if I'm going about this the right way . 6991985_6998715
+*S22:	so for [/] &~thi for the first problem (.) xxx interaction the first step you should take is find the heat transfer coefficient &-um for the &~l oil (.) using (.) a laminar +//. 7017705_7026597
+*S22:	<if you &~c> [?] &~f figure out the Reynolds numbers below . 7026417_7028500
+*S1:	yes .
+*S22:	alright okay . 7028120_7029241
+*S1:	correct . 7029542_7030042
+*S22:	and then do you need to take into account (.) the heat transfer coefficient of the condensing steam or is that irrelevant ? 7031525_7036271
+*S22:	+, or <is that> [/] is that just to show you that [/] that's what is keeping the pipe temperature constant ? 7036992_7042038
+*S1:	for the steam you mean for the steam outside of the pipe ? 7042480_7045583
+*S22:	yeah . 7045844_7046344
+*S1:	no [/] no you don't need that . 7046365_7047466
+*S22:	don't need that . 7047127_7047827
+*S1:	because [/] because we're given the temperature inside the pipe right ? 7047407_7051496
+*S1:	the temperature of the wall just right inside the +/. 7051798_7054002
+*S22:	mhm +/.
+*S1:	+, the pipe . 7054064_7054684
+*S1:	so we don't really care what's happening outside (.) because we know the temperature inside and that's &~wh all we need for here to calculate the new wall you know +/. 7055005_7062316
+*S22:	+, okay +/.
+*S1:	+, and everything else is given . 7062517_7063758
+*S22:	okay so you just need the heat transfer coefficient for the inside ? 7063518_7066523
+*S22:	okay . 7066864_7067364
+*S1:	correct . 7067024_7067524
+*S22:	okay (.) and then after you find the heat transfer coefficient &-um do we know a relationship to find like (.) the temperature like along the &-uh length of the pipe ? 7067555_7075560
+*S1:	you mean a temperature okay a &~fun &-um temperature +/. 7076020_7078802
+*S22:	like +/.
+*S1:	+, as a function of X going . 7078622_7079963
+*S22:	function of length . 7079723_7080923
+*S22:	yeah . 7080583_7081083
+*S1:	okay no . 7080663_7081343
+*S22:	(be)cause I assume that's (.) we guess we don't need that . 7080883_7082764
+*S1:	no <you don't> [/] &-um you don't need it and you don't have an equation for that . 7082645_7086913
+*S22:	okay +/.
+*S1:	+, what you do have is this thing (.) right ? 7087175_7089760
+*S22:	+, right +/. 7089480_7089980
+*S1:	+, the &~Nu Nusselt number . 7089801_7091544
+*S1:	now (.) why do you think you need a temperature &-um as a function of X (.) as a function of Z (.) over X or whatever you call that length ? 7091785_7100015
+*S22:	because I thought it would be changing like along the whole length of the pipe . 7099776_7102679
+*S1:	right so you want to that into +//. 7102259_7104762
+*S1:	you want to take the change into account through the +/. 7104862_7106744
+*S22:	bulk &~temp +/.
+*S1:	+, physical properties you mean ? 7106985_7108326
+*S1:	&~wh &~wh <why do you need> [/] why do you need that change ? 7109269_7110770
+*S1:	if you +//. 7111192_7111812
+*S1:	for the for +/. 7111552_7112393
+*S22:	+, right +/.
+*S1:	+, part A if you just want to calculate H right ? 7112053_7114377
+*S22:	mhm .
+*S1:	you want to use this equation right ? 7114638_7116180
+*S22:	correct right +/. 7115880_7116661
+*S1:	+, where does that change come into (.) picture then ? 7116261_7118744
+*S22:	the change I guess will come in through the [/] the bulk . 7120525_7122607
+*S1:	right +/. 7123108_7123608
+*S22:	+, in the bulk temperature .
+*S1:	okay (.) but what we gave you is &-um is the (.) . 7123729_7128455
+*S22:	do you want them the same ? 7128055_7129236
+*S1:	average (.) right we say okay we give you a temperature and we say like these physical properties are given at that temperature and +/. 7128956_7135604
+*S22:	mhm +/.
+*S1:	+, we assume they're constant . 7135285_7136426
+*S22:	+, oh +/. 7136567_7137067
+*S1:	+, okay ? 7137469_7137969
+*S22:	okay . 7137649_7138149
+*S1:	and this temperature is actually average temperature of the bulk . 7138190_7141154
+*S1:	so &-um but you don't know it yet because you don't know the &~ou outlet temperature right ? 7141556_7146664
+*S22:	mhm .
+*S1:	but it is actually the average temperature of the bulk so that's the physical properties that you need . 7146985_7150970
+*S22:	the [/] &~s the seventy seven degrees ? 7150590_7151631
+*S1:	right . 7151372_7151872
+*S22:	is the average temperature of the bulk okay . 7151612_7153875
+*S1:	yeah . 7153475_7153975
+*S1:	so (.) the physical properties are these and you assume they're constant so you don't really need to know (.) the change +/. 7154036_7160004
+*S1:	mhm +/.
+*S1:	+, of temperature with &-um along the tube you know . 7159845_7163007
+*S22:	okay . 7162987_7163487
+*S22:	okay . 7164188_7164688
+*S22:	so you only need to know (.) inlet and outlet (.) okay ? 7164468_7166629
+*S1:	yeah . 7167450_7167950
+*S22:	alright . 7167991_7168491
+*S22:	cool . 7169392_7169892
+*S1:	so just put those physical properties in here and get the H +/. 7169772_7172794
+*S22:	okay +/. 7172354_7172854
+*S1:	+, and then you need to [/] to find the temperature for the next part . 7172975_7175459
+*S22:	+, mkay +/.
+*S1:	+, the outlet temperature . 7176001_7176921
+*S22:	cool thanks . 7176842_7177543
+*S1:	mhm (0.4) five kilowatts . 7177423_7183133
+*S19:	oh hey Brandon ?
+*S13:	yeah .
+*S19:	I just thought of something .
+*S19:	for part A (.) on number two (.) did you get the &~an get answers that match the ones in the book ? 7188075_7199231
+*S13:	oh for the +//. 7198891_7199591
+*S13:	you mean for number one (.) part A ? 7199151_7200653
+*S13:	or . 7200173_7200673
+*S1:	oh yeah I'm sorry number one . 7200293_7201574
+*S13:	actually no but I put down the ones that were in the book . 7202755_7204877
+*S13:	but they're pretty close I got like (.) <I got> [?] like point four oh [: zero] five and I got (.) point thirty nine five . 7204498_7209344
+*S19:	I thought the answer was like point eight seven five or something like that . 7208924_7211106
+*S13:	oh (.) I &~wa <I was> [/] I was talking for the [/] the liquid (.) the leftover . 7213771_7216434
+*S19:	mm +/.
+*S13:	+, the (.) what'd I get for my answer ? 7217815_7220858
+*S13:	(be)cause the Y average depends on your [/] your X that you put in +/. 7221720_7225425
+*S19:	+, mhm +/.
+*S13:	+, so (.) basically I got point thirty nine five so I just rounded up to point four oh [: zero] five . 7226848_7231774
+*S19:	+, yeah +/. 7231414_7231914
+*S13:	+, and then when you put that in you're (.) gonna get the same one as you do in the book (.) for your Y average . 7232475_7236460
+*S19:	okay (.) maybe that's why my xxx . 7236160_7237161
+*S13:	what'd you get as your X ? 7236701_7237562
+*S13:	you remember ? 7237563_7238703
+*S13:	&=simultaneous_conversations .
+*S19:	I just remember my answers didn't match up exactly +... 7239505_7245013
+*S19:	I got point thirty five +/. 7250438_7254042
+*S13:	uhuh +/.
+*S19:	+, and <I didn't> [/] I didn't round which made my X to <the X> [?] point nine seven five which is like point one +/. 7253703_7256886
+*S13:	+, yeah +/.
+*S19:	+, different than the answer xxx .
+*S13:	mhm +...
+*S13:	I can tell you what I got (.) I [/] I think it's .
+*S19:	don't worry about .
+*S19:	it's not like I'm gonna go back and change anything now .
+*S13:	yeah .
+*S13:	I was talking to somebody else and they didn't get the same answer they did in the book either . 7257588_7260291
+*S13:	so (.) yeah (0.8) .
+*S22:	wait a minute (.) so (.) okay so once you find H +/. 7260091_7261432
+*S1:	mhm +/.
+*S22:	+, what [/] what equation could you use to determine the (.) temperature out ? 7260952_7262714
+*S22:	I'm still really +/.
+*S1:	+, okay +/.
+*S22:	+, confused . 7262274_7262774
+*S1:	+, &-um so +/. 7262434_7262974
+*S22:	+, (be)cause <this is the> [/] this is the (.) property at seventy seven degrees right ? 7263795_7272586
+*S1:	yes . 7272186_7272686
+*S22:	and this is the properties at &-uh ninety eight I think ? 7272286_7273948
+*S1:	yes . 7273568_7274068
+*S22:	ninety eight . 7273688_7274368
+*S22:	&=end_simultaneous_conversations .
+*S1:	right (.) so &-um once you get the H +/. 7274049_7275490
+*S22:	right +/. 7275010_7275510
+*S1:	+, this equation that you write is &-um this is correct +/. 7275651_7278153
+*S22:	+, that was correct +/. 7277954_7278674
+*S1:	+, but how do you (.) how do you (.) okay (.) how do you want to use this ? 7278395_7281379
+*S1:	this is the H for inside the pipe +/. 7282001_7283162
+*S22:	+, inside the pipe +/. 7282842_7283763
+*S1:	+, that you just calculated +/. 7283644_7284665
+*S22:	+, right +/. 7284685_7285185
+*S1:	+, this is the A for (.) where ? 7285186_7286768
+*S1:	the area is . 7286929_7288151
+*S22:	the area's gonna be +...
+*S22:	xxx maybe &~sur surface area +/. 7294105_7295586
+*S1:	yeah +/. 7295166_7295666
+*S22:	+, of the pipe .
+*S1:	the inner surface area right ? 7295547_7296988
+*S22:	the inner surface area right . 7296688_7297669
+*S1:	okay so you have this [/] this too (.) now this is what T where ? 7297269_7300713
+*S22:	wall .
+*S1:	at wall right minus T . 7301335_7302756
+*S22:	&-um I guess <that'd be> [/] that'd be T outside or (.) I don't know . 7302276_7304418
+*S22:	xxx that would be (.) the temperature of (.) the bulk . 7312295_7314636
+*S1:	right temperature of the bulk (.) correct ? 7314817_7316998
+*S22:	mhm .
+*S1:	so (.) this is what (.) this is something you don't know yet right ? 7317779_7321242
+*S22:	mhm +/.
+*S1:	+, now . 7323644_7324144
+*S22:	so this seventy seven degrees is &~th like the t@l bulk that we're assuming for the physical properties but it's not necessarily the temperature coming out . 7324705_7331661
+*S1:	no . 7331682_7332182
+*S22:	okay . 7332043_7332543
+*S1:	no it's not . 7332464_7333164
+*S22:	okay +/.
+*S1:	+, &-um (.) okay so [/] so relating the Q to the change of temperature of the oil +/. 7335527_7343659
+*S22:	+, mhm +/.
+*S1:	+, as it goes in the pipe (.) what can you say ? 7344361_7347004
+*S1:	you can say that (.) this [/] this Q is transferred to the oil so it raises its temperature to +/. 7347725_7352312
+*S22:	+, right +/.
+*S1:	+, from the inlet to some outlet temperature +/. 7352032_7353734
+*S22:	+, right +/. 7353675_7354175
+*S1:	+, right ? 7353916_7354416
+*S1:	how do you write that (.) mathematically ? 7354376_7355878
+*S22:	&~th the change in Q ? 7356180_7359364
+*S22:	&-um: .
+*S1:	it's not a change in Q it's just a change in temperature . 7360955_7363076
+*S22:	change in temperature . 7363096_7363936
+*S1:	it's the same Q (.) just raises the temperature of the oil right ? 7364377_7368459
+*S22:	right so the (.) thing that's raising the temperature of the oil would be the (.) condensing the steam right ? 7369400_7374443
+*S22:	+, or it's not +//.
+*S22:	that still doesn't take into account does it ? 7374724_7376184
+*S1:	right &~bu it's the condensing the steam (.) it's [/] it's the condensation of the steam but we don't care about that +/. 7376915_7381318
+*S22:	don't care about that +/. 7380898_7382078
+*S1:	+, because we don't have any information on the steam either . 7381738_7384120
+*S1:	right ? 7384220_7384720
+*S22:	+, okay +/.
+*S1:	+, but (.) if you [/] you want to say this is the energy that is transferred to the oil . 7384941_7389844
+*S22:	+, mhm [?] +/.
+*S1:	+, okay ? 7389484_7389984
+*S1:	now (.) this energy increases the &~temperat temperature of the oil from some temperature to some other temperature right ? 7390905_7396664
+*S22:	mhm .
+*S1:	okay so how do you say (.) Q is equal to &-um the increase in the temperature of the oil times something ? 7397555_7407521
+*S22:	increase in temperature of the oil xxx . 7407942_7410943
+*S1:	if you give energy to some system it +//. 7410603_7412764
+*S1:	the temperature increases right ? 7412485_7413866
+*S22:	right +/. 7413546_7414046
+*S1:	+, if you know the increase in temperature how you calculate the Q ? 7413967_7416870
+*S22:	increase in temperature (.) would it +//. 7416490_7417531
+*S22:	wouldn't be through conduction would it ? 7417071_7422658
+*S22:	+, would [?] conduction xxx .
+*S1:	the [/] the conduction . 7425682_7427144
+*S22:	because this is convective . 7429175_7430475
+*S1:	yeah this is convective but +/. 7431276_7432797
+*S22:	so +/.
+*S1:	+, &-um we're talking about the increase of temperature (.) with time let's say . 7433858_7439403
+*S1:	okay we're not talking about the conduction . 7439723_7441104
+*S1:	actually I'm not explaining it good to you let me think of a better way to explain it . 7441765_7445290
+*S22:	it's probably like obvious .
+*S22:	mm .
+*S1:	okay lemme (.) just draw you a picture . 7446733_7448616
+*S1:	let's say (.) I have (.) this material (.) okay ? 7448717_7453164
+*S1:	initially I have some t@l one some temperature inside of this t@l one (.) and then I give some heat to it . 7453555_7458438
+*S1:	okay ? 7458879_7459379
+*S22:	mhm +/.
+*S1:	+, and then the temperature inside is t@l two (.) at some other time . 7459560_7462742
+*S22:	+, mhm +/.
+*S1:	+, how can I calculate how much energy I gave to this ? 7463403_7466124
+*S22:	mm would it be like (.) accumulated &-uh generation ? 7468835_7472637
+*S1:	&~correc no it's not generation . 7473358_7474278
+*S1:	it's not generation . 7474398_7475159
+*S1:	generation is only when you have reaction . 7475299_7476860
+*S22:	right okay so it'd be (.) amount leaving equals (.) accumulation . 7477441_7481643
+*S1:	accumulation right . 7481964_7483164
+*S22:	okay +/. 7482844_7483344
+*S1:	+, accumulation what [/] what did we have for accumulation what [/] &~kin what form did we have ? 7483185_7487612
+*S22:	it was &-uh CP . 7487292_7488994
+*S1:	exactly . 7489376_7489876
+*S22:	times delta t@l . 7491199_7493061
+*S1:	times (.) yeah exactly . 7492862_7494424
+*S22:	okay +/. 7494304_7494804
+*S1:	+, CP times delta t@l times (.) we want to have it in terms of (.) energy (.) net energy . 7494885_7500773
+*S22:	wasn't it &=humming <hm [/] hm> [/] hm [/] hm xxx . 7501836_7503037
+*S1:	CP is in terms of let's say joules per . 7503118_7505401
+*S22:	it wasn't DT was it ? 7505081_7506002
+*S1:	DT [/] DT you mean temperature ? 7508385_7511208
+*S22:	in [?] time . 7511149_7511989
+*S1:	&-uh no [/] no (.) we want to +//. 7512010_7515915
+*S1:	okay let's look at the units . 7515856_7517577
+*S22:	okay +/. 7517398_7517898
+*S1:	+, CP is joules per kilogram Kelvin (.) and then delta t@l will be in Kelvin right ? 7517999_7521864
+*S22:	+, right +/. 7521544_7522044
+*S1:	+, so Kelvins cancel we have joules per kilogram . 7522485_7524527
+*S22:	so we just do the mass ? 7524527_7525588
+*S1:	yeah (.) exactly (.) . 7525809_7526590
+*S22:	okay okay .
+*S1:	so multiply by mass so it's MCP delta t@l . 7526570_7528933
+*S22:	okay . 7528453_7528953
+*S1:	and if you want to have it in terms of (.) joules per second you should have m@l dot then . 7529194_7533919
+*S1:	right ? 7534441_7534941
+*S1:	because this thing is just joules per second +/. 7534741_7536563
+*S22:	right +/.
+*S1:	+, this is watts right ? 7536383_7537604
+*S1:	or joules per second . 7538325_7539045
+*S22:	+, okay +/.
+*S1:	+, so use m@l dot . 7539186_7540187
+*S1:	so (.) this is the m@l dot CP delta t@l of oil +/. 7540328_7544092
+*S22:	+, mhm +/.
+*S1:	+, and this delta t@l will be from where to where ? 7544113_7546436
+*S22:	that would be from (.) this is for the oil ? 7547358_7549841
+*S1:	yeah . 7549822_7550322
+*S1:	we say we +//. 7551184_7552004
+*S1:	<as it> [/] as it goes in we give it this much energy so it [/] &~re it increases its temperature this much from where to where ? 7551785_7557132
+*S22:	from sixty degrees to (.) where the T outlet is . 7557694_7562521
+*S1:	exactly [/] exactly (.) from inlet to outlet . 7562281_7564824
+*S1:	so this delta t@l is from inlet to outlet (.) and this delta t@l is just wall minus bulk . 7565025_7571033
+*S22:	mkay +/.
+*S1:	+, okay ? 7572436_7572936
+*S1:	+, and this bulk is average bulk right ? 7573859_7575941
+*S22:	mkay .
+*S1:	it's the same . 7576002_7578124
+*S22:	so wait (.) would you have to take into account that this is gonna be negative since (.) the input temperature is lower than (.) the output ? 7577725_7581912
+*S1:	&-um yeah (.) you [/] you do actually (.) so this outlet minus inlet correct . 7582393_7586140
+*S22:	okay .
+*S1:	+, good . 7587383_7587883
+*S22:	okay . 7588024_7588524
+*S1:	so [/] &-um so (.) in [/] in this equation you don't care what Q is but you have H you have A you have t@l wall (.) you don't know t@l bulk average because you don't know the outlet +/. 7591448_7599058
+*S22:	mhm +/.
+*S1:	+, but then (.) you have the same unknown here so you can &~sol solve for the outlet (.) . 7599299_7603104
+*S22:	okay . 7602924_7603424
+*S1:	right ? 7603064_7603564
+*S22:	alright . 7603535_7604035
+*S1:	mhm .
+*S1:	cool . 7604996_7605496
+*S13:	(o)kay so I have a quick question on xxx +/. 7605156_7606917
+*S1:	sure +/. 7606497_7606997
+*S13:	+, but [?] so for this (.) the +//. 7607217_7608738
+*S13:	I mean basically you're saying these two equal to each_other and this delta t@l is this (.) temperature bulk inlet minus temperature bulk out (.) or the (.) other way around ? 7608438_7616524
+*S1:	yeah +/. 7616364_7616864
+*S13:	okay +/.
+*S1:	+, it's outlet minus inlet because outlet is higher . 7617435_7619536
+*S13:	yeah outlet so it's temperature bulk outlet (.) so this is what that delta t@l is (.) and this delta t@l is basically this (.) from (.) equation right there right ? 7619296_7631544
+*S13:	(be)cause that's like .
+*S1:	mm yes (.) so it's like an average delta t@l correct . 7631144_7632364
+*S1:	yes . 7632144_7632644
+*S13:	so you're saying (.) solve for basically the same (.) t@l bulk out okay . 7635879_7638942
+*S1:	yep (.) that's all you need . 7638583_7639764
+*S1:	okay . 7639384_7639884
+*S1:	you have a question ? 7639564_7640264
+*S20:	xxx .
+%com:	omitted per speaker's request
+*S1:	okay so what happened ? 7666355_7667940
+*S17:	we (.) another quick question . 7684065_7684565
+*S15:	oh we just had +//. 7706545_7708130
+*S15:	real quick .
+*S15:	okay (.) so (.) how you were saying that these h@ls &-um but this equation's actually (.) or +/. 8137455_8303305
+*S17:	Nusselt's +/.
+*S15:	+, it's this (.) yeah that's Nusselt so you [/] you just have to multiply it by K over L like this to get the H . 8303655_8310459
+*S1:	yes . 8310059_8310559
+*S15:	okay now we're just checking &-um the L will be (.) for like laminar (.) wouldn't it be zero to XC +/. 8310600_8317204
+*S17:	so your (.) l@l is XC +/. 8316744_8317584
+*S15:	+, and then (.) turbulent would be (.) XC (.) to L right ? 8318405_8324253
+*S1:	you're getting actually one &~N Nusselt number for the whole thing (.) averaging like this . 8324234_8329581
+*S1:	+, right ? 8329822_8330322
+*S15:	yeah (.) I &~th oh . 8332455_8333975
+*S1:	so your L . 8334857_8335817
+*S15:	well &~y you've got two different equations though right ? 8335337_8337559
+*S1:	yeah but you put (th)em in here and then you get just one H (.) one average H for the +/. 8337619_8342283
+*S15:	yeah +/.
+*S1:	+, whole thing (.) . 8341903_8342603
+*S15:	yeah . 8342604_8343104
+*S1:	right ? 8342984_8343484
+*S15:	yeah . 8343204_8343704
+*S1:	so you don't really need to break anything apart anymore (.) like you don't need to break +/. 8343865_8347817
+*S17:	okay +/.
+*S1:	+, the solution (.) in two different solutions anymore . 8347477_8349804
+*S1:	&-um what I mean is (.) let's say this is the average H and if I put it in the equation for Nusselt I get the Nusselt average (.) is this H average times the total L (.) . 8350165_8361199
+*S15:	oh yeah (.) alright . 8360959_8361780
+*S1:	or sorry (.) times the K or times the total L . 8362401_8365404
+*S1:	times the total L (.) right divided by K . 8365435_8367916
+*S15:	mhm +/.
+*S17:	+, mhm +/.
+*S1:	+, so that total L again cancels out +/. 8368557_8371699
+*S17:	+, mhm +/.
+*S1:	+, right ? 8372419_8372919
+*S15:	oh so this L (.) for each situation the L will be (.) total L . 8373900_8378683
+*S1:	&-um for +//. 8378524_8380084
+*S1:	yes . 8379884_8380384
+*S17:	well you're taking +/. 8380035_8381435
+*S1:	fo@n +/.
+*S17:	+, into account . 8381556_8382236
+*S1:	well see this thing doesn't even have +//. 8382636_8384457
+*S1:	like when you do this you get this thing this equation times some L . 8384297_8389161
+*S15:	yeah &~tim times K over L . 8389121_8391322
+*S15:	H is (.) this (.) times K over L . 8390862_8394724
+*S15:	because it's . 8395595_8397236
+*S1:	yes . 8396856_8397356
+*S1:	oh okay +/. 8397417_8398057
+*S15:	(be)cause this +/.
+*S1:	+, I see what you're saying +/. 8397738_8398718
+*S15:	+, Nusselt equals that +/.
+*S1:	+, okay (.) so you're saying that would be H and that would be the Nusselt right &-um +... 8398679_8402744
+*S15:	+, so +/.
+*S1:	+, so are you saying that when you (.) calculate the average Nusselt number (.) . 8405805_8411457
+*S15:	it seems like when +/. 8411839_8413101
+*S1:	for here +/.
+*S15:	+, you &~cal calculate Nusselt (.) you're looking only at the whole &~th or just the segment (.) like you're &~no if [/] if it's laminar you're only going from (.) this point to this point and then for the turbulent you'd go from this point to this point for your +/. 8414145_8426802
+*S17:	+, mhm +/.
+*S15:	+, L (.) for Nusselt . 8426883_8427724
+*S15:	but I'm not sure . 8429345_8430285
+*S1:	yes (.) that's true . 8430226_8431888
+*S15:	because it seems like that would be a way that it's weighting it too because like if like (.) if this part's small +/. 8431648_8437516
+*S1:	mhm +/.
+*S15:	+, then (.) it will (.) take in account (.) by this L . 8438478_8441522
+*S1:	right . 8441262_8441762
+*S15:	so . 8441843_8442343
+*S1:	&-um okay but (.) let's . 8443645_8446889
+*S17:	you're canceling your things out though too aren't you ? 8447090_8449393
+*S1:	to make sure to make sure not (.) to make sure we're not confused let's write it down (.) write it down and see <what we're> [/] what we're getting . 8449034_8455744
+*S15:	alright (.) you [?] can write it down xxx . 8461025_8464329
+*S1:	so (.) let's (.) say (.) for this thing for HX of laminar we have (.) it's K over XC . 8464050_8473024
+*S17:	mhm +/.
+*S1:	+, actually times point thirty [/] thirty two (.) Reynolds to the one halves Prandtl to the one third correct ? 8475045_8480451
+*S17:	+, right +/.
+*S15:	+, mhm (.) mhm +/.
+*S1:	+, so (.) and then HX for turbulent is K over (.) . 8481493_8487101
+*S17:	L minus XC ?
+*S1:	right . 8489304_8489804
+*S15:	okay it is . 8489595_8490455
+*S15:	yeah (.) that's what I was thinking . 8491136_8492737
+*S1:	actually . 8492457_8492957
+*S15:	of_course (.) this was the part that was ambiguous . 8492658_8497122
+*S1:	no [/] no [/] no [/] no [/] no (.) it's just . 8497082_8498523
+*S17:	you end up canceling .
+*S1:	no [/] no it's X it's +/. 8498644_8499844
+*S17:	it's just +/. 8499424_8500004
+*S1:	+, the big X whatever it is because (.) you say if it's turbulent (.) if you're talking about a local (.) heat transfer coefficient (0.6) xxx yes it's L [/] L minus XC . 8499745_8520094
+*S15:	okay .
+*S17:	okay . 8522186_8522686
+*S1:	times point +//. 8523267_8524287
+*S1:	and there's a coefficient here which you're not given it's two nine six actually (.) not [?] two point eight (.) so this is the coefficient that you actually put in here but you don't really need to know it . 8524768_8534294
+*S15:	oh really ? 8533834_8534374
+*S1:	because you know when you integrate it you'll get this and that's all you need to know . 8534455_8537737
+*S1:	right you know . 8537857_8538717
+*S15:	okay so (.) instead of like doing this as two (.) you can just do it a &~w as one like (.) they're (.) never mind . 8538318_8545342
+*S15:	&=laughs yeah okay . 8545883_8546563
+*S15:	because +/. 8546524_8547024
+*S15:	+, if you evaluate this two points you [/] &~cou you could get that equation is that what you're saying ? 8549125_8553129
+*S1:	if I evaluate (.) these two points I can get (.) this equation ? 8554352_8558156
+*S15:	you [/] you'd (.) yeah you'd end up with that equation is that what you're saying ? 8558037_8560560
+*S1:	no [/] no [/] no I'm saying this is the equation for the local one that you put in there +/. 8560360_8563824
+*S15:	oh okay +/. 8563564_8564104
+*S1:	+, and then when you integrate it you get this . 8563765_8565526
+*S15:	oh okay . 8565347_8565907
+*S1:	but you actually don't need it because you know when you integrate it what kind of (.) constant you get here . 8565728_8570093
+*S15:	oh okay . 8569854_8570454
+*S1:	so you don't really need to know the constant you just have to know (.) what kind of functionality it will have for (.) Reynolds because you're integrating differently (.) and (.) you've +//. 8570114_8576884
+*S1:	well we talked about this [/] this will be Reynolds to the point eight at the end minus Reynolds to the point eight (.) . 8578255_8583358
+*S15:	yeah okay . 8583119_8583939
+*S1:	at the transition point +/. 8583959_8585560
+*S17:	mhm +/.
+*S1:	+, and &-um then that gives you +... 8586361_8591004
+*S1:	KH (0.17) you know what's easier ? 8593405_8611404
+*S1:	what you can do is you can just calculate an average Nusselt number . 8612575_8615224
+*S1:	say Nusselt number is &-um one over L (.) Nusselt average is one over L (.) times the integral of zero to XC of Nusselt (.) for laminar (.) DX (.) plus XC to L (.) Nusselt for turbulent (.) DX (.) so you won't have to worry about those rearranging those X and L and everything . 8615525_8618174
+*S1:	okay ?
+*S15:	+, oh okay +/. 8637025_8637585
+*S1:	+, an equation for this is given as this thing now . 8637586_8640169
+*S1:	right ? 8640790_8641290
+*S17:	mhm .
+*S1:	so you +/. 8641531_8642111
+*S15:	oh +/.
+*S1:	+, just stick this in here (.) and then you stick the other one and this one in here (.) and then you . 8641671_8646998
+*S15:	okay so you just use the two locals ? 8646578_8648120
+*S15:	or [/] or wait . 8648821_8649421
+*S1:	yeah the two locals +/. 8649182_8650142
+*S17:	mhm +/.
+*S1:	+, and then you know when you integrate them how +//. 8650083_8651744
+*S1:	what kind of &~co coefficient they give you (.) so from here you say (.) from here you say that (.) so the Nusselt average is one over L (.) for this part I know it gives me six [/] six four (.) Reynolds at XC to the one halves Prandtl to the one thirds (.) okay ? 8651655_8669324
+*S15:	+, mhm +/.
+*S1:	+, plus &-um the point oh [: zero] thirty six [/] six that I had +/. 8669615_8675718
+*S15:	+, mhm +/.
+*S1:	+, Reynolds to the point eight (.) Prandtl to the one third this thing evaluated at XC (.) and L (.) correct ? 8676399_8683204
+*S15:	+, yep +/. 8683144_8683644
+*S17:	+, mhm +/.
+*S15:	+, yep +/. 8683384_8683884
+*S1:	+, and then that gives you the average Nusselt number . 8684445_8686527
+*S1:	and then +/. 8686388_8686968
+*S15:	+, oh okay +/.
+*S17:	+, you can find your average H +/.
+*S1:	+, once you know the average Nusselt number you can find &~tw your &~avera average H . 8686648_8690233
+*S17:	+, okay +/.
+*S1:	+, now Ravi pointed something out which is which actually is very interesting that (.) he calculated where it becomes transition (.) +/. 8690174_8696704
+*S17:	+, mhm +/.
+*S1:	+, where it becomes turbulent the transition point (.) and he found out that it was only two point seventy three meters inside the thing . 8697495_8703739
+*S15:	+, oh +/. 8703759_8704259
+*S17:	+, mhm +/.
+*S1:	+, so for the most part it's actually turbulent . 8703979_8705900
+*S15:	+, mhm +/.
+*S17:	+, mhm +/.
+*S1:	+, so in &~i just [/] just using this equation (.) just using like the average (.) turbulent for the +/. 8706361_8711444
+*S17:	+, mhm +/.
+*S1:	+, whole thing +/. 8711064_8711804
+*S1:	+, won't introduce much error . 8712015_8713495
+*S15:	+, oh +/. 8713376_8713876
+*S1:	+, I assume because it's only two point seventy three +/. 8713876_8715957
+*S15:	+, yeah +/.
+*S1:	+, meters in and it's one kilometer long . 8715637_8717638
+*S15:	+, yeah +/. 8717399_8717899
+*S17:	+, okay +/.
+*S1:	+, so for the most part it's actually turbulent . 8717799_8719520
+*S1:	so (.) I would say <if you> [/] if you don't want to do this (.) &=laughs:S15 just <put the> [/] &~ran put the turbulent one in . 8719820_8725704
+*S1:	I will talk to the grader and make sure that +/. 8725565_8727306
+*S17:	+, okay +/.
+*S1:	+, you know they +//. 8727447_8728168
+*S1:	(be)cause (.) your answer will be very close actually . 8727788_8730631
+*S15:	+, okay +/. 8730431_8730931
+*S1:	+, because it +//. 8730632_8731372
+*S1:	I mean for most part it's actually turbulent right ? 8731333_8733335
+*S15:	okay .
+*S17:	okay . 8733095_8733595
+*S15:	I think that's +/. 8733696_8734456
+*S1:	but &~tha +/.
+*S15:	+, what I did . 8734116_8734737
+*S15:	yeah I just did +/. 8734297_8735718
+*S17:	+, yeah that's what I did too .
+*S15:	+, turbulent .
+*S1:	okay then just don't worry about it . 8735739_8737561
+*S15:	oh +/.
+*S1:	+, but [/] but &-um if you want to write that . 8737341_8739764
+*S15:	it's nice to know .
+*S1:	yeah . 8739844_8740344
+*S1:	but if you want two write that +/. 8740245_8741346
+*S17:	mhm just to see it [?] +/.
+*S1:	+, just make sure you do +//. 8740986_8742307
+*S1:	you add this part to it +/. 8742028_8743569
+*S17:	+, right +/.
+*S1:	+, that you calculate where it becomes (.) turbulent and you say (.) because for most part it's turbulent that's how we do it . 8743190_8748597
+*S15:	+, oh okay +/. 8748157_8748698
+*S1:	+, but this is this would be the (.) general way to do it if it's +/. 8748598_8751542
+*S15:	+, okay +/.
+*S1:	+, not turbulent for the most part . 8751262_8752904
+*S17:	okay .
+*S15:	so basically this equation (.) if you divide it comes into play if it's maybe like five meters long or something . 8753085_8758291
+*S15:	because it's so big (.) that's why (.) you could ignore it . 8758532_8762177
+*S15:	okay . 8761857_8762357
+*S1:	yeah yeah . 8762057_8763098
+*S17:	mkay .
+*S1:	(be)cause for +/.
+*S17:	for a +/. 8763419_8764079
+*S1:	+, like two point seventy three meters is laminar and then for one kilometer then [?] +/. 8763900_8767744
+*S15:	+, &=laughs yeah +/.
+*S1:	+, one thousand minus two point seventy three +/. 8767685_8770094
+*S15:	+, yeah +/.
+*S1:	+, is turbulent . 8769715_8770255
+*S1:	so it's basically +/. 8770097_8770858
+*S17:	+, oh yeah +/.
+*S1:	+, turbulent everywhere . 8770659_8771441
+*S15:	okay . 8771363_8771863
+*S17:	for the last part &-um when you're trying to figure out (.) DD DT &-um basically what I was doing was just taking the Q and dividing it by the &-um latent heat fusion (.) and then saying that [/] that was my DM DT +/. 8772145_8783844
+*S1:	mhm +/.
+*S17:	+, and then figuring out DD DT by replacing M with rho v@l and then replacing (.) V with LWD xxx . 8784305_8790535
+*S1:	that's exactly right . 8791318_8792459
+*S15:	okay .
+*S17:	okay I just wanted to check . 8792300_8793802
+*S1:	absolutely right . 8793442_8794182
+*S15:	I think I <mighta boxed that> [?] +/. 8793903_8795224
+*S1:	+, now (.) check that calculation though because I'm not sure I mean he told me that it was two point seventy three . 8795105_8799911
+*S17:	+, okay +/.
+*S1:	+, I've never (.) I've never done this calculation +/. 8799531_8801293
+*S17:	+, okay +/.
+*S15:	+, oh yeah +/.
+*S1:	+, so check it (.) if it is that small (.) then you can do that . 8801293_8804357
+*S17:	then we can just keep it +/.
+*S15:	okay +/.
+*S17:	+, with the turbulent .
+*S1:	okay . 8804097_8804597
+*S17:	okay . 8804818_8805318
+*S15:	thanks Ali . 8805319_8807261
+*S17:	thank you . 8807021_8808663
+*S1:	sure +... 8808343_8808843
+*S1:	Jose . 8808544_8809044
+*S23:	hello Ali how are you ?
+*S1:	you're late . 8810885_8811585
+*S1:	&=laughs .
+*S23:	yeah but I +//. 8811927_8812848
+*S23:	it's just a short +/. 8812408_8813549
+*S1:	okay +/. 8813771_8814271
+*S23:	+, question that I have . 8814132_8815273
+*S23:	I won't go over . 8815054_8816014
+*S1:	okay (.) let me actually +//. 8816116_8817958
+*S1:	if (.) see if you can . 8818020_8819301
+*S18:	can I ask you one question xxx . 8818921_8820063
+*S1:	sure (.) no problem .
+*S1:	mhm .
+*S18:	&-um this is for problem number two (.) and I was wondering (.) if the area to use when you're using this (.) is just the whole surface area . 8822485_8832119
+*S18:	so that it's all exposed to the water ? 8832220_8834202
+*S1:	but we're only talking about the +/. 8833822_8835204
+*S18:	or +/.
+*S1:	+, bottom surface . 8834804_8835644
+*S18:	+, all surfaces +/.
+*S1:	+, we're talking about the (.) Q that goes through the bottom . 8835835_8838198
+*S1:	right ? 8838179_8838679
+*S1:	so that's only the bottom . 8838660_8839681
+*S18:	okay (.) thank you . 8839462_8840282
+*S1:	sure . 8840103_8840603
+*S23:	<I basically> [/] I basically have it done but I just wanted to run it by you so you make sure that (.) I was (.) doing it right (.) so for the first problem what I did is assumed (.) that to be my (.) bulk &~f &~b bulk (.) temperature so my TL was that . 8843435_8859064
+*S1:	&=laughs no you're not supposed to do this . 8859385_8860826
+*S1:	this is what you're supposed to calculate later okay ? 8860987_8862749
+*S23:	what +//.
+*S23:	but no [/] no alright (.) yeah (.) okay (.) yeah and then I recalculated (.) to that . 8862349_8865653
+*S1:	okay how did you recalculate it xxx . 8865894_8868037
+*S23:	I well (.) first I (.) calculated my Nusselt number from the equation (.) from the values given +/. 8867657_8873324
+*S1:	mhm +/.
+*S23:	+, &-uh I didn't know about this G (.) the G is the mass flow rate over the area +/. 8875106_8880497
+*S1:	+, yeah it's the mass flux +/. 8880438_8881439
+*S23:	+, I found that on the book +/. 8881099_8882341
+*S1:	+, yeah because it's +/. 8881961_8882962
+*S23:	+, I don't understand what it is . 8882683_8883944
+*S1:	okay I'll tell you what it is &-um do you know what &-um V times A do you know what this is ? 8883695_8892941
+*S1:	the velocity times area . 8892481_8893861
+*S23:	velocity times the area +/. 8893462_8894802
+*S1:	+, what does that give you ? 8894963_8896143
+*S23:	that should give you flow rate mass flow rate . 8895723_8897924
+*S1:	no (.) volume flow rate . 8897785_8899166
+*S23:	&~vol that's right volume <and area> [?] . 8898766_8900127
+*S1:	exactly right ? 8899727_8900468
+*S1:	so that's volume flow rate we call it this . 8900408_8902651
+*S23:	right +/. 8902571_8903071
+*S1:	+, okay so if you multiply this by rho (.) what does it give you ? 8902671_8906716
+*S23:	+, <a rho> [?] +/.
+*S1:	+, rho times &~velo this (.) will give you what ? 8906657_8909741
+*S23:	that'll give you (.) your mass flow rate . 8909381_8912484
+*S1:	exactly so m@l dot . 8912145_8913426
+*S1:	so [/] so for +//. 8913227_8914589
+*S1:	from here we can say that (.) rho times V times A is just m@l dot correct ? 8914389_8919339
+*S23:	right . 8919200_8919700
+*S1:	right ? 8919360_8919860
+*S23:	okay so that's what you're doing there . 8919580_8921664
+*S1:	now [/] now if you divide (.) both sides by A you can say rho v@l is just m@l dot divided by A +/. 8921765_8927772
+*S23:	mhm +/.
+*S1:	+, and .
+*S23:	so that's the formula [?] +/. 8927513_8929294
+*S1:	that's rho v@l +/. 8929355_8930155
+*S23:	+, we need okay ? 8929676_8930316
+*S1:	yeah .
+*S23:	&-uh so (.) got my Nusselt number (.) got my H +/. 8931258_8934361
+*S1:	uhuh +/.
+*S23:	+, then &-uh . 8935163_8936404
+*S1:	make sure you put your units for the temperatures . 8936795_8938556
+*S23:	okay . 8938956_8939456
+*S23:	alright &-uh . 8939116_8940037
+*S1:	the grader's gonna take points off . 8939817_8941438
+*S23:	alright thank you . 8941058_8942498
+*S1:	okay mhm +/. 8942058_8942638
+*S23:	+, &-uh and then I equated the two &-uh Q equations +/. 8943359_8946481
+*S1:	+, mhm +/.
+*S23:	+, one with the mass flow rate and the (.) CP +/. 8947002_8949683
+*S1:	+, yes (.) correct +/. 8949804_8950684
+*S23:	+, too and then . 8950424_8951204
+*S1:	so and what delta t@l do you put here and what delta t@l are you using here ? 8951845_8955531
+*S23:	this delta t@l is a T of the out +/. 8955152_8958718
+*S1:	mhm +/.
+*S23:	+, and this is t@l in +/. 8958398_8960060
+*S1:	+, uhuh +/.
+*S23:	+, inside the tube (.) . 8960582_8961523
+*S1:	correct . 8961444_8961944
+*S23:	and then this delta t@l is an average of the bulk temperatures at the (.) outlet and bulk temperature at the [/] the inlet . 8961725_8970738
+*S1:	mm the average of the inlet and +//. 8970499_8971620
+*S1:	well that average difference between the wall (.) and the inlet and the wall and the outlet right ? 8974235_8979658
+*S23:	right +/. 8979298_8979798
+*S1:	+, okay +/. 8979678_8980178
+*S23:	+, yeah +/.
+*S1:	+, correct that's correct . 8980119_8981379
+*S23:	which is that one there (.) and then that's that comes out to that and just plug and chug +/. 8981259_8985342
+*S1:	mhm +/.
+*S23:	+, and I get that as my (.) &~out final outlet . 8985542_8988364
+*S1:	+, okay +/. 8988324_8988824
+*S23:	+, and then that is ninety eight percent of what I had assumed (.) +/. 8988885_8992229
+*S1:	+, yes +/. 8992550_8993050
+*S23:	+, I don't know if you wanted xxx . 8992950_8994351
+*S1:	no [/] no [/] no [/] no that [/] that's fine that's +/. 8994472_8996254
+*S23:	<I mean it's> [?] +/.
+*S1:	+, fine you don't even need to (.) do this part . 8995914_8998577
+*S1:	you actually say okay (.) seventy seven (.) things are given (.) I just use them and I calculate my outlet temperature +/. 8998498_9003884
+*S23:	+, mhm +/.
+*S1:	+, it's ninety two point twenty three that's all . 9004165_9005726
+*S23:	+, oh good <just do the> [?] +/. 9005307_9006167
+*S1:	+, and then you check if your average was actually around this (.) that's fine . 9005767_9009494
+*S23:	yeah and it and it is I mean it's really +/. 9009114_9010936
+*S1:	yeah +/.
+*S23:	+, close to that average or (.) okay . 9010657_9012058
+*S1:	that [/] that's absolutely fine . 9011679_9012900
+*S23:	for the second problem . 9013823_9015124
+*S23:	&-uh I figure out the Q (.) well &-uh &~fir the first thing I did was &-um calculate in my Reynolds number so I could use the Nusselt again Nusselt equation for flow +/. 9015605_9026761
+*S1:	this is +/. 9026903_9027543
+*S23:	+, past parallel plate . 9027083_9028524
+*S1:	yes but this is when your whole heat transfer is occurring in the turbulent regime . 9028705_9033310
+*S1:	which means (.) if you have a situation like this [/] this is the plate right ? 9033932_9039499
+*S23:	mhm .
+*S1:	and then <there's flow> [/] there's flow going over it right ? 9039720_9043484
+*S23:	oh there is flow going +//. 9043765_9044865
+*S23:	I didn't know you see (.) I assumed that the iceberg was basically floating because if you assume actual physical conditions of a (.) of the iceberg you would have shrinkage (.) on all [/] &~s all directions you wouldn't (.) have just decrease in xxx . 9044706_9057664
+*S1:	oh right [/] right yeah we're not worrying about that we're just saying okay &~y you're saying flow is below it . 9057825_9062172
+*S1:	that's +/.
+*S23:	right +/. 9061752_9062252
+*S1:	+, not that's not what I'm talking about I'm +/. 9062113_9063535
+*S23:	+, okay +/.
+*S1:	+, just saying like what kind of &~phy physical situation they're saying . 9063195_9066020
+*S23:	+, mhm +/.
+*S1:	+, they're saying let's say &~f flow is over this +/. 9066141_9068224
+*S23:	+, right +/.
+*S1:	+, and then (.) so the boundary layer starts to form (.) and then at some point it becomes turbulent (.) right ? 9068425_9074011
+*S23:	mhm .
+*S1:	from here it's turbulent . 9074232_9075153
+*S1:	now (.) this equation holds when (.) all of the heat transfer starts <when the> [/] &~tur when the &-um viscous boundary layer is already turbulent . 9075394_9083324
+*S23:	okay +/. 9084075_9084575
+*S1:	+, what I mean is +/. 9084435_9085475
+*S23:	+, I +/.
+*S23:	+, right +/. 9085376_9085876
+*S1:	+, what I mean is (.) let's say you switch the temperature at this point to some other temperature TS . 9085736_9090079
+*S23:	+, mhm +/.
+*S1:	+, and from (.) here this is t@l infinity here is t@l infinity so there's no heat transfer in the laminar regime +/. 9090440_9095604
+*S23:	+, right +/. 9095504_9096004
+*S1:	+, the heat transfer starts (.) when [/] when the flow is already turbulent . 9095925_9100672
+*S23:	okay . 9100733_9101233
+*S1:	okay ? 9101814_9102314
+*S1:	so the heat transfer starts when the flow is already turbulent . 9102455_9104678
+*S1:	then you can use this equation . 9104999_9106220
+*S1:	for the case that we have . 9107543_9108664
+*S23:	how do I (.) I mean (.) the way that I thought about it was (.) tell me if I'm wrong I mean (.) I figured out the Reynolds number +/. 9109165_9115512
+*S1:	mhm +/.
+*S23:	+, and then that [/] that's a huge Reynolds number that I'm getting . 9116334_9118917
+*S1:	but it's that +//. 9118617_9119357
+*S1:	that's at the end . 9119058_9120038
+*S23:	oh that's at the &~en oh that's at the end of the +/. 9119699_9122101
+*S1:	yeah +/. 9121661_9122161
+*S23:	+, plate okay . 9121741_9122422
+*S1:	because you're putting the L the total L in there right ? 9122182_9124324
+*S1:	okay (.) so this [/] this .
+*S23:	right that's right which is a thousand meters or something . 9124125_9126045
+*S1:	you know that it's turbulent here but it doesn't mean that it's turbulent +/. 9126206_9128987
+*S23:	all the &~w okay +/.
+*S1:	+, everywhere in the plate right ? 9129048_9130509
+*S23:	alright .
+*S1:	so it's laminar for some part and then it starts to become turbulent (.) right ? 9130649_9134511
+*S1:	so for the first part of the thing it's laminar . 9136673_9138794
+*S1:	but (.) I would say do something . 9139195_9141237
+*S1:	go and check (.) where it becomes laminar . 9141678_9144201
+*S1:	&-um <where it> [/] where it &~tran where the transition point is . 9145463_9149528
+*S23:	right where the transition (.) how oh I just (.) decrease the L length until I hit . 9149168_9154074
+*S1:	until you hit five times +/. 9154685_9155725
+*S23:	five times ten to the fifth +/. 9155325_9156786
+*S1:	+, ten to the fifth . 9156526_9157206
+*S1:	so you can just like (.) calculate it right away you can say this if rho VX +/. 9156826_9160868
+*S23:	+, mhm +/.
+*S1:	+, over mu . 9161669_9162409
+*S1:	and +/. 9162410_9162910
+*S23:	+, right +/.
+*S1:	+, this is the only unknown . 9162510_9163550
+*S23:	+, right +/. 9163310_9163810
+*S1:	+, right ? 9163651_9164151
+*S23:	right . 9163991_9164491
+*S1:	so you know where it's (.) the transition point is . 9164791_9169154
+*S23:	at what length is the transition right . 9168694_9169734
+*S1:	right ? 9169334_9169834
+*S23:	okay +/.
+*S1:	+, from laminar to turbulent . 9169615_9170776
+*S23:	right . 9170716_9171216
+*S1:	and if this length is very short then you can say okay for most part it's turbulent . 9171357_9176363
+*S23:	okay so xxx <already know how to do that> [?] . 9176344_9177705
+*S1:	okay if not (.) you have to solve for the laminar part separately (.) for the turbulent part separately (.) using the appropriate equations (.) . 9177285_9183874
+*S23:	how would [/] would you then consider (.) heat flow &-uh not parallel but perpendicular (.) heat flow ? 9185595_9194105
+*S1:	no . 9194086_9194586
+*S1:	all you have to do is (.) you say for [/] for the &~lami . 9194647_9197089
+*S23:	because you would have the H (.) you would have an h@l naught here and another H here +/. 9196649_9200574
+*S1:	yeah +/. 9200374_9200874
+*S23:	+, no [?] ?
+*S1:	yeah . 9201165_9201665
+*S1:	so you have (.) two different h@ls you get two different heat transfers add them up . 9201905_9205767
+*S1:	yeah .
+*S1:	okay ?
+*S23:	and you just add them up (.) alright oh okay . 9205307_9206708
+*S23:	okay . 9206368_9206868
+*S1:	so check your calculations and see if &-um +/. 9207129_9210551
+*S23:	if I get my length +/.
+*S1:	+, the [/] the assumption of turbulent for the whole part is a good assumption if it is (.) then just +/. 9210351_9215014
+*S23:	+, <then &~jus> [?] +/.
+*S1:	+, use this equation . 9214754_9215534
+*S23:	+, okay . 9215414_9215914
+*S1:	+, if not you have to solve for the laminar part separately (.) turbulent part separately . 9215855_9219439
+*S23:	right (.) okay and once once I have that I [/] I use my H that I calculated (.) and then got my Q . 9219220_9224608
+*S1:	right . 9224889_9225389
+*S23:	right ? 9225209_9225709
+*S23:	and then (.) using this Q and getting the +//. 9225470_9228694
+*S23:	this known value I can figure out what [/] what the +/. 9228685_9232667
+*S1:	shrinkage +/.
+*S23:	+, the recession rate is right ? 9233608_9235109
+*S1:	+, yes +/. 9234709_9235209
+*S23:	+, it's not a differential equation it's just straight out (.) just calculate +/. 9235389_9238351
+*S1:	+, no [/] no [/] no . 9238051_9238651
+*S1:	it's straight . 9238251_9238951
+*S1:	yeah +/.
+*S23:	+, from this Q down to that and multiply it and +/. 9238912_9241493
+*S1:	+, yeah +/.
+*S23:	+, it'll come out okay . 9241093_9242154
+*S1:	mhm .
+*S23:	this one (.) . 9242354_9243094
+*S1:	mhm .
+*S23:	I think I know how to do it (.) I wanna run it through +/. 9244175_9246620
+*S1:	mhm +/.
+*S23:	+, you (.) I'm gonna do &-uh Q is equal to (.) I'm gonna say (.) lemme see it's (.) there [?] . 9246340_9253114
+*S23:	Q is equal to one over h@l naught (.) ah what is the equation xxx A (.) plus one over KA (.) I say that right ? 9256275_9266023
+*S23:	over +//. 9266304_9266804
+*S23:	no (.) ayayay . 9266744_9267384
+*S23:	well I [/] I &~d <it's the> [/] it's the one with the (.) and then (.) the thing is that I know that this value I know this value but I +//. 9268995_9276619
+*S23:	this is the one that I'm gonna calculate from the vertical (.) right ? 9276360_9281002
+*S1:	yes (.) correct . 9281003_9282323
+*S23:	this is J +//. 9282063_9282744
+*S23:	&~H &+ou outside . 9282984_9283484
+*S1:	yes . 9283344_9283844
+*S23:	and that's [/] that's the one that you say we should iterate on ? 9284305_9288791
+*S1:	&-um yes but your equation is not correct your equation is like this it's delta t@l over this thing . 9288331_9292737
+*S23:	right [/] right +/. 9292337_9293077
+*S1:	+, so delta t@l +//. 9292978_9293998
+*S1:	in delta t@l you don't know t@l naught +/. 9293779_9295480
+*S23:	+, mhm +/.
+*S1:	+, t@l outside (.) . 9296022_9296722
+*S23:	right . 9296603_9297103
+*S1:	right ? 9297664_9298164
+*S1:	that's called +//. 9298565_9299185
+*S1:	that's t@l naught . 9298865_9299705
+*S23:	okay . 9299626_9300126
+*S1:	and this delta t@l you don't know t@l naught (.) and (.) in this H also you don't know t@l naught . 9300467_9306675
+*S23:	right (.) so +/. 9306555_9307175
+*S1:	okay ?
+*S23:	+, that's why you need to . 9307517_9311561
+*S1:	that's why you say if you guess first (.) . 9311241_9313704
+*S23:	a t@l naught . 9314926_9315646
+*S1:	if you guess a t@l naught you can calculate this (.) and then you can calculate Q from Q you can calculate t@l naught back . 9315266_9320414
+*S1:	(0.4) .
+*S23:	oh okay (.) right . 9324242_9325623
+*S1:	okay ? 9325884_9326384
+*S1:	so you guess a t@l naught first (.) and then you calculate your H for outside +/. 9326505_9329770
+*S23:	mhm +/.
+*S1:	+, right ? 9330533_9331033
+*S1:	and then knowing H you can calculate the Q . 9332196_9334840
+*S1:	because +/.
+*S23:	+, right +/. 9335903_9336403
+*S1:	+, you put it in here . 9336163_9337164
+*S1:	and then once you calculate Q then you put the Q back from here to here (.) and calculate this t@l naught again . 9337165_9342531
+*S23:	alright . 9342752_9343252
+*S1:	okay ? 9343293_9343793
+*S23:	okay . 9343634_9344134
+*S1:	and then you iterate . 9343834_9344674
+*S23:	alright okay . 9344335_9345075
+*S1:	okay ? 9344655_9345155
+*S23:	alright thank you very much . 9344815_9346156
+*S23:	this t@l naught is outside right ? 9346778_9348880
+*S23:	is a +/. 9349021_9349681
+*S1:	yes +/.
+*S23:	+, temperature outside ? 9349201_9349921
+*S1:	yes . 9350042_9350542
+*S23:	okay . 9350583_9351083
+*S23:	alright thank you very much . 9351004_9352064
+*S1:	sure +/. 9356435_9356935
+*S23:	+, xxx .
+@End
